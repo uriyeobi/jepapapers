@@ -1,0 +1,23 @@
+# Narrow JEPA discovery — avoid broad "world model" queries.
+queries:
+  - 'all:JEPA'
+  - 'all:"joint-embedding predictive"'
+  - 'all:"joint embedding predictive"'
+  - 'all:"Joint Embedding Predictive Architecture"'
+
+# Always fetch these ids even if a query misses them.
+seeds:
+  - "2301.08243"  # I-JEPA
+  - "2307.12698"  # MC-JEPA
+  - "2311.15830"  # A-JEPA
+  - "2403.00504"  # Image World Models (JEPA)
+  - "2404.08471"  # V-JEPA
+  - "2506.09985"  # V-JEPA 2
+  - "2511.08544"  # LeJEPA
+  - "2512.10942"  # VL-JEPA
+
+# Max new LLM judgments per ingest run.
+max_new_judgments: 40
+
+# arXiv API page size per query.
+arxiv_page_size: 100

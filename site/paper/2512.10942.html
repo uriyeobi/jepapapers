@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VL-JEPA: Joint Embedding Predictive Architecture for Vision-language · Papers With JEPA</title>
+  <meta name="description" content="Applies JEPA to vision-language by predicting text embeddings instead of tokens.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html">← All papers</a>
+      <p class="brand brand--compact"><a href="../index.html">Papers With JEPA</a></p>
+    </div>
+  </header>
+  <main class="wrap paper-page">
+    <h1 class="paper-title">VL-JEPA: Joint Embedding Predictive Architecture for Vision-language</h1>
+    <p class="paper-authors">Delong Chen, Mustafa Shukor, Theo Moutakanni, Willy Chung, Jade Yu, Tejaswi Kasarla, Yejin Bang, Allen Bolourchi, et al.</p>
+    <p class="paper-meta">2512.10942<span class="sep">·</span>Dec 2025<span class="sep">·</span>ICLR 2026<span class="sep">·</span>cs.CV<span class="sep">·</span>foundations, multimodal, video</p>
+    <aside class="note-block">
+      <span class="note-label">Note</span>
+      <p>Applies JEPA to vision-language by predicting text embeddings instead of tokens.</p>
+    </aside>
+    <section class="abstract">
+      <h2>Abstract</h2>
+      <p>We introduce VL-JEPA, a vision-language model built on a Joint Embedding Predictive Architecture (JEPA). Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts. By learning in an abstract representation space, the model focuses on task-relevant semantics while abstracting away surface-level linguistic variability. In a strictly controlled comparison against standard token-space VLM training with the same vision encoder and training data, VL-JEPA achieves stronger performance while having 50% fewer trainable parameters. At inference time, a lightweight text decoder is invoked only when needed to translate VL-JEPA predicted embeddings into text. We show that VL-JEPA natively supports selective decoding that reduces the number of decoding operations by 2.85x while maintaining similar performance compared to non-adaptive uniform decoding. Beyond generation, the VL-JEPA&#x27;s embedding space naturally supports open-vocabulary classification, text-to-video retrieval, and discriminative VQA without any architecture modification.</p>
+    </section>
+    <p class="paper-actions">
+      <a href="https://arxiv.org/pdf/2512.10942">PDF</a>
+      <span class="sep">·</span>
+      <a href="https://arxiv.org/abs/2512.10942">arXiv</a>
+      
+    </p>
+  </main>
+</body>
+</html>

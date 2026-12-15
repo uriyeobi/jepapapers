@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics · Papers With JEPA</title>
+  <meta name="description" content="Theory-backed JEPA objective (SIGReg) that drops many collapse-prevention heuristics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="back-link" href="../index.html">← All papers</a>
+      <p class="brand brand--compact"><a href="../index.html">Papers With JEPA</a></p>
+    </div>
+  </header>
+  <main class="wrap paper-page">
+    <h1 class="paper-title">LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics</h1>
+    <p class="paper-authors">Randall Balestriero, Yann LeCun</p>
+    <p class="paper-meta">2511.08544<span class="sep">·</span>Nov 2025<span class="sep">·</span>cs.LG<span class="sep">·</span>foundations, theory</p>
+    <aside class="note-block">
+      <span class="note-label">Note</span>
+      <p>Theory-backed JEPA objective (SIGReg) that drops many collapse-prevention heuristics.</p>
+    </aside>
+    <section class="abstract">
+      <h2>Abstract</h2>
+      <p>Learning manipulable representations of the world and its dynamics is central to AI. Joint-Embedding Predictive Architectures (JEPAs) offer a promising blueprint, but lack of practical guidance and theory has led to ad-hoc R&amp;D. We present a comprehensive theory of JEPAs and instantiate it in LeJEPA, a lean, scalable, and theoretically grounded training objective. First, we identify the isotropic Gaussian as the optimal distribution that JEPAs&#x27; embeddings should follow to minimize downstream prediction risk. Second, we introduce a novel objective—Sketched Isotropic Gaussian Regularization (SIGReg)—to constrain embeddings to reach that ideal distribution. Combining the JEPA predictive loss with SIGReg yields LeJEPA with numerous theoretical and practical benefits: (i) single trade-off hyperparameter, (ii) linear time and memory complexity, (iii) stability across hyper-parameters, architectures (ResNets, ViTs, ConvNets) and domains, (iv) heuristics-free, e.g., no stop-gradient, no teacher–student, no hyper-parameter schedulers, and (v) distributed training-friendly implementation requiring only ≈50 lines of code.</p>
+    </section>
+    <p class="paper-actions">
+      <a href="https://arxiv.org/pdf/2511.08544">PDF</a>
+      <span class="sep">·</span>
+      <a href="https://arxiv.org/abs/2511.08544">arXiv</a>
+      <span class="sep">·</span><a href="https://github.com/rbalestr-lab/lejepa">code</a>
+    </p>
+  </main>
+</body>
+</html>

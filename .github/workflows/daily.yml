@@ -1,0 +1,71 @@
+name: Daily JEPA ingest
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: jepa-daily
+  cancel-in-progress: false
+
+jobs:
+  ingest-build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Ingest from arXiv
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+        run: python -m pipeline
+
+      - name: Commit data changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/site_papers.json data/decisions.jsonl
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            accepted=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('accepted',0))")
+            skipped=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('skipped',0))")
+            git commit -m "ingest: accept ${accepted}, skip ${skipped}"
+            git push
+          fi
+
+      - name: Build site
+        run: python3 build_site.py
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
