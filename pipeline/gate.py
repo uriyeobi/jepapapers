@@ -95,20 +95,22 @@ def judge_paper(paper: dict[str, Any], prompt: str) -> tuple[dict[str, Any], str
         raise RuntimeError("OPENAI_API_KEY is required for the JEPA relevance gate")
 
     model = os.environ.get("OPENAI_MODEL", "").strip() or "gpt-4.1-mini"
-    base_url = os.environ.get("OPENAI_BASE_URL", "").strip() or None
+    # GitHub Actions often exports OPENAI_BASE_URL="" when the repo var is unset.
+    # An empty value makes the OpenAI SDK build URLs without https://.
+    base_url = os.environ.get("OPENAI_BASE_URL", "").strip() or "https://api.openai.com/v1"
+    if not os.environ.get("OPENAI_BASE_URL", "").strip():
+        os.environ.pop("OPENAI_BASE_URL", None)
 
     _prefer_ipv4()
 
     from openai import APIConnectionError, OpenAI
 
-    kwargs: dict[str, Any] = {
-        "api_key": api_key,
-        "max_retries": 5,
-        "timeout": 60.0,
-    }
-    if base_url:
-        kwargs["base_url"] = base_url
-    client = OpenAI(**kwargs)
+    client = OpenAI(
+        api_key=api_key,
+        base_url=base_url,
+        max_retries=5,
+        timeout=60.0,
+    )
 
     user = {
         "id": paper["id"],
