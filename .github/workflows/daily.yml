@@ -34,13 +34,34 @@ jobs:
       - name: Install dependencies
         run: pip install -r pipeline/requirements.txt
 
+      - name: Probe OpenAI connectivity
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "${OPENAI_API_KEY:-}" ]; then
+            echo "OPENAI_API_KEY secret is empty"
+            exit 1
+          fi
+          # Prefer IPv4; some runners struggle with OpenAI over IPv6
+          curl -4 -sS --max-time 30 https://api.openai.com/v1/models \
+            -H "Authorization: Bearer ${OPENAI_API_KEY}" \
+            -o /tmp/openai_models.json \
+            -w "HTTP %{http_code}\n"
+          python3 - <<'PY'
+          import json
+          data = json.load(open("/tmp/openai_models.json"))
+          if "error" in data:
+              raise SystemExit(f"OpenAI probe failed: {data['error']}")
+          print(f"OpenAI OK — {len(data.get('data') or [])} models visible")
+          PY
+
       - name: Ingest from arXiv
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
         run: python -m pipeline
-
       - name: Commit data changes
         run: |
           git config user.name "github-actions[bot]"
