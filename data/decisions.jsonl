@@ -6,3 +6,4 @@
 {"id":"2506.09985","status":"accept","at":"2026-12-15T00:00:00Z","reason":"fixture seed","model":"manual"}
 {"id":"2511.08544","status":"accept","at":"2026-12-15T00:00:00Z","reason":"fixture seed","model":"manual"}
 {"id":"2512.10942","status":"accept","at":"2026-12-15T00:00:00Z","reason":"fixture seed","model":"manual"}
+{"id": "2612.22806", "status": "accept", "at": "2026-12-15T15:14:39Z", "reason": "The paper introduces a model trained under a joint-embedding predictive architecture (JEPA) that predicts solutions in an operator latent space.", "model": "gpt-4o-mini"}

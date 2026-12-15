@@ -2,6 +2,26 @@
   "generated": "2026-12-15",
   "papers": [
     {
+      "id": "2612.22806",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "authors": [
+        "Juan Diego Toscano",
+        "Qile Jiang",
+        "George Em Karniadakis"
+      ],
+      "abstract": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, sparse measurements, or a few examples. Trained under a joint-embedding predictive architecture (JEPA), OLM learns an operator latent space that organizes itself by the characteristics of the equations without any labels. Since this space identifies the governing equation of each problem, OLM operates as a predictor-corrector: it returns a fast prediction, which a classical solver then corrects by imposing the identified equation, lowering the error from a few percent to as low as $10^{-11}$. This scheme can be read as a Bayesian update, in which the operator latent space is the prior over PDEs and the solver gives the posterior. As a result, OLM reaches solver precision at a small fraction of the time and cost of frontier LLM agents, identifies the equation even when it changes in time, recovers coupled fields that were never observed, and reconstructs experimental flows, from the wake of a cylinder to the motion of cerebrospinal fluid in the brain of a living mouse. These results suggest that AI for the physical world should embed its equations rather than only describe them, combining the reliability of numerical solvers with the accessibility of written descriptions and measurements.",
+      "abs_url": "https://arxiv.org/abs/2612.22806",
+      "pdf_url": "https://arxiv.org/pdf/2612.22806",
+      "primary_category": "cs.LG",
+      "published": "2026-12-14",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The operator language model (OLM) is trained under a JEPA, organizing an operator latent space for PDEs.",
+      "repo": ""
+    },
+    {
       "id": "2512.10942",
       "title": "VL-JEPA: Joint Embedding Predictive Architecture for Vision-language",
       "authors": [
@@ -22,21 +42,31 @@
       "primary_category": "cs.CV",
       "published": "2025-12-11",
       "venue": "ICLR 2026",
-      "tags": ["foundations", "multimodal", "video"],
+      "tags": [
+        "foundations",
+        "multimodal",
+        "video"
+      ],
       "jepa_note": "Applies JEPA to vision-language by predicting text embeddings instead of tokens.",
       "repo": ""
     },
     {
       "id": "2511.08544",
       "title": "LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics",
-      "authors": ["Randall Balestriero", "Yann LeCun"],
+      "authors": [
+        "Randall Balestriero",
+        "Yann LeCun"
+      ],
       "abstract": "Learning manipulable representations of the world and its dynamics is central to AI. Joint-Embedding Predictive Architectures (JEPAs) offer a promising blueprint, but lack of practical guidance and theory has led to ad-hoc R&D. We present a comprehensive theory of JEPAs and instantiate it in LeJEPA, a lean, scalable, and theoretically grounded training objective. First, we identify the isotropic Gaussian as the optimal distribution that JEPAs' embeddings should follow to minimize downstream prediction risk. Second, we introduce a novel objective—Sketched Isotropic Gaussian Regularization (SIGReg)—to constrain embeddings to reach that ideal distribution. Combining the JEPA predictive loss with SIGReg yields LeJEPA with numerous theoretical and practical benefits: (i) single trade-off hyperparameter, (ii) linear time and memory complexity, (iii) stability across hyper-parameters, architectures (ResNets, ViTs, ConvNets) and domains, (iv) heuristics-free, e.g., no stop-gradient, no teacher–student, no hyper-parameter schedulers, and (v) distributed training-friendly implementation requiring only ≈50 lines of code.",
       "abs_url": "https://arxiv.org/abs/2511.08544",
       "pdf_url": "https://arxiv.org/pdf/2511.08544",
       "primary_category": "cs.LG",
       "published": "2025-11-11",
       "venue": "",
-      "tags": ["foundations", "theory"],
+      "tags": [
+        "foundations",
+        "theory"
+      ],
       "jepa_note": "Theory-backed JEPA objective (SIGReg) that drops many collapse-prevention heuristics.",
       "repo": "https://github.com/rbalestr-lab/lejepa"
     },
@@ -80,9 +110,37 @@
       "primary_category": "cs.AI",
       "published": "2025-06-11",
       "venue": "",
-      "tags": ["video", "planning", "robotics"],
+      "tags": [
+        "video",
+        "planning",
+        "robotics"
+      ],
       "jepa_note": "Scales video JEPA for understanding, prediction, and action-conditioned robot planning.",
       "repo": "https://github.com/facebookresearch/vjepa2"
+    },
+    {
+      "id": "2403.00504",
+      "title": "Learning and Leveraging World Models in Visual Representation Learning",
+      "authors": [
+        "Quentin Garrido",
+        "Mahmoud Assran",
+        "Nicolas Ballas",
+        "Adrien Bardes",
+        "Laurent Najman",
+        "Yann LeCun"
+      ],
+      "abstract": "Joint-Embedding Predictive Architecture (JEPA) has emerged as a promising self-supervised approach that learns by leveraging a world model. While previously limited to predicting missing parts of an input, we explore how to generalize the JEPA prediction task to a broader set of corruptions. We introduce Image World Models, an approach that goes beyond masked image modeling and learns to predict the effect of global photometric transformations in latent space. We study the recipe of learning performant IWMs and show that it relies on three key aspects: conditioning, prediction difficulty, and capacity. Additionally, we show that the predictive world model learned by IWM can be adapted through finetuning to solve diverse tasks; a fine-tuned IWM world model matches or surpasses the performance of previous self-supervised methods.",
+      "abs_url": "https://arxiv.org/abs/2403.00504",
+      "pdf_url": "https://arxiv.org/pdf/2403.00504",
+      "primary_category": "cs.CV",
+      "published": "2024-03-01",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "image"
+      ],
+      "jepa_note": "Extends JEPA prediction beyond masking to Image World Models for photometric transforms.",
+      "repo": ""
     },
     {
       "id": "2404.08471",
@@ -103,56 +161,53 @@
       "primary_category": "cs.CV",
       "published": "2024-02-15",
       "venue": "TMLR 2024",
-      "tags": ["foundations", "video"],
+      "tags": [
+        "foundations",
+        "video"
+      ],
       "jepa_note": "Introduces V-JEPA — video representations learned only by predicting features in latent space.",
       "repo": "https://github.com/facebookresearch/jepa"
     },
     {
-      "id": "2403.00504",
-      "title": "Learning and Leveraging World Models in Visual Representation Learning",
-      "authors": [
-        "Quentin Garrido",
-        "Mahmoud Assran",
-        "Nicolas Ballas",
-        "Adrien Bardes",
-        "Laurent Najman",
-        "Yann LeCun"
-      ],
-      "abstract": "Joint-Embedding Predictive Architecture (JEPA) has emerged as a promising self-supervised approach that learns by leveraging a world model. While previously limited to predicting missing parts of an input, we explore how to generalize the JEPA prediction task to a broader set of corruptions. We introduce Image World Models, an approach that goes beyond masked image modeling and learns to predict the effect of global photometric transformations in latent space. We study the recipe of learning performant IWMs and show that it relies on three key aspects: conditioning, prediction difficulty, and capacity. Additionally, we show that the predictive world model learned by IWM can be adapted through finetuning to solve diverse tasks; a fine-tuned IWM world model matches or surpasses the performance of previous self-supervised methods.",
-      "abs_url": "https://arxiv.org/abs/2403.00504",
-      "pdf_url": "https://arxiv.org/pdf/2403.00504",
-      "primary_category": "cs.CV",
-      "published": "2024-03-01",
-      "venue": "",
-      "tags": ["foundations", "image"],
-      "jepa_note": "Extends JEPA prediction beyond masking to Image World Models for photometric transforms.",
-      "repo": ""
-    },
-    {
       "id": "2311.15830",
       "title": "A-JEPA: Joint-Embedding Predictive Architecture Can Listen",
-      "authors": ["Zhengcong Fei", "Mingyuan Fan", "Junshi Huang"],
+      "authors": [
+        "Zhengcong Fei",
+        "Mingyuan Fan",
+        "Junshi Huang"
+      ],
       "abstract": "This paper presents that the masked-modeling principle driving the success of large foundational vision models can be effectively applied to audio by making predictions in a latent space. We introduce Audio-based Joint-Embedding Predictive Architecture (A-JEPA), a simple extension method for self-supervised learning from the audio spectrum. Following the design of I-JEPA, our A-JEPA encodes visible audio spectrogram patches with a curriculum masking strategy via context encoder, and predicts the representations of regions sampled at well-designed locations. The target representations of those regions are extracted by the exponential moving average of context encoder, i.e., target encoder, on the whole spectrogram.",
       "abs_url": "https://arxiv.org/abs/2311.15830",
       "pdf_url": "https://arxiv.org/pdf/2311.15830",
       "primary_category": "cs.SD",
       "published": "2023-11-27",
       "venue": "",
-      "tags": ["foundations", "multimodal"],
+      "tags": [
+        "foundations",
+        "multimodal"
+      ],
       "jepa_note": "Brings the I-JEPA latent-prediction recipe to audio spectrograms (A-JEPA).",
       "repo": ""
     },
     {
       "id": "2307.12698",
       "title": "MC-JEPA: A Joint-Embedding Predictive Architecture for Self-Supervised Learning of Motion and Content Features",
-      "authors": ["Adrien Bardes", "Jean Ponce", "Yann LeCun"],
+      "authors": [
+        "Adrien Bardes",
+        "Jean Ponce",
+        "Yann LeCun"
+      ],
       "abstract": "Self-supervised learning of visual representations has been focusing on learning content features, which do not capture object motion or location, and focus on identifying and differentiating objects in images and videos. On the other hand, optical flow estimation is a task that does not involve understanding the content of the images on which it is estimated. We unify the two approaches and introduce MC-JEPA, a joint-embedding predictive architecture and self-supervised learning approach to jointly learn optical flow and content features within a shared encoder, demonstrating that the two associated objectives benefit from each other and thus learn content features that incorporate motion information.",
       "abs_url": "https://arxiv.org/abs/2307.12698",
       "pdf_url": "https://arxiv.org/pdf/2307.12698",
       "primary_category": "cs.CV",
       "published": "2023-07-24",
       "venue": "",
-      "tags": ["foundations", "video", "image"],
+      "tags": [
+        "foundations",
+        "video",
+        "image"
+      ],
       "jepa_note": "Joint JEPA training for optical flow (motion) and content features in one encoder.",
       "repo": ""
     },
@@ -175,7 +230,10 @@
       "primary_category": "cs.CV",
       "published": "2023-01-19",
       "venue": "CVPR 2023",
-      "tags": ["foundations", "image"],
+      "tags": [
+        "foundations",
+        "image"
+      ],
       "jepa_note": "Introduces I-JEPA — predict target block embeddings from a context block, not pixels.",
       "repo": "https://github.com/facebookresearch/ijepa"
     }
