@@ -59,10 +59,19 @@ def _parse_entry(entry: ET.Element) -> dict[str, Any]:
     }
 
 
-def _get(url: str) -> bytes:
-    req = Request(url, headers={"User-Agent": USER_AGENT})
-    with urlopen(req, timeout=60) as resp:
-        return resp.read()
+def _get(url: str, *, attempts: int = 3) -> bytes:
+    last_err: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            req = Request(url, headers={"User-Agent": USER_AGENT})
+            with urlopen(req, timeout=60) as resp:
+                return resp.read()
+        except Exception as exc:
+            last_err = exc
+            if attempt < attempts:
+                time.sleep(2 * attempt)
+    assert last_err is not None
+    raise last_err
 
 
 def search_arxiv(query: str, *, start: int = 0, max_results: int = 100) -> list[dict[str, Any]]:

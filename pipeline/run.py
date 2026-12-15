@@ -4,6 +4,7 @@ import argparse
 import json
 import sys
 import time
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -20,6 +21,55 @@ def load_config() -> dict[str, Any]:
         "max_new_judgments": int(cfg.get("max_new_judgments") or 40),
         "arxiv_page_size": int(cfg.get("arxiv_page_size") or 100),
     }
+
+
+def _write_summary(
+    *,
+    accepted: int,
+    skipped: int,
+    changed: bool,
+    total_papers: int,
+    pending: int,
+    error: str | None = None,
+) -> None:
+    summary = {
+        "accepted": accepted,
+        "skipped": skipped,
+        "changed": changed,
+        "total_papers": total_papers,
+        "pending": pending,
+    }
+    if error:
+        summary["error"] = error
+    Path("ingest_summary.json").write_text(json.dumps(summary) + "\n", encoding="utf-8")
+    print(json.dumps(summary), flush=True)
+
+
+def _persist(
+    payload: dict[str, Any],
+    *,
+    accepted: int,
+    skipped: int,
+    changed: bool,
+    pending: int,
+    error: str | None = None,
+) -> None:
+    if changed:
+        payload["generated"] = date.today().isoformat()
+        merge.save_site_papers(paths.SITE_PAPERS, payload)
+        print(
+            f"Wrote {paths.SITE_PAPERS.relative_to(paths.ROOT)} "
+            f"(accept={accepted}, skip={skipped}, total={len(payload['papers'])})",
+            flush=True,
+        )
+    _write_summary(
+        accepted=accepted,
+        skipped=skipped,
+        changed=changed,
+        total_papers=len(payload.get("papers") or []),
+        pending=pending,
+        error=error,
+    )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -40,17 +90,34 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="Override max new LLM judgments for this run",
     )
+    parser.add_argument(
+        "--skip-preflight",
+        action="store_true",
+        help="Skip the cheap OpenAI chat probe before judging",
+    )
     args = parser.parse_args(argv)
 
     cfg = load_config()
     max_new = args.max_new if args.max_new is not None else cfg["max_new_judgments"]
 
     print("Fetching arXiv candidates…", flush=True)
-    candidates = arxiv_fetch.fetch_candidates(
-        cfg["queries"],
-        cfg["seeds"],
-        page_size=cfg["arxiv_page_size"],
-    )
+    try:
+        candidates = arxiv_fetch.fetch_candidates(
+            cfg["queries"],
+            cfg["seeds"],
+            page_size=cfg["arxiv_page_size"],
+        )
+    except Exception as exc:
+        print(f"arXiv fetch failed: {exc}", file=sys.stderr, flush=True)
+        _write_summary(
+            accepted=0,
+            skipped=0,
+            changed=False,
+            total_papers=0,
+            pending=0,
+            error=f"arxiv: {exc}",
+        )
+        return 1
     print(f"Candidates: {len(candidates)}", flush=True)
 
     ledger = decisions.load_decisions(paths.DECISIONS)
@@ -93,10 +160,43 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  …and {len(new_ids) - max_new} more next run")
         return 0
 
+    if not args.skip_preflight and any(
+        not (overrides.get(pid) or {}).get("include")
+        and not (overrides.get(pid) or {}).get("exclude")
+        for pid in new_ids[:max_new]
+    ):
+        print("OpenAI preflight…", flush=True)
+        try:
+            model = gate.preflight()
+            print(f"  OK ({model})", flush=True)
+        except gate.FatalGateError as exc:
+            print(f"preflight failed: {exc}", file=sys.stderr, flush=True)
+            _write_summary(
+                accepted=0,
+                skipped=0,
+                changed=False,
+                total_papers=len(payload.get("papers") or []),
+                pending=len(new_ids),
+                error=str(exc),
+            )
+            return 1
+        except Exception as exc:
+            print(f"preflight failed: {exc}", file=sys.stderr, flush=True)
+            _write_summary(
+                accepted=0,
+                skipped=0,
+                changed=False,
+                total_papers=len(payload.get("papers") or []),
+                pending=len(new_ids),
+                error=str(exc),
+            )
+            return 1
+
     prompt = gate.load_prompt(paths.GATE_PROMPT)
     accepted = 0
     skipped = 0
     changed = False
+    pending = max(0, len(new_ids) - min(len(new_ids), max_new))
 
     to_judge = new_ids[:max_new]
     for i, pid in enumerate(to_judge):
@@ -130,6 +230,16 @@ def main(argv: list[str] | None = None) -> int:
                 judgment, model_name = gate.judge_paper(paper, prompt)
             except Exception as exc:
                 print(f"  gate error for {pid}: {exc}", file=sys.stderr, flush=True)
+                # Persist accepts already decided so they are not stranded
+                # (decisions.jsonl already written; site_papers must match).
+                _persist(
+                    payload,
+                    accepted=accepted,
+                    skipped=skipped,
+                    changed=changed,
+                    pending=pending + (len(to_judge) - i),
+                    error=str(exc),
+                )
                 return 1
 
         status = "accept" if judgment["relevant"] else "skip"
@@ -163,29 +273,16 @@ def main(argv: list[str] | None = None) -> int:
     after = json.dumps(payload.get("papers"), sort_keys=True)
     if before != after:
         changed = True
-        payload["generated"] = __import__("datetime").date.today().isoformat()
 
-    if changed:
-        merge.save_site_papers(paths.SITE_PAPERS, payload)
-        print(
-            f"Wrote {paths.SITE_PAPERS.relative_to(paths.ROOT)} "
-            f"(accept={accepted}, skip={skipped}, total={len(payload['papers'])})",
-            flush=True,
-        )
-    else:
+    _persist(
+        payload,
+        accepted=accepted,
+        skipped=skipped,
+        changed=changed,
+        pending=pending,
+    )
+    if not changed:
         print("No data changes.", flush=True)
-
-    # Machine-readable summary for CI
-    summary = {
-        "accepted": accepted,
-        "skipped": skipped,
-        "changed": changed,
-        "total_papers": len(payload.get("papers") or []),
-        "pending": max(0, len(new_ids) - len(to_judge)),
-    }
-    summary_path = Path("ingest_summary.json")
-    summary_path.write_text(json.dumps(summary) + "\n", encoding="utf-8")
-    print(json.dumps(summary), flush=True)
     return 0
 
 

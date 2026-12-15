@@ -63,9 +63,12 @@ python3 build_site.py
 ### GitHub setup
 
 1. Push this repo to GitHub and enable **Pages** → Source: **GitHub Actions**  
-2. Add repository secret `OPENAI_API_KEY`  
-3. Optional repo variables: `OPENAI_MODEL`, `OPENAI_BASE_URL` (OpenAI-compatible endpoint)  
-4. Run **Actions → Daily JEPA ingest → Run workflow**
+2. Add prepaid API credit at [OpenAI Billing](https://platform.openai.com/settings/organization/billing/) (ChatGPT Plus does **not** fund the API)  
+3. Add repository secret `OPENAI_API_KEY`  
+4. Optional repo variables: `OPENAI_MODEL` (default `gpt-4o-mini`), `OPENAI_BASE_URL` (OpenAI-compatible endpoint; must include `https://`)  
+5. Run **Actions → Daily JEPA ingest → Run workflow** (optional input `max_new=1` for a cheap smoke test)
+
+The workflow always builds and deploys `site/` even if ingest fails, so the catalogue can go live before the first successful LLM pass. Ingest failures still mark the job red.
 
 ### Overrides
 

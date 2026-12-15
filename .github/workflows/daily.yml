@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 12 * * *"
   workflow_dispatch:
+    inputs:
+      max_new:
+        description: "Max new LLM judgments this run (use 1 to smoke-test)"
+        required: false
+        default: "40"
 
 permissions:
   contents: write
@@ -23,6 +28,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # Needed so later git push can update main cleanly
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -34,7 +42,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r pipeline/requirements.txt
 
-      - name: Probe OpenAI connectivity
+      - name: Probe OpenAI (chat, not just /models)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
@@ -43,20 +51,39 @@ jobs:
             echo "OPENAI_API_KEY secret is empty"
             exit 1
           fi
-          # Prefer IPv4; some runners struggle with OpenAI over IPv6
-          curl -4 -sS --max-time 30 https://api.openai.com/v1/models \
+          MODEL="${{ vars.OPENAI_MODEL }}"
+          if [ -z "$MODEL" ]; then
+            MODEL="gpt-4o-mini"
+          fi
+          # /v1/models can succeed even with $0 balance; chat catches billing.
+          HTTP=$(curl -4 -sS --max-time 60 https://api.openai.com/v1/chat/completions \
             -H "Authorization: Bearer ${OPENAI_API_KEY}" \
-            -o /tmp/openai_models.json \
-            -w "HTTP %{http_code}\n"
+            -H "Content-Type: application/json" \
+            -d "{\"model\":\"${MODEL}\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}],\"max_tokens\":1}" \
+            -o /tmp/openai_chat.json \
+            -w "%{http_code}")
+          echo "HTTP ${HTTP}"
           python3 - <<'PY'
-          import json
-          data = json.load(open("/tmp/openai_models.json"))
-          if "error" in data:
-              raise SystemExit(f"OpenAI probe failed: {data['error']}")
-          print(f"OpenAI OK — {len(data.get('data') or [])} models visible")
+          import json, sys
+          data = json.load(open("/tmp/openai_chat.json"))
+          err = data.get("error")
+          if err:
+              msg = err.get("message") or err
+              code = err.get("code") or err.get("type") or ""
+              print(f"OpenAI chat probe failed ({code}): {msg}", file=sys.stderr)
+              if any(s in str(msg).lower() for s in ("credit", "quota", "billing")):
+                  print(
+                      "Add prepaid API credit at "
+                      "https://platform.openai.com/settings/organization/billing/",
+                      file=sys.stderr,
+                  )
+              sys.exit(1)
+          print("OpenAI chat probe OK")
           PY
 
       - name: Ingest from arXiv
+        id: ingest
+        continue-on-error: true
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
@@ -67,7 +94,11 @@ jobs:
           if [ -n "${{ vars.OPENAI_BASE_URL }}" ]; then
             export OPENAI_BASE_URL="${{ vars.OPENAI_BASE_URL }}"
           fi
-          python -m pipeline
+          MAX_NEW="${{ github.event.inputs.max_new }}"
+          if [ -z "$MAX_NEW" ]; then
+            MAX_NEW=40
+          fi
+          python -m pipeline --max-new "$MAX_NEW"
 
       - name: Commit data changes
         run: |
@@ -77,9 +108,15 @@ jobs:
           if git diff --staged --quiet; then
             echo "No data changes to commit."
           else
-            accepted=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('accepted',0))")
-            skipped=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('skipped',0))")
+            if [ -f ingest_summary.json ]; then
+              accepted=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('accepted',0))")
+              skipped=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('skipped',0))")
+            else
+              accepted=0
+              skipped=0
+            fi
             git commit -m "ingest: accept ${accepted}, skip ${skipped}"
+            git pull --rebase origin main || true
             git push
           fi
 
@@ -97,3 +134,12 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Fail job if ingest failed
+        if: steps.ingest.outcome == 'failure'
+        run: |
+          echo "Ingest failed — site may still have been deployed from existing data."
+          if [ -f ingest_summary.json ]; then
+            cat ingest_summary.json
+          fi
+          exit 1
