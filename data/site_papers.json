@@ -1,6 +1,116 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "papers": [
+    {
+      "id": "2612.24874",
+      "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+      "authors": [
+        "Carmen Wang",
+        "Xin Gao"
+      ],
+      "abstract": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlation coefficient (MCC) from $.636$ to $.778$ while achieving the highest linear readout ($R^2=.902$). Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$. Finally, adding these terms to the LeWM world model improves both its native MCC and its goal-image planning success.",
+      "abs_url": "https://arxiv.org/abs/2612.24874",
+      "pdf_url": "https://arxiv.org/pdf/2612.24874",
+      "primary_category": "cs.LG",
+      "published": "2026-12-15",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "theory"
+      ],
+      "jepa_note": "The work presents AP-JEPA, which enhances the predictive capabilities of JEPA models by addressing rotational ambiguity.",
+      "repo": ""
+    },
+    {
+      "id": "2612.24306",
+      "title": "SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning",
+      "authors": [
+        "Zhangyang Lu",
+        "Deyi Ji",
+        "Qi Zhu",
+        "Yan Wang",
+        "Tianrun Chen",
+        "Lanyun Zhu"
+      ],
+      "abstract": "Joint-Embedding Predictive Architectures (JEPAs) learn transferable visual representations through self-supervised prediction in latent space. However, conventional planar masking overlooks the spherical geometry and spatially varying prediction difficulty of 360-degree panoramas. We find that, unlike the content-dependent difficulty patterns observed in ordinary images, panoramas with diverse scene contents and layouts exhibit a shared position-dependent difficulty structure. This structure persists when scene content is relocated through spherical rotations, yet evolves as training progresses, motivating adaptive rather than random target selection. To capture this evolving structure, we aggregate historical latent prediction discrepancies across panoramas to construct a continuously updated spherical difficulty field. Based on this field, we propose SphereShift-JEPA, a geometry-aware self-supervised post-training framework that constructs spherical masks and uses local spherical gradients to guide mask shifting toward increasingly challenging regions. Extensive experiments demonstrate substantial improvements over equally post-trained I-JEPA, reducing depth RMSE by 25.2% and surface normal MAE by 32.4%. Our method also achieves improved seam continuity and high-latitude geometric robustness, with consistent gains on the unseen Stanford2D3D dataset.",
+      "abs_url": "https://arxiv.org/abs/2612.24306",
+      "pdf_url": "https://arxiv.org/pdf/2612.24306",
+      "primary_category": "cs.CV",
+      "published": "2026-12-15",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "SphereShift-JEPA introduces a novel framework for self-supervised learning in panoramic representations using a JEPA-style objective.",
+      "repo": ""
+    },
+    {
+      "id": "2612.24257",
+      "title": "Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings",
+      "authors": [
+        "Tim Yu",
+        "Lin Xuhan",
+        "Senhua Zhu",
+        "Siyuan Nong",
+        "Pengcheng Yu"
+      ],
+      "abstract": "Explicit visual subgoal conditioning improves multi-stage vision-language-action (VLA) manipulation over global language alone, yet retrieving or generating goal images at deployment adds latency, causes stage-switch encoding spikes, and degrades under layout drift. Inspired by biological sensorimotor control, we pair top-down prefrontal stage framing with internalized predictive coding so skilled action proceeds without online goal templates. Across 24 simulated RoboMemArena tasks (seed 42, paired evaluation), we test how closely goal-free internalized foresight approaches calibrated visual-subgoal ceilings on $π_{0.5}$. From global-only $π_{0.5}$ (Pure, 18.75% on the 480-case subset; 19.25% historical baseline), zero-parameter stage prompt structuring (Stage-Text) lifts goal-free execution to 34.12% ($N=2,400$). Keeping the PaliGemma prefix strictly goal-free ($B=[V,T]$), we append 16 block-causal prospective queries ($B\\to F\\to A$, Foresight-JEPA) trained only to forecast offline $t+10$ frozen V-JEPA 2-AC latents via a decoder discarded at rollout. Over 2,400 matched starts, goal-free Foresight-JEPA reaches 39.29% terminal success (63.96% stage completion), beating Stage-Text by +5.17 pp ([+3.25, +7.08], 17/2/5 tasks; +7.71 pp on 1,440 same-device starts) and static-image foresight (Foresight-SigLIP, 34.96%) by +4.33 pp ([+2.46, +6.17]), at 54.44 ms (18.37 Hz) with zero query overhead. Auditing four oracle-goal controls (RGB, RGB-L2, Pooled, Full) exposes a ~190x token-norm confound (197.92 vs. 1.06): per-token $\\ell_2$ divisive normalization (RGB-L2) alone captures +9.58 pp to reach 41.83%, while pooling (42.04%) and visible-goal autoencoding (Full, 42.88%, +1.04 pp) add no reliable gain. Against RGB-L2, Foresight-JEPA retains 93.9% of terminal success (-2.54 pp overall; -2.15 pp same-device), runs 10.9% faster, and eliminates the 73.57 ms stage-change spike.",
+      "abs_url": "https://arxiv.org/abs/2612.24257",
+      "pdf_url": "https://arxiv.org/pdf/2612.24257",
+      "primary_category": "cs.RO",
+      "published": "2026-12-15",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "The work introduces Foresight-JEPA, which forecasts latent representations in a goal-free manner.",
+      "repo": ""
+    },
+    {
+      "id": "2612.24160",
+      "title": "From Offline Trajectories to Online Adaptation: A Multimodal JEPA Pretraining Study on Pokemon Red",
+      "authors": [
+        "Stefano Campese",
+        "Alessandro Moschitti"
+      ],
+      "abstract": "We study self-supervised pretraining for reinforcement learning in a long-horizon, partially-observable environment (Pokemon Red). A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO. On 48 held-out starting states never seen during training, frozen JEPA outperforms generic vision pretraining (DINOv3), random initialization, and full-encoder fine-tuning by 2--8$\\times$ in cumulative reward. Initializing JEPA from DINOv3 weights yields OOD performance comparable in mean to end-to-end DreamerV3 ($4.48 \\pm 0.15$ vs $4.19 \\pm 0.80$), with $\\sim 5\\times$ lower cross-seed standard deviation, indicating substantially higher reproducibility under a simpler two-stage pipeline. Linear probes show fine-tuning catastrophically degrades the pretrained representation: event-progression MSE rises $3.7\\times$ while map and party-HP probes lose 5--68\\%. A data ablation reveals that data diversity matters more than data expertise: trajectories collected by a biased-random policy from diverse starting states yield strictly better pretraining data than trajectories from a trained expert policy on the same start distribution.",
+      "abs_url": "https://arxiv.org/abs/2612.24160",
+      "pdf_url": "https://arxiv.org/pdf/2612.24160",
+      "primary_category": "cs.LG",
+      "published": "2026-12-15",
+      "venue": "",
+      "tags": [
+        "multimodal"
+      ],
+      "jepa_note": "This study utilizes a multimodal JEPA encoder for self-supervised pretraining in reinforcement learning.",
+      "repo": ""
+    },
+    {
+      "id": "2612.24096",
+      "title": "SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment",
+      "authors": [
+        "Mengqi Han",
+        "Haozhe Cao",
+        "Jin Liu",
+        "Lujia Pan",
+        "Mingxuan Cai",
+        "Huaizhi Liao",
+        "Chen Gong",
+        "Qi Liu",
+        "Bo Yang"
+      ],
+      "abstract": "Short-term solar forecasting requires understanding how cloud dynamics influence subsequent changes in irradiance and photovoltaic power. Although multimodal self supervised learning exploits complementary visual and numerical observations, existing objectives often emphasize visual reconstruction or concurrent modal agreement rather than future solar state transitions. The joint embedding predictive architecture (JEPA) enables predictive learning of state transitions, yet identifying future targets that reflect the causal influence of cloud dynamics remains challenging. Variable delays between cloud evolution and solar responses further introduce supervision noise under fixed temporal correspondence. To address these challenges, we propose Solar Joint Embedding Predictive Architecture (SolarJEPA), a multimodal predictive framework for learning solar state evolution. SolarJEPA conditions latent prediction on cloud dynamics and jointly aligns cloud representations with subsequent solar state transitions, guiding visual learning toward cloud motions relevant to future solar changes. A temporally weighted alignment objective further incorporates nearby cloud and transition pairs, mitigating supervision noise from uncertain temporal correspondence. Experiments on three benchmarks demonstrate the advantages of SolarJEPA across full-modality forecasting, missing-input forecasting, and cross-site transfer.",
+      "abs_url": "https://arxiv.org/abs/2612.24096",
+      "pdf_url": "https://arxiv.org/pdf/2612.24096",
+      "primary_category": "cs.CV",
+      "published": "2026-12-15",
+      "venue": "",
+      "tags": [
+        "multimodal"
+      ],
+      "jepa_note": "SolarJEPA is a multimodal predictive framework based on the Joint Embedding Predictive Architecture (JEPA).",
+      "repo": ""
+    },
     {
       "id": "2612.22806",
       "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
@@ -19,6 +129,600 @@
         "foundations"
       ],
       "jepa_note": "The operator language model (OLM) is trained under a JEPA, organizing an operator latent space for PDEs.",
+      "repo": ""
+    },
+    {
+      "id": "2612.23371",
+      "title": "Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation",
+      "authors": [
+        "Luis Gerardo Rodriguez Garcia",
+        "Sebastian Morelli Moreno",
+        "Marien Escobar Gomez",
+        "Justyna Krzywdziak",
+        "Anna-Mariia Vitkovska",
+        "Kamil Kwarciak",
+        "Daria Hemmerling"
+      ],
+      "abstract": "Latent world models such as V-JEPA pair a video encoder with a predictor trained to fill in masked regions in representation space. We ask whether the frozen predictor of a general-purpose video model carries information about how a surgical procedure will unfold, beyond the encoder and beyond the procedure's own script. On GraSP (13 robot-assisted radical prostatectomies, 21 steps), we anticipate the step under way 30 s, 2, 5 and 10 min ahead. Attentive probes with one shared recipe read four frozen feature sets: V-JEPA 2.1 encoder tokens, encoder plus predicted future tokens, a token-matched control with predictor outputs at observed positions, and InternVideo2. They are compared with label-only workflow priors that use the recognized or the ground-truth current step, under a decision rule fixed before probe training (exact paired sign-flip tests over procedures). On fold 1 $\\leftrightarrow$ fold 2, future predictor tokens change macro-F1 by less than one point at every horizon, as does the token-matched control. The primary comparison is inconclusive. No frozen video arm beats the best label-only prior that knows the current step, which leads by at least 26 and 12 points at 30 s and 2 min. From 5 min the comparison is inconclusive. Post hoc, given the ground-truth current step and its timing, video features add about 7 points at 5 and 10 min and then beat the prior.",
+      "abs_url": "https://arxiv.org/abs/2612.23371",
+      "pdf_url": "https://arxiv.org/pdf/2612.23371",
+      "primary_category": "cs.CV",
+      "published": "2026-12-14",
+      "venue": "",
+      "tags": [
+        "video"
+      ],
+      "jepa_note": "This work utilizes a V-JEPA model to predict future surgical steps in representation space.",
+      "repo": ""
+    },
+    {
+      "id": "2612.22573",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "authors": [
+        "Yao Zhang",
+        "Shijie Lian",
+        "Bin Yu",
+        "Haishan Liu",
+        "Changti Wu",
+        "Hang Phung",
+        "Zheng Hu",
+        "Ruoqi Yang",
+        "Tao Luo",
+        "Kai Hu",
+        "Yichao Du",
+        "Zhirui Zhang",
+        "Zhaoyang Zeng",
+        "Yu Wu",
+        "Kai Chen"
+      ],
+      "abstract": "Can plain pretrained visual encoders master $360^\\circ$ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, $360^\\circ$-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "abs_url": "https://arxiv.org/abs/2612.22573",
+      "pdf_url": "https://arxiv.org/pdf/2612.22573",
+      "primary_category": "cs.CV",
+      "published": "2026-12-14",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "360°-JEPA adapts visual encoders to predict representations along aligned physical rays, emphasizing a JEPA-style objective.",
+      "repo": ""
+    },
+    {
+      "id": "2612.22331",
+      "title": "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning",
+      "authors": [
+        "Menghao Yin",
+        "Jiaju Yin",
+        "Ke Zhang",
+        "Kangye Ji",
+        "Zhenhui Zhang",
+        "Taoguang Dai",
+        "Xiyue Dong",
+        "Renjing Xu"
+      ],
+      "abstract": "Action-conditioned latent world models enable visual planning without pixel reconstruction, but their long-horizon predictions suffer from a mismatch between training and autoregressive inference. The predictor is trained on clean encoder features and must then consume its own increasingly drifted predictions during planning. This mismatch causes errors to accumulate throughout autoregressive rollouts, preventing accurate prediction of distant future states. To address this problem, we present Drift-JEPA, a drift-aware latent world model for robust long-horizon prediction. Drift-JEPA combines a drift experience pool that captures model-specific self-conditioning drift with a drift risk estimator that identifies state-dependent vulnerabilities from the current context and actions. The recovery training built on these two components further teaches the predictor to forecast future states from observations affected by autoregressive drift, thereby reducing cumulative error during long-horizon autoregressive inference and improving future-prediction accuracy. As a result, Drift-JEPA substantially improves inference-time planning success across six goal-conditioned navigation and manipulation tasks while retaining the same planner and adding no inference-time module.",
+      "abs_url": "https://arxiv.org/abs/2612.22331",
+      "pdf_url": "https://arxiv.org/pdf/2612.22331",
+      "primary_category": "cs.RO",
+      "published": "2026-12-14",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "Drift-JEPA is a drift-aware Joint-Embedding Predictive model designed for long-horizon visual planning.",
+      "repo": ""
+    },
+    {
+      "id": "2612.22322",
+      "title": "Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models",
+      "authors": [
+        "Zihao Ren",
+        "Shuyuan Zhu",
+        "Feiyu Chen",
+        "Yajun Qiu",
+        "Jinyu Qiu",
+        "Jiamu Hu",
+        "Zihao Wang",
+        "Wanmin Wu"
+      ],
+      "abstract": "Joint-embedding predictive architecture (JEPA) world models learn latent dynamics from offline trajectories without reconstruction, and reach a goal by searching for actions whose predicted embedding approaches the goal embedding. However, the same trajectories can also train a goal-conditioned imitation policy without search, and the standard protocol does not show in which cases planning outperforms such a policy. In experiments with LeWM on four tasks, we observe that imitation can outperform the planner by a wide margin under this protocol, in which the start and the goal lie on one training trajectory; on PushT, both fail on most episodes once the goal is taken from another trajectory, where planning is expected to help. We attribute these failures to two problems: the latent $L_2$ distance saturates beyond a short range and provides no search direction toward distant goals, and the learned predictor is optimistic about the plans that the search selects. To address both problems, we propose Planning from Imitation, a planner that initializes its search from the imitation policy, scores plans with a closed-form slow-feature distance on the frozen latent, and refines its predictor and policy on its own trajectories. At the planning cost of LeWM, it solves 84.6% of official and 59.4% of cross-trajectory goals on PushT, against 69.8% and 8.2% for imitation trained on the same data; it outperforms imitation in every PushT setting and is the best planner in every PushT and Cube setting. Code is available at https://github.com/rzh-98/planning-from-imitation.",
+      "abs_url": "https://arxiv.org/abs/2612.22322",
+      "pdf_url": "https://arxiv.org/pdf/2612.22322",
+      "primary_category": "cs.LG",
+      "published": "2026-12-14",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "The paper discusses a JEPA world model and proposes a planning method that leverages imitation learning within the JEPA framework.",
+      "repo": "https://github.com/rzh-98/planning-from-imitation"
+    },
+    {
+      "id": "2612.21055",
+      "title": "JEPO: Preference Optimization for the Latent Ranking of Joint-Embedding Predictive Architectures",
+      "authors": [
+        "Bao Duong",
+        "Kyle Luong",
+        "Zhepei Wei",
+        "Yu Meng"
+      ],
+      "abstract": "Preference optimization has become central to aligning language and multimodal models, but its objectives assume the system scores candidate responses by token-level likelihood. Joint-Embedding Predictive Architecture for Vision-Language (VL-JEPA) instead ranks candidates by the cosine similarity of a predicted embedding to each response, so likelihood-based methods such as DPO do not apply to this ranker directly. Its contrastive pretraining and supervised finetuning give this ranker semantic relevance and question-answering but not preference, so a plausible yet incorrect or unaligned response can rank as highly as a correct one. We introduce Joint-Embedding Preference Optimization (JEPO), a preference optimization method for this latent-ranking setting. It scores each candidate response by the cosine similarity between the predicted embedding and the frozen Y-Encoder's embedding of the response, and applies a margin-based preference loss that trains the predictor to pull the predicted embedding closer to the chosen response than to the rejected one. Relative to the supervised finetuned reference, JEPO improves preference ordering from 58.5 to 66.6 on average across three alignment scenarios spanning hallucination, helpfulness, and safety, while preserving downstream visual-task performance (grounding, VQA). Our analyses show that JEPO is robust to the loss-shape design choice (logistic vs. hinge), and that grounding is preserved not by the choice of loss but by freezing the Y-Encoder, which stops candidate drift, together with an InfoNCE anchor, which stops predictor collapse. Failure modes documented for token-space preference optimization reappear here, which suggests they are not specific to token likelihood.",
+      "abs_url": "https://arxiv.org/abs/2612.21055",
+      "pdf_url": "https://arxiv.org/pdf/2612.21055",
+      "primary_category": "cs.LG",
+      "published": "2026-12-13",
+      "venue": "",
+      "tags": [
+        "multimodal"
+      ],
+      "jepa_note": "This work focuses on preference optimization within the framework of VL-JEPA, utilizing a predictive embedding mechanism.",
+      "repo": ""
+    },
+    {
+      "id": "2612.20446",
+      "title": "World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication",
+      "authors": [
+        "Yunfan Bai",
+        "Yuwen Qian",
+        "Cheng Zeng",
+        "Yiyang Ni",
+        "Zhaohui Yang",
+        "Shuning Zhang",
+        "Feng Shu",
+        "Jun Li"
+      ],
+      "abstract": "Collaborative three-dimensional (3D) perception with multiple edge nodes underpins low-altitude urban monitoring and cooperative driving. However, the lightweight nodes are constrained in computation and uplink bandwidth, and the semantics conveyed in each individual frame are vulnerable to deep fading. To overcome these limitations, we propose a multi-node hybrid digital-analog (HDA) semantic communication (SemCom) framework, where each node transmits Slepian-Wolf coded semantic decisions over a digital layer and linear measurements of latent vectors over an analog layer. At the fusion center, a probabilistic 3D joint-embedding predictive architecture (JEPA) world model serves as the decoder side information of both layers and plans the transmission by feeding back the posterior error probabilities, while the nodes remain stateless. Unlike the measurements received over block-fading links, the world-model prior is proved to be equivalent to a non-fading diversity branch for the fused semantic decision, where the error probability is derived in an exact integral form. To determine the fusion update and the JEPA training criterion, a closed-form expression of the minimum mean square error (MMSE) distortion is derived for analog decoding with the world-model prior under Rayleigh block fading. Simulation results show that the proposed framework improves the mean intersection over union of 3D semantic mapping by up to 32.2% over state-of-the-art SemCom baselines, and remains robust at low signal-to-noise ratios with a lightweight transmit module at each node. The source code and interactive demonstrations are available at https://jepa-wm-semcom.github.io/.",
+      "abs_url": "https://arxiv.org/abs/2612.20446",
+      "pdf_url": "https://arxiv.org/pdf/2612.20446",
+      "primary_category": "eess.SP",
+      "published": "2026-12-13",
+      "venue": "",
+      "tags": [
+        "3d-spatial",
+        "foundations"
+      ],
+      "jepa_note": "The work introduces a JEPA world model that serves as decoder side information in a hybrid digital-analog semantic communication system.",
+      "repo": "https://jepa-wm-semcom.github.io/"
+    },
+    {
+      "id": "2612.20225",
+      "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+      "authors": [
+        "Jonathan Gallagher"
+      ],
+      "abstract": "Generalist pretrained robot world models may fail zero-shot when deployed under new camera viewpoints, lighting conditions, or visual settings. Existing remedies are largely additive, with Full Fine-Tuning (FFT) and Low-Rank Adaptation (LoRA) leveraging direct perturbations to model weights, sometimes inadvertently corrupting physical priors valuable to source-domain task performance. We ask whether large world models truly lack the representations necessary to accomplish downstream tasks, or whether potentially reusable dynamics are merely obfuscated by interfering circuits. We apply Deletion Tuning to pretrained RoboJEPA predictors ($300\\text{M}$-$4\\text{B}$), learning only elementwise binary masks $\\{0,1\\}$ over MLP up-projections; changing none of the pretrained weights. Purely subtractive adaptation exhibits a clear scaling law: as model size grows, held-out adaptation performance converges to FFT while the fraction of MLP up-projection weights deleted decays monotonically. At $4\\text{B}$, deleting $<1\\%$ of total weights attains $96.7\\%$-$98.5\\%$ of the FFT improvement across held-out LIBERO test splits, while requiring only a $29.1$-$41.2\\,\\text{MiB}$ compressed binary mask at inference and matching FFT within $\\pm 1.0\\,\\text{cm}$ in closed-loop MuJoCo rollouts. At $4\\text{B}$, Deletion Tuning alone incurs $5.5\\times$ less source-domain (DROID-100) forgetting than FFT and $3.3\\times$ less than parameter-matched LoRA ($r{=}16$, single-seed), while reducing $3.75\\,\\text{s}$ ($15$-step) target-domain rollout error by $14.0\\%$ relative to $4\\text{B}$ FFT. We note that deletions concentrate in the final third of predictor blocks, and that independent seeds converge on overlapping deleted subnetworks ($12.2$-$12.7\\times$ random chance).",
+      "abs_url": "https://arxiv.org/abs/2612.20225",
+      "pdf_url": "https://arxiv.org/pdf/2612.20225",
+      "primary_category": "cs.RO",
+      "published": "2026-12-12",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "This work applies Deletion Tuning to pretrained RoboJEPA predictors, emphasizing a JEPA-style objective.",
+      "repo": ""
+    },
+    {
+      "id": "2612.19921",
+      "title": "Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models",
+      "authors": [
+        "Mohamed Zaouidi",
+        "Amel Bouzeghoub",
+        "Sophie Chabridon"
+      ],
+      "abstract": "Time-series foundation models (TSFMs) are powerful zero-shot forecasters, yet their internal mechanisms remain poorly understood. Sparse autoencoders (SAEs) are a promising method to decompose the internal activations of a large model into human-interpretable features. Existing SAEs, however, fail to uncover all TSFMs' representations as they reconstruct activations one position at a time, ignoring the temporal structure that a forecaster's internal state is designed to carry. We introduce JEPA-SAE (Joint-Embedding Predictive Sparse Autoencoder), which trains a sparse encoder jointly with a latent predictor so that learned features capture a structure that is temporally predictive. The resulting dictionary reveals time-series semantics a TSFM carries internally, from the local slopes, extrema, and spikes to the trend and seasonal regime of a whole series. We further adapt the sparse-autoencoder interpretability toolkit to time-series foundation models and evaluate JEPA-SAE across a range of forecasting datasets. Results show that joint-embedding prediction improves interpretability without compromising reconstruction fidelity. JEPA-SAE reveals temporal concepts that are more linearly decodable and more cleanly isolated in sparse latents than in reconstruction-only dictionaries.",
+      "abs_url": "https://arxiv.org/abs/2612.19921",
+      "pdf_url": "https://arxiv.org/pdf/2612.19921",
+      "primary_category": "cs.LG",
+      "published": "2026-12-12",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The work focuses on a Joint-Embedding Predictive Sparse Autoencoder (JEPA-SAE) that utilizes a JEPA-style predictive mechanism.",
+      "repo": ""
+    },
+    {
+      "id": "2612.20098",
+      "title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
+      "authors": [
+        "Yingyan Hou",
+        "Yi Jiang",
+        "Wanxuan Lu",
+        "Liangyu Xu",
+        "Yilong Zhang",
+        "Chao Ren",
+        "Hongfeng Yu",
+        "Yixiao Wang",
+        "Xian Sun"
+      ],
+      "abstract": "Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of these tasks, leaving the cross-task spatiotemporal regularities that connect them largely unmodeled. Moreover, world models developed for natural scenes cannot be directly transferred to RS due to its densely co-existing targets, tightly coupled spatiotemporal interactions, and broad scales ranging from sub-meter to kilometers and from seconds to decades. To address these gaps, we propose RingMo-World, an RS world modeling framework that couples representation learning with generative modeling through two components. The world representation model (WR-Model) integrates a hypergraph correlation module with a spatiotemporally decoupled self-attention design under a Joint Embedding Predictive Architecture, and is pre-trained in two stages to progressively learn spatial structure and joint temporal evolution. The world generation model (WG-Model) injects WR-Model representations into a video generation backbone and routes inputs to three regime-specific LoRA experts that decouple object motion from background changes across distinct dynamic regimes. The two components are trained in stages, with task-specific heads and adapters attached to the shared WR-Model representations. To support training, we further construct a large-scale multi-platform spatiotemporal RS corpus comprising 8.8 million frames with temporal scales spanning from seconds to decades. Experiments on 8 representative RS tasks show competitive performance across the four task families, including a 35.6\\% FVD reduction over the strongest baseline on the RS video prediction task. The code is publicly available at https://github.com/AICyberTeam/RingMo-World.",
+      "abs_url": "https://arxiv.org/abs/2612.20098",
+      "pdf_url": "https://arxiv.org/pdf/2612.20098",
+      "primary_category": "cs.CV",
+      "published": "2026-12-12",
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing 2026",
+      "tags": [
+        "foundations",
+        "video"
+      ],
+      "jepa_note": "The world representation model (WR-Model) is developed under a Joint Embedding Predictive Architecture.",
+      "repo": "https://github.com/AICyberTeam/RingMo-World"
+    },
+    {
+      "id": "2612.18975",
+      "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+      "authors": [
+        "Vishal Das",
+        "Vivek Khetan"
+      ],
+      "abstract": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
+      "abs_url": "https://arxiv.org/abs/2612.18975",
+      "pdf_url": "https://arxiv.org/pdf/2612.18975",
+      "primary_category": "cs.AI",
+      "published": "2026-12-11",
+      "venue": "",
+      "tags": [
+        "video"
+      ],
+      "jepa_note": "This work investigates the geometry and causal control of physical variables in the context of V-JEPA 2.",
+      "repo": ""
+    },
+    {
+      "id": "2612.18609",
+      "title": "Decoding JEPAs in Ultrasound Imaging",
+      "authors": [
+        "Marina Crespo-Aguirre",
+        "Simon Böhi",
+        "Paul Fischer",
+        "Julia E. Vogt",
+        "Thomas M. Sutter",
+        "Ece Ozkan"
+      ],
+      "abstract": "Ultrasound (US) is a routinely acquired imaging modality in clinical practice, due to its low cost, portability and non-invasive nature. However, US-based clinical decision-making relies on fine-grained visual features that can be degraded by speckle and acquisition-dependent artifacts (i.e. depth attenuation, acoustic shadowing, and blur). Masked Autoencoders (MAEs) learn robust representations from only a few image patches, but rely solely on pixel-based reconstruction, learning redundant low-level features and remaining sensitive to pixel-level noise. In contrast, Joint Embedding Predictive Architectures (JEPAs) learn higher-level representations by predicting directly in the latent space, but overlook low-level spatial details, limiting the encoder's ability to capture subtle visual patterns crucial for accurate diagnosis. We propose DecJEPA, a Decoded-JEPA pretraining framework that combines latent-space prediction with pixel-level reconstruction, enhancing attention to fine-grained visual information while retaining the benefits of latent-based learning. Moreover, we extend pretraining with a spectral-masking data augmentation strategy that injects robustness and generalization into the encoder. By aligning the representations of corrupted regions with high-quality target regions, we enhance the encoder's ability to decode structure from noise. On external datasets, our method achieves the strongest overall performance among methods of similar architecture size, and remains competitive with larger state-of-the-art baselines. Under simulated acquisition artifacts, our approach achieves the highest overall performance, with the largest gains under severe corruptions. These findings highlight the potential of combining pixel-level reconstruction and latent-space prediction to improve the discriminative capabilities and corruption robustness of ultrasound image representations.",
+      "abs_url": "https://arxiv.org/abs/2612.18609",
+      "pdf_url": "https://arxiv.org/pdf/2612.18609",
+      "primary_category": "cs.CV",
+      "published": "2026-12-11",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "The proposed DecJEPA framework combines latent-space prediction with pixel-level reconstruction, emphasizing the JEPA-style objective.",
+      "repo": ""
+    },
+    {
+      "id": "2612.18513",
+      "title": "Stroke-JEPA: Sketching the World One Stroke at a Time",
+      "authors": [
+        "Chaitat Utintu",
+        "Arkaprabha Basu",
+        "Yi-Zhe Song"
+      ],
+      "abstract": "A photograph records how the world looks. A sketch records how a person builds a picture of it, one stroke at a time, deciding at every moment what to draw next. Every sketch is thus the recorded rollout of a human predictive process, with the state, the actions and the hierarchy on the page. Sequential and hierarchical JEPAs assume this structure, and images lack it: a sequential JEPA on images must invent an order, and a saliency order also picks the targets. Stroke-JEPA is a JEPA trained on this record. A causal context encoder reads strokes in drawing order, and a predictor, told only where the next stroke starts, regresses the full-attention target encoder's embedding of it. Without sequence-position embeddings, permuting a sketch changes the prediction trajectory but no target, so drawing order can be ablated alone: the human order is prominent among five. On Sketchy, a coarse predictor at part boundaries found from pen jumps forecasts the next part and the gist of the rest: a hierarchy whose slow timescale the drawing sets, with no part labels. Pre-trained on QuickDraw, Stroke-JEPA transfers to TU-Berlin and Sketchy better than raster JEPAs trained on the same sketches, with a third of their parameters and under a sixth of their compute on an average sketch, and it leads where the record matters: it recognises unfinished sketches earlier, spots a foreign stroke, matches strokes across views without training (96% vs. 79% Recall@1) and picks a sketch's missing stroke by prediction error (17% vs. 6% Top-1).",
+      "abs_url": "https://arxiv.org/abs/2612.18513",
+      "pdf_url": "https://arxiv.org/pdf/2612.18513",
+      "primary_category": "cs.CV",
+      "published": "2026-12-11",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "Stroke-JEPA is a JEPA trained on the predictive process of sketching, utilizing a causal context encoder and a predictor for embeddings.",
+      "repo": ""
+    },
+    {
+      "id": "2612.19224",
+      "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+      "authors": [
+        "Yican Zhao",
+        "Haoyu Liu",
+        "Ruizhe Wang",
+        "Bolin Yang",
+        "Miao Xu",
+        "Fuji Yang",
+        "Bingo Wing-Kuen Ling",
+        "Zelin Zang"
+      ],
+      "abstract": "Hierarchical world models plan from pixels by searching for action sequences whose predicted outcome matches a goal. Every plan grows forward from the current state, so when the direct route is blocked the most promising candidates all lead into the obstacle. We introduce FoBA, a planner for frozen hierarchical JEPA models that pairs learned forward proposals with a backward module. The module generates backward anchors, candidate plan endings conditioned on the goal that are spliced onto forward prefixes, and a reachability head that rejects splices moving away from the goal and ranks all candidates with a penalty calibrated to its held-out error. Without fine-tuning the world model, FoBA beats every released LeWM, H-JEPA and HWM model with its official planner on all seven standard and hard tasks of Push-T, Cube, AntMaze and FourRoom. On the same frozen model it lifts the official planner's success rate by up to 47 percentage points (pp), from 56.5% to 96.8% on Cube, 68.7% to 96.3% on AntMaze, 55.0% to 95.8% on a hard FourRoom layout and 3.5% to 50.5% on the hardest one, using no more model FLOPs per episode than the official planner (63% of them on AntMaze). With search budgets of up to eight times the default, the official planner's best tested configuration stays 5 to 39 pp below FoBA. On harder task variants the backward module adds up to 12.7 pp and cuts closed-door stalls by a quarter.",
+      "abs_url": "https://arxiv.org/abs/2612.19224",
+      "pdf_url": "https://arxiv.org/pdf/2612.19224",
+      "primary_category": "cs.LG",
+      "published": "2026-12-11",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "The work focuses on a planner that utilizes hierarchical JEPA models, emphasizing the predictive embedding mechanism.",
+      "repo": ""
+    },
+    {
+      "id": "2612.23060",
+      "title": "From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI",
+      "authors": [
+        "Christina Washington",
+        "Kishor Gupta",
+        "Khalil Shujaee"
+      ],
+      "abstract": "Cartesian k-space undersampling reduces cardiac cine magnetic resonance imaging (MRI) acquisition time but introduces aliasing and loss of spatial detail. This study investigates how physical measurement degradation propagates into learned spatiotemporal representations using a frozen Video Joint-Embedding Predictive Architecture (V-JEPA 2.1). Using fully sampled cardiac cine sequences from the Ohio State Cardiac MRI Raw Data (OCMR) dataset, we apply controlled undersampling across acceleration factors and magnetic field strengths. We develop a quantitative framework for latent-space displacement, spatial error localization, and image reconstruction using a lightweight Vision Transformer decoder. We introduce the Latent Degradation Scaling Model (LDSM), an empirical power-law formulation relating the fraction of k-space measurements removed to global latent displacement. Global latent shifts closely track within-scan image degradation (PSNR, SSIM, and NMSE), with consistent trends across sampling masks, temporal contexts, encoder architectures, and magnetic field strengths. Spatial analysis distinguishes global degradation sensitivity from localized reconstruction error detection. Linear probing demonstrates that error information remains accessible within frozen representations, although image-domain cues achieve comparable or stronger performance. Decoder experiments identify a reconstruction fidelity ceiling even under fully sampled conditions. Adaptation primarily mitigates intensity bias, achieving PSNR approaching the zero-filled baseline at high acceleration factors. These findings provide a quantitative foundation for representation-aware reconstruction and reliability assessment in accelerated MRI.",
+      "abs_url": "https://arxiv.org/abs/2612.23060",
+      "pdf_url": "https://arxiv.org/pdf/2612.23060",
+      "primary_category": "cs.CV",
+      "published": "2026-12-10",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "This study investigates the sensitivity of a frozen V-JEPA encoder in the context of cardiac cine MRI.",
+      "repo": ""
+    },
+    {
+      "id": "2612.16795",
+      "title": "QuadGlyph-JEPA: Visual Market Encodings, Matched Pretraining Controls, and an Empirical Test of Target Alignment on Listed Equities",
+      "authors": [
+        "Mohan Reddy"
+      ],
+      "abstract": "Near a trailing price high, a stock may be absorbing supply ahead of a sustained breakout or forming a thin-liquidity bull trap, and scalar indicators often score the two alike. Joint-embedding predictive architectures (JEPAs) promise to separate such regimes, but whether their context-target alignment adds predictive value in equity markets has not been isolated under controlled conditions. We study QuadGlyph-JEPA, a patch-mixer encoder pretrained to predict the embedding of one quadrant of a deterministic four-quadrant market image from the other three. Six arms share architecture, epoch budget, 25 numerical features, and seeds, and differ only in the pretraining signal: the example's own target, a shuffled target, the minibatch-mean target, variance-covariance regularization alone, supervised training alone, or a numerical-feature model. Each arm drives a self-financing portfolio on 100 listed U.S. equities from September 2024 to December 2026, with an external panel of 30 non-U.S. ADRs. The numerical model earns the highest primary-panel return among the arms (+22.6%, Sharpe 0.88), though equal-weight buy-and-hold earns more (+30.4%). The aligned JEPA earns +3.0%, trails the shuffled control (95% block-bootstrap interval for the difference [-15.9%, -0.3%]), and ranks at the 15th percentile of random entry. Its learned predictor does not beat a constant training-mean target on held-out data. A pre-registered test excludes an alignment gain of 0.020 ROC-AUC on all three panels, while a planted-signal simulation with the same loss weights recovers a +0.036 ROC-AUC alignment benefit that shrinks as numerical features become redundant. On daily listed-equity data, example-level target pairing adds no detectable value.",
+      "abs_url": "https://arxiv.org/abs/2612.16795",
+      "pdf_url": "https://arxiv.org/pdf/2612.16795",
+      "primary_category": "cs.LG",
+      "published": "2026-12-10",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "QuadGlyph-JEPA is a patch-mixer encoder that predicts embeddings from a market image using a JEPA framework.",
+      "repo": ""
+    },
+    {
+      "id": "2612.16728",
+      "title": "Mitigating Feature Suppression in JEPA through Temporal Discrimination and Difficulty Prediction",
+      "authors": [
+        "Adarsh Kappiyath",
+        "Xiatian Zhu",
+        "Lu Yin"
+      ],
+      "abstract": "Joint Embedding Predictive Architectures (JEPAs) learn representations through latent-space prediction, but can favor easy-to-predict features while suppressing other task-relevant information. Prior approaches to mitigate feature suppression are typically modality-specific and either use supervised signals or rely on pixel-derived signals. In contrast, we present a unified self-supervised framework for images and videos that supplements representation learning with auxiliary classification objectives with supervisory targets derived from temporal proximity and the model's own alignment errors. For video, temporal discrimination (TD) classifies whether two frames from the same sequence are adjacent or distant, encouraging the encoder to retain features that change over time. For images, where temporal structure is unavailable, Corrective Attribute Recovery via Error (CARE) trains an auxiliary classifier to predict whether each token's alignment error is high or low; when weakly encoded features help predict this difficulty, the auxiliary task encourages their retention. On BridgeData V2, adding TD and CARE to LeWM reduces average linear- and MLP-probe NMSE for robot-state decoding by 4\\% and 18%, respectively, relative to MotionJEPA, including a 45% reduction in gripper-state NMSE with an MLP probe. On Colored MNIST and Shapes3D, CARE improves DINOv2's mean attribute-wise linear-probe accuracy by 3.16 and 9.16 percentage points, respectively.",
+      "abs_url": "https://arxiv.org/abs/2612.16728",
+      "pdf_url": "https://arxiv.org/pdf/2612.16728",
+      "primary_category": "cs.CV",
+      "published": "2026-12-10",
+      "venue": "",
+      "tags": [
+        "image",
+        "video"
+      ],
+      "jepa_note": "The work presents a unified self-supervised framework for JEPAs that mitigates feature suppression.",
+      "repo": ""
+    },
+    {
+      "id": "2612.16452",
+      "title": "Transfer Learning of Plasma Dynamics Models across Tokamaks via Explicit-Latent Representations",
+      "authors": [
+        "Shenxinkai Zheng",
+        "Niannian Wu",
+        "Qianyun Dong",
+        "Rongpeng Li",
+        "Yihang Chen",
+        "Bo Li",
+        "Muwen He",
+        "Zhengyuan Chen",
+        "Siqi Ding",
+        "Guoyang Shi",
+        "Xuanhe Wang",
+        "Jianguo Chen",
+        "Hanyue Zhao",
+        "Wulyv Zhong",
+        "Zhifeng Zhao"
+      ],
+      "abstract": "Data-driven dynamical models are vital for predicting coupled plasma-actuator evolution and enabling model-based magnetic control in tokamaks. However, training multi-step models from scratch requires extensive discharges, and cross-tokamak transfer is hindered by heterogeneous coil configurations and distinct plasma response time scales. Here, we develop a modular explicit-latent predictive architecture inspired by the Joint-Embedding Predictive Architecture (JEPA) for cross-tokamak plasma dynamics modeling and trajectory planning. The model retains eight core plasma equilibrium and shaping observables in explicit physical coordinates while mapping variable-channel coil currents and voltages into fixed-dimensional latent spaces via token-based encoders. By jointly supervising next-step physical states and exponential moving average coil-current representations, it achieves stable autoregressive rollouts over extended horizons without reconstructing high-dimensional actuator signals. Pretraining on 1,022 discharges from the conventional tokamak HL-3 (17 channels) and adapting to the spherical tokamak EXL-50U (11 channels), transferring only the shared actuator encoders while relearning transition dynamics achieves consistent positive transfer across all eight observables at the 500 ms horizon. Adapted with just 10 target discharges, encoder-only transfer matches training from scratch on the full 207-discharge pool and consistently surpasses it from 20 discharges onward. Finally, integrating an ensemble of adapted models into an uncertainty-aware, retrieval-based model predictive control framework enables radial position regulation on EXL-50U, with 200 ms open-loop replay in a nonlinear free-boundary equilibrium solver confirming concurrent preservation of the 500 kA plasma current flat-top and global shaping equilibrium.",
+      "abs_url": "https://arxiv.org/abs/2612.16452",
+      "pdf_url": "https://arxiv.org/pdf/2612.16452",
+      "primary_category": "cs.LG",
+      "published": "2026-12-10",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "planning"
+      ],
+      "jepa_note": "The model is inspired by the Joint-Embedding Predictive Architecture (JEPA) and employs a predictive mechanism in latent space.",
+      "repo": ""
+    },
+    {
+      "id": "2612.14476",
+      "title": "Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence",
+      "authors": [
+        "Yuhang Zhou",
+        "Xiaoran Liu",
+        "Xiaoying Zhang",
+        "Jun Xiong",
+        "Haitao Zhao"
+      ],
+      "abstract": "Existing data-driven physical-layer methods often show limited generalization across different scenarios. Most primarily learn the statistical dependencies present in channel state information (CSI) and cannot explicitly model how user mobility through the propagation geometry drives channel dynamics. This paper presents the Wireless World Model (WWM), a multimodal foundation model that jointly encodes CSI, user trajectories, and point clouds. The WWM combines a multimodal mixture-of-experts (MMoE) encoder with a Joint-Embedding Predictive Architecture (JEPA) to predict latent representations of masked multimodal tokens. This objective is designed to suppress nuisance variations not explained by geometry and motion while emphasizing factors shared across the three modalities, steering WWM toward geometry- and mobility-dependent channel dynamics. To mitigate representation collapse, we develop electromagnetic sketched isotropic Gaussian regularization (EM-SIGReg). EM-SIGReg whitens latent temporal states with a propagation-dependent electromagnetic kernel, thereby aligning latent temporal statistics with the corresponding propagation conditions. We further use dense predictive loss and deep self-supervision to preserve fine-grained spatial and temporal structure. Pretrained on a large ray-traced multimodal dataset, WWM supports channel prediction, CSI feedback, beam prediction, localization, and wireless environment reconstruction. Across these tasks, WWM achieves state-of-the-art performance and generalizes well to unseen channel environments, velocities, and frequencies. These results suggest that WWM can serve as a common backbone for AI-native air interfaces, in which AI is fundamentally integrated into core physical-layer functions.",
+      "abs_url": "https://arxiv.org/abs/2612.14476",
+      "pdf_url": "https://arxiv.org/pdf/2612.14476",
+      "primary_category": "eess.SP",
+      "published": "2026-12-09",
+      "venue": "",
+      "tags": [
+        "multimodal"
+      ],
+      "jepa_note": "The Wireless World Model utilizes a JEPA to predict latent representations of multimodal tokens.",
+      "repo": ""
+    },
+    {
+      "id": "2612.19163",
+      "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+      "authors": [
+        "Haichao Zhang",
+        "Yijiang Li",
+        "Shwai He",
+        "Van Thanh Le",
+        "Nuno Vasconcelos",
+        "Yun Fu"
+      ],
+      "abstract": "JEPA-style latent world models offer efficient future prediction in representation space, but their action-conditioned predictors are typically trained on narrow embodied datasets and struggle to generalize beyond the training distribution. In contrast, large controllable video world models encode broad visual-dynamics priors through large-scale video pretraining, but are too computationally expensive for online rollout and lack a direct interface to latent action-conditioned prediction. We introduce JEPAGeneralist, a framework that transfers generalist motion priors from video world models to efficient action-conditioned JEPA predictors. Rather than directly distilling generated futures, whose latents entangle useful action dynamics with source-mismatched content and generation artifacts, JEPAGeneralist factorizes future latent prediction into source-conditioned content continuation and action-induced dynamics. Controllable video world models serve as same-action environment randomizers to construct an offline motion-reward bank. Generated rollouts are encoded with a frozen JEPA encoder, and only their patch-level temporal deltas are distilled as motion rewards, while real future latents anchor the full prediction. This preserves the efficiency of latent rollout without requiring video generation at inference. We evaluate JEPAGeneralist on EgoDex for held-out subtask generalization and action recoverability, BAIR robot pushing for latent prediction and action sensitivity, and Physion for physical contact readout. On EgoDex, motion rewards improve action-relevant prediction over real-only training and naive generated-latent distillation. Across benchmarks, JEPAGeneralist improves latent prediction, action sensitivity, action recoverability, and physical contact readout, suggesting a scalable training path for more generalist action-conditioned latent world models.",
+      "abs_url": "https://arxiv.org/abs/2612.19163",
+      "pdf_url": "https://arxiv.org/pdf/2612.19163",
+      "primary_category": "cs.CV",
+      "published": "2026-12-08",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "video",
+        "robotics"
+      ],
+      "jepa_note": "JEPAGeneralist leverages JEPA-style latent world models for efficient action-conditioned prediction.",
+      "repo": ""
+    },
+    {
+      "id": "2612.13337",
+      "title": "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
+      "authors": [
+        "Praveenbalaji Rajendran",
+        "Mingzhe Hu",
+        "Shansong Wang",
+        "Keyur D. Shah",
+        "Hania Al-Hallaq",
+        "Zhen Tian",
+        "Chih-Wei Chang",
+        "Jun Zhou",
+        "Xiaofeng Yang"
+      ],
+      "abstract": "In medical imaging, foundation models (FMs) have emerged as powerful backbones for a wide range of downstream tasks.However, existing FMs are constrained by fixed input resolutions, fragmented task-specific knowledge, and the need for large-scale training corpora and substantial computational resources. To address these limitations, we propose multiteacher consolidation through self-supervised agglomerative distillation for computed tomography (MOSAIC), a resolution-flexible multi-teacher self-supervised distillation framework for CT representation learning that consolidates complementary knowledge from diverse medical imaging FMs. Specifically, MOSAIC integrates feature-level distillation from multiple expert teachers with an image-based joint-embedding predictive architecture (I-JEPA) objective, enabling the model to learn robust anatomical, semantic, and contextual representations from multi-resolution computed tomography (CT) slices by predicting masked target features. We evaluated MOSAIC across various clinically relevant validation benchmarks spanning visual question answering (VQA), classification, segmentation, image registration, and survival prediction. Across these tasks, MOSAIC consistently outperformed or matched its teachers, demonstrating the effectiveness of consolidating complementary FMs into a unified, resolution-flexible CT representation model utilizing ~1.5M 2D CT slices rather than massive-scale pretraining.",
+      "abs_url": "https://arxiv.org/abs/2612.13337",
+      "pdf_url": "https://arxiv.org/pdf/2612.13337",
+      "primary_category": "cs.CV",
+      "published": "2026-12-08",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "The work integrates an image-based joint-embedding predictive architecture (I-JEPA) objective for CT representation learning.",
+      "repo": ""
+    },
+    {
+      "id": "2612.13120",
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "authors": [
+        "Alex He",
+        "Andy Luo"
+      ],
+      "abstract": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate. Optimized VLA inference is mature on NVIDIA GPUs and on CPUs. On an AMD Ryzen AI Max+ 395, a recent benchmark finds no fused kernels or low-bit paths for VLAs, and FlashRT's newer RDNA backend runs three policies in BF16. We present vla-hip, a single HIP inference engine that runs eleven open policies on the Radeon 8060S integrated GPU of that chip (gfx1151): SmolVLA, pi0.5, GR00T N1.7, VLA-JEPA, TurboVLA, VLA-Adapter, Xiaomi-Robotics-0 and -1, LingBot-VLA-V2, X-VLA, and the world-action model LingBot-VA. Every model is gated numerically against an independent CPU reference (action cosine at least 0.9999 for the models with a C++ reference), every release is checked bit for bit against the previous one, and every model runs in a simulated closed loop, where its task success matches the reference engine's. vla-hip is 7.9 to 22.7 times faster than the CPU reference engines, 2.4 to 8.1 times faster than vla.cpp's own ROCm backend, 1.7 to 3.7 times faster than the best PyTorch configuration on the same GPU, and uses 3 to 13 times less energy per inference than vla.cpp's engines. In a GEAR-SONIC whole-body stack on a simulated Unitree G1, the same GR00T N1.7 checkpoint runs at half the observation-to-action latency of a PyTorch ROCm path on this chip (approximately 65 ms against 123 ms at 5 Hz), holds that margin for thirty minutes, and leaves the 1 kHz bus and 50 Hz decoder their own cores. An ablation shows that the gain comes from GEMM and attention kernels shaped for the few-row matrices of a VLA call, not from launch overhead: graph capture changes latency by at most 2%. The code, the gates and every measurement script are open source.",
+      "abs_url": "https://arxiv.org/abs/2612.13120",
+      "pdf_url": "https://arxiv.org/pdf/2612.13120",
+      "primary_category": "cs.RO",
+      "published": "2026-12-08",
+      "venue": "",
+      "tags": [
+        "multimodal"
+      ],
+      "jepa_note": "The paper discusses VLA-JEPA as part of its contributions to vision-language-action inference.",
+      "repo": ""
+    },
+    {
+      "id": "2612.14080",
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "authors": [
+        "Daniele Comi"
+      ],
+      "abstract": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared private preferences are profiled under the null, so concealment cannot register as deception. When evidence crosses the threshold the next action is blocked and the incident names the objective that best explains the conduct. On simulated tool-using agents GAIT keeps false alarms at 0.3% while catching 71% of misuse carried out through permitted calls, 100% of unrequested changes and 94% of misuse on unseen task types, where task-specific detectors miss it or exceed their budget; such detectors win in-distribution, and mid-session hijacks remain the weakest case (43%). In simulated negotiation GAIT comes within 1.4 points of a supervised classifier trained on labelled lies, without seeing any, and generalises to unseen lie types. Code, models and benchmarks are released.",
+      "abs_url": "https://arxiv.org/abs/2612.14080",
+      "pdf_url": "https://arxiv.org/pdf/2612.14080",
+      "primary_category": "cs.CR",
+      "published": "2026-12-08",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The work utilizes a joint-embedding predictive architecture to model agent behavior based on declared intents.",
+      "repo": ""
+    },
+    {
+      "id": "2612.11606",
+      "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+      "authors": [
+        "Tal Oved",
+        "Lior Wolf"
+      ],
+      "abstract": "JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. We therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. The latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (TwoRoom) and favour routes that keep switching episodes (PushT). Without additional training, the planner raises HamJEPA's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. It also improves TwoRoom and transfers with the same settings to LeWM and Sub-JEPA.",
+      "abs_url": "https://arxiv.org/abs/2612.11606",
+      "pdf_url": "https://arxiv.org/pdf/2612.11606",
+      "primary_category": "cs.RO",
+      "published": "2026-12-07",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "The paper discusses JEPA world models and their application in long-horizon planning.",
+      "repo": ""
+    },
+    {
+      "id": "2612.11450",
+      "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+      "authors": [
+        "Joongyeub Yeo",
+        "Christopher T. Symons"
+      ],
+      "abstract": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operational units, with heterogeneous and often non-overlapping schemas. We address this challenge through ontology renormalization; rather than forcing heterogeneous schemas into a shared feature vocabulary, we map each row into a fixed set of G persistent, objective-aligned groups. We pretrain a tabular backbone with self-supervised grouped tabular JEPA (GT-JEPA). We study this framework in healthcare engagement, where new programs frequently face severe cold-start and sparse feedback. On proprietary program tables, leave-one-program-out evaluation with a frozen backbone and label-only holdout shows that GT-JEPA improves engagement-propensity ranking relative to the same grouped encoder without SSL. This suggests that the learned representation can transfer across programs, even when their data schemas differ and they come from several clients, and that downstream decision-making can be effectively supported from the shared backbone.",
+      "abs_url": "https://arxiv.org/abs/2612.11450",
+      "pdf_url": "https://arxiv.org/pdf/2612.11450",
+      "primary_category": "cs.LG",
+      "published": "2026-12-07",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The work presents GT-JEPA, which employs a JEPA-style predictive mechanism for tabular data.",
+      "repo": ""
+    },
+    {
+      "id": "2612.09657",
+      "title": "Zero-Shot Control from Latent World Models via Compiled Transition Memory",
+      "authors": [
+        "Yong Zhao",
+        "Wen Sun",
+        "Jianhua He",
+        "Yueyue Dai",
+        "Qubeijian Wang"
+      ],
+      "abstract": "Control with JEPA-style world models typically relies on test-time planning that rolls out a frozen predictor for each task, compounding prediction error and leaving supported reachability unknown. We propose JEPA-CTS, a compile-then-solve control interface in which latent geometry defines state equivalences and recorded transitions alone define connectivity. JEPA-CTS merges observations within a calibrated latent radius into abstract states and admits only recorded action-labeled transitions as edges, producing a support-restricted empirical Markov decision process. Its attainable occupancy set is compiled once and reused across tasks. Each new task is expressed as a node-level reward and solved by value iteration without additional training. The same connectivity supports reachability checks before execution, while the frozen predictor is used only for single-step grounding rather than rollout. Experiments across four frozen JEPA backbones and four pixel-control domains show higher success rates than matched CEM planning in all 16 backbone-domain settings, while supporting diverse goal specifications and task objectives. In a latent-distance trap, JEPA-CTS improves success from 2.5% to 45.7% and reduces the lure rate from 62.3% to 16.7%. Code is available at https://github.com/fndrkanlayte/jepa_cts.",
+      "abs_url": "https://arxiv.org/abs/2612.09657",
+      "pdf_url": "https://arxiv.org/pdf/2612.09657",
+      "primary_category": "cs.RO",
+      "published": "2026-12-06",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "The work focuses on a JEPA-style objective by leveraging latent representations for control tasks.",
+      "repo": "https://github.com/fndrkanlayte/jepa_cts"
+    },
+    {
+      "id": "2612.09329",
+      "title": "LURIA: Cognition-Aware Anatomy-Guided JEPA for Neurodegenerative Representation Learning",
+      "authors": [
+        "Ayantika Das",
+        "Azad Singh",
+        "Ankit Kumar",
+        "Amog Rao",
+        "Anirban Porya",
+        "Aiman Farooq",
+        "Sowbhagya Suresh",
+        "Srinivasan Iyengar",
+        "Mohit Jain",
+        "Mercy Prasanna Ranjit"
+      ],
+      "abstract": "Alzheimer's disease (AD) is diagnosed through cognitive assessments of memory, orientation, executive function, language and visuospatial ability, yet structural brain changes begin years before these tests detect decline. MRI models can capture this early atrophy, but they typically learn general structural representations without identifying which changes matter for cognition. Cognitive domains depend on distinct brain regions, such as the medial temporal lobe for memory and the frontal cortex for executive function, so regional atrophy reflects domain-specific decline. We present LURIA, a joint-embedding predictive architecture (JEPA) that learns anatomical and cognitive representations from structural MRI. Alongside anatomical tokens for early-affected regions, LURIA adds one cognitive token per domain. These tokens learn from cognitive assessments during pretraining, yet LURIA requires only MRI at inference. Trained on ADNI and evaluated without refitting on held-out ADNI and external AIBL subjects, LURIA improves AUROC by 4.3 and 4.2 points for cognitively normal (CN) versus mild cognitive impairment (MCI) and by 7.9 and 3.5 points for MCI versus AD on ADNI and AIBL, respectively, over the strongest MRI baseline. Token analysis reveals a clear division of roles: anatomical tokens contribute most to distinguishing CN from MCI, whereas cognitive tokens contribute most to distinguishing MCI from AD. By linking brain structure to cognition, LURIA moves MRI-based AD assessment toward earlier detection and more accurate staging.",
+      "abs_url": "https://arxiv.org/abs/2612.09329",
+      "pdf_url": "https://arxiv.org/pdf/2612.09329",
+      "primary_category": "cs.CV",
+      "published": "2026-12-06",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "LURIA is a JEPA that learns anatomical and cognitive representations from structural MRI.",
       "repo": ""
     },
     {
