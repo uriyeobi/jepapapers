@@ -1,6 +1,77 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "papers": [
+    {
+      "id": "2612.31136",
+      "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+      "authors": [
+        "Avirup Das",
+        "Jaeyoung Lee",
+        "Samuel Kaski"
+      ],
+      "abstract": "Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the induced dynamics. We study these properties using a relation-Dirichlet objective to shape the geometry of the learned representation. For an analytical VICReg formulation with soft anti-collapse regularization, we derive an eigengap-dependent bound characterizing the stability of the relation-defined low-frequency spectral subspace under joint predictive training. We then establish how local coordinate conditioning and higher-order derivatives influence the curvature of the induced dynamics and the achievable affine approximation error. To address controllability in latent space, we characterize a class of affine dynamics with a Brunovský realization under an orthogonal change of basis, guaranteeing Kalman controllability while preserving latent distances and coordinate conditioning. Controlled geometric experiments and visual-control evaluations demonstrate how the choice of training relations and dynamics parametrization influences geometric fidelity, finite-horizon control authority, and closed-loop planning. These findings offer theoretical insights and empirical evidence toward developing geometry-aware world models for control from learned visual coordinates.",
+      "abs_url": "https://arxiv.org/abs/2612.31136",
+      "pdf_url": "https://arxiv.org/pdf/2612.31136",
+      "primary_category": "cs.AI",
+      "published": "2026-12-18",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "planning"
+      ],
+      "jepa_note": "This work explores the design of JEPAs for control, highlighting the geometry of learned representations and their dynamics.",
+      "repo": ""
+    },
+    {
+      "id": "2612.30832",
+      "title": "Res-JEPA: Residual Prediction for Latent World Modeling",
+      "authors": [
+        "Dongao Cai",
+        "Bohan Hou",
+        "Jiahua Dong",
+        "Jiuning Gu",
+        "Xianjing Han",
+        "Na Zheng",
+        "Jianfei Yang",
+        "Xuemeng Song"
+      ],
+      "abstract": "Latent world models enable visual goal-conditioned planning by predicting future latent representations conditioned on candidate action sequences. Existing latent world models typically predict complete future latent representations entangling persistent scene content with action-induced changes and making it less direct to focus on the changes that determine task progress. To address this limitation, we propose Res-JEPA, a latent world model built on residual latent dynamics modeling, which retains the current representation and explicitly predicts action-conditioned latent residuals. To enhance action-related residual representation learning, we introduce Dual-Residual Action Grounding and Vision-Driven Dual-Level Physical Grounding. The former recovers executed actions from both observed latent differences and predicted latent residuals, while the latter jointly supervises observed latent representations and predicted residuals with vision-derived physical states and their changes, respectively. Across four visual goal-conditioned planning benchmarks, Res-JEPA achieves an average success rate of 92.20%, with particularly strong gains in 3D object manipulation: 95.40% success on OGBench-Cube, exceeding Delta-JEPA by 16.13 percentage points.",
+      "abs_url": "https://arxiv.org/abs/2612.30832",
+      "pdf_url": "https://arxiv.org/pdf/2612.30832",
+      "primary_category": "cs.RO",
+      "published": "2026-12-18",
+      "venue": "",
+      "tags": [
+        "planning",
+        "3d-spatial"
+      ],
+      "jepa_note": "Res-JEPA is a latent world model that utilizes a JEPA-style objective for predicting action-conditioned latent residuals.",
+      "repo": ""
+    },
+    {
+      "id": "2612.29869",
+      "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+      "authors": [
+        "Zhibo Zhang",
+        "Dongming Han",
+        "Changhong He",
+        "Jiahao Xie",
+        "Si Liu",
+        "Huaxia Xia",
+        "Xuetao Xing"
+      ],
+      "abstract": "Dexterous manipulation requires coordinating arm transport, wrist rotation, and finger articulation through contact, where minor pre-contact errors often cause grasp misses or stalls. Standard vision-language-action (VLA) policies trained with behavior cloning supervise only current actions from current observations, giving the policy no explicit signal about how motions unfold or how contact shifts the required action velocity. We present DexPrism, a training framework that decouples demonstration futures into two complementary supervision paths over a shared dexterity-adapted V-JEPA 2 latent space. First, action-conditioned future-latent alignment supervises training-only query tokens in the vision-language model (VLM) so that its causal features anticipate arm-hand dynamics. Second, multimodal privileged flow distillation evaluates the same flow policy with and without recorded future visual latents and physical object state, and trains a lightweight causal residual adapter to predict the resulting velocity correction. At deployment, all future queries, visual predictors, and privileged inputs are removed, leaving only the residual adapter on top of OpenPI $π_{0.5}$ with standard RGB, proprioception, and language inputs. Across 11 DexJoCo tasks, DexPrism raises rand-obj mean success from 52.0% to 62.6% (+10.6 pp), outperforming both single-path variants on 10 of 11 tasks while also improving full scene randomization (39.4%) and multi-task training (52.8%). Trained separately on two additional hands, DexPrism transfers across embodiments and simulators, raising DexJoCoX LinkerHand L20 success to 33.9% (+3.9 pp) and VTLA-Bench LinkerHand O6 placement in IsaacSim to 87.5% (+15.0 pp).",
+      "abs_url": "https://arxiv.org/abs/2612.29869",
+      "pdf_url": "https://arxiv.org/pdf/2612.29869",
+      "primary_category": "cs.RO",
+      "published": "2026-12-18",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "DexPrism employs a V-JEPA 2 latent space to enhance the training of vision-language-action policies.",
+      "repo": ""
+    },
     {
       "id": "2612.29447",
       "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
@@ -178,6 +249,75 @@
         "foundations"
       ],
       "jepa_note": "The work integrates joint-embedding predictive learning to guide the compression of neural representations.",
+      "repo": ""
+    },
+    {
+      "id": "2612.29746",
+      "title": "JEPath: a world model for first-person navigation",
+      "authors": [
+        "Lounes Meddahi",
+        "Elias Ramzi",
+        "Yuan Yin",
+        "Olivier Sigaud",
+        "Nicolas Thome"
+      ],
+      "abstract": "JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image. However, most of these results assume fully observable environments, and their adaptation to first-person navigation raises specific challenges. In this study, we introduce PADoom, a benchmark built on ViZDoom where the same environments and trajectories can be observed either from a fully observable top-down view or from a first-person view. We show that perceptual aliasing, where different locations produce nearly identical observations, requires combining visual and spatial information, and that the spatial signal must avoid absolute position encoding to generalize across maps. Based on these findings, we propose JEPath, a new JEPA world model that jointly predicts future visual features and ego-motion from observations and actions. Unlike models that predict absolute position, JEPath predicts motion and integrates it along candidate paths. The planner scores paths by distance to the goal rather than visual similarity, while still relying on vision to handle navigation-relevant scene structure such as obstacles. On PADoom, JEPath outperforms recent world models and goal-conditioned policies for first-person navigation. It also generalizes substantially better to unseen maps, where competing methods experience a pronounced performance drop. With the same recipe, JEPath also outperforms the world-model baselines in DMLab mazes and on long-horizon navigation in photorealistic ProcTHOR environments. Code, data, and checkpoints are available at https://github.com/LounesMD/JEPath",
+      "abs_url": "https://arxiv.org/abs/2612.29746",
+      "pdf_url": "https://arxiv.org/pdf/2612.29746",
+      "primary_category": "cs.CV",
+      "published": "2026-12-17",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "robotics"
+      ],
+      "jepa_note": "JEPath is a new JEPA world model that integrates predictions of visual features and motion for navigation tasks.",
+      "repo": "https://github.com/LounesMD/JEPath"
+    },
+    {
+      "id": "2612.29741",
+      "title": "A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ",
+      "authors": [
+        "Pier-Jean Malandrino"
+      ],
+      "abstract": "A world model that plans feeds its own predictions back into itself, so a quantization error made at one step is carried into the next. We quantize the 96 weight matrices of LeWM, an 18-million-parameter JEPA world model, to about 2 bits per weight with three codes of the same rate: scalar GPTQ, and two codes built on the Leech lattice. Before any correction, we estimate that the scalar error grows 1.57 times more than the Leech error over a 5-step rollout, once we adjust for the error on the first step (95% interval 1.22 to 2.09). A per-row scale correction trained on the rollout brings the two estimated growths together, though our preregistered test for that came back inconclusive. The difference in level remains. After the same correction, GPTQ leaves 2.9 times the added error and 2.4 times the drift of the Leech code Tetra at step 5. On the PushT planning task, over 500 episodes and three quantization seeds, Tetra succeeds 84.5% of the time after correction against 78.9% for GPTQ at the same rate, a gap of 5.7 points (2.7 to 8.7). Full precision succeeds 85.8%. Everything runs on one laptop, and each experiment was preregistered and timestamped before it was measured.",
+      "abs_url": "https://arxiv.org/abs/2612.29741",
+      "pdf_url": "https://arxiv.org/pdf/2612.29741",
+      "primary_category": "cs.LG",
+      "published": "2026-12-17",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The work focuses on a JEPA world model and its performance with quantization techniques.",
+      "repo": ""
+    },
+    {
+      "id": "2612.29520",
+      "title": "Post-training World Models for Control",
+      "authors": [
+        "Francesco Capuano",
+        "Tanish Baranwal",
+        "James Harvey",
+        "Alex Goldie",
+        "Uljad Berdica",
+        "Lucas Maes",
+        "Bidipta Sarkar",
+        "Mattie Fellows",
+        "Ingmar Posner",
+        "Joao F Henriques",
+        "Jakob N Foerster"
+      ],
+      "abstract": "The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream performance rely on hand-engineered modifications deemed useful for control, such as using expert demonstrations, auxiliary loss terms, or more sophisticated planners. In contrast, we present a recipe to directly train WMs for planning: first, learn environmental dynamics from offline data via a standard JEPA objective; then, post-train for downstream performance using zeroth-order optimization. On new, challenging control tasks, post-training raises the average success rate across four simulated environments from 67\\% to 88\\% under the reference planning budget, and from 28\\% to 55\\% under \\(30\\times\\) more restricted planning. In both settings, post-trained WMs outperform many methods that rely on hand-engineered heuristics: a Bitter Lesson for training world models for control.",
+      "abs_url": "https://arxiv.org/abs/2612.29520",
+      "pdf_url": "https://arxiv.org/pdf/2612.29520",
+      "primary_category": "cs.LG",
+      "published": "2026-12-17",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "The paper discusses Joint Embedding Predictive Architecture World Models (JEPA WMs) and proposes a method to train them for planning using a JEPA objective.",
       "repo": ""
     },
     {
