@@ -190,3 +190,15 @@
 {"id": "2612.29746", "status": "accept", "at": "2026-12-21T20:39:23Z", "reason": "The paper introduces JEPath, a new JEPA world model that predicts future visual features and ego-motion, central to the JEPA architecture.", "model": "gpt-4o-mini"}
 {"id": "2612.29741", "status": "accept", "at": "2026-12-21T20:39:25Z", "reason": "The paper discusses a JEPA world model and its quantization, making JEPA central to its contributions.", "model": "gpt-4o-mini"}
 {"id": "2612.29520", "status": "accept", "at": "2026-12-21T20:39:27Z", "reason": "Main contribution is a JEPA-style objective for planning in latent space.", "model": "gpt-4o-mini"}
+{"id": "2612.35523", "status": "accept", "at": "2026-12-22T18:36:00Z", "reason": "The paper introduces a method that operates in V-JEPA space, focusing on generating latent world states.", "model": "gpt-4o-mini"}
+{"id": "2612.35491", "status": "accept", "at": "2026-12-22T18:36:02Z", "reason": "The paper discusses V-JEPA, which is a JEPA model.", "model": "gpt-4o-mini"}
+{"id": "2612.35332", "status": "accept", "at": "2026-12-22T18:36:06Z", "reason": "Main contribution is a JEPA-style objective for language reasoning.", "model": "gpt-4o-mini"}
+{"id": "2612.35193", "status": "accept", "at": "2026-12-22T18:36:10Z", "reason": "The paper presents DR-JEPA, which is a JEPA world model focused on predictive tasks in a latent space.", "model": "gpt-4o-mini"}
+{"id": "2612.35131", "status": "accept", "at": "2026-12-22T18:36:12Z", "reason": "The paper evaluates V-JEPA 2, which is a JEPA model, and discusses its predictive capabilities in latent space.", "model": "gpt-4o-mini"}
+{"id": "2612.33834", "status": "accept", "at": "2026-12-22T18:36:14Z", "reason": "Main contribution is a JEPA-style objective for action generation.", "model": "gpt-4o-mini"}
+{"id": "2612.34388", "status": "skip", "at": "2026-12-22T18:36:16Z", "reason": "The paper discusses a world model and planning mechanism without a central focus on JEPA-style objectives.", "model": "gpt-4o-mini"}
+{"id": "2612.33419", "status": "accept", "at": "2026-12-22T18:36:18Z", "reason": "The paper introduces V-JEPA-2.1 as a representation and builds on JEPA-style objectives.", "model": "gpt-4o-mini"}
+{"id": "2612.32781", "status": "accept", "at": "2026-12-22T18:36:21Z", "reason": "The paper introduces ChangeJEPA, a world model that utilizes a JEPA-style objective focused on predicting changes in embedding space.", "model": "gpt-4o-mini"}
+{"id": "2612.32755", "status": "skip", "at": "2026-12-22T18:36:23Z", "reason": "The paper focuses on world models and does not centralize JEPA architecture or its predictive-embedding mechanism.", "model": "gpt-4o-mini"}
+{"id": "2612.32411", "status": "accept", "at": "2026-12-22T18:36:24Z", "reason": "Main contribution is a JEPA-style objective in joint-embedding self-supervised learning.", "model": "gpt-4o-mini"}
+{"id": "2612.32033", "status": "skip", "at": "2026-12-22T18:36:26Z", "reason": "The paper focuses on world models and planning without central engagement with JEPA architecture or its predictive-embedding mechanism.", "model": "gpt-4o-mini"}

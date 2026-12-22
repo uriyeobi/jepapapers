@@ -1,6 +1,207 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "papers": [
+    {
+      "id": "2612.35523",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "authors": [
+        "Tianxing Wu",
+        "Yuanzheng Ci",
+        "Kaixin Ding",
+        "Xin Tao",
+        "Pengfei Wan",
+        "Ziwei Liu"
+      ],
+      "abstract": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with $v$-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+      "abs_url": "https://arxiv.org/abs/2612.35523",
+      "pdf_url": "https://arxiv.org/pdf/2612.35523",
+      "primary_category": "cs.CV",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "video",
+        "multimodal"
+      ],
+      "jepa_note": "The approach utilizes V-JEPA space for modeling latent world states in text-to-video generation.",
+      "repo": ""
+    },
+    {
+      "id": "2612.35491",
+      "title": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+      "authors": [
+        "Syed Mohammed Danish",
+        "Rishubh Parihar",
+        "R. Venkatesh Babu"
+      ],
+      "abstract": "Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (IP transformations) - operations that alter an object's 3D position, orientation, background, or scene composition. To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of paired images capturing controlled IP transformations. Evaluating state-of-the-art DINO and V-JEPA models reveals that existing features drift significantly under moderate-to-large transformations, such as pose changes and scene clutter. To bridge this gap, we propose a fine-tuning approach with dual, complementary objectives: a local feature-matching loss to enforce dense correspondence consistency and a global consistency loss to ensure that pooled object representations remain invariant under transformations. Despite being trained on synthetic data, our fine-tuned models exhibit strong object equivariance and yield substantial gains across downstream tasks benchmarked on real datasets, including video object tracking, correspondence estimation, and personalized representation learning.",
+      "abs_url": "https://arxiv.org/abs/2612.35491",
+      "pdf_url": "https://arxiv.org/pdf/2612.35491",
+      "primary_category": "cs.CV",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "The study evaluates state-of-the-art V-JEPA models and proposes a fine-tuning approach to enhance object representations.",
+      "repo": ""
+    },
+    {
+      "id": "2612.35332",
+      "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+      "authors": [
+        "Filipe Laitenberger",
+        "Patrick Haller",
+        "Alan Akbik"
+      ],
+      "abstract": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architectures (JEPAs), which predict the latent representation of the state that follows an action, so that a planner can search for actions with an outcome close to the goal. We transfer this approach to language, where a single sentence reveals only part of the problem state and where many different sentences can describe the same state. We introduce Language-Reasoning JEPA (LR-JEPA), which treats each derivation step as an action and is trained from scratch to predict the embedding of the sentence that results from it. Its energy head is trained jointly by temporal-difference learning and estimates how many steps remain until the problem is solved. At test time, a planner imagines the outcomes of candidate step sequences in latent space and executes the first step of the sequence for which the imagined states receive the lowest energy. We evaluate the method on chains of deductions and on arithmetic over dependency graphs, both presented as text. LR-JEPA solves all deduction problems with few unnecessary steps, including problems longer than those seen during training, whereas language models trained on the same solutions are optimal at the trained lengths and rarely solve the longer problems within the same step budget. The latent space is informative for planning even without this head, since a planner that only minimizes the distance to the embedding of the solved problem solves more arithmetic problems than a random policy and an untrained network. These results are a first step toward world models with which the consequences of a reasoning step can be evaluated before the step is taken.",
+      "abs_url": "https://arxiv.org/abs/2612.35332",
+      "pdf_url": "https://arxiv.org/pdf/2612.35332",
+      "primary_category": "cs.LG",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The paper introduces Language-Reasoning JEPA (LR-JEPA), which predicts embeddings for planning over language.",
+      "repo": ""
+    },
+    {
+      "id": "2612.35193",
+      "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+      "authors": [
+        "Yonghao Wang",
+        "Yunpeng Zhang",
+        "Dalong Du",
+        "Shuai Shen",
+        "Yang Li"
+      ],
+      "abstract": "JEPA world models learn to predict the consequences of actions in a compact latent space. However, most existing methods focus on short-horizon visual goal reaching. Recent methods combine JEPA with behavior cloning to solve more complex tasks, making it difficult to isolate the contribution of the world model itself. Moreover, the predictive ability of JEPA remains underused during execution, which still relies heavily on the latest observation. We propose DR-JEPA, a lightweight JEPA world model that jointly learns forward and inverse dynamics to build a shared latent space for prediction and control. In this space, DR-JEPA decomposes long-horizon language-conditioned tasks into subgoals and reaches them through inverse dynamics, without imitating expert actions or performing online search. During execution, the forward predictor estimates the robot's current state from executed actions, as in dead reckoning. This estimate, which we call the belief state, is corrected by new observations and guides both subgoal prediction and action generation. The robot can thus continue acting when frames are missing, delayed, or corrupted. With only 30M parameters, a single DR-JEPA model handles all 40 tasks across four LIBERO suites and is further validated on OGBench and Push-T. Even with one image every 50 steps, twice the subgoal horizon, it still achieves 75.7% average success on LIBERO. Under stale camera streams in LIBERO-VPro, it achieves the highest success rate (58.9%) among vision-language-action models and world action models, using only a single camera. Code is available at https://anonymous.4open.science/r/DR-JEPA.",
+      "abs_url": "https://arxiv.org/abs/2612.35193",
+      "pdf_url": "https://arxiv.org/pdf/2612.35193",
+      "primary_category": "cs.RO",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "DR-JEPA is a lightweight JEPA world model that learns to predict actions in a shared latent space for long-horizon manipulation tasks.",
+      "repo": "https://anonymous.4open.science/r/DR-JEPA"
+    },
+    {
+      "id": "2612.35131",
+      "title": "Closer is not always better: evaluating latent predictions for video world models",
+      "authors": [
+        "Alessandro Rozza",
+        "Davide Mambelli",
+        "Juri Taresch",
+        "Lass Najmuldeen",
+        "Steven Motta"
+      ],
+      "abstract": "When does a smaller error in latent space not indicate a better video forecast? We study V-JEPA 2, frozen and fine-tuned, and train DINO-Foresight on each of three video datasets. On Something-Something v2, a constant shared by all videos and V-JEPA 2 have nearly the same relative error under the training loss (0.77 and 0.76). Using the same distance to rank five continuations from videos with similar prefixes, they retrieve the correct one in 9.9% and 87.1% of cases, respectively. The constant also nearly matches the predictor's error in the V-JEPA 2 anticipation setting on Kinetics-400. There, V-JEPA 2 usually selects the same candidate for near and far requests, although on jointly encoded targets even a constant fitted per horizon identifies the requested one in 81% of cases. On Diving48, lower error tracks higher accuracy in retrieving the requested frame across checkpoints in each of two DINO-Foresight training runs, with both metrics averaged over six forecast steps. However, across objectives, adding temporal-margin and variance penalties raises error while improving within-video retrieval for both models, so lower error does not imply better horizon identification. Finally, we estimate full-clip tokens from two frames and give the same estimates to two frozen classifiers. On Something-Something v2, the lowest-error estimate ranks first for a linear head but last for an attentive probe, whose accuracy falls from 38% to 5%. We recommend comparing forecasts with a constant baseline, testing whether they distinguish horizons within a video, and evaluating them with their intended reader.",
+      "abs_url": "https://arxiv.org/abs/2612.35131",
+      "pdf_url": "https://arxiv.org/pdf/2612.35131",
+      "primary_category": "cs.CV",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "video"
+      ],
+      "jepa_note": "The paper focuses on V-JEPA 2 and its performance in latent predictions for video forecasting.",
+      "repo": ""
+    },
+    {
+      "id": "2612.33834",
+      "title": "Boosting Compositional Generalization in VLAs with World Understanding from JEPA",
+      "authors": [
+        "Miao Jin",
+        "Xin Zhou",
+        "Zhaoyang Shi",
+        "Xinzhu Dong",
+        "Wuxuan Gong",
+        "Chen Wei",
+        "Xiaobo Liu",
+        "Guoping Du",
+        "Jitong Huo",
+        "Pengbo Wang",
+        "Weiran Xu"
+      ],
+      "abstract": "Vision--language--action (VLA) models often rely on the current observation to generate actions. Yet generalizing learned skills to new compositions depends on what that observation alone may not reveal: how earlier actions have changed the task state and the condition of the next interaction. What can supply this missing information, and how should a policy use it? In this paper, we study this question with the Joint Embedding Predictive Architecture (JEPA), which brings world knowledge from video pretraining and captures the current task state from recent observations. We supply JEPA representations to the action expert of a frozen $π_{0.5}$ policy and compare them with video-reconstruction and latent-action alternatives on atomic skills and their compositions in RoboCasa365. A clear pattern emerges: gains on atomic skills do not necessarily translate into gains on compositions. While latent-action representations nearly match JEPA on atomic skills, only JEPA substantially improves pooled composition success, achieving roughly four times the baseline success rate. Nor does added history alone explain these gains: longer observation windows bring no consistent benefit, randomly sampled past frame pairs underperform recent inputs, and action-history and conventional visual-memory controls fall short on atomic tasks. Furthermore, injecting JEPA as a vision--language model prefix preserves most atomic-task gains but yields weaker compositional generalization than direct action-expert conditioning. These findings suggest that compositional generalization benefits not merely from observation history, but from representations that combine pretrained world knowledge with the current task state and directly inform action generation.",
+      "abs_url": "https://arxiv.org/abs/2612.33834",
+      "pdf_url": "https://arxiv.org/pdf/2612.33834",
+      "primary_category": "cs.RO",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "multimodal"
+      ],
+      "jepa_note": "The paper utilizes the Joint Embedding Predictive Architecture (JEPA) to enhance compositional generalization in vision-language-action models.",
+      "repo": ""
+    },
+    {
+      "id": "2612.33419",
+      "title": "Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs",
+      "authors": [
+        "Yudi Shi",
+        "Shangzhe Di",
+        "Jiayin Cai",
+        "Weidi Xie"
+      ],
+      "abstract": "Despite strong general visual understanding, multimodal large language models (MLLMs) remain unreliable at identifying subtle differences between images. We ask whether this failure arises only during reasoning or earlier, from visual representations that do not readily expose the relevant differences. To investigate this question, we introduce a controlled probing framework that measures the strength, coverage, and spatial accessibility of pairwise difference information across frozen visual representations. The probe reveals that difference accessibility depends jointly on the representation and its encoding strategy, and identifies V-JEPA-2.1 as the strongest and most consistent representation tested. Building on this diagnosis, we propose DAVEI (Difference-Aware Visual Evidence Injection), a parameter-efficient, encoder-flexible interface that projects and interleaves probing-selected auxiliary features with MLLM's native visual tokens. Using this probing-selected evidence, DAVEI trains only a 21M-parameter projector while preserving Qwen's native single-image pathway. DAVEI improves over Qwen3.5-9B by 11.8 on FGVQA and 7.0 on VLM-SubtleBench. Its gains also extend to image-edit ranking and embodied-trajectory selection, highlighting the potential of difference perception as a reusable primitive for multimodal verification and decision-making.",
+      "abs_url": "https://arxiv.org/abs/2612.33419",
+      "pdf_url": "https://arxiv.org/pdf/2612.33419",
+      "primary_category": "cs.CV",
+      "published": "2026-12-20",
+      "venue": "",
+      "tags": [
+        "multimodal",
+        "image"
+      ],
+      "jepa_note": "The paper identifies V-JEPA-2.1 as a strong representation and proposes a method leveraging JEPA principles.",
+      "repo": ""
+    },
+    {
+      "id": "2612.32781",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "authors": [
+        "Liang Yao",
+        "Fan Liu",
+        "Hongbo Lu",
+        "Xiang Gu",
+        "Yijun Shen",
+        "Chuanyi Zhang",
+        "Pai Peng"
+      ],
+      "abstract": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only cumulative changes in position, angle, and apparent scale measured directly from RGB trajectories. At planning time, ChangeJEPA measures the desired change between the current and goal images and ranks candidate action sequences by how closely their predicted effects match that change. With just two to six predicted scalars per horizon, ChangeJEPA achieves 90.61\\% mean success across TwoRoom, PushT, Reacher, and Cube. Code will be publicly available at https://github.com/1e12Leon/ChangeJEPA",
+      "abs_url": "https://arxiv.org/abs/2612.32781",
+      "pdf_url": "https://arxiv.org/pdf/2612.32781",
+      "primary_category": "cs.RO",
+      "published": "2026-12-20",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "ChangeJEPA is a world model that learns and plans in the space of changes using a JEPA-style predictive architecture.",
+      "repo": "https://github.com/1e12Leon/ChangeJEPA"
+    },
+    {
+      "id": "2612.32411",
+      "title": "Topology Is All You Need in Latent Spaces: Exact Predictive Shape from Hamiltonian Rollouts to Zeta Arithmetic",
+      "authors": [
+        "Teerth Sharma",
+        "Aman Bhardwaj"
+      ],
+      "abstract": "A predictor can get every observed future right and still forget which way the system moved. We show this for a sampled Hamiltonian rotor, then ask what a latent state must keep to answer a specified family of future tests. This is the problem facing a joint-embedding predictive architecture (JEPA) in joint-embedding self-supervised learning (JSSL). For a finite controlled Markov model, a row-space construction gives exact predictive coordinates. On a compact state set, every continuous, minimal, exact realization into a Hausdorff latent has the same reachable topology, although its distances may differ. We then give sharp costs for merging incompatible homotopy classes and for retaining physical structure under joint sensor and memory budgets. An independent arithmetic example recovers prime gaps from the Betti profile of a divisibility graph; its exact finite decoder requires no hypothesis on zeta zeros. Lean checks the core constructions and bounds. The results concern exact task sufficiency, not the performance of a trained model.",
+      "abs_url": "https://arxiv.org/abs/2612.32411",
+      "pdf_url": "https://arxiv.org/pdf/2612.32411",
+      "primary_category": "cs.AI",
+      "published": "2026-12-19",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The paper discusses the requirements and properties of a joint-embedding predictive architecture (JEPA) in the context of latent state representations.",
+      "repo": ""
+    },
     {
       "id": "2612.31136",
       "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
