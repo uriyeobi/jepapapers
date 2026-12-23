@@ -1,6 +1,74 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "papers": [
+    {
+      "id": "2612.37438",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "authors": [
+        "Fan Yang",
+        "Yuting Su",
+        "Yuncheng You",
+        "Zesen Gan",
+        "Fugui Fan",
+        "Ningyuan Zhao",
+        "Xiaobo Wang",
+        "Peiguang Jing"
+      ],
+      "abstract": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.2\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world.",
+      "abs_url": "https://arxiv.org/abs/2612.37438",
+      "pdf_url": "https://arxiv.org/pdf/2612.37438",
+      "primary_category": "cs.RO",
+      "published": "2026-12-22",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "Roll-JEPA is a specific implementation of the JEPA framework aimed at optimizing representation for control tasks.",
+      "repo": ""
+    },
+    {
+      "id": "2612.36972",
+      "title": "JEPA Dots 2: Toward General Physical Intelligence",
+      "authors": [
+        "Xianhao Pan",
+        "Hanchao Li",
+        "Yunxin Liu",
+        "Jiankai Sun",
+        "Luhui Hu"
+      ],
+      "abstract": "A joint-embedding predictive architecture (JEPA) can accurately predict visual features that omit the physical information a robot needs to choose an action. Building on JEPA Dots, a dual-latent world model that separates physical dynamics from task intentions, we introduce JEPA Dots 2, which grounds language-guided robot actions through cross-view object and goal queries. We regularize visual features in subspaces to avoid collapse. The predictor uses only the observation history and motor commands. The policy also uses the instruction to guide two queries across camera views, one for the object to manipulate and one for its destination. In each of five LIBERO scenes, Dots 2 placed a bowl on the plate or the stove as instructed. On TR2, the dual-arm platform developed at Z Robotics, Dots 2 adapted its actions to changes in the scene. One policy redirected a block when the operator moved the target frame, and another regrasped a pen after it slipped.",
+      "abs_url": "https://arxiv.org/abs/2612.36972",
+      "pdf_url": "https://arxiv.org/pdf/2612.36972",
+      "primary_category": "cs.RO",
+      "published": "2026-12-22",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "This work builds on the JEPA framework to enhance robot action selection through visual feature prediction.",
+      "repo": ""
+    },
+    {
+      "id": "2612.36753",
+      "title": "HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models",
+      "authors": [
+        "Xian Wu",
+        "Minghui Kung",
+        "Xuehang Yang",
+        "Liulong Ma"
+      ],
+      "abstract": "World-action models (WAMs) built on native V-JEPA latents predict future visual states in a pretrained predictive representation space and couple these predictions to action generation, without pixel-level reconstruction. The representation space, however, is fixed by upstream self-supervised pretraining, and whether downstream training should supplement it with complementary visual information---and where such information should enter---remains open. We study training-only auxiliary supervision from frozen VAE and DINO teachers in a native V-JEPA WAM, guided by two design principles: reconstruction-trained and discriminative teachers suit different predictor depths (hierarchical supervision), and global versus close-range cameras suit different teachers (asymmetric supervision). Depth scans and routing comparisons validate the resulting design. We therefore propose HA-WAM (Hierarchical--Asymmetric supervision): VAE supervision on head-view future queries at a shallow block, DINO supervision on wrist-view queries at an intermediate block, and random camera dropout, which withholds one camera's input while still supervising that view's future features, intended to encourage cross-view completion over view-specific shortcuts. On the LIBERO-Plus robustness benchmark, HA-WAM substantially improves success rate over the native baseline and surpasses reported scores of related WAMs and VLA baselines trained under comparable from-scratch regimes. All auxiliary teachers and heads are discarded at inference, leaving the deployed policy unchanged.",
+      "abs_url": "https://arxiv.org/abs/2612.36753",
+      "pdf_url": "https://arxiv.org/pdf/2612.36753",
+      "primary_category": "cs.AI",
+      "published": "2026-12-22",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "This work builds on the V-JEPA architecture to enhance world-action models through hierarchical and asymmetric supervision.",
+      "repo": ""
+    },
     {
       "id": "2612.35523",
       "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
@@ -135,6 +203,65 @@
         "multimodal"
       ],
       "jepa_note": "The paper utilizes the Joint Embedding Predictive Architecture (JEPA) to enhance compositional generalization in vision-language-action models.",
+      "repo": ""
+    },
+    {
+      "id": "2612.36031",
+      "title": "GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes",
+      "authors": [
+        "Iain Rice",
+        "Finn Dudley"
+      ],
+      "abstract": "Partial observability creates two distinct challenges for a world model: preserving information about the system and predicting a distribution over its future given uncertain measurements. We introduce GP-JEPA, an action-free joint-embedding predictive architecture that propagates uncertainty from causal Gaussian process (GP) observation filtering through a shared deep GP encoder to probabilistic latent dynamics. The predictive objective matches the encoded future distribution by Kullback-Leibler (KL) divergence; an auxiliary observation likelihood anchors the representation without prescribing a population embedding density. On development validation partitions of RAPID paediatric ward monitoring and VitalDB surgical monitoring, the jointly trained GP model reduces latent prediction error relative to its own persistence reference by 9.3% and 7.0%, respectively, and reduces observed heart-rate MSE by 9.9% and 24.2% relative to the neural-stack control, with mixed results on other channels. A 160-fit frozen-representation benchmark and an 18-fit deep GP extension separate transition capacity from encoder adaptation. A matched objective ablation reduces expected negative log likelihood from .6813 to .4175 whilst increasing mean prediction error, and high-path inference diagnostics show comparable distributional scores for larger deep GPs and probabilistic neural predictors. The results establish complementary rather than interchangeable criteria for evaluating probabilistic representations: information retention, dynamical skill, distributional fit and realised surprise. We report held-out development validation, not independent clinical or confirmatory performance.",
+      "abs_url": "https://arxiv.org/abs/2612.36031",
+      "pdf_url": "https://arxiv.org/pdf/2612.36031",
+      "primary_category": "cs.LG",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "GP-JEPA is a joint-embedding predictive architecture that utilizes Gaussian processes for uncertainty propagation.",
+      "repo": ""
+    },
+    {
+      "id": "2612.35789",
+      "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+      "authors": [
+        "Gerardo Pastrana",
+        "Anoushka Vyas",
+        "Sina Khoshfetrat Pakazad",
+        "Henrik Ohlsson"
+      ],
+      "abstract": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget. Each model is evaluated as a zero-shot forecaster and, with its encoder frozen, on classification, anomaly detection, and long horizon forecasting. The results show that the design components that shape the frozen embeddings differ from those that shape zero-shot forecasting. Some convolutional tokenizers and a latent prediction term in the style of I-JEPA improve classification and anomaly detection but increase the zero- shot error, the position encoding mainly affects zero-shot forecasting and depends on the tokenizer, and factored attention across channels and the alternative synthetic generators change the scores only marginally. These findings indicate that the benefit of a design component depends on the task for which the model is used",
+      "abs_url": "https://arxiv.org/abs/2612.35789",
+      "pdf_url": "https://arxiv.org/pdf/2612.35789",
+      "primary_category": "cs.LG",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The paper investigates design components of a time series model, incorporating a latent prediction term inspired by I-JEPA.",
+      "repo": ""
+    },
+    {
+      "id": "2612.37399",
+      "title": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
+      "authors": [
+        "Keonvin Park",
+        "Yeonseok Lee"
+      ],
+      "abstract": "Accurate and physically consistent forecasting of complex spatiotemporal phenomena remains a fundamental challenge in artificial intelligence for science. Although physics-informed learning incorporates domain-specific knowledge into predictive models, extending temporal physical constraints to high-dimensional spatial fields while maintaining computational efficiency remains challenging. We propose PINT-JEPA, a spatiotemporal physics-informed learning framework that extends Physics-Informed Neural Time Series Models (PINT) through Joint-Embedding Predictive Architectures (JEPA). Unlike the original PINT framework, which primarily models temporal dynamics, PINT-JEPA jointly captures spatial dependencies and temporal evolution through physics-informed latent predictive learning. The framework integrates latent-space prediction, lightweight physical-state decoding, and regularization derived from ordinary and partial differential equations to encourage temporal periodicity, spatial coherence, and physically consistent evolution without repeated high-dimensional reconstruction. Using ERA5 reanalysis data from WeatherBench, we propose an experimental protocol to investigate long-horizon forecasting, spatial generalization, and robustness under limited observations. Comparative experiments and ablation studies are designed to evaluate predictive accuracy, physical consistency, computational efficiency, and the contributions of individual physical constraints. By bridging physics-informed learning and joint-embedding predictive architectures, PINT-JEPA provides a methodological foundation for scalable and physically grounded scientific forecasting of complex dynamical systems.",
+      "abs_url": "https://arxiv.org/abs/2612.37399",
+      "pdf_url": "https://arxiv.org/pdf/2612.37399",
+      "primary_category": "cs.LG",
+      "published": "2026-12-21",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "PINT-JEPA extends the original PINT framework through Joint-Embedding Predictive Architectures.",
       "repo": ""
     },
     {
