@@ -1,6 +1,140 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "papers": [
+    {
+      "id": "2612.39384",
+      "title": "SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch",
+      "authors": [
+        "Cosimo Distante"
+      ],
+      "abstract": "When can a learned forecast change a sailing decision, and does that change improve navigation? SAIL-JEPA uses a joint-embedding predictive architecture to forecast vessel motion over 20\\,s for candidate rudder and wingsail flap commands. A physical model screens the commands. A convex quadratic fitted to their forecast scores augments the nonlinear predictive control objective. Bounding its coefficients limits which physical preferences can be reversed before flap trim. In six-degree-of-freedom simulations across 17 routes and ten operating conditions, the complete system completed 168 of 170 missions, compared with 166 for calibrated control. Solver policy and trim also differed. A factorial experiment attributed one coastal recovery to the learned correction. In a separate comparison on 16 routes with a shared solver policy, the physical objective achieved the highest completion rate (86.11\\%), followed by joint-embedding (84.72\\%) and supervised models (83.80\\%). Across 117 jointly completed cases, joint-embedding models reduced pooled passage time by 0.43\\% relative to physics. Omitting the offshore training route reversed this difference. The bounded interface makes individual interventions auditable, while the evidence for a navigation benefit remains route dependent.",
+      "abs_url": "https://arxiv.org/abs/2612.39384",
+      "pdf_url": "https://arxiv.org/pdf/2612.39384",
+      "primary_category": "cs.RO",
+      "published": "2026-12-23",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "SAIL-JEPA employs a joint-embedding predictive architecture to enhance nonlinear predictive control for autonomous sailboats.",
+      "repo": ""
+    },
+    {
+      "id": "2612.39328",
+      "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "authors": [
+        "Kunyi Tang",
+        "Shupei Gong",
+        "Haojie Zhang",
+        "Jing Wang",
+        "Shuailong Mou",
+        "Jun Wu",
+        "Qiuguo Zhu"
+      ],
+      "abstract": "Representation collapse is a central challenge in training joint-embedding predictive architectures (JEPAs). LeWorldModel (LeWM) uses sketched isotropic Gaussian regularization (SIGReg) to prevent collapse. Whether a closer Gaussian match yields more useful visual features for manipulation remains unclear. We study a compact LeWM variant pretrained on robot demonstrations. Across four adaptation settings, neither a closer Gaussian match nor higher effective rank consistently predicts better control. Retaining SIGReg during fine-tuning improves the match but lowers success in all three training runs. Paired trials on three tasks indicate that projector adaptation mainly affects contact, whereas full adaptation mainly improves completion after contact. To adapt the visual encoder end-to-end, we design a compact action head that combines consecutive observations with a separate task token and decodes action chunks through a conditional mixer. Training the 17M-parameter base policy end-to-end raises mean success on 40 LIBERO tasks from 54.77% with frozen features to 86.82%, compared with 83.08% for OFT-style regression (58M) and 81.13% for flow matching (83M). With history and gripper readers, the full policy achieves 91.54% under the main protocol and 95.25% in a separate full-data experiment. On three Piper tasks, it succeeds in 101 of 120 trials versus 83 for a PSG-JEPA baseline.",
+      "abs_url": "https://arxiv.org/abs/2612.39328",
+      "pdf_url": "https://arxiv.org/pdf/2612.39328",
+      "primary_category": "cs.RO",
+      "published": "2026-12-23",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "The work addresses representation collapse in JEPA and proposes adaptations to enhance performance in robotic tasks.",
+      "repo": ""
+    },
+    {
+      "id": "2612.39254",
+      "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
+      "authors": [
+        "Kaibo Xiang",
+        "Qingfeng Liu"
+      ],
+      "abstract": "Goal-conditioned planning can fail when the current observation and the goal image differ in camera pose or background, even if the world model has encountered both observation conditions during training. We propose the Multi-View Joint-Embedding Predictive Architecture (MV-JEPA), a latent world model for planning across observation conditions. The key idea is cross-view prediction. Given synchronized views of a trajectory, MV-JEPA makes a single action-conditioned prediction per view at each time step and matches it to the latent representations of the next world state across all views. We show that the resulting prediction loss decomposes exactly into a consensus prediction term and a pairwise alignment term, explaining how cross-view prediction encourages invariance to observation conditions. At planning time, MV-JEPA requires only a single current view and one goal image. Across three simulated environments, mean planning success under mismatched observation conditions is 1.2% for the original LeWorldModel and 0.6% for a baseline trained on both views without cross-view prediction. With the same paired training data, MV-JEPA outperforms this baseline under mismatched conditions in all 18 combinations of environment, model capacity and training seed. Its mean success rate reaches 28.6% under mismatched conditions, close to its 27.4% under matched conditions.",
+      "abs_url": "https://arxiv.org/abs/2612.39254",
+      "pdf_url": "https://arxiv.org/pdf/2612.39254",
+      "primary_category": "cs.LG",
+      "published": "2026-12-23",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "MV-JEPA is a variant of the Joint-Embedding Predictive Architecture designed for goal-conditioned planning.",
+      "repo": ""
+    },
+    {
+      "id": "2612.39159",
+      "title": "LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control",
+      "authors": [
+        "Zeru Zhao",
+        "Junhao Li",
+        "Yujun Liang",
+        "Yuzhi Jiang",
+        "Aoyang Li",
+        "Han Ding",
+        "Lijun Zhu"
+      ],
+      "abstract": "Behavioral Foundation Models (BFMs) unify pose goals, motion tracking, and reward-driven humanoid control under one promptable policy. However, existing unsupervised RL BFMs largely rely on Forward-Backward (FB) representations, whose contrastive objective and strong orthonormality constraints can limit latent expressivity in high-DoF whole-body control. We propose LatentBFM, which replaces FB with TD-JEPA to jointly learn state and task representations by predicting future latent features, relaxing heavy orthonormality constraints for a physically richer latent space. Extending TD-JEPA online, however, introduces a new challenge: under loose orthonormality, the latent space is non-isotropic and continuously drifts as the policy evolves, mismatching online training prompts and test-time zero-shot inference. We resolve this with a shared reference metric $M_{\\mathrm{ref}}$ across training and inference to build a unified zero-shot interface with smoothly weighted reward readout. In 29-DoF Unitree G1 simulation, LatentBFM holds 270 of 300 pose goals versus 241 for UFO-192M and lowers joint tracking error from $8.85^\\circ$ to $8.02^\\circ$ despite training on fewer motions. Against UFO with its official WR10 readout, LatentBFM cuts velocity RMSE by $39.3\\%$, raises mean reward across 42 skills by $16.34\\%$, and achieves $2.17\\times$ the squat depth range. It retains lower RMSE under all eight dynamics perturbations. The same frozen policy runs at 50 Hz on a physical Unitree G1 across all three interfaces, with close sim-to-real agreement and no on-robot policy updates.",
+      "abs_url": "https://arxiv.org/abs/2612.39159",
+      "pdf_url": "https://arxiv.org/pdf/2612.39159",
+      "primary_category": "cs.RO",
+      "published": "2026-12-23",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "The paper introduces LatentBFM, which utilizes TD-JEPA to predict future latent features for humanoid control.",
+      "repo": ""
+    },
+    {
+      "id": "2612.38630",
+      "title": "ERP-JEPA: A Latent World Model for Planning in Enterprise Software",
+      "authors": [
+        "Ayush Adarsh",
+        "Harshit Samrat",
+        "Abhay Shukla",
+        "Shivam Kumar",
+        "Devyesh Tandon",
+        "Abhipray Dohane"
+      ],
+      "abstract": "Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to our knowledge it is the first public dataset that pairs enterprise GUI actions with hidden business states. We evaluate on four document types never seen in training. In Planning, choosing which candidate action produces a given database change, ERP-JEPA picks the correct action in 68.9% of cases on average over three runs and ranks it above each wrong candidate 94.8% of the time; the same network trained to predict values instead of latents, and a fine-tuned 2-billion-parameter language model, pick it in only 1.6% and 1.0% of cases. Our results suggest that planning on unseen parts of an ERP system requires predicting hidden state in a learned latent space.",
+      "abs_url": "https://arxiv.org/abs/2612.38630",
+      "pdf_url": "https://arxiv.org/pdf/2612.38630",
+      "primary_category": "cs.AI",
+      "published": "2026-12-23",
+      "venue": "",
+      "tags": [
+        "planning"
+      ],
+      "jepa_note": "ERP-JEPA is an action-conditioned joint-embedding world model that predicts learned latents.",
+      "repo": ""
+    },
+    {
+      "id": "2612.39669",
+      "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+      "authors": [
+        "Xinshun Wang",
+        "Yangting Lin",
+        "Jincheng Li",
+        "Zhichao Deng",
+        "Jingcai Guo",
+        "Bin Ren",
+        "Radu Timofte",
+        "Mengyuan Liu"
+      ],
+      "abstract": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, and joint-level corrections incorporate selected codes. Two training-only cycles across motion, pose-indexed appearance and language predict frozen target representations. At inference, state readouts and candidate-conditioned one-step predictions score alternatives in a joint video-motion codebook. Each selected code updates both the autoregressive prefix and the state used to evaluate later candidates. Across five training seeds, TriCycleJEPA achieves $49.728 \\pm 0.184$ mm MPJPE on Human3.6M pose estimation, improving over a matched Superman Qwen3 baseline by 1.674 mm. Controlled comparisons establish a 0.563 mm gain from code feedback beyond energy-guided selection and a 0.675 mm gain from recurrent state over a prefix-based reranker under the same cycle supervision. A factorial analysis shows that composed cross-modal prediction strengthens the benefit of recurrence. The complete model also improves forecasting and in-betweening on Human3.6M and zero-shot transfer to 3DPW.",
+      "abs_url": "https://arxiv.org/abs/2612.39669",
+      "pdf_url": "https://arxiv.org/pdf/2612.39669",
+      "primary_category": "cs.CV",
+      "published": "2026-12-23",
+      "venue": "",
+      "tags": [
+        "video",
+        "image"
+      ],
+      "jepa_note": "TriCycleJEPA utilizes a recurrent human state trained by tri-modal joint-embedding prediction.",
+      "repo": ""
+    },
     {
       "id": "2612.37438",
       "title": "Roll-JEPA: Compressing the World Without Losing Control",
@@ -67,6 +201,27 @@
         "foundations"
       ],
       "jepa_note": "This work builds on the V-JEPA architecture to enhance world-action models through hierarchical and asymmetric supervision.",
+      "repo": ""
+    },
+    {
+      "id": "2612.37926",
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "authors": [
+        "Mats Ole Kurz",
+        "Raphael Schwinger",
+        "Sven Tomforde"
+      ],
+      "abstract": "Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47).",
+      "abs_url": "https://arxiv.org/abs/2612.37926",
+      "pdf_url": "https://arxiv.org/pdf/2612.37926",
+      "primary_category": "cs.LG",
+      "published": "2026-12-22",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "robotics"
+      ],
+      "jepa_note": "DreamJEPA is a novel architecture that employs a JEPA-style objective to enhance representation learning for world modeling.",
       "repo": ""
     },
     {
