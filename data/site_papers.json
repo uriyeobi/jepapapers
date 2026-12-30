@@ -1,6 +1,146 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "papers": [
+    {
+      "id": "2612.47036",
+      "title": "On JEPA Isotropy",
+      "authors": [
+        "Thomas Y. L. Lin",
+        "Han Liu",
+        "Jerry Yao-Chieh Hu"
+      ],
+      "abstract": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality. We show that JEPA's oracle risk decreases as its encoder retains more features until it saturates at the bottleneck. Complementarily, JEPA's excess risk is governed by the spectrum of its predictions. JEPA thus reaches optimality at a flat prediction spectrum without requiring an isotropic embedding. We term these conditions predictive isotropy and encoder isotropy, respectively. We establish that the former, enforced by a regularizer, subsumes canonical JEPA designs based on the latter. Experiments corroborate our theory, and our regularizer lowers the test risk and generalization gap of the existing paradigm.",
+      "abs_url": "https://arxiv.org/abs/2612.47036",
+      "pdf_url": "https://arxiv.org/pdf/2612.47036",
+      "primary_category": "cs.LG",
+      "published": "2026-12-29",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "This work studies the empirical risk minimization of linear JEPA and identifies key conditions for optimality.",
+      "repo": ""
+    },
+    {
+      "id": "2612.46358",
+      "title": "More Information Can Worsen Alignment in Spectral JEPAs",
+      "authors": [
+        "Bashar Elnashef",
+        "Yoav Shalev",
+        "Lior Wolf"
+      ],
+      "abstract": "Shared information need not yield aligned representations after independent training. In a finite spectral model of joint-embedding predictive architectures (JEPAs) with exact population whitening, we prove that revealing a hidden training residual forces positive alignment loss from exact agreement, with world law, objective, target and width fixed and both information floors zero. The information optimum and perturbation tools are classical; a bounded statement-level search found precedents for the ingredients but no statement combining them into this implication. We also give a sufficient channel condition for stable selection. In two synthetic worlds, five-seed neural experiments reproduce endpoint reversals under a corrected batch-whitened objective; the switching-family rank criterion fails, and soft-penalty or fixed-data variants do not reproduce all endpoints. Separate Flickr30k and COCO comparisons measure recipe reliability rather than this mechanism. In pre-registered Flickr development studies, stable image-identity codes of one to sixteen bits inserted into captions sharply reduce retrieval against a fixed image reference, while random, constant and heavily garbled codes do not; the registered dose and garbling orderings fail. Good views lead in the default Flickr cohort, but do not lead in the six-run-per-arm COCO development means. Averaging known same-image captions improves retrieval with frozen encoders and paired calibration. These population results give no general neural convergence guarantee.",
+      "abs_url": "https://arxiv.org/abs/2612.46358",
+      "pdf_url": "https://arxiv.org/pdf/2612.46358",
+      "primary_category": "cs.CV",
+      "published": "2026-12-29",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "image"
+      ],
+      "jepa_note": "The work focuses on spectral models of JEPAs and their alignment properties.",
+      "repo": ""
+    },
+    {
+      "id": "2612.46327",
+      "title": "Cross-Patient Concept Views for Surgical Vision Encode",
+      "authors": [
+        "Jiajun Cheng",
+        "Shan Lin"
+      ],
+      "abstract": "Surgical vision encoders are commonly pretrained with self-supervision or with the narration of surgical lectures, and they are judged on benchmarks with labels from many patients. There, it is enough that the features contain the needed information; with labels from a few patients, the information also has to be easy to read out. We analyse which information dominates the features of 11 encoders with the concept preference W: whether a clip lies nearer to the same surgical concept in another patient or to a different concept in the same patient. On four benchmarks, the patient wins in 39 of the 44 encoder-benchmark pairs, and the standard probe does not show it. We propose cross-patient concept views (CPV), which fine-tune a pretrained encoder with a JEPA objective on pairs of clips that share a concept, selected by the narration of surgical videos, but come from different videos and uploaders; the encoder never sees text. From each of the three surgical self-supervised encoders among the 11, CPV raises W on all four benchmarks and improves 8, 11 and 10 of the 11 official metrics; with labels from only one to eight patients, it is above its starting encoder in 67 of 72 cases (three encoders x six metrics x four label budgets). Aligning the same clips with their captions helps in fewer cases (56) and loses part of what the captions leave out: on the two metrics whose labels the narration almost never names, CPV is above alignment in 10, 9 and 10 of the 10 comparisons per encoder (two metrics x five label budgets).",
+      "abs_url": "https://arxiv.org/abs/2612.46327",
+      "pdf_url": "https://arxiv.org/pdf/2612.46327",
+      "primary_category": "cs.CV",
+      "published": "2026-12-29",
+      "venue": "",
+      "tags": [
+        "image"
+      ],
+      "jepa_note": "The paper proposes cross-patient concept views (CPV) which fine-tunes a pretrained encoder with a JEPA objective.",
+      "repo": ""
+    },
+    {
+      "id": "2612.46309",
+      "title": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "authors": [
+        "Chenchao Yu",
+        "Yanbo Meng",
+        "Zhouyang Xu",
+        "Yulong Liu",
+        "Yonghao Song",
+        "Ge Rong",
+        "Xuan Wen",
+        "Haojie Xiao",
+        "Sirui Han",
+        "Yike Guo",
+        "Xiaorong Gao"
+      ],
+      "abstract": "Downstream adaptation of electroencephalography (EEG) foundation models typically relies on final-layer representations, whereas directly fusing hierarchical features may introduce redundant or task-irrelevant information. To address this limitation, this study proposes cross-layer adaptive residual enhancement (CLARE), which extracts candidate complementary information through cross-layer prediction and selectively integrates the predictive residuals through dynamic gating. Its task-oriented extension, TO-CLARE, adds auxiliary classification supervision to construct layer-specific task spaces, aligning residual extraction with the downstream classification objective. Both are evaluated on four EEG foundation models and three EEG decoding tasks under within-subject and cross-subject protocols. With EEG-JEPA frozen as the encoder, TO-CLARE achieves mean balanced accuracy (BA) of 57.33% and macro-averaged F1 score (Macro-F1) of 56.47% across the three datasets and two protocols, improving BA over Final-layer only, Concatenation, Sum, and Attention-based fusion by 3.73, 5.21, 1.70, and 5.09 percentage points, respectively, and exceeding CLARE by 1.79 and 1.61 percentage points in BA and Macro-F1. This comes at the cost of 446,773 additional parameters, about 9.1% of the frozen encoder. Ablations show that predictive residuals outperform full auxiliary-layer features in most settings and that additional auxiliary layers help within-subject performance. On the other three foundation models (CBraMod, LaBraM-Base, and REVE-Base), TO-CLARE improves over the final-layer baseline in 17 of 18 dataset-protocol settings, whereas simple concatenation remains stronger on FACED with CBraMod. These findings indicate that task-oriented cross-layer predictive residual learning is a promising way to improve the downstream use of hierarchical representations in EEG foundation models.",
+      "abs_url": "https://arxiv.org/abs/2612.46309",
+      "pdf_url": "https://arxiv.org/pdf/2612.46309",
+      "primary_category": "cs.LG",
+      "published": "2026-12-29",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The paper utilizes EEG-JEPA as the encoder in its proposed TO-CLARE method.",
+      "repo": ""
+    },
+    {
+      "id": "2612.46051",
+      "title": "vNeuro: Foundation for EEG Vision Models",
+      "authors": [
+        "Zihang Wang",
+        "Kaixin Deng",
+        "Jathurshan Pradeepkumar",
+        "Haohui Jia",
+        "Youhua Shi",
+        "Peng Chen",
+        "Takashi Matsubara",
+        "Mohamed Wahib",
+        "Yasuko Matsubara",
+        "Yasushi Sakurai",
+        "Xu Cao",
+        "Zheng Chen"
+      ],
+      "abstract": "EEG foundation models are typically pretrained from scratch on large corpora of neural recordings. Yet experienced clinical neurophysiologists interpret EEG largely by visual inspection, recognizing spikes, rhythmic bursts, and time-frequency patterns by eye. This raises the question of whether representations learned from natural visual data can be reused for EEG. We introduce vNeuro, a framework that adapts a frozen, video-pretrained V-JEPA 2.1 encoder to EEG through a lightweight trainable interface. vNeuro converts multichannel time-frequency representations into visual tokens that preserve electrode geometry, and trains this interface on unlabeled EEG through latent forecasting with distribution regularization, while the visual backbone remains fixed. During downstream training, only the adapter and classification head are optimized. With a ViT-B backbone, vNeuro achieves balanced accuracies of 81.40% on TUAB abnormality detection and 68.35% on TUEV event classification (68.73% with ViT-G), competitive with EEG foundation models pretrained on tens of thousands of hours of EEG. Ablation and representation analyses show that both the EEG-to-visual token mapping and the regularized self-supervised adaptation contribute to performance. These results suggest that pretrained visual encoders can serve as effective EEG backbones without pretraining a large EEG-specific model.",
+      "abs_url": "https://arxiv.org/abs/2612.46051",
+      "pdf_url": "https://arxiv.org/pdf/2612.46051",
+      "primary_category": "cs.AI",
+      "published": "2026-12-29",
+      "venue": "",
+      "tags": [
+        "foundations",
+        "multimodal"
+      ],
+      "jepa_note": "The work utilizes a V-JEPA encoder and engages in latent forecasting, aligning with JEPA principles.",
+      "repo": ""
+    },
+    {
+      "id": "2612.45727",
+      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+      "authors": [
+        "Zhewen He",
+        "Junyi Hu",
+        "Jiazhao Liang",
+        "Haomian Huang",
+        "Yi Fang"
+      ],
+      "abstract": "A world model that predicts in representation space is free to discard detail, but a decision fails when the discarded detail is what separates two outcomes. We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction and which of them a decision can use. It poses six questions about state, history, action, reuse, goals and risk in six domains, over 1,300 temporal records and controlled simulator branches, and evaluates 36 checkpoints. Questions come in pairs that share their candidates and require opposite answers, so a fixed preference cannot pass for understanding. Three findings emerge. First, model rankings depend on the question: with native scores, V-JEPA 2.1 g trails V-JEPA 2 g at matching temporal cadence and leads it by 48.7 points at locating change, in every domain, and action models swap order between object and pusher goals. Second, most predictors respond to the evidence in the right direction far more often than they make both correct choices, on cadence and on simulated object outcomes. Their errors are mostly a repeated choice, not a reversal. Third, subtracting a history-free reference score repairs part of this gap without touching the forecast. It helps five of ten predictors on held-out records, harms two, and closes most of the cadence gap between the two V-JEPA models. Simple image-change controls beat every predictor on average cadence, yet nine of ten predictors carry evidence on pairs that these controls miss. JLE turns a single accuracy into a diagnosis of whether the evidence is missing, unused or miscalibrated.",
+      "abs_url": "https://arxiv.org/abs/2612.45727",
+      "pdf_url": "https://arxiv.org/pdf/2612.45727",
+      "primary_category": "cs.CV",
+      "published": "2026-12-29",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "The paper benchmarks decision-relevant distinctions in world models using JEPA's Last Exam (JLE) and evaluates V-JEPA models.",
+      "repo": ""
+    },
     {
       "id": "2612.45081",
       "title": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",

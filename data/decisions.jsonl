@@ -243,3 +243,9 @@
 {"id": "2612.41656", "status": "skip", "at": "2026-12-29T19:29:03Z", "reason": "The paper discusses energy-based models and their training methods without focusing on JEPA or its predictive-embedding mechanism.", "model": "gpt-4o-mini"}
 {"id": "2612.43184", "status": "accept", "at": "2026-12-29T19:29:05Z", "reason": "The paper discusses a specific JEPA model and its application in latent prediction.", "model": "gpt-4o-mini"}
 {"id": "2612.43734", "status": "accept", "at": "2026-12-29T19:29:08Z", "reason": "Main contribution is a JEPA-style objective predicting weights of a CANN from image representations.", "model": "gpt-4o-mini"}
+{"id": "2612.47036", "status": "accept", "at": "2026-12-30T23:28:08Z", "reason": "The paper focuses on the Joint-Embedding Predictive Architecture (JEPA) and its optimality conditions.", "model": "gpt-4o-mini"}
+{"id": "2612.46358", "status": "accept", "at": "2026-12-30T23:28:10Z", "reason": "The paper discusses joint-embedding predictive architectures (JEPAs) and their implications on alignment in representations.", "model": "gpt-4o-mini"}
+{"id": "2612.46327", "status": "accept", "at": "2026-12-30T23:28:12Z", "reason": "Main contribution is a JEPA-style objective for fine-tuning encoders.", "model": "gpt-4o-mini"}
+{"id": "2612.46309", "status": "accept", "at": "2026-12-30T23:28:14Z", "reason": "Main contribution involves a JEPA-style objective with EEG-JEPA as the encoder.", "model": "gpt-4o-mini"}
+{"id": "2612.46051", "status": "accept", "at": "2026-12-30T23:28:16Z", "reason": "The paper introduces a framework that adapts a V-JEPA encoder for EEG applications, focusing on a JEPA-style objective.", "model": "gpt-4o-mini"}
+{"id": "2612.45727", "status": "accept", "at": "2026-12-30T23:28:18Z", "reason": "The paper introduces a benchmark related to JEPA and evaluates models like V-JEPA.", "model": "gpt-4o-mini"}
