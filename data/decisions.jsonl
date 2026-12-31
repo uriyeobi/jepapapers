@@ -249,3 +249,9 @@
 {"id": "2612.46309", "status": "accept", "at": "2026-12-30T23:28:14Z", "reason": "Main contribution involves a JEPA-style objective with EEG-JEPA as the encoder.", "model": "gpt-4o-mini"}
 {"id": "2612.46051", "status": "accept", "at": "2026-12-30T23:28:16Z", "reason": "The paper introduces a framework that adapts a V-JEPA encoder for EEG applications, focusing on a JEPA-style objective.", "model": "gpt-4o-mini"}
 {"id": "2612.45727", "status": "accept", "at": "2026-12-30T23:28:18Z", "reason": "The paper introduces a benchmark related to JEPA and evaluates models like V-JEPA.", "model": "gpt-4o-mini"}
+{"id": "2612.48890", "status": "accept", "at": "2026-12-31T19:19:38Z", "reason": "The paper introduces HEP-JEPA2, a model based on Joint-Embedding Predictive Architecture (JEPA) for collider physics.", "model": "gpt-4o-mini"}
+{"id": "2612.48626", "status": "skip", "at": "2026-12-31T19:19:39Z", "reason": "The paper focuses on surgical world models and does not primarily engage with a JEPA-style predictive architecture.", "model": "gpt-4o-mini"}
+{"id": "2612.48619", "status": "skip", "at": "2026-12-31T19:19:40Z", "reason": "The paper discusses world models and prediction error without focusing on a JEPA-style architecture or objective.", "model": "gpt-4o-mini"}
+{"id": "2612.48468", "status": "accept", "at": "2026-12-31T19:19:42Z", "reason": "The paper introduces S$^2$-JEPA, a model that employs a JEPA-style objective for structured world modeling in latent space.", "model": "gpt-4o-mini"}
+{"id": "2612.47654", "status": "accept", "at": "2026-12-31T19:19:44Z", "reason": "The paper introduces a training-only Roll-JEPA model as part of its methodology.", "model": "gpt-4o-mini"}
+{"id": "2612.47561", "status": "skip", "at": "2026-12-31T19:19:46Z", "reason": "The paper focuses on hierarchical world models and planning rather than a JEPA-style predictive architecture.", "model": "gpt-4o-mini"}

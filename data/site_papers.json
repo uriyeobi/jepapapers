@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "papers": [
+    {
+      "id": "2612.48890",
+      "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+      "authors": [
+        "Cyrin Neeraj",
+        "Jai Bardhan",
+        "Abhiram Tilak",
+        "Subhadip Mitra"
+      ],
+      "abstract": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets and introduce HEP-JEPA2. Starting from the HEP-JEPA task applied to single particles, we vary one choice at a time and probe what the encoder and teacher retain. We query hidden particles by momentum rank rather than position, deepen the predictor, and mask Cambridge/Aachen subtrees; for the targets, we combine each particle's input features with teacher embeddings at every depth across hidden and visible particles. Together, these changes raise the JetClass frozen linear probe from 66.3% to 80.2%. The resulting encoders save over an order of magnitude of labels and improve background rejection over training from scratch in quark/gluon tagging and in fast and full-simulation ATLAS top tagging. Fine-tuned with all labels and generator-level masses, the deepest model matches the best published supervised tagger on JetClass. On the LHC Olympics anomaly-detection benchmark, a fine-tuned encoder yields the largest signal enhancement once sufficient signal is present, while frozen features with boosted trees remain effective below that. Probing across depth shows that early blocks keep particle-level detail while deep blocks encode prong roles and jet class, illustrating how task and target design can guide label-free pretraining for collider physics. Project website: https://hep-jepa.github.io/",
+      "abs_url": "https://arxiv.org/abs/2612.48890",
+      "pdf_url": "https://arxiv.org/pdf/2612.48890",
+      "primary_category": "hep-ph",
+      "published": "2026-12-30",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "HEP-JEPA2 is a specific implementation of the JEPA framework applied to the task of predicting representations of hidden particles from visible ones.",
+      "repo": "https://hep-jepa.github.io/"
+    },
+    {
+      "id": "2612.48468",
+      "title": "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
+      "authors": [
+        "Zeqiang Zhang",
+        "Zhao Yang",
+        "Julian Zeitler",
+        "Fabian Wurzberger",
+        "Maximilian Otte",
+        "Xinrui Zu",
+        "Jacob Eeuwe Kooi",
+        "Lincen Yang",
+        "Shujian Yu",
+        "Daniel Alexander Braun"
+      ],
+      "abstract": "Joint-embedding predictive architectures (JEPAs) enable effective model-predictive control in latent space without decoders, rewards, or pixel reconstruction. However, standard single-vector embeddings compress visual scenes into monolithic representations, exposing no internal spatial structure or object-level correspondence. Existing structured alternatives address this limitation by relying on pixel decoders, explicit temporal trackers, or heavy pretrained foundation models. In this work, we demonstrate that persistent slot identity can emerge purely from an ordered slot architecture coupled with a non-contrastive predictive objective, where slot index $n$ binds to the same physical entity across independently encoded frames without requiring any auxiliary machinery. We introduce S$^2$-JEPA, an end-to-end, reconstruction-free world model that represents each frame as an ordered set of keypoint slots. Trained strictly from scratch without decoders or pretrained features, S$^2$-JEPA matches its single-vector baseline (LeWM) across standard benchmarks with fewer parameters and faster planning speed. Furthermore, this keypoint formulation resolves single-vector failure modes on multi-object environments and achieves remarkable visual robustness under out-of-distribution goal recoloring, offering an efficient and structurally interpretable path for latent-space planning.",
+      "abs_url": "https://arxiv.org/abs/2612.48468",
+      "pdf_url": "https://arxiv.org/pdf/2612.48468",
+      "primary_category": "cs.CV",
+      "published": "2026-12-30",
+      "venue": "",
+      "tags": [
+        "foundations"
+      ],
+      "jepa_note": "S$^2$-JEPA is a reconstruction-free world model that utilizes a non-contrastive predictive objective in a joint-embedding predictive architecture.",
+      "repo": ""
+    },
+    {
+      "id": "2612.47654",
+      "title": "Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation",
+      "authors": [
+        "Jingsheng Shi",
+        "Yakun Shi"
+      ],
+      "abstract": "Whole-body humanoid loco-manipulation from head-only egocentric RGB requires coordinating bipedal balance, bimanual reaching, and multi-finger contact over 180 s (50 Hz) without wrist cameras or privileged poses. Frontier humanoid VLAs often rely on large-scale external robot pretraining (e.g., >100,000 h in Xiaomi-Robotics-1) or auxiliary world-model bridges, leaving open how far a single-GPU policy with zero external robot pretraining can reach. We present Dobot Robotics, a standalone vision-language flow-matching policy initialized solely from general-purpose Qwen3.5-4B (0 h external robot pretraining) and fine-tuned on official HumanoidDojo demonstrations (50 demos/task; Main-44: 3.37M frames = 18.74 h, ~5,336x or ~3.7 orders of magnitude fewer robot hours than >100,000 h pretraining; both fine-tune on the same 50 official sim demos/task). Dobot Robotics pairs Qwen3.5-4B (unfrozen ViT, LoRA r=32, cross-layer fusion) with a 14-layer FP32 OT-CFM Action-Chunk DiT (d=768, H=32, 629.9M trainable / 4.84B total). Training-only Roll-JEPA (4x8 BPTT + dual-end action anchor) and ProgressHead add zero inference cost, while ContactGatedTacEncoder guarantees exact 0.0 zero-contact drift with WujiDex20SynergyHead. Deployment uses K=4 geometric-medoid 8-step Heun ODE sampling, a SONIC slew guard (r=4.2/s), and a strict-past ring buffer. On the complete official Main-40 800-episode protocol (40x20 at 180 s), one checkpoint (56.3 h on 1xB300) reaches 38.34% PS (95% CI [36.22, 40.58]) and 23.25% SR (186/800, [20.88, 25.62]), exceeding Fast-WAM PS (38.1%) and pi_0.5 (36.0% / 21.5%), leading Industry (46.12%), with 40/40 nonzero tasks (26/40 solved) and 0/800 falls (0/1,432 total). On Wuji-8 Tac-4, it reaches 30.44% PS / 25.0% SR (0.00 pp tactile drop). Six ablations quantify mono-bridge pruning, >60 s solves (32.3%), medoid K=4, soup collapse (-10.52 pp), and length reweighting.",
+      "abs_url": "https://arxiv.org/abs/2612.47654",
+      "pdf_url": "https://arxiv.org/pdf/2612.47654",
+      "primary_category": "cs.RO",
+      "published": "2026-12-30",
+      "venue": "",
+      "tags": [
+        "robotics"
+      ],
+      "jepa_note": "The paper employs a Roll-JEPA architecture for training a vision-language flow-matching policy.",
+      "repo": ""
+    },
     {
       "id": "2612.47036",
       "title": "On JEPA Isotropy",
