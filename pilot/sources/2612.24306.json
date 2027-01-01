@@ -1,0 +1,16 @@
+{
+  "id": "2612.24306",
+  "version": 1,
+  "submitted": "2026-12-15",
+  "title": "SphereShift-JEPA: Difficulty-Guided Spherical Mask Shifting for Panoramic Representation Learning",
+  "authors": [
+    "Lu, Zhangyang",
+    "Ji, Deyi",
+    "Zhu, Qi",
+    "Wang, Yan",
+    "Chen, Tianrun",
+    "Zhu, Lanyun"
+  ],
+  "abstract": "Joint-Embedding Predictive Architectures (JEPAs) learn transferable visual representations through self-supervised prediction in latent space. However, conventional planar masking overlooks the spherical geometry and spatially varying prediction difficulty of 360-degree panoramas. We find that, unlike the content-dependent difficulty patterns observed in ordinary images, panoramas with diverse scene contents and layouts exhibit a shared position-dependent difficulty structure. This structure persists when scene content is relocated through spherical rotations, yet evolves as training progresses, motivating adaptive rather than random target selection. To capture this evolving structure, we aggregate historical latent prediction discrepancies across panoramas to construct a continuously updated spherical difficulty field. Based on this field, we propose SphereShift-JEPA, a geometry-aware self-supervised post-training framework that constructs spherical masks and uses local spherical gradients to guide mask shifting toward increasingly challenging regions. Extensive experiments demonstrate substantial improvements over equally post-trained I-JEPA, reducing depth RMSE by 25.2% and surface normal MAE by 32.4%. Our method also achieves improved seam continuity and high-latitude geometric robustness, with consistent gains on the unseen Stanford2D3D dataset.",
+  "retrieved": "2026-12-24T18:44:14+00:00"
+}

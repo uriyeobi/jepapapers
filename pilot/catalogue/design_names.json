@@ -1,0 +1,23 @@
+{
+  "2301.08243#1": "I-JEPA",
+  "2404.08471#1": "V-JEPA",
+  "2506.09985#1": "V-JEPA 2: video",
+  "2506.09985#2": "V-JEPA 2: actions",
+  "2511.08544#1": "LeJEPA",
+  "2603.19312#1": "LeWorldModel",
+  "2311.15830#1": "A-JEPA",
+  "2512.10942#1": "VL-JEPA",
+  "2603.16281#1": "Laya (EEG)",
+  "2609.04261#1": "Molecular LeJEPA",
+  "2610.01947#1": "Latent JEPA: textual",
+  "2611.31849#1": "JECT (Chest CT)",
+  "2611.20593#1": "JEPTERA",
+  "2609.14561#1": "GLaM",
+  "2609.32193#1": "Devol-ONE",
+  "2607.29393#1": "AquaJEPA",
+  "2608.12944#1": "CardioState: Stage I",
+  "2608.12944#2": "CardioState: Stage II",
+  "2604.16585#1": "Global Neural World Model",
+  "2509.24317#1": "SALT",
+  "2610.01947#2": "Latent JEPA: molecular"
+}

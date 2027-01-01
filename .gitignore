@@ -8,3 +8,5 @@ venv/
 .idea/
 .vscode/
 ingest_summary.json
+
+research/

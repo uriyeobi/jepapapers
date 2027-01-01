@@ -1,145 +1,86 @@
-name: Daily JEPA ingest
+name: Update and publish
 
+# Free sources only: no model is called and no paid key is used.
+# New items for Latest wait in a GitHub issue until the owner ticks them.
 on:
   schedule:
     - cron: "0 12 * * *"
+  push:
+    branches: [main]
+  issues:
+    types: [edited]
   workflow_dispatch:
-    inputs:
-      max_new:
-        description: "Max new LLM judgments this run (use 1 to smoke-test)"
-        required: false
-        default: "40"
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
 concurrency:
-  group: jepa-daily
+  group: publish
   cancel-in-progress: false
 
 jobs:
-  ingest-build-deploy:
+  publish:
+    # An issue edit counts only when the owner edits the list this workflow made.
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.issue.user.login == 'github-actions[bot]' && github.event.sender.login == github.repository_owner)
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          # Needed so later git push can update main cleanly
-          fetch-depth: 0
+          ref: main
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: pipeline/requirements.txt
+          python-version: "3.13"
 
-      - name: Install dependencies
-        run: pip install -r pipeline/requirements.txt
+      - run: pip install "beautifulsoup4==4.*" "pillow==11.*"
 
-      - name: Probe OpenAI (chat, not just /models)
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: |
-          set -euo pipefail
-          if [ -z "${OPENAI_API_KEY:-}" ]; then
-            echo "OPENAI_API_KEY secret is empty"
-            exit 1
-          fi
-          MODEL="${{ vars.OPENAI_MODEL }}"
-          if [ -z "$MODEL" ]; then
-            MODEL="gpt-4o-mini"
-          fi
-          # /v1/models can succeed even with $0 balance; chat catches billing.
-          HTTP=$(curl -4 -sS --max-time 60 https://api.openai.com/v1/chat/completions \
-            -H "Authorization: Bearer ${OPENAI_API_KEY}" \
-            -H "Content-Type: application/json" \
-            -d "{\"model\":\"${MODEL}\",\"messages\":[{\"role\":\"user\",\"content\":\"ping\"}],\"max_tokens\":1}" \
-            -o /tmp/openai_chat.json \
-            -w "%{http_code}")
-          echo "HTTP ${HTTP}"
-          python3 - <<'PY'
-          import json, sys
-          data = json.load(open("/tmp/openai_chat.json"))
-          err = data.get("error")
-          if err:
-              msg = err.get("message") or err
-              code = err.get("code") or err.get("type") or ""
-              print(f"OpenAI chat probe failed ({code}): {msg}", file=sys.stderr)
-              if any(s in str(msg).lower() for s in ("credit", "quota", "billing")):
-                  print(
-                      "Add prepaid API credit at "
-                      "https://platform.openai.com/settings/organization/billing/",
-                      file=sys.stderr,
-                  )
-              sys.exit(1)
-          print("OpenAI chat probe OK")
-          PY
+      - name: Approve what the owner ticked
+        run: python3 -B pilot/latest_issue.py read
 
-      - name: Ingest from arXiv
-        id: ingest
-        continue-on-error: true
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: |
-          # Only export optional vars when non-empty (empty OPENAI_BASE_URL breaks the SDK)
-          if [ -n "${{ vars.OPENAI_MODEL }}" ]; then
-            export OPENAI_MODEL="${{ vars.OPENAI_MODEL }}"
-          fi
-          if [ -n "${{ vars.OPENAI_BASE_URL }}" ]; then
-            export OPENAI_BASE_URL="${{ vars.OPENAI_BASE_URL }}"
-          fi
-          MAX_NEW="${{ github.event.inputs.max_new }}"
-          if [ -z "$MAX_NEW" ]; then
-            MAX_NEW=40
-          fi
-          python -m pipeline --max-new "$MAX_NEW"
+      - name: Look for new items
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 -B pilot/news.py collect
 
-      - name: Commit data changes
+      - name: Save pictures for videos and projects
+        run: python3 -B pilot/news.py pictures
+
+      - name: Test
+        run: python3 -B -m unittest discover -s pilot
+
+      - name: Build
+        run: python3 -B pilot/build_site.py
+
+      - name: Keep the changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/site_papers.json data/decisions.jsonl
-          if git diff --staged --quiet; then
-            echo "No data changes to commit."
-          else
-            if [ -f ingest_summary.json ]; then
-              accepted=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('accepted',0))")
-              skipped=$(python3 -c "import json; print(json.load(open('ingest_summary.json')).get('skipped',0))")
-            else
-              accepted=0
-              skipped=0
-            fi
-            git commit -m "ingest: accept ${accepted}, skip ${skipped}"
-            git pull --rebase origin main || true
-            git push
+          git add pilot/news_inbox.json pilot/views.json pilot/pictures
+          if ! git diff --staged --quiet; then
+            git commit -m "latest: daily update"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
 
-      - name: Build site
-        run: python3 build_site.py
+      - name: List what is waiting
+        if: github.event_name != 'push'
+        run: python3 -B pilot/latest_issue.py write
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v5
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: pilot/preview
 
-      - name: Deploy to GitHub Pages
-        id: deployment
+      - id: deployment
         uses: actions/deploy-pages@v4
-
-      - name: Fail job if ingest failed
-        if: steps.ingest.outcome == 'failure'
-        run: |
-          echo "Ingest failed — site may still have been deployed from existing data."
-          if [ -f ingest_summary.json ]; then
-            cat ingest_summary.json
-          fi
-          exit 1

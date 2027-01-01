@@ -1,0 +1,11 @@
+---
+description: Core product and research constraints for JEPA and Beyond
+alwaysApply: true
+---
+
+# JEPA and Beyond — Project Rules
+
+- **Scope:** JEPA-only (`core`, `extension_application`, `direct_investigation`). Do not expand into generic SSL or world models without an explicit owner decision.
+- **Separation:** Research data lives separately from website presentation. Public views render only independently approved records.
+- **Safety:** Never overwrite `data/site_papers.json`, `data/decisions.jsonl`, or deploy to GitHub Pages without explicit approval and passing offline validation.
+- **No silent spending:** Do not invoke paid model APIs or enable new schedules without explicit authorization.

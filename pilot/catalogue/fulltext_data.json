@@ -1,0 +1,5499 @@
+{
+ "2211.10831": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2301.08243": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2306.02572": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2307.12698": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2308.10135": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2309.16014": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2311.15153": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2311.15830": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2403.00504": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2403.06432": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2403.11772": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2403.18843": {
+  "data": [
+   "Video",
+   "Audio",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2404.08471": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2404.16432": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2405.08679": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2405.10093": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2405.17995": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2406.04853": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2406.12913": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2407.03475": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2407.10311": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2407.10733": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2408.02514": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2408.07514": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2409.04081": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2409.05929": {
+  "data": [
+   "Image",
+   "Text",
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2409.10045": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2409.15803": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2409.19407": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2410.03755": {
+  "data": [
+   "Audio",
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2410.05016": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2410.05203": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2410.08559": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2410.10773": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2410.13867": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2410.19560": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2411.14808": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2411.19806": {
+  "data": [
+   "Audio",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2412.05333": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2412.10925": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2412.14123": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2501.04969": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2501.14622": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2502.01684": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2502.03933": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2502.04892": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2502.14819": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2502.18056": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2503.01411": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2503.05774": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2503.06380": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2504.01928": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2504.03169": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2504.10512": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2504.12721": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2504.14151": {
+  "data": [
+   "3D",
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2504.16140": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2504.16591": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2505.03176": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2505.14543": {
+  "data": [
+   "Time series",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2506.09985": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2506.14373": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2506.16216": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2506.18194": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2506.20795": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2507.00028": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2507.01080": {
+  "data": [
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2507.02915": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2507.03633": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2507.15216": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2507.18424": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2507.20491": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2508.02829": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2508.10489": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2509.06831": {
+  "data": [
+   "Time series",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2509.12193": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2509.12249": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2509.13349": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2509.14252": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2509.15470": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2509.23238": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2509.24317": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2509.25449": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2510.00739": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2510.00974": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2510.03706": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2510.05949": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2510.21840": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2511.05622": {
+  "data": [
+   "Video",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2511.08544": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2511.09675": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2511.09783": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2511.10894": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2511.16567": {
+  "data": [
+   "3D",
+   "Text",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2511.17354": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2511.18424": {
+  "data": [
+   "3D",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2512.06232": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2512.07168": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2512.10942": {
+  "data": [
+   "Video",
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2512.15885": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2512.19171": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2512.19605": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2512.21881": {
+  "data": [
+   "3D",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2512.24497": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2601.00366": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2601.00844": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2601.01577": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2601.03665": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2601.09524": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2601.14354": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2601.15891": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2601.17216": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2601.19822": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2601.20190": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2601.22032": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2601.22128": {
+  "data": [
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2602.00653": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2602.01456": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2602.02093": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2602.02620": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2602.03604": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2602.04643": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2602.05638": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2602.07000": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2602.07016": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2602.09040": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2602.09985": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2602.10098": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2602.11322": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2602.11389": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2602.11832": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2602.12245": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2602.12540": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2602.14672": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2602.14771": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2602.17162": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2602.18639": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2602.19322": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2602.22617": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2602.23058": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2603.00049": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2603.02650": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2603.07083": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.12231": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2603.13227": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2603.13265": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2603.13943": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.14131": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2603.14482": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2603.15553": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.16281": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2603.19100": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2603.19312": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.20048": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2603.20111": {
+  "data": [
+   "Structured",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.20327": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2603.22281": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2603.22649": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.23308": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2603.24327": {
+  "data": [
+   "3D",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2603.25216": {
+  "data": [
+   "Time series",
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2603.25981": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2603.29796": {
+  "data": [
+   "3D",
+   "Image",
+   "Other",
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2603.29966": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2604.00383": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2604.08065": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2604.13518": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2604.16086": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2604.16585": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2604.17228": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2604.21046": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2604.22618": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2604.23336": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2604.27411": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2604.27743": {
+  "data": [
+   "Image",
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2605.00126": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2605.00933": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2605.03245": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2605.04943": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2605.05586": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2605.07554": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2605.09241": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.10840": {
+  "data": [
+   "Text",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2605.11130": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2605.11304": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2605.13013": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.14120": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.14171": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2605.14759": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2605.15394": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2605.15466": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2605.15618": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2605.17165": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.17671": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.20107": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.20811": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2605.20901": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.20904": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2605.21075": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.24631": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.25313": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2605.26900": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.27734": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2605.31068": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.31111": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2605.31580": {
+  "data": [
+   "Text",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2606.00091": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2606.00662": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.00694": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.00706": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.01372": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.01443": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.01909": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2606.02572": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.03787": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.05173": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2606.05700": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2606.06373": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2606.07031": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2606.07687": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.07770": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.08164": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2606.09311": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.09646": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.11500": {
+  "data": [
+   "3D",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2606.11860": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2606.12471": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2606.12979": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.13315": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2606.14380": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.14813": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2606.14957": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2606.16076": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2606.17603": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.18688": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2606.19398": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2606.20104": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.20627": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2606.21775": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.23256": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.23444": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2606.25225": {
+  "data": [
+   "Audio",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2606.26217": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.26410": {
+  "data": [
+   "Video",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2606.27014": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2606.28127": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2606.28383": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2606.28446": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2606.29723": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.30068": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.31232": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2606.31736": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2607.00277": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.00288": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.00514": {
+  "data": [
+   "3D",
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2607.00889": {
+  "data": [
+   "3D",
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2607.00958": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.01145": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.01537": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.03558": {
+  "data": [
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2607.04044": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.04139": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.04500": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.04978": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.05238": {
+  "data": [
+   "Structured",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.06629": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.07127": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.07545": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.09078": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.09205": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.09798": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.11064": {
+  "data": [
+   "3D",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.11772": {
+  "data": [
+   "Audio",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2607.11962": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2607.11998": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2607.13612": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2607.13651": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.14537": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.15295": {
+  "data": [
+   "Audio",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2607.16274": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.16314": {
+  "data": [
+   "Image",
+   "Video",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2607.16350": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2607.16681": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.17574": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.18412": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.20202": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.21644": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.22000": {
+  "data": [
+   "Audio",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.22351": {
+  "data": [
+   "Image",
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2607.22430": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.23531": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2607.23969": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2607.24485": {
+  "data": [
+   "Image",
+   "Other",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2607.25337": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.26196": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2607.26600": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2607.27017": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.28443": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.29031": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2607.29180": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2607.29393": {
+  "data": [
+   "Image",
+   "Other",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.00114": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2608.00491": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.01049": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.01336": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.01926": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.02208": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.04060": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.04378": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.04381": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.05523": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.05720": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.05774": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2608.05928": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.06062": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.06799": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.07409": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.09381": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.10222": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2608.10780": {
+  "data": [
+   "Image",
+   "Video",
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.12050": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.12748": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2608.12939": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.12944": {
+  "data": [
+   "Audio",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2608.13621": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2608.14763": {
+  "data": [
+   "3D",
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.15456": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2608.15651": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2608.16287": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.16955": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.17178": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.17496": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.17542": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.18746": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.19084": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2608.19085": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.20516": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2608.20974": {
+  "data": [
+   "Video",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.21160": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.22358": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2608.22583": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2608.22642": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.22764": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.24044": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2608.24093": {
+  "data": [
+   "3D",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.24855": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.25674": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2608.26354": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2608.27367": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.27395": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.28216": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.28787": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2608.29029": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2608.29434": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2608.29904": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.30378": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2608.30974": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2608.30975": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2608.31048": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.00956": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.01551": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.03565": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.04261": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.04264": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.04851": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.05461": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.07915": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.08509": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.09630": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.09757": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.10464": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.11445": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.12441": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.13595": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2609.13845": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.14561": {
+  "data": [
+   "3D",
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.15770": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.16551": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.16778": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.17029": {
+  "data": [
+   "Time series",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.18462": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.18562": {
+  "data": [
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.19483": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.20277": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.20800": {
+  "data": [
+   "Image",
+   "Video",
+   "Structured",
+   "Time series",
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2609.21379": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.21656": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.21906": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.22674": {
+  "data": [
+   "Structured",
+   "Time series",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.23269": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.23881": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.24385": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.24749": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.25036": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2609.25541": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.26299": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.27455": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.29376": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.29403": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.30214": {
+  "data": [
+   "Image",
+   "Video",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.30264": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.31024": {
+  "data": [
+   "Audio",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.31161": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.31680": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.31868": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.32193": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.32481": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.32512": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.32517": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.32592": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.32908": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.32921": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.32928": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.33110": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.33148": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.33347": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.33487": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2609.33497": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.33563": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.33940": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.34085": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.34375": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.34407": {
+  "data": [
+   "Audio",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.34715": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.35138": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.35288": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.35603": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.36305": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.36366": {
+  "data": [
+   "Other",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.36438": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.36471": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.36833": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.36952": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2609.37250": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2609.37378": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2609.37441": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.37798": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2609.38926": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.38927": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2609.40129": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.00003": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.00368": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.00722": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.00727": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.01373": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.01947": {
+  "data": [
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.02344": {
+  "data": [
+   "Structured",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.02860": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.02864": {
+  "data": [
+   "Text",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.02922": {
+  "data": [
+   "Structured",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.03106": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.03137": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.03587": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.04585": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.05043": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.05240": {
+  "data": [
+   "Time series",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.05409": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.05543": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2610.05731": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.05996": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.06008": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.06805": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.06965": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.07006": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.07025": {
+  "data": [
+   "Other",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2610.07355": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.07540": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.08192": {
+  "data": [
+   "Video",
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2610.08400": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.09194": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2610.09457": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.09940": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.10515": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.10571": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.12349": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.12407": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.12818": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.13237": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2610.13315": {
+  "data": [
+   "Time series",
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2610.13912": {
+  "data": [
+   "Text",
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.13956": {
+  "data": [
+   "Video",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.14324": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.14400": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.14871": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.15267": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.15429": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.15556": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.15891": {
+  "data": [
+   "Video",
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.17584": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.19375": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.19411": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.19683": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.20904": {
+  "data": [
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.21922": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.21985": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.22792": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.23127": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.23615": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.23896": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.23968": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.23982": {
+  "data": [
+   "Video",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.24681": {
+  "data": [
+   "Audio",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.25163": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.25296": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2610.26179": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.26780": {
+  "data": [
+   "3D",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.27364": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.27851": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.27890": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.27921": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.28074": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.28458": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.28483": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.28519": {
+  "data": [
+   "Other",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.29061": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.29246": {
+  "data": [
+   "3D",
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.29385": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.29528": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.30160": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.31194": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.31762": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.32562": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.32657": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.33310": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2610.34033": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.35636": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2610.36121": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.36493": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.36662": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.36877": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.37391": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2610.37963": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2610.38445": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2610.38508": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2610.39302": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2610.40280": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2610.40356": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.00241": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2611.00427": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.02489": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.04392": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.05570": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.05577": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.05847": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.06093": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.06247": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.06901": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.08156": {
+  "data": [
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.08989": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.09302": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.10806": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.12137": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.12732": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.13572": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.14420": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.14496": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.14961": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.15082": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.15143": {
+  "data": [
+   "Image",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2611.16182": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2611.16534": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.16579": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.16639": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.17146": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.17529": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.17586": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.17831": {
+  "data": [
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.17905": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.18097": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2611.18668": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.18979": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.19183": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.19542": {
+  "data": [
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.19771": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2611.20458": {
+  "data": [
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.20510": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.20575": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.20593": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.20916": {
+  "data": [
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.21596": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.21846": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.21882": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.22077": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.22470": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.22483": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.22686": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.22981": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.23492": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2611.23608": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.24062": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.24409": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.24778": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.24781": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.25172": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.25194": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.25347": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.25415": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.25671": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.25679": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.25927": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.26825": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.27124": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.27149": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.27173": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.27299": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.27515": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.27516": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.27871": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.28175": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.28350": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.28485": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.28508": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.28978": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2611.29096": {
+  "data": [
+   "Image",
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.29167": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.29453": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.29609": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.30516": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.30530": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.30659": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.30891": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.30955": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.31575": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.31836": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.31849": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.31910": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.32113": {
+  "data": [
+   "Other",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.32811": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.34509": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.34830": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.35007": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.35067": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.35136": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.35165": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2611.36561": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2611.36798": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.37579": {
+  "data": [
+   "Video",
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "2611.38023": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.38780": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.39342": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.39434": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.39709": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.39990": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.40012": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.40377": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.40543": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.40608": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2611.41048": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.41120": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2611.41220": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2611.41299": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.41319": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.41536": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2611.41561": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2611.41696": {
+  "data": [
+   "Audio",
+   "Image",
+   "Other",
+   "Structured",
+   "Text",
+   "Time series",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.01209": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2612.01242": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.03235": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.04116": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.04158": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.04640": {
+  "data": [
+   "Video",
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.04983": {
+  "data": [
+   "Other",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.05238": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.05262": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.05651": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.05724": {
+  "data": [
+   "Image",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2612.06223": {
+  "data": [
+   "Video",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.06501": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.06840": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.06903": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.07358": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.07580": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.07779": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.07818": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.07941": {
+  "data": [
+   "Video",
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.09329": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.09657": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.10944": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.11450": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.11606": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.13337": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.14080": {
+  "data": [
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.14476": {
+  "data": [
+   "Time series",
+   "3D",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.16079": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.16452": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.16728": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.16795": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.18513": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2612.18609": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.18975": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.19092": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.19163": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.19224": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.19921": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.20098": {
+  "data": [
+   "Image",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.20225": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.20446": {
+  "data": [
+   "Image",
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "2612.20875": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.21055": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.21260": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.22322": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.22331": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.22573": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.22806": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.23060": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.23371": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.24096": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.24160": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.24257": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.24306": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.24874": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.26477": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.26644": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.26681": {
+  "data": [
+   "Time series",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.26729": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.26987": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2612.27272": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.27688": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.27831": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.27869": {
+  "data": [
+   "3D",
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.27870": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.27936": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2612.28519": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.28528": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.28582": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.28624": {
+  "data": [
+   "Video",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.28897": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.29441": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.29447": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.29520": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.29741": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.29746": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.29869": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.30832": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.31136": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.32411": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2612.32755": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.32781": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.33834": {
+  "data": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.34388": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.35131": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.35193": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.35332": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.35523": {
+  "data": [
+   "Video",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.36031": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.36753": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.36972": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.37399": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "2612.37438": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.37926": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.38630": {
+  "data": [
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.39159": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.39254": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.39328": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.39384": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.39669": {
+  "data": [
+   "3D",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.40207": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.40732": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.40796": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.41145": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.41268": {
+  "data": [
+   "Image",
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2612.41937": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2612.42044": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.42200": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.42507": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.42557": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.42631": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.43184": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.43483": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "2612.43734": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.43888": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "2612.44082": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "2612.44194": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "2612.44217": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.45006": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "2612.45081": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-1038-s41598-026-76391-2": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-1101-2025-10-14-682378": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-1101-2025-11-25-690220": {
+  "data": [
+   "Audio",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-1109-access-2026-3716809": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-1109-tkde-2026-3731233": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-1609-aaai-v40i45-41242": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-18653-2026-aacl-long-232": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-18653-2026-findings-emnlp-2316": {
+  "data": [
+   "Time series",
+   "Text",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-10511499-v1": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-10758423-v1": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-10938506-v1": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-10991925-v1": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-11120622-v1": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-11130462-v1": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-11353338-v1": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-11826406-v1": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-12180804-v1": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-9323275-v1": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-21203-rs-3-rs-9701984-v1": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-2139-ssrn-7198799": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-22489-cinc-2025-219": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-25593-open-fau-3540": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-3103-s0005105526700238": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-31223-x5cn6n": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-31223-x5f539": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-31224-7375": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-3390-rs17142481": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-3390-s26154894": {
+  "data": [
+   "3D",
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-51483-ijaiml-6-12s-2026-1052-1058": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "doi-10-55041-ijsmt-v2i5-169": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-55092-am20260007": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-03-17-712534": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-03-20-26348834": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-04-02-716255": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-06-18-733163": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-07-21-739810": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-08-03-741845": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-08-03-742606": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-10-02-26362554": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-10-07-757484": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-10-12-758273": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "doi-10-64898-2026-10-13-758713": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-67037-epinova-rc-2026-001": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled"
+ },
+ "doi-10-70675-10b0b415ze7eaz49dbz8e70z80e5e966046c": {
+  "data": [
+   "Audio"
+  ],
+  "status": "settled"
+ },
+ "doi-10-70675-1ab84a9fza5e4z455cz9b84zcb0b0d957633": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "doi-10-70675-5ae3f366z0eccz4a6ez8d4dz076ebafce1e7": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "doi-10-83249-3n7p-k160": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "doi-10-83249-6z4m-2240": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "doi-10-83249-ynzq-aj35": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-1030165c9505": {
+  "data": [
+   "Audio",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-160d2883abce": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "title-341e0bdff153": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled"
+ },
+ "title-358bb49be605": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-4dc023804e1b": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "title-59a396dc40eb": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "title-5f4bb8ab7c16": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-645bdd1a2845": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "title-65a4468f9fef": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "title-762ee6d245d4": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "title-8075bda0b76a": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-8731ac7aeba4": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "title-908bfb69d2c7": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-97045247128c": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "settled"
+ },
+ "title-c574978642b4": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled"
+ },
+ "title-c66afe33684a": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled"
+ },
+ "title-ed45845a7d8b": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled"
+ },
+ "title-fdc1fbcc8d68": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled"
+ },
+ "2411.16695": {
+  "data": [],
+  "status": "held"
+ }
+}

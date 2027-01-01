@@ -1,0 +1,154 @@
+{
+ "2306.02572": {
+  "doi": "10.1088/1742-5468/ad292b",
+  "type": "journal-article",
+  "title": "Introduction to latent variable energy-based models: a path toward autonomous machine intelligence",
+  "container": "Journal of Statistical Mechanics: Theory and Experiment",
+  "event": "",
+  "year": 2024
+ },
+ "2311.15153": {
+  "doi": "10.1016/j.isprsjprs.2024.09.013",
+  "type": "journal-article",
+  "title": "Predicting gradient is better: Exploring self-supervised learning for SAR ATR with a joint-embedding predictive architecture",
+  "container": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "event": "",
+  "year": 2024
+ },
+ "2408.07514": {
+  "doi": "10.1109/ICMLA61862.2024.00169",
+  "type": "proceedings-article",
+  "title": "CNN-JEPA: Self-Supervised Pretraining Convolutional Neural Networks Using Joint Embedding Predictive Architecture",
+  "container": "2024 International Conference on Machine Learning and Applications (ICMLA)",
+  "event": "2024 International Conference on Machine Learning and Applications (ICMLA)",
+  "year": 2024
+ },
+ "2410.08559": {
+  "doi": "10.1016/j.neunet.2026.109334",
+  "type": "journal-article",
+  "title": "Learning general representation of 12-lead ECG with a joint-embedding predictive architecture",
+  "container": "Neural Networks",
+  "event": "",
+  "year": 2027
+ },
+ "2501.14622": {
+  "doi": "10.1109/ACCESS.2026.3696039",
+  "type": "journal-article",
+  "title": "ACT-JEPA: Novel Joint-Embedding Predictive Architecture for Efficient Policy Representation Learning",
+  "container": "IEEE Access",
+  "event": "",
+  "year": 2026
+ },
+ "2502.18056": {
+  "doi": "10.1016/j.cviu.2026.104698",
+  "type": "journal-article",
+  "title": "Escaping the big data paradigm in self-supervised representation learning",
+  "container": "Computer Vision and Image Understanding",
+  "event": "",
+  "year": 2026
+ },
+ "2507.01080": {
+  "doi": "10.1145/3773276.3774289",
+  "type": "proceedings-article",
+  "title": "Development and Comparative Evaluation of Three Artificial Intelligence Models (NLP, LLM, JEPA) for Predicting Triage in Emergency Departments: A 7-Month Retrospective Proof-of-Concept",
+  "container": "Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing, Applications and Technologies",
+  "event": "BDCAT '25: IEEE/ACM 12th International Conference on Big Data Computing, Applications and Technologies",
+  "year": 2025
+ },
+ "2509.23238": {
+  "doi": "10.1109/TASLPRO.2026.3765830",
+  "type": "journal-article",
+  "title": "WavJEPA: Joint-Embedding Predictive Learning of General-Purpose Audio Representations From Raw Waveforms",
+  "container": "IEEE Transactions on Audio, Speech and Language Processing",
+  "event": "",
+  "year": 2026
+ },
+ "2601.17216": {
+  "doi": "10.1109/ICC59461.2026.11587981",
+  "type": "proceedings-article",
+  "title": "Spatiotemporal Semantic V2X Framework for Cooperative Collision Prediction",
+  "container": "ICC 2026 - IEEE International Conference on Communications",
+  "event": "ICC 2026 - IEEE International Conference on Communications",
+  "year": 2026
+ },
+ "2602.09985": {
+  "doi": "10.1109/IV66570.2026.11624095",
+  "type": "proceedings-article",
+  "title": "Online Monitoring Framework for Automotive Time Series Data using JEPA Embeddings",
+  "container": "2026 IEEE Intelligent Vehicles Symposium (IV)",
+  "event": "2026 IEEE Intelligent Vehicles Symposium (IV)",
+  "year": 2026
+ },
+ "2602.14771": {
+  "doi": "10.1109/TCSVT.2026.3675005",
+  "type": "journal-article",
+  "title": "GOT-JEPA: Generic Object Tracking With Model Adaptation and Occlusion Handling Using Joint-Embedding Predictive Architecture",
+  "container": "IEEE Transactions on Circuits and Systems for Video Technology",
+  "event": "",
+  "year": 2026
+ },
+ "2604.23336": {
+  "doi": "10.1145/3805622.3810780",
+  "type": "proceedings-article",
+  "title": "Efficient Rationale-based Retrieval: On-policy Distillation from Generative Rerankers based on JEPA",
+  "container": "Proceedings of the 2026 International Conference on Multimedia Retrieval",
+  "event": "ICMR '26: International Conference on Multimedia Retrieval",
+  "year": 2026
+ },
+ "2606.00706": {
+  "doi": "10.5244/C.40.6",
+  "type": "proceedings-article",
+  "title": "CR-JEPA: Cross-Modal Joint-Embedding Predictive Learning for Remote Sensing Image Retrieval",
+  "container": "Proceedings of the British Machine Vision Conference 2026",
+  "event": "British Machine Vision Conference 2026",
+  "year": 2026
+ },
+ "2606.11860": {
+  "doi": "10.1109/CoG67430.2026.11778700",
+  "type": "proceedings-article",
+  "title": "REPAIR: Predictive Self-Supervised Representation Learning in Chess",
+  "container": "2026 IEEE Conference on Games (CoG)",
+  "event": "2026 IEEE Conference on Games (CoG)",
+  "year": 2026
+ },
+ "2608.14186": {
+  "doi": "10.1007/978-981-92-8140-4_2",
+  "type": "book-chapter",
+  "title": "Revisiting Energy-Based Tabular Anomaly Detection: Energy and Reconstruction are Complementary",
+  "container": "Communications in Computer and Information Science",
+  "event": "",
+  "year": 2026
+ },
+ "2608.26354": {
+  "doi": "10.1051/0004-6361/202662816",
+  "type": "journal-article",
+  "title": "Cross-simulator transfer with foundation-model summaries: Toward robust SKA-era reionization inference",
+  "container": "Astronomy &amp; Astrophysics",
+  "event": "",
+  "year": 2026
+ },
+ "2609.22674": {
+  "doi": "10.1145/3838684.3846877",
+  "type": "proceedings-article",
+  "title": "Mask-Aware Execution for Efficient JEPA Training",
+  "container": "Proceedings of the 2026 International Conference on Parallel Architectures and Compilation Techniques",
+  "event": "PACT '26: International Conference on Parallel Architectures and Compilation Techniques",
+  "year": 2026
+ },
+ "2610.25163": {
+  "doi": "10.1021/acs.jcim.6c00828",
+  "type": "journal-article",
+  "title": "M-JEPA:\nPredictive Self-Supervised Learning\nfor Molecular Graphs with Scaffold-Shift Evaluation on Tox21",
+  "container": "Journal of Chemical Information\nand Modeling",
+  "event": "",
+  "year": 2026
+ },
+ "2612.20098": {
+  "doi": "10.1109/TGRS.2026.3762890",
+  "type": "journal-article",
+  "title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
+  "container": "IEEE Transactions on Geoscience and Remote Sensing",
+  "event": "",
+  "year": 2027
+ }
+}

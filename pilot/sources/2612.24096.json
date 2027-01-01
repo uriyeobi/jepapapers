@@ -1,0 +1,19 @@
+{
+  "id": "2612.24096",
+  "version": 1,
+  "submitted": "2026-12-15",
+  "title": "SolarJEPA: Multimodal Self-Supervision for Solar Forecasting with Transition Alignment",
+  "authors": [
+    "Han, Mengqi",
+    "Cao, Haozhe",
+    "Liu, Jin",
+    "Pan, Lujia",
+    "Cai, Mingxuan",
+    "Liao, Huaizhi",
+    "Gong, Chen",
+    "Liu, Qi",
+    "Yang, Bo"
+  ],
+  "abstract": "Short-term solar forecasting requires understanding how cloud dynamics influence subsequent changes in irradiance and photovoltaic power. Although multimodal self supervised learning exploits complementary visual and numerical observations, existing objectives often emphasize visual reconstruction or concurrent modal agreement rather than future solar state transitions. The joint embedding predictive architecture (JEPA) enables predictive learning of state transitions, yet identifying future targets that reflect the causal influence of cloud dynamics remains challenging. Variable delays between cloud evolution and solar responses further introduce supervision noise under fixed temporal correspondence. To address these challenges, we propose Solar Joint Embedding Predictive Architecture (SolarJEPA), a multimodal predictive framework for learning solar state evolution. SolarJEPA conditions latent prediction on cloud dynamics and jointly aligns cloud representations with subsequent solar state transitions, guiding visual learning toward cloud motions relevant to future solar changes. A temporally weighted alignment objective further incorporates nearby cloud and transition pairs, mitigating supervision noise from uncertain temporal correspondence. Experiments on three benchmarks demonstrate the advantages of SolarJEPA across full-modality forecasting, missing-input forecasting, and cross-site transfer.",
+  "retrieved": "2026-12-24T18:44:24+00:00"
+}

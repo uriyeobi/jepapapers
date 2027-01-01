@@ -1,0 +1,12 @@
+---
+description: Lessons from the overnight Open Questions build
+globs: pilot/**,research/**
+alwaysApply: false
+---
+
+# Lessons Learned (25 Dec 2026)
+
+- **Audit summaries after item holds:** When an auditor puts an evidence item on `hold`, check whether the question's `standing` summary still cites a claim from that held item.
+- **Display-time math cleanup:** Cached arXiv HTML text often duplicates MathML and LaTeX inline (e.g. `32%32%`, `p<0.01p<0.01`, `R2=0.00R^2=0.00`). Clean these at display time (`clean_quote()` in `pilot/build_site.py`) rather than editing `questions.json` and voiding audited digests.
+- **Never generalize beyond cleared evidence:** Words like "often misranks" or "matched baselines" will rightly be held by `jepa-auditor` if any cleared item contradicts or qualifies them.
+- **Keep `teacher` / `beyond-vision` honest:** Dropping questions that fail the 6-paper or 2-round audit gate is better than lowering the bar.

@@ -1,98 +1,47 @@
-# Papers With JEPA
+# JEPA and Beyond
 
-A clean index of **JEPA and JEPA-related** papers — search, skim a note, open the PDF.
+What JEPA papers found, and where they disagree.
 
-JEPA (Joint Embedding Predictive Architecture) is a promising direction for representation learning, prediction, and planning, often contrasted with transformer LLM/VLM stacks. This site exists to make that niche easy to browse as it grows.
+**[Open the site](https://uriyeobi.github.io/jepapapers/)**
 
-**Scope:** papers about JEPA or clear JEPA descendants/extensions only. General world-model work with no JEPA connection is out of scope.
+JEPA (Joint-Embedding Predictive Architecture) trains a model to predict the meaning of what is missing, not its pixels or words. This site does three things:
 
-## Status
+- **Home** takes the claim "I've completely solved JEPA" and asks: solved what? Six open problems, with papers on each side and exact quotes. There is also a guessing game made from real experiments.
+- **Papers** is a searchable catalogue of papers about JEPA.
+- **Latest** holds up to 30 posts, videos, projects and articles from the last 30 days.
 
-| Phase | Goal | Status |
-| --- | --- | --- |
-| **0 — Skeleton** | Design system, home + paper pages, fixture JSON | Done |
-| **1 — Navigate** | Working search, time/tag filters, sparse stats | Later |
-| **2 — Ingest** | Daily arXiv fetch + JEPA-only LLM gate + Pages deploy | Ready |
+**AI read these papers, not people.** Check the quotes before you rely on anything here. [How this was made](https://uriyeobi.github.io/jepapapers/methods.html) says how it was done and where the readers disagreed.
 
-## Preview locally
+**Scope:** papers about JEPA itself. General self-supervised learning and world models are out.
 
-```bash
-python3 build_site.py
-python3 -m http.server 8000 --directory site
+Found a mistake? [Open an issue](https://github.com/uriyeobi/jepapapers/issues/new) with the paper ID and the passage.
+
+## Run it locally
+
+Python 3.9 or later. The build needs no packages, keys or network.
+
+```sh
+python3 -B pilot/build_site.py
+python3 -B -m http.server 8765 --bind 127.0.0.1 --directory pilot/preview
 ```
 
-Open [http://localhost:8000](http://localhost:8000).
+The tests need `beautifulsoup4` and `pillow`:
 
-## Data
-
-Source of truth for the catalogue:
-
-- [`data/site_papers.json`](data/site_papers.json) — accepted papers (UI + deploy)
-- [`data/decisions.jsonl`](data/decisions.jsonl) — append-only accept/skip ledger (never re-judges an id)
-- [`data/queries.yaml`](data/queries.yaml) — narrow arXiv queries + seed ids
-- [`data/overrides.json`](data/overrides.json) — human force include/exclude / field edits
-
-Optional `venue` on each paper is a short conference/journal name (e.g. `CVPR 2023`); leave blank for preprints. Regenerate HTML with `python3 build_site.py`. CI deploys the built `site/` artifact; local `site/` is for preview.
-
-## Ingest (Phase 2)
-
-Daily GitHub Action (12:00 UTC) plus manual `workflow_dispatch`:
-
-1. Fetch candidates with JEPA-focused arXiv queries + seed ids  
-2. Judge **new** ids only (LLM gate)  
-3. Merge accepts into `site_papers.json`, append decisions  
-4. Commit **data/** changes  
-5. Build `site/` and deploy to GitHub Pages  
-
-### Run locally
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r pipeline/requirements.txt
-
-# List unseen candidates without calling the LLM
-python -m pipeline --dry-run
-
-export OPENAI_API_KEY=sk-...
-# optional: export OPENAI_MODEL=gpt-4.1-mini
-python -m pipeline
-python3 build_site.py
+```sh
+python3 -B -m unittest discover -s pilot
 ```
 
-### GitHub setup
+## How it stays current
 
-1. Push this repo to GitHub and enable **Pages** → Source: **GitHub Actions**  
-2. Add prepaid API credit at [OpenAI Billing](https://platform.openai.com/settings/organization/billing/) (ChatGPT Plus does **not** fund the API)  
-3. Add repository secret `OPENAI_API_KEY`  
-4. Optional repo variables: `OPENAI_MODEL` (default `gpt-4o-mini`), `OPENAI_BASE_URL` (OpenAI-compatible endpoint; must include `https://`)  
-5. Run **Actions → Daily JEPA ingest → Run workflow** (optional input `max_new=1` for a cheap smoke test)
+[`daily.yml`](.github/workflows/daily.yml) runs once a day and on every push to `main`. It looks for new items in free sources, runs the tests and publishes the site. It calls no AI model. New items wait in a GitHub issue until the owner ticks them.
 
-The workflow always builds and deploys `site/` even if ingest fails, so the catalogue can go live before the first successful LLM pass. Ingest failures still mark the job red.
+Papers are not added automatically. The catalogue stays at its last search date until it is searched and labelled again.
 
-### Overrides
+## Where things are
 
-In [`data/overrides.json`](data/overrides.json):
-
-```json
-{
-  "2301.08243": {
-    "venue": "CVPR 2023",
-    "jepa_note": "Custom note."
-  },
-  "9999.99999": {
-    "exclude": true
-  },
-  "2501.00001": {
-    "include": true,
-    "tags": ["foundations", "theory"],
-    "jepa_note": "Force-include with this note."
-  }
-}
-```
-
-`include` still requires the paper to appear in an arXiv fetch/seed result for that run.
+- `pilot/`: the site, its records and its tests. Start with [`pilot/README.md`](pilot/README.md).
+- `data/`, `pipeline/`, `site/`, `build_site.py`: the first version of this site, no longer used.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT for the code, see [LICENSE](LICENSE). Quotes, abstracts and preview pictures belong to their authors.

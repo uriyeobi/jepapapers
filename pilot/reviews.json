@@ -1,0 +1,23 @@
+{
+  "reviewer": "cursor:46418796-8187-43ac-a6fd-f37fbc556adb",
+  "date": "2026-12-24",
+  "scope": "Private preview only. Independent AI reading of captured abstracts and metadata, not replication, human review or publication approval.",
+  "records": [
+    {"id":"2301.08243","verdict":"clear","revision":"c4dfe91b8eac037f562ff411ed10510a5e8b665be2ac7a5d921455994215b162","reason":"Context, representation targets and spatial masking supported."},
+    {"id":"2307.12698","verdict":"clear","revision":"880e3db756407b13629783d1a013f937335fc06740af8a5ffec6f16df2dcf9da","reason":"Shared encoder, motion and content objectives supported."},
+    {"id":"2311.15830","verdict":"clear","revision":"4749f1eece173b02b94c771423b78ec6738388b6b76a443b36cb12facc2b8811","reason":"Direct audio extension with curriculum masking."},
+    {"id":"2404.08471","verdict":"clear","revision":"4ff655bbf4835c6fdd3769e035230ebdd1fd6384c9ca19fa9456eeca9c9135aa","reason":"Rechecked video training and image and video evaluations."},
+    {"id":"2403.00504","verdict":"clear","revision":"44a6c8d67bc8871020999bf2014eeba91aa8274526a72e89c02772fa3ed4f8d7","reason":"Rechecked: extends prediction beyond masking rather than claiming replacement."},
+    {"id":"2506.09985","verdict":"clear","revision":"bb9a8d5b4ae98ff53fc8cc4b14c74e311b08561148c798f1b6d712a39a55239c","reason":"Rechecked corrected author against supplied Meta byline and language facet against video QA."},
+    {"id":"2511.08544","verdict":"clear","revision":"250b3fcd1528b7586162154b490f48da614acec6a7e8220bf5cf3cf163fa84a6","reason":"SIGReg objective supported; rechecked ImageNet evaluation."},
+    {"id":"2512.10942","verdict":"clear","revision":"33a10733b83770cc8da4f56e107ebaf0bfd71ec35beb40aca7b7e583e9079df2","reason":"Continuous text embeddings, retrieval and selective decoding supported."},
+    {"id":"2612.24874","verdict":"clear","revision":"707025065491a8a2b7b2995907aadb2d6916badbb3e924d062f9a0fd7520a16f","reason":"Distinguishes coordinate alignment and consecutive embedding regularization."},
+    {"id":"2612.24306","verdict":"clear","revision":"e4848eac6bafd2454158cc7060ce46ee7381696b1bb003a90ded49b572ae14c0","reason":"Historical errors and adaptive spherical masking supported."},
+    {"id":"2612.24257","verdict":"clear","revision":"fce79c577324d9f0f2a6bfcced53a517e2ac69d3402d801f59d4ae8f214f1f3c","reason":"Distinguishes retained instructions and removal of goal images; evaluation was simulated."},
+    {"id":"2612.24160","verdict":"clear","revision":"51d9f256e80416c3a1fca88cf61f3d1e70841fd810aadb56b017e6a4518ec2fd","reason":"Offline pixels and RAM, frozen encoder and held-out starts supported."},
+    {"id":"2612.24096","verdict":"clear","revision":"0ed43e5c747558bb5c7aeef9caf637ee1051f360a3c3dd238ba9900a01a3a286","reason":"Temporal alignment supported; Image is a broad facet, not a claim about sensor type."},
+    {"id":"2612.23371","verdict":"clear","revision":"6bfd1412e3f3b9d2d85f2cee6f67ac38e163db77833d86964742109247e3ebff","reason":"Direct predictor test preserves inconclusive primary outcome."},
+    {"id":"2612.16795","verdict":"clear","revision":"f03ff8c882360ba2cb1d5fbbe3019eaef246978e070f28fe8ad0b7e7ca199ea8","reason":"Rechecked embedding target and scoped null finding."},
+    {"id":"2612.13120","verdict":"hold","revision":"497c343841a3850dea1c5b8db5a0a4e1e001a0b868d948839b440e257cbeb7df","reason":"Supported policy, not model introduction. Needs substantive JEPA-specific evidence."}
+  ]
+}

@@ -1,0 +1,616 @@
+[
+  {
+    "id": "idea-core",
+    "kind": "idea",
+    "text": "JEPA stands for Joint-Embedding Predictive Architecture. The model sees part of an input and predicts a hidden or related part. It does not predict the raw pixels or words. It predicts an embedding: a list of numbers that summarizes the content.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§2 Background",
+        "quote": "a key difference is that the loss function is applied in embedding space, not input space"
+      }
+    ]
+  },
+  {
+    "id": "idea-why",
+    "kind": "idea",
+    "text": "The motivation is that raw detail is often unpredictable or unimportant. Predicting a summary leaves the model free to ignore it.",
+    "sources": [
+      {
+        "paper": "2404.08471",
+        "section": "§2 Related Works",
+        "quote": "approaches that predict in latent space have the flexibility to eliminate irrelevant or unpredictable pixel-level details from the target representation"
+      }
+    ]
+  },
+  {
+    "id": "idea-diagram",
+    "kind": "diagram",
+    "text": "An encoder turns an input into an embedding. The predictor guesses the hidden part's embedding from the visible part's. This is the common pattern, not a fixed recipe: LeJEPA, for example, can train without a separate predictor or a teacher-student pair of encoders.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§2 Background",
+        "quote": "JEPAs learn to predict the embeddings of a signal y from a compatible signal x, using a predictor network"
+      },
+      {
+        "paper": "2511.08544",
+        "section": "§6 Experiments",
+        "quote": "we can remove both the predictor and teacher-student architecture without suffering from collapse"
+      }
+    ]
+  },
+  {
+    "id": "contrast-pixels",
+    "kind": "contrast",
+    "label": "Pixel reconstruction",
+    "text": "Fills in the missing pixels. JEPA predicts an embedding of the missing region instead.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§1 Introduction",
+        "quote": "Compared to generative methods that predict in pixel/token space, I-JEPA makes use of abstract prediction targets"
+      }
+    ]
+  },
+  {
+    "id": "contrast-contrastive",
+    "kind": "contrast",
+    "label": "Contrastive learning",
+    "text": "Pulls embeddings of matching pairs together and pushes different examples apart. JEPA is defined by predicting one embedding from another, so the two can overlap: VL-JEPA trains with a contrastive loss.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "Figure 2 caption",
+        "quote": "learn to output similar embeddings for compatible inputs"
+      },
+      {
+        "paper": "2301.08243",
+        "section": "§2 Background",
+        "quote": "contrastive losses that explicitly push apart embeddings of negative examples"
+      },
+      {
+        "paper": "2512.10942",
+        "section": "§2 Methodology",
+        "quote": "In this work, we adopt the InfoNCE loss"
+      }
+    ]
+  },
+  {
+    "id": "contrast-tokens",
+    "kind": "contrast",
+    "label": "Token generation",
+    "text": "Writes an answer one token at a time. VL-JEPA predicts an embedding of the whole answer and turns it into words only when needed.",
+    "sources": [
+      {
+        "paper": "2512.10942",
+        "section": "Abstract",
+        "quote": "Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts"
+      },
+      {
+        "paper": "2512.10942",
+        "section": "Abstract",
+        "quote": "a lightweight text decoder is invoked only when needed"
+      }
+    ]
+  },
+  {
+    "id": "target-ijepa",
+    "kind": "target",
+    "paper": "2301.08243",
+    "text": "Embeddings of hidden blocks in the same image.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "Abstract",
+        "quote": "from a single context block, predict the representations of various target blocks in the same image"
+      }
+    ]
+  },
+  {
+    "id": "target-vjepa",
+    "kind": "target",
+    "paper": "2404.08471",
+    "text": "Features of hidden regions in a video.",
+    "sources": [
+      {
+        "paper": "2404.08471",
+        "section": "Abstract",
+        "quote": "trained solely using a feature prediction objective"
+      },
+      {
+        "paper": "2404.08471",
+        "section": "§3 Methodology",
+        "quote": "is provided specification of the spatio-temporal positions of y"
+      }
+    ]
+  },
+  {
+    "id": "target-ajepa",
+    "kind": "target",
+    "paper": "2311.15830",
+    "text": "Embeddings of hidden regions in a picture of sound, called a spectrogram.",
+    "sources": [
+      {
+        "paper": "2311.15830",
+        "section": "Abstract",
+        "quote": "predicts the representations of regions sampled at well-designed locations"
+      }
+    ]
+  },
+  {
+    "id": "target-vljepa",
+    "kind": "target",
+    "paper": "2512.10942",
+    "text": "An embedding of the answer text, given a visual input and a question.",
+    "sources": [
+      {
+        "paper": "2512.10942",
+        "section": "Abstract",
+        "quote": "predicts continuous embeddings of the target texts"
+      },
+      {
+        "paper": "2512.10942",
+        "section": "§2 Methodology",
+        "quote": "with a textual query as conditioning"
+      }
+    ]
+  },
+  {
+    "id": "collapse-what",
+    "kind": "collapse",
+    "text": "Collapse is a shortcut that makes prediction easy but the embeddings uninformative. In the extreme case, the encoder gives every input the same embedding. In a milder form, embeddings use only a few of their available dimensions.",
+    "sources": [
+      {
+        "paper": "2404.08471",
+        "section": "§3 Methodology",
+        "quote": "would admit a trivial solution, where the encoder outputs a constant representation, regardless of its input"
+      },
+      {
+        "paper": "2511.08544",
+        "section": "§1 Introduction",
+        "quote": "nearly identical embeddings (complete collapse) or to a low-dimensional subspace (dimensional collapse)"
+      }
+    ]
+  },
+  {
+    "id": "collapse-vjepa",
+    "kind": "collapse",
+    "paper": "2404.08471",
+    "text": "The target encoder is a slowly updated average of the main encoder, and gradients do not flow through it. A predictor on the other side is also part of the strategy.",
+    "sources": [
+      {
+        "paper": "2404.08471",
+        "section": "§3 Methodology",
+        "quote": "The use of an exponential-moving average feature extractor along with a stop-gradient and a predictor has been used as a collapse prevention strategy"
+      }
+    ]
+  },
+  {
+    "id": "collapse-lejepa",
+    "kind": "collapse",
+    "paper": "2511.08544",
+    "text": "An extra training term, SIGReg, pushes the embeddings toward a bell-shaped distribution that spreads equally in every direction.",
+    "sources": [
+      {
+        "paper": "2511.08544",
+        "section": "§1 Introduction",
+        "quote": "enforcing an isotropic Gaussian distribution of the embeddings"
+      },
+      {
+        "paper": "2511.08544",
+        "section": "§1 Introduction",
+        "quote": "enforcement solves the collapsed shortcut solution"
+      }
+    ]
+  },
+  {
+    "id": "collapse-vljepa",
+    "kind": "collapse",
+    "paper": "2512.10942",
+    "text": "A contrastive loss pushes the embeddings in each training batch apart.",
+    "sources": [
+      {
+        "paper": "2512.10942",
+        "section": "§2 Methodology",
+        "quote": "pushes embeddings in a batch apart from each other, thus avoiding representation collapse"
+      }
+    ]
+  },
+  {
+    "id": "condition-what",
+    "kind": "condition",
+    "text": "The predictor can get extra information about what to predict, such as a position, a transformation or an action.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§2 Background",
+        "quote": "using a predictor network that is conditioned on an additional (possibly latent) variable z to facilitate prediction"
+      },
+      {
+        "paper": "2403.00504",
+        "section": "§4.2",
+        "quote": "conditioning the predictor on transformations (or actions)"
+      },
+      {
+        "paper": "2404.08471",
+        "section": "§3 Methodology",
+        "quote": "is provided specification of the spatio-temporal positions of y"
+      }
+    ]
+  },
+  {
+    "id": "condition-iwm",
+    "kind": "condition",
+    "paper": "2403.00504",
+    "text": "How the image was changed, such as its lighting or color.",
+    "sources": [
+      {
+        "paper": "2403.00504",
+        "section": "Abstract",
+        "quote": "learns to predict the effect of global photometric transformations in latent space"
+      }
+    ]
+  },
+  {
+    "id": "condition-vjepa2",
+    "kind": "condition",
+    "paper": "2506.09985",
+    "text": "In its robot version, V-JEPA 2-AC: past frames, the robot's actions and its arm position.",
+    "sources": [
+      {
+        "paper": "2506.09985",
+        "section": "Figure 2 caption",
+        "quote": "predicting the representations of future video frames conditioned on past video frames, actions, and end-effector states"
+      }
+    ]
+  },
+  {
+    "id": "use-vjepa2",
+    "kind": "use",
+    "paper": "2506.09985",
+    "text": "Planning robot arm movements toward a goal image.",
+    "sources": [
+      {
+        "paper": "2506.09985",
+        "section": "§3.2",
+        "quote": "Given an image of the goal state, we leverage V-JEPA 2-AC for downstream tasks"
+      }
+    ]
+  },
+  {
+    "id": "use-foresight",
+    "kind": "use",
+    "paper": "2612.24257",
+    "text": "Training a simulated robot policy to anticipate what comes next, without goal images when it runs.",
+    "sources": [
+      {
+        "paper": "2612.24257",
+        "section": "Abstract",
+        "quote": "trained only to forecast offline"
+      },
+      {
+        "paper": "2612.24257",
+        "section": "Abstract",
+        "quote": "24 simulated RoboMemArena tasks"
+      }
+    ]
+  },
+  {
+    "id": "use-solar",
+    "kind": "use",
+    "paper": "2612.24096",
+    "text": "Forecasting solar power from cloud images and measurements.",
+    "sources": [
+      {
+        "paper": "2612.24096",
+        "section": "Abstract",
+        "quote": "Short-term solar forecasting requires understanding how cloud dynamics influence subsequent changes in irradiance and photovoltaic power"
+      }
+    ]
+  },
+  {
+    "id": "use-pokemon",
+    "kind": "use",
+    "paper": "2612.24160",
+    "text": "Giving a game-playing agent a ready-made way to read the screen and game memory.",
+    "sources": [
+      {
+        "paper": "2612.24160",
+        "section": "Abstract",
+        "quote": "used as a frozen feature extractor for downstream PPO"
+      }
+    ]
+  },
+  {
+    "id": "start-ijepa",
+    "kind": "start",
+    "paper": "2301.08243",
+    "text": "Shows the basic idea on images: hide blocks of an image and predict their embeddings.",
+    "caveat": "It narrowed the gap to the best methods that rely on hand-crafted image augmentations, but did not close it on every benchmark.",
+    "read": "you want the basic recipe first.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "Abstract",
+        "quote": "from a single context block, predict the representations of various target blocks in the same image"
+      },
+      {
+        "paper": "2301.08243",
+        "section": "§5 Image Classification",
+        "quote": "decreases the gap with the best view-invariance-based methods"
+      }
+    ]
+  },
+  {
+    "id": "start-vjepa",
+    "kind": "start",
+    "paper": "2404.08471",
+    "text": "Moves the same idea to video, learning from feature prediction alone.",
+    "caveat": "The authors suspect their video training data was too narrow compared with the internet-scale data behind leading image models.",
+    "read": "you care about motion and video.",
+    "sources": [
+      {
+        "paper": "2404.08471",
+        "section": "Abstract",
+        "quote": "feature prediction as a stand-alone objective for unsupervised learning from video"
+      },
+      {
+        "paper": "2404.08471",
+        "section": "§5.2",
+        "quote": "are too constrained and lack the visual diversity of the internet-scale pretraining data"
+      }
+    ]
+  },
+  {
+    "id": "start-vjepa2",
+    "kind": "start",
+    "paper": "2506.09985",
+    "text": "Scales up video training, then adds actions so a robot arm can plan.",
+    "caveat": "The robot model is sensitive to camera position, and the authors tried several by hand before choosing one.",
+    "read": "you want to see JEPA used as a world model.",
+    "sources": [
+      {
+        "paper": "2506.09985",
+        "section": "Abstract",
+        "quote": "post-training a latent action-conditioned world model, V-JEPA 2-AC"
+      },
+      {
+        "paper": "2506.09985",
+        "section": "Appendix B.4",
+        "quote": "we manually tried different camera positions before settling on one that worked best for our experiments"
+      },
+      {
+        "paper": "2506.09985",
+        "section": "Appendix B.4",
+        "quote": "the model's inferred coordinate axis is sensitive to the camera position"
+      }
+    ]
+  },
+  {
+    "id": "start-lejepa",
+    "kind": "start",
+    "paper": "2511.08544",
+    "text": "Replaces several training tricks with one added term that prevents collapse.",
+    "caveat": "A teacher-student setup still gave vision transformers a small boost. It was just not needed to prevent collapse.",
+    "read": "you are comfortable with some math and want the theory.",
+    "sources": [
+      {
+        "paper": "2511.08544",
+        "section": "§1 Introduction",
+        "quote": "removes the need for the numerous heuristics previously employed to prevent representation collapse"
+      },
+      {
+        "paper": "2511.08544",
+        "section": "§6 Experiments",
+        "quote": "While a teacher-student configuration does provide a small performance boost for ViT models"
+      },
+      {
+        "paper": "2511.08544",
+        "section": "§6 Experiments",
+        "quote": "it is not necessary to prevent collapse"
+      }
+    ]
+  },
+  {
+    "id": "know-latent",
+    "kind": "takeaway",
+    "status": "supported",
+    "text": "In ablations by the I-JEPA and V-JEPA authors, predicting embeddings worked better than predicting pixels, though some V-JEPA gains were small. The comparisons were close but not identical in every training detail, and the author teams overlap.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§9 Ablations",
+        "quote": "predicting in pixel-space leads to a significant degradation in the linear probing performance"
+      },
+      {
+        "paper": "2404.08471",
+        "section": "§4.1",
+        "quote": "predicting in feature space provides a consistent performance improvement over pixel space prediction"
+      }
+    ]
+  },
+  {
+    "id": "know-collapse",
+    "kind": "takeaway",
+    "status": "supported",
+    "text": "JEPAs need some protection against collapse, but there is more than one way to provide it.",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§2 Background",
+        "quote": "representation collapse is also a concern with JEPAs"
+      },
+      {
+        "paper": "2512.10942",
+        "section": "§2 Methodology",
+        "quote": "the regularization term can be replaced by other anti-collapse strategies"
+      }
+    ]
+  },
+  {
+    "id": "know-predictor",
+    "kind": "takeaway",
+    "status": "open",
+    "text": "Does the predictor's forecast add anything beyond the encoder? V-JEPA 2 reports a small gain when anticipating kitchen actions one second ahead. A small study using V-JEPA 2.1 on surgical videos, looking 30 seconds to 10 minutes ahead, found no detectable gain, and its main comparison was inconclusive. The tasks differ too much to compare directly.",
+    "sources": [
+      {
+        "paper": "2506.09985",
+        "section": "Appendix D.2",
+        "quote": "Adding the predictor provides a small but consistent improvement across action, verb, and object categories"
+      },
+      {
+        "paper": "2612.23371",
+        "section": "§6 Results",
+        "quote": "No detectable gain beyond the encoder"
+      },
+      {
+        "paper": "2612.23371",
+        "section": "Abstract",
+        "quote": "The primary comparison is inconclusive."
+      },
+      {
+        "paper": "2506.09985",
+        "section": "Appendix D.1",
+        "quote": "The validation anticipation time is set to 1 second"
+      },
+      {
+        "paper": "2612.23371",
+        "section": "§4",
+        "quote": "short-range predicted latents used as features for long-horizon anticipation"
+      }
+    ]
+  },
+  {
+    "id": "know-pairing",
+    "kind": "takeaway",
+    "status": "open",
+    "text": "Does it matter that each input is matched with its own target? In one study of daily stock prices, true pairs added no detectable value over shuffled or averaged targets. The same method did detect a benefit in simulated data with a planted signal. This is one domain and one market period.",
+    "sources": [
+      {
+        "paper": "2612.16795",
+        "section": "Abstract",
+        "quote": "On daily listed-equity data, example-level target pairing adds no detectable value"
+      },
+      {
+        "paper": "2612.16795",
+        "section": "§7 Limitations and Conclusion",
+        "quote": "aligned, shuffled, and minibatch-mean pretraining behave alike"
+      },
+      {
+        "paper": "2612.16795",
+        "section": "Abstract",
+        "quote": "planted-signal simulation with the same loss weights recovers"
+      },
+      {
+        "paper": "2612.16795",
+        "section": "§7 Limitations and Conclusion",
+        "quote": "The evaluation spans one 560-session period in which both panels rose"
+      }
+    ]
+  },
+  {
+    "id": "know-planning",
+    "kind": "takeaway",
+    "status": "open",
+    "text": "Can JEPA-based robot systems handle long tasks without step-by-step help? For pick-and-place, V-JEPA 2 was given two intermediate goal images as well as the final one. Foresight-JEPA, a robot policy trained with JEPA targets, drops goal images but was told the current stage by the simulator.",
+    "sources": [
+      {
+        "paper": "2506.09985",
+        "section": "§4.2",
+        "quote": "we present two sub-goal images to the model in addition to the final goal"
+      },
+      {
+        "paper": "2506.09985",
+        "section": "§4.3 Limitations",
+        "quote": "long-horizon planning is necessary for solving non-greedy prediction tasks, e.g., pick-and-place without image sub-goals"
+      },
+      {
+        "paper": "2612.24257",
+        "section": "§V Limitations",
+        "quote": "all stage-conditioned policies receive active stage text from the benchmark evaluator in simulation"
+      }
+    ]
+  },
+  {
+    "id": "alias-collapse",
+    "kind": "alias",
+    "text": "collapse",
+    "sources": [
+      {
+        "paper": "2301.08243",
+        "section": "§2 Background",
+        "quote": "to avoid representation collapse"
+      },
+      {
+        "paper": "2404.08471",
+        "section": "§3 Methodology",
+        "quote": "prevent representation collapse"
+      },
+      {
+        "paper": "2403.00504",
+        "section": "§3",
+        "quote": "use of the EMA network is crucial to avoid collapsed solutions"
+      },
+      {
+        "paper": "2506.09985",
+        "section": "§2.1",
+        "quote": "to prevent representation collapse"
+      },
+      {
+        "paper": "2511.08544",
+        "section": "§1 Introduction",
+        "quote": "previously employed to prevent representation collapse"
+      },
+      {
+        "paper": "2512.10942",
+        "section": "§2 Methodology",
+        "quote": "thus avoiding representation collapse"
+      },
+      {
+        "paper": "2612.24096",
+        "section": "§3",
+        "quote": "SIGReg prevents collapse"
+      }
+    ]
+  },
+  {
+    "id": "alias-robotics",
+    "kind": "alias",
+    "text": "robotics robot",
+    "sources": [
+      {
+        "paper": "2506.09985",
+        "section": "Abstract",
+        "quote": "robotic planning tasks"
+      },
+      {
+        "paper": "2612.24257",
+        "section": "§I Introduction",
+        "quote": "Long-horizon robotic manipulation policies"
+      }
+    ]
+  },
+  {
+    "id": "alias-world-model",
+    "kind": "alias",
+    "text": "world model",
+    "sources": [
+      {
+        "paper": "2403.00504",
+        "section": "Abstract",
+        "quote": "Image World Models"
+      },
+      {
+        "paper": "2506.09985",
+        "section": "Abstract",
+        "quote": "latent action-conditioned world model"
+      },
+      {
+        "paper": "2612.24874",
+        "section": "Abstract",
+        "quote": "learn latent world models"
+      }
+    ]
+  }
+]

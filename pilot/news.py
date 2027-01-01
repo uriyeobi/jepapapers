@@ -1,0 +1,500 @@
+"""The Latest page: collected from free sources, shown only after the owner approves (network).
+
+  python3 -B pilot/news.py collect [days]        gather new items into news_inbox.json, then refresh the post counts
+  python3 -B pilot/news.py views                 refresh only the views and likes of the two posts on Home
+  python3 -B pilot/news.py pictures              save a picture for each shown video and project, and delete unused ones
+  python3 -B pilot/news.py add URL [YYYY-MM-DD]  add a link from X, LinkedIn, Reddit or anywhere else
+  python3 -B pilot/news.py list                  show the drafts and what is already approved
+  python3 -B pilot/news.py approve ID...         owner only: approve items exactly as they read now
+  python3 -B pilot/news.py skip ID...            never offer these items again
+
+Latest holds the last 30 days, 30 items at most, and one item per source except X and YouTube.
+Papers, Medium, videos that are not in English and general introductions to JEPA are left out.
+An approval is tied to the wording. Editing an approved item takes it off the page until it is approved again.
+"""
+import hashlib
+import html
+import html.parser
+import io
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from xml.etree import ElementTree
+
+from collect import get
+from evidence import ROOT, require
+from news_page import has_picture
+
+INBOX = ROOT / "news_inbox.json"
+VIEWS = ROOT / "views.json"
+PICTURES = ROOT / "pictures"
+PAPERS = "arXiv"       # papers belong on the Papers page, so Latest neither collects nor shows them
+MEDIUM = "Medium"      # Medium posts fill the inbox with explainers, so Latest neither collects nor shows them
+OTHER = re.compile(r"[\u0400-\u04FF\u0600-\u06FF\u0900-\u097F\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF]")
+WORD = re.compile(r"\bJEPA\b|joint[- ]embedding predictive", re.I)
+LIMIT = 25             # words in a line
+WINDOW, CAP = 30, 30   # days, items
+MANY = ("X", "YouTube")        # sites where each post stands alone; every other source gets one item
+HOSTS = ("github.com", "gitlab.com", "huggingface.co")         # here each account is its own source
+INTRO = re.compile(r"\bexplain(?:ed|er|ing)\b|\bwhat(?:'s|’s| is| are)\b.{0,30}\bJEPA\b|\bintro(?:duction)?\b|\bbeginners?\b|\b(?:complete|ultimate|full) guide\b"
+                   r"|\bin (?:under )?\d+ (?:min|sec)|\bcrash course\b|\btutorial\b|\bmade simple\b|\bsimply\b|\beverything you need\b", re.I)
+ENGLISH = {"the", "and", "of", "to", "is", "that", "with", "this", "for", "it"}
+FOREIGN = {"le", "la", "les", "des", "du", "une", "est", "et", "el", "los", "las", "del", "que", "para", "por", "der", "die", "das", "und", "ist", "il", "di", "che", "são", "não", "uma"}
+SOLVED = re.compile(r"\bsolv(?:e|ed|es|ing)\b|\bcracked\b|junhan sun", re.I)
+SOURCES = {"x.com": "X", "twitter.com": "X", "linkedin.com": "LinkedIn", "reddit.com": "Reddit", "arxiv.org": "arXiv",
+           "news.ycombinator.com": "Hacker News", "youtube.com": "YouTube", "youtu.be": "YouTube", "medium.com": "Medium", "dev.to": "dev.to", "github.com": "GitHub",
+           "gitlab.com": "GitLab", "huggingface.co": "Hugging Face", "turingpost.com": "Turing Post", "turingpost.substack.com": "Turing Post"}
+
+
+def load():
+    return json.loads(INBOX.read_text(encoding="utf-8")) if INBOX.exists() else {"collected": "", "items": []}
+
+
+def save(box):
+    box["items"].sort(key=lambda i: (i["date"], i["id"]), reverse=True)
+    INBOX.write_text(json.dumps(box, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def source_of(url):
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    return next((name for site, name in SOURCES.items() if host == site or host.endswith("." + site)), host[4:] if host.startswith("www.") else host)
+
+
+def item(url, day, title, note="", talk=""):
+    """`note` helps whoever drafts the line. It is never shown on the site."""
+    require(url.startswith("https://") or url.startswith("http://"), f"not a web link: {url}")
+    post = re.search(r"(?:x|twitter)\.com/[^/]+/status/(\d+)", url)
+    name = f"x-{post[1]}" if post else hashlib.sha256(url.split("#")[0].rstrip("/").encode()).hexdigest()[:10]
+    return {"id": name, "date": day, "source": source_of(url), "url": url, "title": " ".join(title.split()), "note": " ".join(note.split())[:600],
+            "discussion": talk, "line": "", "approved": False}
+
+
+def digest(i):
+    shown = [i[k] for k in ("id", "date", "source", "url", "discussion", "line")]
+    return hashlib.sha256(json.dumps(shown, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def problems(i):
+    """Why an item cannot be shown. Empty when it can."""
+    out = []
+    if not i["line"].strip():
+        out.append("no line yet")
+    if len(i["line"].split()) > LIMIT:
+        out.append(f"line is over {LIMIT} words")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", i["date"]) or i["date"] > date.today().isoformat():
+        out.append("needs a real date")
+    if not i["url"].startswith("https://"):
+        out.append("needs an https link")
+    return out
+
+
+def approved_news(box=None):
+    """Newest first. The only items any page may show."""
+    return [i for i in (box or load())["items"] if i["source"] not in (PAPERS, MEDIUM) and i["approved"] == digest(i) and not problems(i)]
+
+
+def publisher(i):
+    """Who an item comes from. A project's github.io page and its GitHub account count as one source."""
+    parts = urllib.parse.urlsplit(i["url"].lower())
+    host, account = parts.netloc.removeprefix("www."), parts.path.strip("/").split("/")[0]
+    if host.endswith(".github.io"):
+        return "github.com/" + host[:-len(".github.io")]
+    return f"{host}/{account}" if host in HOSTS else i["source"].lower()
+
+
+def recent(items, today=None):
+    since = ((today or date.today()) - timedelta(days=WINDOW)).isoformat()
+    return [i for i in items if i["date"] >= since]
+
+
+def latest(box=None, today=None):
+    """What Latest shows: approved items from the window, newest first, the newest per source, up to the cap."""
+    out, used = [], set()
+    for i in sorted(recent(approved_news(box), today), key=lambda i: (i["date"], i["id"]), reverse=True):
+        if i["source"] not in MANY:
+            if publisher(i) in used:
+                continue
+            used.add(publisher(i))
+        out.append(i)
+    return out[:CAP]
+
+
+def candidates(box, today=None):
+    """Recent items still waiting for the owner."""
+    return [i for i in recent(box["items"], today)
+            if i["source"] not in (PAPERS, MEDIUM) and i["approved"] != digest(i) and not i.get("skipped") and not INTRO.search(i["title"])]
+
+
+def flags(i, shown):
+    """What the owner should know before approving."""
+    out = []
+    if SOLVED.search(f'{i["title"]} {i["line"]}'):
+        out.append("about the “solved JEPA” story")
+    if INTRO.search(i["title"]):
+        out.append("may be an introduction")
+    if i["source"] not in MANY and publisher(i) in {publisher(s) for s in shown if s["source"] not in MANY}:
+        out.append("same source as a listed item; only the newer one shows")
+    return out
+
+
+# ---- Free sources ----------------------------------------------------------
+
+def hacker_news(since):
+    start = int(datetime.fromisoformat(since).replace(tzinfo=timezone.utc).timestamp())
+    page = get("https://hn.algolia.com/api/v1/search_by_date?" + urllib.parse.urlencode({
+        "query": "JEPA", "tags": "story", "typoTolerance": "false", "hitsPerPage": 100, "numericFilters": f"created_at_i>{start}"}))
+    for hit in page["hits"]:
+        text = " ".join(filter(None, (hit.get("title"), hit.get("url"), hit.get("story_text"))))
+        if not WORD.search(text):       # the index also returns loose matches
+            continue
+        talk = f'https://news.ycombinator.com/item?id={hit["objectID"]}'
+        yield item(hit.get("url") or talk, hit["created_at"][:10], hit["title"],
+                   f'{hit.get("points") or 0} points, {hit.get("num_comments") or 0} comments. {hit.get("story_text") or ""}', talk)
+
+
+def page_bytes(url):
+    """A public page, feed or picture. YouTube and some publishers answer only a browser."""
+    agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)" if any(host in url for host in ("youtube.com", "ytimg.com", "medium.com", "itnext.io", "miro.medium.com")) else "jepapapers-pilot/0.2"
+    request = urllib.request.Request(url, headers={"User-Agent": agent, "Accept-Language": "en-US,en"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return response.read(), response.headers.get_content_type(), response.geturl()
+
+
+def page_text(url):
+    """A public page or feed as text. YouTube serves its normal page only to a browser."""
+    return page_bytes(url)[0].decode("utf-8", "replace")
+
+
+def plain(markup):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", markup or "")).split())
+
+
+def feed(text, since):
+    """(link, day, title, summary) for each recent RSS entry about JEPA."""
+    for entry in ElementTree.fromstring(text).iter("item"):
+        title, summary = plain(entry.findtext("title")), plain(entry.findtext("description"))
+        day = parsedate_to_datetime(entry.findtext("pubDate")).date().isoformat()
+        if day >= since and WORD.search(f"{title} {summary}"):
+            yield entry.findtext("link").strip(), day, title, summary
+
+
+def dev_to(since):
+    for post in get("https://dev.to/api/articles?tag=jepa&per_page=50"):
+        if post["published_at"][:10] >= since and WORD.search(f'{post["title"]} {post["description"]}'):
+            yield item(post["url"], post["published_at"][:10], post["title"], post["description"])
+
+
+def news_sites(since):
+    for link, day, title, summary in feed(page_text("https://www.bing.com/news/search?q=JEPA&format=rss"), since):
+        target = urllib.parse.parse_qs(urllib.parse.urlsplit(link).query).get("url", [link])[0]       # skip the search redirect
+        yield item(target, day, title, summary)
+
+
+def videos(results):
+    """Every video on a YouTube results page."""
+    found = re.search(r"var ytInitialData = (\{.*?\});</script>", results, re.S)
+    require(found, "YouTube changed its results page")
+    queue, out = [json.loads(found[1])], []
+    while queue:
+        node = queue.pop(0)
+        if isinstance(node, dict) and "videoRenderer" in node:
+            out.append(node["videoRenderer"])
+        elif isinstance(node, (dict, list)):
+            queue += node.values() if isinstance(node, dict) else node
+    return out
+
+
+def player(html):
+    found = re.search(r"ytInitialPlayerResponse\s*=\s*(\{.*?\});(?:var|</script>)", html, re.S)
+    require(found, "YouTube changed its watch page")
+    return json.loads(found.group(1))
+
+
+def english_video(title, watch):
+    """True when the spoken language is English. Auto-translated captions do not count."""
+    if OTHER.search(title or ""):
+        return False
+    details = watch.get("videoDetails") or {}
+    about = details.get("shortDescription") or ""
+    words = re.findall(r"[^\W\d_]+", about.lower())
+    if OTHER.search(about) or sum(w in FOREIGN for w in words) > sum(w in ENGLISH for w in words):       # YouTube translates titles, not descriptions
+        return False
+    formats = (watch.get("streamingData") or {}).get("adaptiveFormats") or []
+    original = next(((fmt.get("audioTrack") or {}) for fmt in formats if (fmt.get("audioTrack") or {}).get("audioIsDefault")), None)
+    if original:
+        code = (original.get("id") or "").split(".")[0].lower()
+        name = (original.get("displayName") or "").lower()
+        return code.startswith("en") or "english" in name
+    tracks = (((watch.get("captions") or {}).get("playerCaptionsTracklistRenderer") or {}).get("captionTracks") or [])
+    spoken = sorted({(track.get("languageCode") or "").lower() for track in tracks if track.get("kind") == "asr"})
+    if len(spoken) == 1:
+        return spoken[0].startswith("en")
+    uploaded = [(track.get("languageCode") or "").lower() for track in tracks if track.get("kind") != "asr"]
+    if uploaded:
+        return uploaded[0].startswith("en")
+    return True
+
+
+SEARCHES = ("JEPA", "JEPA world model", "Yann LeCun JEPA", "V-JEPA 2", "LeJEPA", "LeWorldModel", "JEPA robotics", "JEPA vs LLM", "JEPA interview")
+CHANNELS = {"Turing Post TV": "UC5M-w62kRmrD3-Saf-qGTug", "AIM Network": "UCAlwrsgeJavG1vw9qSFOUmA", "Chronex": "UCnbeFgQUUZEFRgFuEuVEHxQ",
+            "Naveen Bhutani": "UCtEmK8YRuLIkIcAZh957S5w", "RealGround Lab": "UCHOUVhlQpTwjYvqcBBgAe2g", "The Brain Prism": "UCyrGFqCbt6-mqCfcVRAG2pQ"}
+
+
+def youtube(since):
+    """English videos from the last month. The results give only "3 days ago", so the exact day comes from each video's page."""
+    seen, broken = set(), 0
+    for words in SEARCHES:
+        try:
+            results = videos(page_text("https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": words, "sp": "CAISBAgEEAE%3D"})))
+        except (OSError, ValueError) as error:
+            broken += 1
+            print("YouTube search failed:", words, type(error).__name__)
+            continue
+        for video in results:
+            title = "".join(run["text"] for run in video["title"]["runs"])
+            if video["videoId"] in seen or not re.search(r"JEPA|LeCun|world model|joint[- ]embedding|robot", title, re.I) or OTHER.search(title):
+                continue
+            seen.add(video["videoId"])
+            url = f'https://www.youtube.com/watch?v={video["videoId"]}'
+            try:
+                watch = player(page_text(url))
+            except (OSError, ValueError):
+                continue
+            about = (watch.get("videoDetails") or {}).get("shortDescription") or ""
+            day = ((watch.get("microformat") or {}).get("playerMicroformatRenderer") or {}).get("publishDate", "")[:10]
+            if day >= since and WORD.search(f"{title} {about}") and english_video(title, watch):
+                channel = "".join(run["text"] for run in video.get("ownerText", {}).get("runs", []))
+                yield item(url, day, title, f'Video by {channel}. {video.get("viewCountText", {}).get("simpleText", "")}. {about}')
+    if broken == len(SEARCHES) or not seen:       # YouTube may refuse a server; the channel feeds still answer
+        yield from channel_videos(since)
+
+
+def channel_videos(since):
+    """Recent videos from channels we already know, from their public feeds."""
+    atom, media = "{http://www.w3.org/2005/Atom}", "{http://search.yahoo.com/mrss/}"
+    for name, channel in CHANNELS.items():
+        try:
+            entries = ElementTree.fromstring(page_text(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel}")).iter(atom + "entry")
+        except (OSError, ElementTree.ParseError) as error:
+            print("no feed for", name, type(error).__name__)
+            continue
+        for entry in entries:
+            title, about = entry.findtext(atom + "title") or "", next(entry.iter(media + "description")).text or ""
+            day = (entry.findtext(atom + "published") or "")[:10]
+            if day >= since and WORD.search(f"{title} {about}") and english_video(title, {"videoDetails": {"shortDescription": about}}):
+                yield item(entry.find(atom + "link").get("href"), day, title, f"Video by {name}. {about}")
+
+
+def turing_post(since):
+    for address in ("https://www.turingpost.com/feed", "https://turingpost.substack.com/feed"):
+        for link, day, title, summary in feed(page_text(address), since):
+            yield item(link, day, title, summary)
+
+
+def github(since):
+    """New projects named after JEPA that people have starred."""
+    request = urllib.request.Request("https://api.github.com/search/repositories?" + urllib.parse.urlencode(
+        {"q": f"jepa in:name,description created:>={since}", "sort": "stars", "per_page": 30}), headers={"User-Agent": "jepapapers-pilot/0.2"})
+    if os.environ.get("GITHUB_TOKEN"):       # the daily job's own token allows more searches
+        request.add_header("Authorization", f'Bearer {os.environ["GITHUB_TOKEN"]}')
+    with urllib.request.urlopen(request, timeout=30) as response:
+        page = json.loads(response.read())
+    for repo in page["items"]:
+        if repo["stargazers_count"] >= 25:
+            yield item(repo["html_url"], repo["created_at"][:10], repo["full_name"], f'{repo["stargazers_count"]} stars. {repo["description"] or ""}')
+
+
+def hugging_face(since):
+    for model in get("https://huggingface.co/api/models?search=jepa&sort=likes&direction=-1&limit=100&full=true"):
+        if (model.get("createdAt") or "")[:10] >= since and model.get("likes", 0) >= 5:
+            yield item(f'https://huggingface.co/{model["id"]}', model["createdAt"][:10], model["id"], f'Model, {model["likes"]} likes.')
+
+
+# Reddit's public search refuses scripts, and LinkedIn and X have none, so those links are added by hand.
+# Medium is left out: its tag feed fills the inbox faster than the drafts can be read.
+FEEDS = (("Hacker News", hacker_news), ("YouTube", youtube), ("dev.to", dev_to), ("News sites", news_sites),
+         ("Turing Post", turing_post), ("GitHub", github), ("Hugging Face", hugging_face))
+
+
+# ---- Views and likes for the two posts on Home -----------------------------
+
+def load_views():
+    return json.loads(VIEWS.read_text(encoding="utf-8")) if VIEWS.exists() else {}
+
+
+def refresh_views():
+    """Counts live in their own file, so a new count never touches the checked quotes.
+    A post that cannot be read keeps its last count and the day it was read."""
+    counts, claim = load_views(), json.loads((ROOT / "claim.json").read_text(encoding="utf-8"))
+    posts = [claim["post"]["id"], claim["reply"]["id"]]
+    for post in posts:
+        try:
+            tweet = json.loads(page_text(f"https://api.fxtwitter.com/i/status/{post}"))["tweet"]
+            views, likes = int(tweet["views"]), int(tweet["likes"])
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            print("no counts for", post, type(error).__name__)
+            continue
+        counts[post] = {"views": views, "likes": likes, "read": date.today().isoformat()}
+    counts = {post: counts[post] for post in posts if post in counts}
+    VIEWS.write_text(json.dumps(counts, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(len(counts), "posts counted")
+
+
+# ---- A preview picture for each approved item ------------------------------
+
+class Preview(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.image = ""
+        self.images = []
+
+    def handle_starttag(self, tag, attrs):
+        got = dict(attrs)
+        if tag == "meta" and got.get("content") and (got.get("property") in ("og:image", "og:image:url") or got.get("name") in ("twitter:image", "twitter:image:src")):
+            self.image = self.image or got["content"]
+        if tag == "img" and got.get("src") and not re.search(r"icon|favicon|logo-icon", got["src"], re.I):
+            self.images.append(got["src"])
+
+
+def preview_urls(item):
+    """The source's own preview pictures, best first."""
+    if item["source"] == "YouTube":
+        found = re.search(r"(?:v=|youtu\.be/)([\w-]{11})", item["url"])
+        return [f"https://i.ytimg.com/vi/{found[1]}/{size}.jpg" for size in ("maxresdefault", "hqdefault")] if found else []
+    page = Preview()
+    page.feed(page_text(item["url"]))
+    chosen = page.image or next((src for src in page.images if "logo-display" in src), "") or (page.images[0] if page.images else "")
+    return [urllib.parse.urljoin(item["url"], chosen)] if chosen else []
+
+
+def save_picture(item):
+    """Write pictures/ID.jpg. A missing picture leaves the row with its icon only."""
+    from PIL import Image
+    try:
+        urls = preview_urls(item)
+    except (OSError, ValueError) as error:
+        print("no picture for", item["id"], type(error).__name__)
+        return False
+    for url in urls:
+        try:
+            image = Image.open(io.BytesIO(page_bytes(url)[0])).convert("RGBA")
+            image.thumbnail((640, 640))
+            sheet = Image.new("RGB", image.size, "white")
+            sheet.paste(image, mask=image.getchannel("A"))
+            sheet.save(PICTURES / f'{item["id"]}.jpg', quality=82)
+            return True
+        except (OSError, ValueError) as error:
+            print("no picture for", item["id"], type(error).__name__)
+    return False
+
+
+def refresh_pictures():
+    """Videos and projects only: an article's photo usually belongs to someone else."""
+    PICTURES.mkdir(exist_ok=True)
+    shown = [i for i in latest() if has_picture(i)]
+    names = {f'{i["id"]}.jpg' for i in shown}
+    for old in PICTURES.iterdir():
+        if old.name not in names:
+            old.unlink()
+    print(sum((PICTURES / f'{i["id"]}.jpg').exists() or save_picture(i) for i in shown), "pictures")
+
+
+def merge(box, fresh):
+    """New items join the inbox. Existing ones keep their wording and approval."""
+    known = {i["id"] for i in box["items"]}
+    added = [i for i in fresh if i["source"] not in (PAPERS, MEDIUM) and i["id"] not in known and not known.add(i["id"])]
+    box["items"] += added
+    return added
+
+
+def collect(days=WINDOW):
+    box, since = load(), (date.today() - timedelta(days=days)).isoformat()
+    for name, source in FEEDS:
+        try:
+            print(name, len(merge(box, [i for i in source(since) if not INTRO.search(i["title"])])), "new")
+        except (OSError, ValueError, KeyError, TypeError, ElementTree.ParseError) as error:       # one broken source must not lose the others
+            print(name, "failed:", error)
+    box["collected"] = date.today().isoformat()
+    save(box)
+    refresh_views()
+
+
+def add(url, day=""):
+    title = note = ""
+    if source_of(url) == MEDIUM:
+        print("Medium is left out:", url)
+        return
+    if source_of(url) == "YouTube":
+        watch = player(page_text(url))
+        title = (watch.get("videoDetails") or {}).get("title") or ""
+        if not english_video(title, watch):
+            print("not an English video:", url)
+            return
+    if source_of(url) == "X":
+        try:        # X's public embed service, which needs no key
+            post = get("https://publish.twitter.com/oembed?" + urllib.parse.urlencode({"url": url, "omit_script": "1", "dnt": "true"}))
+            title, note = f'Post by {post["author_name"]}', re.sub(r"<[^>]+>", " ", post["html"])
+        except OSError as error:
+            print("X did not return the post:", error)
+    box = load()
+    new = merge(box, [item(url, day, title, note)])
+    save(box)
+    print("added" if new else "already there:", new[0]["id"] if new else url, "" if day else "(fill in its date)")
+
+
+def show():
+    box = load()
+    shown = latest(box)
+    for i in box["items"]:
+        state = ("SHOWN" if i in shown else "skipped" if i.get("skipped") else "hidden" if i["approved"] == digest(i)
+                 else "left out" if i["source"] in (PAPERS, MEDIUM) else "draft" if i["line"] else "new")
+        notes = "" if i in shown else "".join(f" [{f}]" for f in flags(i, shown))
+        print(f'{state:8s} {i["id"]:24s} {i["date"]} {i["source"]:12s} {i["line"] or i["title"]}{notes}')
+
+
+def approve(ids):
+    box = load()
+    by_id = {i["id"]: i for i in box["items"]}
+    for name in ids:
+        require(name in by_id, f"no item {name}")
+        require(not problems(by_id[name]), f"{name}: {'; '.join(problems(by_id[name]))}")
+        by_id[name]["approved"] = digest(by_id[name])
+    save(box)
+    print(len(ids), "approved")
+
+
+def skip(ids):
+    box = load()
+    for i in box["items"]:
+        if i["id"] in ids:
+            i["skipped"], i["approved"] = True, False
+    save(box)
+
+
+def main(argv):
+    command, *rest = argv or [""]
+    if command == "collect":
+        collect(int(rest[0]) if rest else WINDOW)
+    elif command == "views":
+        refresh_views()
+    elif command == "pictures":
+        refresh_pictures()
+    elif command == "add":
+        add(*rest)
+    elif command == "list":
+        show()
+    elif command == "approve" and rest:
+        approve(rest)
+    elif command == "skip" and rest:
+        skip(rest)
+    else:
+        raise SystemExit(__doc__)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

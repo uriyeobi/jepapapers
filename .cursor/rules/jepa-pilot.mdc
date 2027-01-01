@@ -1,0 +1,12 @@
+---
+description: Evidence and isolation requirements for the private JEPA landscape
+globs: pilot/**
+alwaysApply: false
+---
+
+Work only in `pilot/`. Never write to production data, site, schedules or git history.
+Read `research/research-scope.md` and `pilot/README.md`. Use `screen-jepa` for drafts.
+Do not promote mentions or generic world models. Distinguish editorial copy from quotes.
+Require a separate `jepa-auditor` context to review the exact source and draft before recording a verdict.
+Changing a source or claim invalidates its review. Never update a digest to bypass this.
+Only serve the built preview directory on loopback. Owner approval is separate from preview clearance.

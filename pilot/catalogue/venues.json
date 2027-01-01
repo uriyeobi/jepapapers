@@ -1,0 +1,938 @@
+{
+ "2211.10831": {
+  "label": "NeurIPS 2022 Workshop: SSL Theory and Practice",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "4 pages (3 figures) short paper for SSL Theory and Practice workshop at NeurIPS 2022. Code is available at https://github.com/vladisai/JEPA_SSL_NeurIPS_2022"
+ },
+ "2301.08243": {
+  "label": "CVPR 2023",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "2023 IEEE/CVF International Conference on Computer Vision"
+ },
+ "2306.02572": {
+  "label": "J. Stat. Mech. 2024",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "J. Stat. Mech. (2024) 104011"
+ },
+ "2309.16014": {
+  "label": "TMLR",
+  "kind": "Journal",
+  "source": "arXiv author comment",
+  "statement": "Accepted in Transactions of Machine Learning Research (TMLR)"
+ },
+ "2311.15153": {
+  "label": "ISPRS J. 2024",
+  "kind": "Journal",
+  "source": "Crossref",
+  "statement": "ISPRS Journal of Photogrammetry and Remote Sensing (2024)"
+ },
+ "2403.11772": {
+  "label": "Graz BCI Conference 2024",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "9th Graz Brain-Computer Interface Conference (2024) 11-16"
+ },
+ "2405.08679": {
+  "label": "ICASSP 2024 Workshop: Self-supervision in Audio, Speech and Beyond",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Self-supervision in Audio, Speech and Beyond workshop, IEEE International Conference on Acoustics, Speech, and Signal Processing, 2024"
+ },
+ "2408.02514": {
+  "label": "ISMIR 2024",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Proceedings of the 25th International Society for Music Information Retrieval Conference, ISMIR 2024"
+ },
+ "2408.07514": {
+  "label": "ICMLA 2024",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "2024 International Conference on Machine Learning and Applications (ICMLA), Miami, FL, USA, 2024, pp. 1111-1114"
+ },
+ "2409.05929": {
+  "label": "ICML 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "16 pages, 5 figures. ICML 2025"
+ },
+ "2409.19407": {
+  "label": "NeurIPS 2024 Spotlight",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "The first two authors contributed equally. NeurIPS 2024 Spotlight"
+ },
+ "2410.05016": {
+  "label": "ICLR 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at ICLR 2025: https://openreview.net/forum?id=gx3LMRB15C"
+ },
+ "2410.05203": {
+  "label": "ICLR 2025",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "International Conference on Learning Representations (ICLR), 2025"
+ },
+ "2410.08559": {
+  "label": "Neural Networks 2027",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "Neural Networks 205 (Part A), 109334 (2027)"
+ },
+ "2410.10773": {
+  "label": "NeurIPS 2024 Workshop: Self-Supervised Learning",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "NeurIPS 2024 Workshop on Self-Supervised Learning - Theory and Practice. Comments welcome!"
+ },
+ "2411.19806": {
+  "label": "ICASSP 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2025)"
+ },
+ "2412.05333": {
+  "label": "NeurIPS 2024 Workshop: ML for Physical Sciences",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "5 pages, 2 figures. Accepted to Machine Learning for Physical Sciences NeurIPS 2024 workshop"
+ },
+ "2501.14622": {
+  "label": "IEEE Access 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "IEEE Access, vol. 14, pp. 78895-78906, 2026"
+ },
+ "2502.04892": {
+  "label": "ICLR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICLR 2026"
+ },
+ "2502.18056": {
+  "label": "CVIU 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "Computer Vision and Image Understanding, 2026, 104698"
+ },
+ "2503.01411": {
+  "label": "SDS 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted by SDS 2025"
+ },
+ "2504.01928": {
+  "label": "ICLR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICLR 2026"
+ },
+ "2504.16591": {
+  "label": "ESANN 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Published at ESANN 2025"
+ },
+ "2507.02915": {
+  "label": "ICME 2025",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "ICME 2025, Jun 2025, Nantes, France"
+ },
+ "2507.01080": {
+  "label": "BDCAT 2025",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "2025:2:1-10 BDCAT '25: Proceedings of the IEEE/ACM 12th International Conference on Big Data Computing, Applications and Technologies"
+ },
+ "2507.20491": {
+  "label": "IJCNN 2025 Workshop: Neuro-Symbolic AI",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "8 pages, 3 figures. Accepted at the International Joint Conference on Neural Networks (IJCNN) 2025, Workshop on Trustworthiness and Reliability in Neuro-Symbolic AI. https://2025.ijcnn.org"
+ },
+ "2508.10489": {
+  "label": "IFAC Mechatronics & Robotics 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "6 Pages, Published in IFAC Joint Symposia on Mechatronics & Robotics 2025"
+ },
+ "2509.06831": {
+  "label": "MICCAI 2025 Workshop: ML-CDS",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "13 pages, 3 figures; accepted at ML-CDS @ MICCAI 2025, Daejeon, Republic of Korea"
+ },
+ "2509.12193": {
+  "label": "CVPR 2025 Workshop: CV4Animals",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Oral at the CVPR 2025 Workshop CV4Animals"
+ },
+ "2509.23238": {
+  "label": "IEEE TASLPRO 2026",
+  "kind": "Journal",
+  "source": "Crossref",
+  "statement": "IEEE Transactions on Audio, Speech and Language Processing (2026)"
+ },
+ "2509.25449": {
+  "label": "NeurIPS 2024 Workshop: Time Series",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the Workshop on Time Series in the Age of Large Models - NeurIPS 2024"
+ },
+ "2510.01502": {
+  "label": "NeurIPS 2026 Oral",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "v3: Camera-ready version, accepted at NeurIPS 2026 (Oral). Adds causal occlusion of social regions, Kinetics-400 evaluation, a 32-config hyperparameter sweep, a sample-efficiency curve, and paired-bootstrap tests across training objectives. PHASE covers all four backbones. V-JEPA 2.1 results and objective ablations are now 5-seed means. Data and core method unchanged from v2"
+ },
+ "2511.05622": {
+  "label": "NeurIPS 2025 Workshop: SpaVLE",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2025 SpaVLE, for code see https://github.com/nbabey20/groundactrec , 9 pages, 1 figure"
+ },
+ "2511.09675": {
+  "label": "CVPR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "9 pages, 5 figures, CVPR 2026"
+ },
+ "2511.17354": {
+  "label": "ECCV 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to ECCV 2026. Project page: https://dseqjepa-project.com"
+ },
+ "2511.23428": {
+  "label": "NeurIPS 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2025"
+ },
+ "2512.07168": {
+  "label": "NeurIPS 2025 Workshop: UniReps",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "UniReps: Unifying Representations in Neural Models (NeurIPS 2025 Workshop)"
+ },
+ "2601.00844": {
+  "label": "World Modeling Workshop 2026",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Presented as a poster at the World Modeling Workshop 2026, Mila"
+ },
+ "2601.09524": {
+  "label": "ACII 2025",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "To appear in 2025 Proceedings of the 13th International Conference on Affective Computing and Intelligent Interaction (ACII), submitted to IEEE. \\c{opyright} 2025 IEEE"
+ },
+ "2601.15891": {
+  "label": "EMNLP 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at EMNLP 2026"
+ },
+ "2601.17216": {
+  "label": "IEEE ICC 2026",
+  "kind": "Conference",
+  "source": "Crossref",
+  "statement": "ICC 2026 - IEEE International Conference on Communications (2026)"
+ },
+ "2602.01456": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICML 2026"
+ },
+ "2602.03604": {
+  "label": "ICLR 2026 Workshop: World Models",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "v2: clarify confusion in definition of JEPAs vs. regularization-based JEPAs v3: Camera-ready of ICLR world models workshop, fixed formatting and ViT config / results"
+ },
+ "2602.04643": {
+  "label": "SDM 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the 2026 SIAM International Conference on Data Mining (SDM 2026)"
+ },
+ "2602.09985": {
+  "label": "IEEE IV 2026",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "2026 IEEE Intelligent Vehicles Symposium (IV)"
+ },
+ "2602.11389": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Project Page: https://hazel-heejeong-nam.github.io/cjepa/ ICML 2026 Accepted"
+ },
+ "2602.14771": {
+  "label": "IEEE TCSVT 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "IEEE Transactions on Circuits and Systems for Video Technology, vol. 36, no. 7, 2026"
+ },
+ "2602.23058": {
+  "label": "CVPR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to CVPR 2026"
+ },
+ "2603.02650": {
+  "label": "PMLR 306, 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "Proc. Mach. Learn. Res. 306:81120-81144, 2026"
+ },
+ "2603.12231": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICML2026 Camera Ready"
+ },
+ "2603.13227": {
+  "label": "ICLR 2026 Workshop: AI & PDE",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Published at ICLR 2026 Workshop on AI & PDE"
+ },
+ "2603.13943": {
+  "label": "ICLR 2026 Workshop: ML4RS",
+  "kind": "Workshop",
+  "source": "arXiv journal reference",
+  "statement": "4th ICLR 2026 Workshop on Machine Learning for Remote Sensing (Main Track)"
+ },
+ "2603.15553": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "NeurIPS 2026"
+ },
+ "2603.20048": {
+  "label": "IEEE ICC 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ACCEPTED FOR PUBLICATION IN IEEE INTERNATIONAL CONFERENCE ON COMMUNICATIONS (ICC) 2026"
+ },
+ "2603.20111": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Proceedings of the 43rd International Conference on Machine Learning, Seoul, South Korea. PMLR 306, 2026"
+ },
+ "2603.24327": {
+  "label": "CVPR 2026 Workshop: URVIS",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "14 pages, 4 figures, supplementary material. Accepted at the CVPR 2026 Workshop on Unified Robotic Vision with Cross-Modal Sensing and Alignment (URVIS)"
+ },
+ "2604.00383": {
+  "label": "CVPR 2026 Workshop: MACVi",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "9 pages, 3 figures, 6 tables. Accepted at CVPR 2026 MACVi Workshop"
+ },
+ "2604.10591": {
+  "label": "CVPR 2026 Workshop",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at CVPR Workshop 2026; 8 pages, 6 figures"
+ },
+ "2604.16086": {
+  "label": "ICPR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "20 pages, 16 figures, ICPR 2026 (28th International Conference on Pattern Recognition)"
+ },
+ "2604.23336": {
+  "label": "ICMR 2026",
+  "kind": "Conference",
+  "source": "Crossref",
+  "statement": "Proceedings of the 2026 International Conference on Multimedia Retrieval (2026)"
+ },
+ "2605.03245": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICML 2026"
+ },
+ "2605.06582": {
+  "label": "TMLR 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "Transactions on Machine Learning Research (TMLR), 2026"
+ },
+ "2605.11130": {
+  "label": "ICML 2026 Workshop: FMSD",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Spotlight at FMSD, ICML 2026. Code: https://github.com/Forgis-Labs/HEPA"
+ },
+ "2605.15618": {
+  "label": "NeurIPS 2026 Datasets Track",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026 (Evaluation and Dataset Track)"
+ },
+ "2605.17671": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "NeurIPS 2026 camera-ready. Project page: https://peira-ssl.github.io. v2: corrected assumptions in the PEIRA stability result; new results with a wider projector (k=1024, 69.17% ImageNet-1K linear probe), transfer to 8 datasets, ablations, wall-clock cost, synthetic and initialization-scale experiments; links to code"
+ },
+ "2605.24631": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICML 2026, 21 pages, 9 figures"
+ },
+ "2606.00091": {
+  "label": "ICML 2026 Workshop: SPIGM",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "17 pages, 4 figures, 13 tables. Accepted at SPIGM Workshop, ICML 2026"
+ },
+ "2605.27304": {
+  "label": "CVPR 2026 Workshop: CV4Animals",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at CV4Animals Workshop @ CVPR 2026"
+ },
+ "2605.31580": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "Proceedings of the 43rd International Conference on Machine Learning (ICML), PMLR 306, 2026"
+ },
+ "2606.00706": {
+  "label": "BMVC 2026",
+  "kind": "Conference",
+  "source": "Crossref",
+  "statement": "Proceedings of the British Machine Vision Conference 2026 (2026)"
+ },
+ "2606.03180": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "NeurIPS 2026"
+ },
+ "2606.05700": {
+  "label": "IGARSS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Won IEEE GRSS Data Fusion Contest 2026; to appear in IGARSS 2026 proceedings"
+ },
+ "2606.07687": {
+  "label": "CoRL 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to the 10th Conference on Robot Learning (CoRL 2026). 25 pages, 6 figures, 20 tables. Code: https://github.com/k1seul/corl2026-action-relevant-latents"
+ },
+ "2606.07770": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026. Camera-ready version"
+ },
+ "2606.09311": {
+  "label": "RSS Workshop: Robot World Models",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "v2: extended version; v1 appeared at RSS Workshop on Robot World Models"
+ },
+ "2606.09646": {
+  "label": "NeurIPS 2026 Workshop: World Models in Physical AI",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the NeurIPS 2026 Workshop on World Models in Physical AI"
+ },
+ "2606.11860": {
+  "label": "IEEE CoG 2026",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "2026 IEEE Conference on Games (CoG), Madrid, Spain"
+ },
+ "2606.14380": {
+  "label": "IEEE ITSC 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the 2026 IEEE International Conference on Intelligent Transportation Systems (ITSC 2026)"
+ },
+ "2606.16595": {
+  "label": "Interspeech 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at Interspeech 2026"
+ },
+ "2606.20707": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026"
+ },
+ "2606.20104": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026. Camera-ready version"
+ },
+ "2606.28446": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "39 pages, 11 figures. Comments are welcome, Accepted by AAAI 2027"
+ },
+ "2607.00889": {
+  "label": "ECCV 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "19 pages, 6 figures, ECCV 2026"
+ },
+ "2607.00958": {
+  "label": "KDD 2026 Workshop: MILETS",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "9 pages, 4 figures, 6 tables; accepted by the 12th Mining and Learning from Time Series (KDD MILETS 2026); source code and artifacts: https://github.com/langotime/lenepa-milets-2026"
+ },
+ "2607.07127": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026. 32 pages, 18 figures, 14 tables"
+ },
+ "2607.09024": {
+  "label": "ECCV 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ECCV 2026"
+ },
+ "2607.25337": {
+  "label": "KDD 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted by KDD-2027"
+ },
+ "2608.06062": {
+  "label": "ICDAR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at ICDAR 2026"
+ },
+ "2608.07409": {
+  "label": "ICML 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "10 pages, 7 figures; Accepted by ICML2026"
+ },
+ "2608.12944": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "Association for the Advancement of Artificial Intelligence (AAAI) 2027"
+ },
+ "2608.14186": {
+  "label": "ICONIP 2026",
+  "kind": "Conference",
+  "source": "Crossref",
+  "statement": "Communications in Computer and Information Science (2026)"
+ },
+ "2608.17178": {
+  "label": "GCPR 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at GCPR 2026. The final publication will be available through Springer"
+ },
+ "2608.18401": {
+  "label": "ICMI 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "9 pages, 4 figures, 3 tables. Accepted at the 28th ACM International Conference on Multimodal Interaction (ICMI 2026)"
+ },
+ "2608.22583": {
+  "label": "WM@Booth 2026",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at WM@Booth 2026"
+ },
+ "2608.25674": {
+  "label": "European Navigation Conference 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "European Navigation Conference 2026"
+ },
+ "2608.26354": {
+  "label": "A&A 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "A&A 716, A123 (2026)"
+ },
+ "2608.29904": {
+  "label": "BMVC 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at BMVC 2026. Project page: https://itruonghai.github.io/omr"
+ },
+ "2608.30975": {
+  "label": "MICCAI 2026 Workshop: STACOM",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at STACOM 2026 (MICCAI 2026 peer-reviewed workshop)"
+ },
+ "2609.01041": {
+  "label": "WACV 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "WACV 2027"
+ },
+ "2609.03565": {
+  "label": "IROS 2026 Workshop: PWMS",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "5 pages, 4 figures, 2 tables. Accepted to the IROS 2026 Workshop on Physical World Models for Scaling Embodied AI (PWMS 2026)"
+ },
+ "2609.16778": {
+  "label": "ECCV 2026 Workshop: AI for Multimedia Forensics",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the 2026 Workshop on AI for Multimedia Forensics & Disinformation Detection @ ECCV. Code available at https://github.com/ALCOR-Lab-DIAG/MoE-JEPA"
+ },
+ "2609.17068": {
+  "label": "MICCAI 2026 Workshop: STACOM",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "12 pages, 6 figures, 2 tables. Accepted at STACOM 2026, held in conjunction with MICCAI 2026. v3: nnU-Net ImageCHD results re-run with corrected voxel spacing; all methods re-scored with one evaluation script"
+ },
+ "2609.31657": {
+  "label": "ICPR 2026 Workshop: IMTA-X",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted in IMTA-X@ICPR 2026"
+ },
+ "2609.18562": {
+  "label": "ECCV 2026 Workshop: AI City Challenge",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Winner of Track 2 at the AI City Challenge 2026, with the paper published at the ECCV conference 2026 (ECCV-W)"
+ },
+ "2609.19483": {
+  "label": "ECCV 2026 Workshop: AI City Challenge",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "16 pages, 4 figures, 3 tables. Accepted at the ECCV 2026 Workshop on AI City Challenge (Track 4). Code and annotations: https://github.com/abtraore/SCOUT-ECCV"
+ },
+ "2609.21379": {
+  "label": "ECCV 2026 Workshop: AI City Challenge",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "ECCV Workshop 2026, AI City Challenge 2026 Track 5"
+ },
+ "2609.22674": {
+  "label": "PACT 2026",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "International Conference on Parallel Architectures and Compilation Techniques 2026"
+ },
+ "2609.23983": {
+  "label": "MICCAI 2026 Workshop: AFRICAI",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "MICCAI AFRICAI Workshop, Strasbourg, France, 2026, 10 Pages, 1 Figure, 2 Tables"
+ },
+ "2609.32908": {
+  "label": "EMNLP 2026 Workshop: MathNLP",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted to MathNLP @ EMNLP 2026"
+ },
+ "2609.33563": {
+  "label": "NeurIPS 2026 Workshop: PhysUnderstand",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "PhysUnderstand workshop at NeurIPS 2026"
+ },
+ "2609.33940": {
+  "label": "Workshop on World Models (Chicago Booth)",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Presented at Workshop on World Models - Hosted by Chicago Booth"
+ },
+ "2609.35473": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at 40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+ },
+ "2610.00722": {
+  "label": "NeurIPS 2026 Workshop: World Models in Physical AI",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted to World Models in Physical AI Workshop @ NeurIPS 2026 | Project page: https://jepa-ttt.github.io/"
+ },
+ "2610.02344": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026 (Main Track). 57 pages, 10 pages of main text; appendices and the NeurIPS paper checklist included. Code: https://github.com/jose-melo/drive-vs-decay"
+ },
+ "2610.02860": {
+  "label": "NeurIPS 2026 Workshop: Physical World AI",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "15 pages, 7 figures. Published in the 40th Conference on Neural Information Processing Systems (NeurIPS 2026), Workshop on Physical World AI: Geometry, Characteristics, and Multimodal Sensing. Replication Package: https://doi.org/10.17605/OSF.IO/T432P"
+ },
+ "2610.04778": {
+  "label": "NeurIPS 2026 Workshop: WMHS",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "13 pages, 7 figures. Selected for oral presentation at the NeurIPS 2026 Workshop on World Models for High-Stakes Health (WMHS) Replication Package: https://doi.org/10.17605/OSF.IO/AUZVR"
+ },
+ "2610.05043": {
+  "label": "IS3A3 2026",
+  "kind": "Conference",
+  "source": "arXiv journal reference",
+  "statement": "International Symposium on Smart Systems, Algorithms & Applications 2026 (IS3A3 2026), Tezpur Central University, India"
+ },
+ "2610.10571": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Camera-ready version for NeurIPS 2026; minor refinements to figures, tables, and presentation, along with clarifications and corrections"
+ },
+ "2610.05996": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026. 18 pages, 8 figures, 5 tables (11 pages main text, 4 pages appendix)"
+ },
+ "2610.19375": {
+  "label": "NeurIPS 2026 Workshop: World Models in Physical AI",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "9 pages, 2 figures, 2 tables. Accepted at the NeurIPS 2026 Workshop on World Models in Physical AI (WM-PAI)"
+ },
+ "2610.25163": {
+  "label": "J. Chem. Inf. Model. 2026",
+  "kind": "Journal",
+  "source": "arXiv journal reference",
+  "statement": "J. Chem. Inf. Model. 2026"
+ },
+ "2610.33310": {
+  "label": "AAAI 2026 Fall Symposium",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "8 pages, 6 figures, 1 table. Accepted by AAAI 2026 Fall Symposium Series Workshop \"Parsimonious Scientific Machine Learning: Accelerating Scientific Discovery with AI under Data and Compute Constraints\""
+ },
+ "2610.35636": {
+  "label": "CoRL 2026 Workshop: Pretrain to Adapt",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the CoRL 2026 Workshop on Pretrain to Adapt"
+ },
+ "2610.38445": {
+  "label": "NeurIPS 2026 Workshop: Foundation Models for Temporal Systems",
+  "kind": "Workshop",
+  "source": "arXiv journal reference",
+  "statement": "NeurIPS 2026 Workshop: Foundation Models for Temporal Systems: From Forecasting to World Modeling"
+ },
+ "2611.06093": {
+  "label": "ACCV 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to ACCV 2026"
+ },
+ "2611.06247": {
+  "label": "BMVC 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted for publication at the British Machine Vision Conference (BMVC 2026)"
+ },
+ "2611.09302": {
+  "label": "WACV 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "WACV 2027"
+ },
+ "2611.15082": {
+  "label": "CoRL 2026 Workshop: Do Robots Need World Models?",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the CoRL 2026 Workshop \"Do Robots Need World Models?\""
+ },
+ "2611.17146": {
+  "label": "WACV 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to WACV 2027, 11 pages, 3 figures, 6 tables"
+ },
+ "2611.17586": {
+  "label": "NeurIPS 2026 Workshop: GenAI for Health",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "18 pages. Accepted as a poster at the GenAI for Health Workshop at NeurIPS 2026 (non-archival)"
+ },
+ "2611.18868": {
+  "label": "ML4H 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the Machine Learning for Health (ML4H) Symposium 2026, Proceedings track (PMLR 346). 28 pages, 8 figures, 21 tables. v2: author block reformatted per ML4H format check; minor text edits to keep the page limit. Code: https://github.com/hannesill/SLICES/tree/ml4h-2026"
+ },
+ "2611.18979": {
+  "label": "NeurIPS 2026 Workshop: BabyVLM",
+  "kind": "Workshop",
+  "source": "arXiv journal reference",
+  "statement": "NeurIPS 2026 BabyVLM Workshop"
+ },
+ "2611.20458": {
+  "label": "IEEE IoT Magazine 2026",
+  "kind": "Journal",
+  "source": "arXiv author comment",
+  "statement": "8 pages, 4 figures, Accepted for publication in IEEE Internet of Things Magazine, 2026"
+ },
+ "2611.24781": {
+  "label": "NeurIPS 2026 Workshop: PTA",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "9 pages, 6 figures. Accepted to the PTA Workshop at NeurIPS 2026"
+ },
+ "2611.25194": {
+  "label": "WACV 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at WACV 2027"
+ },
+ "2611.30955": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026. 23 pages"
+ },
+ "2611.39709": {
+  "label": "NeurIPS 2026 Workshop: Robot Learning with World Models",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "18 pages, 2 figures, 7 tables. Code, data and per-window scores are in the ancillary files. A 4-page version was accepted at the NeurIPS 2026 Workshop on Robot Learning with World Models (non-archival)"
+ },
+ "2611.41319": {
+  "label": "WACV 2027 Workshop: VisionDocs",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted to the VisionDocs workshop at WACV 2027. Copyright 2027 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media"
+ },
+ "2612.01242": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at NeurIPS 2026 Main Track (poster). 53 pages, 8 figures"
+ },
+ "2612.05238": {
+  "label": "WACV 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted by WACV 2027"
+ },
+ "2612.05651": {
+  "label": "Workshop Computational Intelligence 2026",
+  "kind": "Workshop",
+  "source": "arXiv journal reference",
+  "statement": "Proc. 36. Workshop Computational Intelligence, Berlin (2026) 51-77"
+ },
+ "2612.07580": {
+  "label": "NeurIPS 2026 Workshop: InterpScience",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "InterpScience Workshop at NeurIPS 2026, camera-ready, 17 pages"
+ },
+ "2612.09192": {
+  "label": "AAAI 2027 Workshop: Geometric and Spatial Reasoning",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the AAAI-27 Workshop on Geometric and Spatial Reasoning in Vision-Language Models"
+ },
+ "2612.09657": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at AAAI-27 Main track. Includes technical appendix"
+ },
+ "2612.11450": {
+  "label": "NeurIPS 2026 Workshop: PTA",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "To appear in the 40th Conference on Neural Information Processing Systems (NeurIPS 2026) Workshop: PTA: From Pretrained Representations to Acting Agents"
+ },
+ "2612.19163": {
+  "label": "NeurIPS 2026",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to NeurIPS 2026. 34 pages, 2 figures"
+ },
+ "2612.20098": {
+  "label": "IEEE TGRS 2027",
+  "kind": "Journal",
+  "source": "Crossref",
+  "statement": "IEEE Transactions on Geoscience and Remote Sensing (2027)"
+ },
+ "2612.21055": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted to AAAI 2027 (main track). Extended version with appendix"
+ },
+ "2612.22331": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted by 2027 AAAI"
+ },
+ "2612.24160": {
+  "label": "ICML 2026 Workshop: Offline Datasets to Online Adaptation",
+  "kind": "Workshop",
+  "source": "arXiv author comment",
+  "statement": "10 pages, 2 figures. Accepted at the ICML 2026 Workshop on Decision-Making from Offline Datasets to Online Adaptation: Black-Box Optimization to Reinforcement Learning"
+ },
+ "2612.26477": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). Author-accepted manuscript with technical supplement. 14 pages"
+ },
+ "2612.26644": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at AAAI 2027 (Main Technical Track). 22 pages, 6 figures (includes full technical appendix). Code: https://github.com/AAU-Multimodal-Reasoning-Research-Group/phasejepa"
+ },
+ "2612.26681": {
+  "label": "AAAI 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at AAAI 2027 (Main Technical Track). 15 pages, 4 figures (includes full technical appendix). Code and benchmarks: https://github.com/AAU-Multimodal-Reasoning-Research-Group/context-as-action"
+ },
+ "2612.29447": {
+  "label": "ICLR 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "ICLR 2027"
+ },
+ "2612.32755": {
+  "label": "ICLR 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Accepted at ICLR 2027. 30 pages (10 pages main text), 4 figures, 21 tables"
+ },
+ "2612.35332": {
+  "label": "ICLR 2027",
+  "kind": "Conference",
+  "source": "arXiv author comment",
+  "statement": "Published as a conference paper at ICLR 2027. 29 pages, 7 figures, 17 tables"
+ }
+}

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "2301.08243",
+    "version": 3,
+    "question": {
+      "text": "Which parts of an image should I-JEPA hide or show to learn what the image depicts?",
+      "quote": "A core design choice to guide I-JEPA towards producing semantic representations is the masking strategy; specifically, it is crucial to (a) sample target blocks with sufficiently large scale (semantic), and to (b) use a sufficiently informative (spatially distributed) context block."
+    },
+    "bullets": [
+      {
+        "text": "I-JEPA uses one context block to predict the features of several other blocks in the same image.",
+        "quote": "from a single context block, predict the representations of various target blocks in the same image."
+      },
+      {
+        "text": "The authors identify two key choices: large target blocks and context spread across the image.",
+        "quote": "it is crucial to (a) sample target blocks with sufficiently large scale (semantic), and to (b) use a sufficiently informative (spatially distributed) context block."
+      },
+      {
+        "text": "Training a ViT-Huge/14 on ImageNet took under 72 hours on 16 A100 GPUs.",
+        "quote": "we train a ViT-Huge/14 on ImageNet using 16 A100 GPUs in under 72 hours"
+      }
+    ]
+  },
+  {
+    "id": "2307.12698",
+    "version": 1,
+    "question": {
+      "text": "Can one encoder learn both what objects are and how they move?",
+      "quote": "We unify the two approaches and introduce MC-JEPA, a joint-embedding predictive architecture and self-supervised learning approach to jointly learn optical flow and content features within a shared encoder"
+    },
+    "bullets": [
+      {
+        "text": "MC-JEPA trains a shared encoder to estimate motion through optical flow and learn visual content features.",
+        "quote": "MC-JEPA, a joint-embedding predictive architecture and self-supervised learning approach to jointly learn optical flow and content features within a shared encoder"
+      },
+      {
+        "text": "The authors report that the two tasks help each other and that the content features capture motion.",
+        "quote": "the optical flow estimation objective and the self-supervised learning objective; benefit from each other and thus learn content features that incorporate motion information."
+      }
+    ]
+  },
+  {
+    "id": "2311.15830",
+    "version": 3,
+    "question": {
+      "text": "How should A-JEPA change which parts of an audio spectrogram it hides as training progresses?",
+      "quote": "We find it beneficial to transfer random block masking into time-frequency aware masking in a curriculum manner"
+    },
+    "bullets": [
+      {
+        "text": "A-JEPA uses visible spectrogram patches to predict the features of selected regions.",
+        "quote": "our A-JEPA encodes visible audio spectrogram patches with a curriculum masking strategy via context encoder, and predicts the representations of regions sampled at well-designed locations."
+      },
+      {
+        "text": "A separate target encoder sees the entire spectrogram to produce the features A-JEPA must predict.",
+        "quote": "The target representations of those regions are extracted by the exponential moving average of context encoder, \\emph{i.e.}, target encoder, on the whole spectrogram."
+      },
+      {
+        "text": "The authors found it helpful to start by hiding random blocks, then choose blocks based on time and frequency.",
+        "quote": "We find it beneficial to transfer random block masking into time-frequency aware masking in a curriculum manner"
+      }
+    ]
+  },
+  {
+    "id": "2403.00504",
+    "version": 1,
+    "question": {
+      "text": "Can JEPA predict what happens when the whole image changes in brightness, rather than just predict missing regions?",
+      "quote": "While previously limited to predicting missing parts of an input, we explore how to generalize the JEPA prediction task to a broader set of corruptions. We introduce Image World Models, an approach that goes beyond masked image modeling and learns to predict the effect of global photometric transformations in latent space."
+    },
+    "bullets": [
+      {
+        "text": "Image World Models predict how a change in lighting or color across an image affects its learned features.",
+        "quote": "We introduce Image World Models, an approach that goes beyond masked image modeling and learns to predict the effect of global photometric transformations in latent space."
+      },
+      {
+        "text": "The authors identify three factors that matter: what information the model receives, how hard the prediction is and the model’s capacity.",
+        "quote": "We study the recipe of learning performant IWMs and show that it relies on three key aspects: conditioning, prediction difficulty, and capacity."
+      },
+      {
+        "text": "The model can learn features that stay the same under a transformation or change in step with it.",
+        "quote": "learning with an IWM allows one to control the abstraction level of the learned representations, learning invariant representations such as contrastive methods, or equivariant representations such as masked image modelling."
+      }
+    ]
+  },
+  {
+    "id": "2404.08471",
+    "version": 1,
+    "question": {
+      "text": "Can predicting video features alone teach a model to recognize both motion and appearance?",
+      "quote": "This paper explores feature prediction as a stand-alone objective for unsupervised learning from video and introduces V-JEPA, a collection of vision models trained solely using a feature prediction objective, without the use of pretrained image encoders, text, negative examples, reconstruction, or other sources of supervision. The models are trained on 2 million videos collected from public datasets and are evaluated on downstream image and video tasks. Our results show that learning by predicting video features leads to versatile visual representations that perform well on both motion and appearance-based tasks"
+    },
+    "bullets": [
+      {
+        "text": "V-JEPA trains only on feature prediction, without pretrained image encoders, text or reconstruction.",
+        "quote": "V-JEPA, a collection of vision models trained solely using a feature prediction objective, without the use of pretrained image encoders, text, negative examples, reconstruction, or other sources of supervision."
+      },
+      {
+        "text": "After training on 2 million videos from public datasets, the authors tested the models on both images and videos.",
+        "quote": "The models are trained on 2 million videos collected from public datasets and are evaluated on downstream image and video tasks."
+      },
+      {
+        "text": "With the model’s weights frozen, the learned features worked well for both motion and appearance tasks.",
+        "quote": "perform well on both motion and appearance-based tasks, without adaption of the model's parameters; e.g., using a frozen backbone."
+      }
+    ]
+  },
+  {
+    "id": "2506.09985",
+    "version": 1,
+    "question": {
+      "text": "Can V-JEPA 2-AC use a picture of the goal to plan how a robot arm should pick up and place an object?",
+      "quote": "We deploy V-JEPA 2-AC zero-shot on Franka arms in two different labs and enable picking and placing of objects using planning with image goals."
+    },
+    "bullets": [
+      {
+        "text": "The team first trained V-JEPA 2 without action inputs on images and over a million hours of internet video.",
+        "quote": "We first pre-train an action-free joint-embedding-predictive architecture, V-JEPA 2, on a video and image dataset comprising over 1 million hours of internet video."
+      },
+      {
+        "text": "They then trained V-JEPA 2-AC to account for robot actions using under 62 hours of unlabeled Droid videos.",
+        "quote": "post-training a latent action-conditioned world model, V-JEPA 2-AC, using less than 62 hours of unlabeled robot videos from the Droid dataset."
+      },
+      {
+        "text": "Franka arms in two labs picked up and placed objects without task-specific training or data collection from those robots in either lab.",
+        "quote": "We deploy V-JEPA 2-AC zero-shot on Franka arms in two different labs and enable picking and placing of objects using planning with image goals. Notably, this is achieved without collecting any data from the robots in these environments, and without any task-specific training or reward."
+      }
+    ]
+  },
+  {
+    "id": "2511.08544",
+    "version": 3,
+    "question": {
+      "text": "What distribution should JEPA embeddings follow to minimize prediction errors on later tasks?",
+      "quote": "First, we identify the isotropic Gaussian as the optimal distribution that JEPAs' embeddings should follow to minimize downstream prediction risk."
+    },
+    "bullets": [
+      {
+        "text": "The authors’ theory points to an isotropic Gaussian, a distribution with the same spread in every direction.",
+        "quote": "we identify the isotropic Gaussian as the optimal distribution that JEPAs' embeddings should follow to minimize downstream prediction risk."
+      },
+      {
+        "text": "LeJEPA adds a penalty called SIGReg to the prediction loss to steer embeddings toward that distribution.",
+        "quote": "Second, we introduce a novel objective--{\\bf Sketched Isotropic Gaussian Regularization} (SIGReg)--to constrain embeddings to reach that ideal distribution. Combining the JEPA predictive loss with SIGReg yields LeJEPA"
+      },
+      {
+        "text": "After ImageNet-1k pretraining, LeJEPA scored 79% in a linear evaluation with the ViT-H/14 backbone frozen.",
+        "quote": "using imagenet-1k for pretraining and linear evaluation with frozen backbone, LeJEPA reaches 79\\% with a ViT-H/14."
+      }
+    ]
+  },
+  {
+    "id": "2512.10942",
+    "version": 2,
+    "question": {
+      "text": "Can VL-JEPA predict the meaning of a text without generating it token by token?",
+      "quote": "Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts. By learning in an abstract representation space, the model focuses on task-relevant semantics while abstracting away surface-level linguistic variability."
+    },
+    "bullets": [
+      {
+        "text": "VL-JEPA predicts a vector representing the target text. A lightweight decoder turns that vector into words only when needed.",
+        "quote": "At inference time, a lightweight text decoder is invoked only when needed to translate VL-JEPA predicted embeddings into text."
+      },
+      {
+        "text": "Selective decoding used about 35% as many decoding operations as uniform decoding, with similar performance.",
+        "quote": "VL-JEPA natively supports selective decoding that reduces the number of decoding operations by 2.85x while maintaining similar performance compared to non-adaptive uniform decoding."
+      },
+      {
+        "text": "Across eight video classification and eight video retrieval datasets, VL-JEPA scored higher on average than CLIP, SigLIP2 and Perception Encoder.",
+        "quote": "On eight video classification and eight video retrieval datasets, the average performance VL-JEPA surpasses that of CLIP, SigLIP2, and Perception Encoder."
+      }
+    ]
+  },
+  {
+    "id": "2612.16795",
+    "version": 1,
+    "question": {
+      "text": "Does QuadGlyph-JEPA earn higher stock returns when each market image is paired with its own target instead of a shuffled one?",
+      "quote": "The aligned JEPA earns +3.0%, trails the shuffled control (95% block-bootstrap interval for the difference [-15.9%, -0.3%]), and ranks at the 15th percentile of random entry."
+    },
+    "bullets": [
+      {
+        "text": "QuadGlyph-JEPA uses three quarters of a market image to predict the embedding of the fourth.",
+        "quote": "We study QuadGlyph-JEPA, a patch-mixer encoder pretrained to predict the embedding of one quadrant of a deterministic four-quadrant market image from the other three."
+      },
+      {
+        "text": "On the primary equity panel, the correctly paired model returned 3.0%, less than the shuffled-target control.",
+        "quote": "Each arm drives a self-financing portfolio on 100 listed U.S. equities from September 2024 to December 2026, with an external panel of 30 non-U.S. ADRs. The numerical model earns the highest primary-panel return among the arms (+22.6%, Sharpe 0.88), though equal-weight buy-and-hold earns more (+30.4%). The aligned JEPA earns +3.0%, trails the shuffled control"
+      },
+      {
+        "text": "Correct pairing showed no detectable benefit on daily stock data, but it helped in a simulation with a deliberately added signal.",
+        "quote": "a planted-signal simulation with the same loss weights recovers a +0.036 ROC-AUC alignment benefit that shrinks as numerical features become redundant. On daily listed-equity data, example-level target pairing adds no detectable value."
+      }
+    ]
+  },
+  {
+    "id": "2612.23371",
+    "version": 1,
+    "question": {
+      "text": "Does adding a frozen V-JEPA predictor to the video encoder help forecast which surgical step will be underway?",
+      "quote": "Latent world models such as V-JEPA pair a video encoder with a predictor trained to fill in masked regions in representation space. We ask whether the frozen predictor of a general-purpose video model carries information about how a surgical procedure will unfold, beyond the encoder and beyond the procedure's own script."
+    },
+    "bullets": [
+      {
+        "text": "Between GraSP folds 1 and 2, adding V-JEPA 2.1’s future predictions to the encoder changed macro-F1 by under one point at every forecast time. The primary comparison was inconclusive.",
+        "quote": "On GraSP (13 robot-assisted radical prostatectomies, 21 steps), we anticipate the step under way 30 s, 2, 5 and 10 min ahead. Attentive probes with one shared recipe read four frozen feature sets: V-JEPA 2.1 encoder tokens, encoder plus predicted future tokens, a token-matched control with predictor outputs at observed positions, and InternVideo2. They are compared with label-only workflow priors that use the recognized or the ground-truth current step, under a decision rule fixed before probe training (exact paired sign-flip tests over procedures). On fold 1 $\\leftrightarrow$ fold 2, future predictor tokens change macro-F1 by less than one point at every horizon, as does the token-matched control. The primary comparison is inconclusive."
+      },
+      {
+        "text": "The best label-only baseline that knew the true current step led all frozen video models at 30 seconds and 2 minutes. Comparisons at 5 and 10 minutes were inconclusive.",
+        "quote": "No frozen video arm beats the best label-only prior that knows the current step, which leads by at least 26 and 12 points at 30 s and 2 min. From 5 min the comparison is inconclusive. Post hoc, given the ground-truth current step and its timing, video features add about 7 points at 5 and 10 min and then beat the prior."
+      },
+      {
+        "text": "In a follow-up analysis, adding video to the true current step and its timing gained about 7 points at 5 and 10 minutes, beating the label-only model.",
+        "quote": "Post hoc, given the ground-truth current step and its timing, video features add about 7 points at 5 and 10 min and then beat the prior."
+      }
+    ]
+  },
+  {
+    "id": "2612.24096",
+    "version": 1,
+    "question": {
+      "text": "How can a solar forecast link cloud motion to later changes in power when the delay varies?",
+      "quote": "Short-term solar forecasting requires understanding how cloud dynamics influence subsequent changes in irradiance and photovoltaic power. Although multimodal self supervised learning exploits complementary visual and numerical observations, existing objectives often emphasize visual reconstruction or concurrent modal agreement rather than future solar state transitions. The joint embedding predictive architecture (JEPA) enables predictive learning of state transitions, yet identifying future targets that reflect the causal influence of cloud dynamics remains challenging. Variable delays between cloud evolution and solar responses further introduce supervision noise under fixed temporal correspondence."
+    },
+    "bullets": [
+      {
+        "text": "SolarJEPA uses cloud motion to predict future solar conditions and matches cloud features to subsequent changes.",
+        "quote": "SolarJEPA conditions latent prediction on cloud dynamics and jointly aligns cloud representations with subsequent solar state transitions, guiding visual learning toward cloud motions relevant to future solar changes."
+      },
+      {
+        "text": "To account for uncertain timing, it also pairs cloud observations with nearby changes and weights those pairs by time.",
+        "quote": "A temporally weighted alignment objective further incorporates nearby cloud and transition pairs, mitigating supervision noise from uncertain temporal correspondence."
+      },
+      {
+        "text": "Tests on three benchmarks cover forecasts with all inputs, forecasts with missing inputs and transfer between sites.",
+        "quote": "Experiments on three benchmarks demonstrate the advantages of SolarJEPA across full-modality forecasting, missing-input forecasting, and cross-site transfer."
+      }
+    ]
+  },
+  {
+    "id": "2612.24160",
+    "version": 1,
+    "question": {
+      "text": "In Pokémon Red, does freezing a pretrained JEPA encoder earn more reward from unfamiliar starting states than fine-tuning it?",
+      "quote": "We study self-supervised pretraining for reinforcement learning in a long-horizon, partially-observable environment (Pokemon Red). A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO. On 48 held-out starting states never seen during training, frozen JEPA outperforms generic vision pretraining (DINOv3), random initialization, and full-encoder fine-tuning by 2--8$\\times$ in cumulative reward."
+    },
+    "bullets": [
+      {
+        "text": "JEPA learns from screen pixels and game memory in recorded play. The PPO agent then uses those features without updating the encoder.",
+        "quote": "A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO."
+      },
+      {
+        "text": "Across 48 unseen starts, frozen JEPA earned 2–8 times the cumulative reward of DINOv3, random initialization or full-encoder fine-tuning.",
+        "quote": "On 48 held-out starting states never seen during training, frozen JEPA outperforms generic vision pretraining (DINOv3), random initialization, and full-encoder fine-tuning by 2--8$\\times$ in cumulative reward."
+      },
+      {
+        "text": "With DINOv3 initialization, JEPA had a similar mean score to DreamerV3 on unfamiliar states, with about one-fifth the standard deviation across seeds.",
+        "quote": "Initializing JEPA from DINOv3 weights yields OOD performance comparable in mean to end-to-end DreamerV3 ($4.48 \\pm 0.15$ vs $4.19 \\pm 0.80$), with $\\sim 5\\times$ lower cross-seed standard deviation"
+      }
+    ]
+  },
+  {
+    "id": "2612.24257",
+    "version": 1,
+    "question": {
+      "text": "Across 24 simulated RoboMemArena tasks, how close can a robot predicting ahead without goal images get to one given visual subgoals?",
+      "quote": "Across 24 simulated RoboMemArena tasks (seed 42, paired evaluation), we test how closely goal-free internalized foresight approaches calibrated visual-subgoal ceilings on $\\pi_{0.5}$."
+    },
+    "bullets": [
+      {
+        "text": "Foresight-JEPA learns to predict frozen V-JEPA 2-AC features ten steps ahead. The robot discards the training decoder when it acts.",
+        "quote": "we append 16 block-causal prospective queries ($B\\to F\\to A$, Foresight-JEPA) trained only to forecast offline $t+10$ frozen V-JEPA 2-AC latents via a decoder discarded at rollout."
+      },
+      {
+        "text": "Across 2,400 matched starts, Foresight-JEPA completed 39.29% of tasks, 5.17 percentage points above Stage-Text.",
+        "quote": "Over 2,400 matched starts, goal-free Foresight-JEPA reaches 39.29% terminal success (63.96% stage completion), beating Stage-Text by +5.17 pp"
+      },
+      {
+        "text": "Foresight-JEPA trailed the RGB-L2 goal-image control by 2.54 points but ran 10.9% faster. Pooling or autoencoding goals gave no reliable gain over RGB-L2.",
+        "quote": "Auditing four oracle-goal controls (RGB, RGB-L2, Pooled, Full) exposes a ~190x token-norm confound (197.92 vs. 1.06): per-token $\\ell_2$ divisive normalization (RGB-L2) alone captures +9.58 pp to reach 41.83%, while pooling (42.04%) and visible-goal autoencoding (Full, 42.88%, +1.04 pp) add no reliable gain. Against RGB-L2, Foresight-JEPA retains 93.9% of terminal success (-2.54 pp overall; -2.15 pp same-device), runs 10.9% faster, and eliminates the 73.57 ms stage-change spike."
+      }
+    ]
+  },
+  {
+    "id": "2612.24306",
+    "version": 1,
+    "question": {
+      "text": "How can JEPA choose which parts of a 360° panorama to hide as prediction difficulty changes during training?",
+      "quote": "conventional planar masking overlooks the spherical geometry and spatially varying prediction difficulty of 360-degree panoramas. We find that, unlike the content-dependent difficulty patterns observed in ordinary images, panoramas with diverse scene contents and layouts exhibit a shared position-dependent difficulty structure. This structure persists when scene content is relocated through spherical rotations, yet evolves as training progresses, motivating adaptive rather than random target selection."
+    },
+    "bullets": [
+      {
+        "text": "Different panoramas share a pattern of hard-to-predict locations. It persists when scenes rotate but changes during training.",
+        "quote": "panoramas with diverse scene contents and layouts exhibit a shared position-dependent difficulty structure. This structure persists when scene content is relocated through spherical rotations, yet evolves as training progresses"
+      },
+      {
+        "text": "SphereShift-JEPA maps past prediction errors onto a sphere and shifts masks toward harder regions.",
+        "quote": "we aggregate historical latent prediction discrepancies across panoramas to construct a continuously updated spherical difficulty field. Based on this field, we propose SphereShift-JEPA, a geometry-aware self-supervised post-training framework that constructs spherical masks and uses local spherical gradients to guide mask shifting toward increasingly challenging regions."
+      },
+      {
+        "text": "Compared with I-JEPA given equal post-training, SphereShift-JEPA reduced depth error (RMSE) by 25.2% and surface normal error (MAE) by 32.4%.",
+        "quote": "Extensive experiments demonstrate substantial improvements over equally post-trained I-JEPA, reducing depth RMSE by 25.2% and surface normal MAE by 32.4%."
+      }
+    ]
+  },
+  {
+    "id": "2612.24874",
+    "version": 1,
+    "question": {
+      "text": "How can a JEPA world model represent each physical factor in a separate coordinate when rotations can mix them together?",
+      "quote": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis."
+    },
+    "bullets": [
+      {
+        "text": "AP-JEPA separates the choice of which features to retain from the task of aligning coordinates with factors that change at different rates.",
+        "quote": "we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales."
+      },
+      {
+        "text": "Nonlinear encoders can still pick spurious features, such as a slow factor squared. PairSIGReg addresses this by constraining consecutive embeddings together.",
+        "quote": "However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum."
+      },
+      {
+        "text": "On frozen I-JEPA and V-JEPA, reducing cross-talk raised single-coordinate R² from about 0.10 to 0.81 without changing overall linear readout performance.",
+        "quote": "Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$."
+      }
+    ]
+  }
+]

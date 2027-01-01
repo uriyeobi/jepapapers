@@ -1,0 +1,23 @@
+# Papers labelled for the Explorer. One arXiv ID per line.
+# Well-known papers used as anchors
+2301.08243
+2404.08471
+2506.09985
+2511.08544
+2603.19312
+2311.15830
+2512.10942
+2603.16281
+2609.04261
+2405.08679
+# Varied papers: other modalities, frozen targets, text, planning, studies and theory
+2610.01947
+2611.31849
+2611.20593
+2609.14561
+2609.32193
+2607.29393
+2608.12944
+2604.16585
+2509.24317
+2611.12137

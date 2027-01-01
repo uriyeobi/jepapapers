@@ -1,0 +1,8578 @@
+{
+ "2211.10831": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2301.08243": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2306.02572": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2307.12698": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2308.10135": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2309.16014": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2311.15153": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2311.15830": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2404.08471": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2403.00504": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2403.18843": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Audio"
+  ]
+ },
+ "2403.06432": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2403.11772": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2404.16432": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2407.10311": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2405.05097": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2405.08679": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2405.10093": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2405.17995": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2406.04853": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2406.09294": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2406.12913": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2407.03475": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2407.10733": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2408.02514": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2408.07514": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2408.11318": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2409.04081": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2409.05929": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2409.10045": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2409.15803": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2409.19407": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2410.03755": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2410.13867": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2410.05016": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2410.05203": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2410.06957": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2410.08559": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2410.10773": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2410.19560": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2411.02914": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2411.16695": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2411.14808": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2411.19806": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2412.05333": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2412.10925": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2412.14123": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2501.03005": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2501.04969": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2501.14622": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2502.01684": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2502.03933": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2502.04892": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2502.14819": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2502.18056": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2503.05774": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Structured"
+  ]
+ },
+ "2503.01411": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2503.06380": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2504.01928": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2504.03169": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2504.10512": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2504.12721": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2504.14151": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2504.16140": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2504.16591": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2505.03176": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2505.14543": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2506.14782": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2506.09985": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image",
+   "Video",
+   "Action"
+  ]
+ },
+ "2506.14373": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2507.00028": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2506.16216": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2506.18194": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2506.18220": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2506.20795": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2507.02915": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2507.01080": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2507.03633": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2507.15216": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2507.17958": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2507.18424": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2507.19781": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2507.20491": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2508.02829": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2508.10489": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2509.06831": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2509.14252": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2509.12249": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2509.13349": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2509.12193": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2509.15470": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Image",
+   "Structured"
+  ]
+ },
+ "2509.19453": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2509.23238": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2509.24317": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2509.25449": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2510.00739": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2510.00974": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2510.01502": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2510.02311": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2510.03706": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2510.05949": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2510.16240": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2510.21840": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2511.05622": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2511.08544": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2511.09675": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2511.09783": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2511.10894": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2511.16333": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2511.16567": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2511.17354": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2511.18424": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "3D"
+  ]
+ },
+ "2511.23428": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2512.06232": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2512.07168": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2512.10942": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video",
+   "Language"
+  ]
+ },
+ "2512.13684": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2512.15885": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2512.19171": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2512.19605": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2512.21881": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2601.00844": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2512.24497": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2601.00366": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2601.01577": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2601.03665": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2601.06212": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2601.09524": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2601.10592": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2601.14354": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2601.15891": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2601.17216": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2601.19822": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2601.20154": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2601.20190": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.07000": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2601.22032": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2601.22128": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.09040": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2602.00653": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2602.07016": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2602.01456": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2602.02093": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.02620": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2602.03604": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video",
+   "Action"
+  ]
+ },
+ "2602.04643": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.05638": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2602.09985": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.10098": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2603.00049": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Structured"
+  ]
+ },
+ "2602.11322": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2602.11389": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2602.11832": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2602.12245": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2602.12540": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2602.13507": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2602.14672": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2602.14771": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2602.17162": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.18532": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2602.18639": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2602.19322": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2603.13265": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2602.22617": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2602.22631": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2602.23058": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2603.02263": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2603.02650": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2603.06999": {
+  "decision": "hold",
+  "readings": 2
+ },
+ "2603.07083": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2603.11417": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2603.12231": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2603.13227": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2603.19312": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2603.13943": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2603.14131": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2603.14482": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2603.15553": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2603.15916": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2603.16281": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2604.03266": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2603.19100": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2603.20048": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2603.20111": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Theory",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2603.20327": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2603.21340": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2603.22281": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2603.22649": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2603.23308": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Language",
+   "3D"
+  ]
+ },
+ "2603.24327": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "3D"
+  ]
+ },
+ "2603.25216": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "2603.25841": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2603.25981": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2603.29796": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2603.29966": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2604.00383": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2604.00394": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2604.01349": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2604.08065": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2604.09877": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2604.10591": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2604.11364": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2604.13518": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.05173": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2604.16086": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2604.16585": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2604.17228": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2604.17651": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2604.21046": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2604.22618": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2604.23336": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2604.23670": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2604.27411": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2604.27743": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2605.00126": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2605.00412": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2605.00933": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2605.03245": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2605.04943": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2605.05586": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2605.06388": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2605.06582": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2605.07554": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2605.09241": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2605.10840": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2605.11130": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2605.11304": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2605.12241": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2605.13013": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2605.13904": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2605.14120": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2605.14171": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2605.14759": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2605.15394": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2605.15466": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2605.15618": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2605.17165": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2605.17671": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2605.20107": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2605.20811": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2605.20901": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2605.20904": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2605.21075": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2605.23045": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.00003": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2605.24631": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.00091": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2605.25313": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2605.26383": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2605.26900": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2605.27304": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2605.27734": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2606.20627": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2605.31068": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2605.31111": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2605.31580": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2606.00662": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.00694": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2606.00706": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.01372": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2606.01443": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.01520": {
+  "decision": "hold",
+  "readings": 2
+ },
+ "2606.01909": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2606.02572": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Unclear",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.03180": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2606.03490": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2606.03787": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.05328": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2606.05700": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.06219": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2606.06373": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.06631": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2606.07031": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.07687": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.07770": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.08164": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2606.09936": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2606.09311": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2606.09646": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.11500": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2606.12471": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2606.11860": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.12688": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2606.12979": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.13315": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2606.13856": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2606.14380": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.14813": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.14957": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.16076": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.16595": {
+  "decision": "exclude",
+  "readings": 3
+ },
+ "2606.20707": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2606.17603": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2606.18688": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.19398": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2606.20104": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2606.21775": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2606.22089": {
+  "decision": "hold",
+  "readings": 2
+ },
+ "2606.28383": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.23256": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2606.23444": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2606.25225": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Audio"
+  ]
+ },
+ "2606.26217": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2606.26410": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action",
+   "3D"
+  ]
+ },
+ "2606.27014": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2606.28127": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2606.28446": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2606.29723": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2606.30068": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2606.31232": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2606.31495": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2606.31736": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2607.00277": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2607.00288": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2607.00514": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video",
+   "3D"
+  ]
+ },
+ "2607.00836": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2607.00889": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2607.00958": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.01145": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.01400": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2607.01537": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2607.02604": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2607.15295": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Audio"
+  ]
+ },
+ "2607.03144": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2607.03558": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2607.09749": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2607.04044": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2607.04139": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.04500": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2607.04978": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2607.05238": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2607.06629": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.07127": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.07545": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2607.16274": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2607.08312": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2607.08465": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.09798": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.09024": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2607.09078": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2607.09205": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2607.11962": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2607.11064": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.11772": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Audio",
+   "Action",
+   "3D"
+  ]
+ },
+ "2607.11998": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2607.12962": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2607.13612": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "LeJEPA",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2607.13651": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2607.16314": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Unclear",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2607.14537": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "Audio"
+  ]
+ },
+ "2607.15492": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2607.16350": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.16681": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.17574": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2607.18412": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.21644": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2607.20202": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.22000": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio",
+   "Action"
+  ]
+ },
+ "2607.22149": {
+  "decision": "hold",
+  "readings": 3
+ },
+ "2607.22351": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.22430": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "LeJEPA",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2607.23531": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2607.23969": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2607.24485": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Other"
+  ]
+ },
+ "2607.25337": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2607.26196": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2607.26600": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2607.28443": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.28868": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2607.29031": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2607.29180": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2607.29393": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2608.00114": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.00491": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.00591": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2608.01049": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.01336": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.01926": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.02208": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2608.03597": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.04060": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.20277": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2608.04378": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2608.04381": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.05437": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.05523": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.05720": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.05774": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2608.05928": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.06062": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2608.06799": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.07409": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.12398": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2608.09381": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2608.10222": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.10566": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.10780": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2608.11142": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.12050": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2609.05461": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.12748": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2608.12939": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.12944": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio",
+   "Structured"
+  ]
+ },
+ "2608.13489": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.13621": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2608.14186": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.14763": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.15456": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2608.15651": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2608.16955": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2608.16287": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.17178": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.17496": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.17542": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.18401": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.18746": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.19084": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2608.19085": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.20065": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2608.20516": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.20974": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.21160": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.13956": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2608.22358": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.22583": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2608.22642": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.22764": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.23070": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2609.25036": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2608.24044": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2608.24093": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2608.25674": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2608.26354": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.29555": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2608.27367": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.27395": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.28216": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2608.28787": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2608.29029": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2608.29434": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Action",
+   "3D"
+  ]
+ },
+ "2608.29904": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.30378": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2608.30974": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2608.30975": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2608.31048": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.00956": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2609.01041": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2609.01551": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.04261": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.04264": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.03565": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.04851": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2609.06652": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.07915": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2609.08250": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.08509": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.09630": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.09757": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.10464": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.10506": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.11445": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2609.12441": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.13595": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2609.13845": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2609.14561": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Other"
+  ]
+ },
+ "2609.15770": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "2609.16551": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.16778": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2609.17029": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.17068": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2609.31657": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.18462": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.18562": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.18663": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2609.19483": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2609.31680": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.20800": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2609.21379": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.21656": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2609.21906": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2609.22674": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2609.23269": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2609.23881": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.23983": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.24385": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Other"
+  ]
+ },
+ "2609.24749": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.25541": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.26299": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.27455": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "I-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.29376": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.29403": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.30214": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.30264": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.30436": {
+  "decision": "exclude",
+  "readings": 3
+ },
+ "2609.31024": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio",
+   "Structured"
+  ]
+ },
+ "2609.31161": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.31313": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.31868": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.32193": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2609.32481": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2609.32512": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2609.32517": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2609.32592": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.32779": {
+  "decision": "hold",
+  "readings": 3
+ },
+ "2609.32908": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2609.32921": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.32928": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.33000": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.33110": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2609.33148": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.33347": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.33487": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Targets",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.33497": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.33563": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2609.33698": {
+  "decision": "hold",
+  "readings": 2
+ },
+ "2609.33940": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.30160": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.34085": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.34375": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.34407": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Audio",
+   "Language"
+  ]
+ },
+ "2609.34715": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.35138": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2609.35288": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2609.35341": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2609.35473": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.35603": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.36305": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.36366": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.23896": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.36438": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.36471": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2609.36833": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2609.36952": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2609.36985": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.37250": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2609.37378": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2609.37441": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2609.37798": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Audio"
+  ]
+ },
+ "2609.38926": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.38927": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2609.39235": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2609.40129": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.00368": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.00722": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.00727": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.00976": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2610.01373": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.01947": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2610.02344": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image",
+   "Structured"
+  ]
+ },
+ "2610.02860": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.02864": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.02922": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.03106": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.03137": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.03374": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.03587": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.04585": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.04778": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.06965": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.05043": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2610.05240": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2610.05409": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.05543": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.07006": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.07025": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.10571": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.05731": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2610.05996": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.06008": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Other"
+  ]
+ },
+ "2610.06805": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.07355": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.07540": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.08192": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Audio"
+  ]
+ },
+ "2610.08400": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2610.09048": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.09194": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2610.09457": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Theory",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2610.09940": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.10515": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.11704": {
+  "decision": "exclude",
+  "readings": 3
+ },
+ "2610.12185": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2610.12349": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Theory",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.12407": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.12818": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.00044": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.13237": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2610.13315": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.13912": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.14324": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.14400": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.40662": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2610.14871": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.15267": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.15429": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.15556": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.15891": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2610.23968": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Unclear",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.17584": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.17625": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.19375": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.19411": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.19557": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.19683": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.20904": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.23982": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2610.21915": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2610.21922": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.21985": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.22792": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2610.23127": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.23615": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.24619": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.24681": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Audio"
+  ]
+ },
+ "2610.25163": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.25296": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2610.26179": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.26780": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.27364": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2610.27851": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.27890": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.27921": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.28074": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.28458": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2610.28483": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.28519": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Other"
+  ]
+ },
+ "2610.29061": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.29246": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action",
+   "3D"
+  ]
+ },
+ "2610.29385": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2610.29528": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.30120": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.30724": {
+  "decision": "hold",
+  "readings": 3
+ },
+ "2610.31194": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.31762": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.32067": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2610.32562": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2610.32657": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.33310": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.34033": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2610.35636": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2610.36121": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.18668": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2610.36493": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Structured"
+  ]
+ },
+ "2610.36662": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Unclear",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2610.36743": {
+  "decision": "exclude",
+  "readings": 3
+ },
+ "2610.36877": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.37391": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.37963": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.38445": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.38508": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2610.39302": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2610.40280": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2610.40356": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.27272": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2610.41130": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.00241": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.00427": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.02489": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.04392": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.04571": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2611.05570": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.05577": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.05847": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.06093": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.06247": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.06901": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.08156": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.08989": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.09058": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.09302": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Core",
+  "idea": "Architecture",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.10806": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.12137": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2611.12732": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.13572": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.14420": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.14496": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.14961": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.15082": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.15125": {
+  "decision": "hold",
+  "readings": 2
+ },
+ "2611.15143": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.16182": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2611.16534": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.16579": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.16639": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.17031": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2611.17146": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.17529": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2611.17586": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.17831": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2611.17905": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.18097": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.18868": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.18979": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.19183": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.19542": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Other"
+  ]
+ },
+ "2611.19771": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "3D"
+  ]
+ },
+ "2611.20458": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.20510": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.20575": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.20593": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2611.20916": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language"
+  ]
+ },
+ "2611.21596": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.21846": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.21882": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.22077": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.22470": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.22483": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2611.22537": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.22686": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.22981": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.23492": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.23578": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.23608": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.24062": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2611.24409": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.24778": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.24781": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.25172": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2611.25194": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.25347": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.25415": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.25671": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.25679": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.25927": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.26825": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.35007": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.19092": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2612.27688": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.27124": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.27149": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.27173": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.27299": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.27515": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.27516": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.27638": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.27871": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.28175": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2611.28350": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.28485": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.28508": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2611.28978": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2611.29096": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2611.29167": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "3D"
+  ]
+ },
+ "2611.29453": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.29609": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.29856": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2611.30516": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2611.30530": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2611.30659": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.30891": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.30955": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.31575": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2611.31836": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.31849": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "3D"
+  ]
+ },
+ "2611.31910": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.32113": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2611.32811": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.32825": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2611.38023": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2611.34509": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.34830": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.35067": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "2611.35136": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.35165": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2611.36561": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2611.36798": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.37579": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Audio",
+   "Action"
+  ]
+ },
+ "2611.38780": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.39342": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.39434": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.39709": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.39990": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Theory",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2611.40012": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2611.40377": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2611.40543": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.40608": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2611.41001": {
+  "decision": "exclude",
+  "readings": 3
+ },
+ "2611.41017": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2611.41048": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2611.41120": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2611.41220": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2611.41299": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2611.41319": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2611.41536": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2611.41561": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2611.41696": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2612.11122": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.01209": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2612.01242": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Language"
+  ]
+ },
+ "2612.08144": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.03235": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.04116": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.04158": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2612.04640": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.04983": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.05238": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.05262": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.05651": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Action"
+  ]
+ },
+ "2612.05724": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.06223": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.06501": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.06637": {
+  "decision": "exclude",
+  "readings": 3
+ },
+ "2612.06840": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.06903": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.07343": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.07358": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2612.07580": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.07779": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.07818": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.07941": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.08407": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.10944": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.08881": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.09192": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.09329": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.09657": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.11450": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.11563": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.11606": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.11970": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.12003": {
+  "decision": "hold",
+  "readings": 2
+ },
+ "2612.13120": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.13337": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.14080": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2612.19163": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.14476": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "LeJEPA",
+  "modalities": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "2612.15785": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.16079": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.16452": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2612.16728": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2612.16795": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.23060": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.18243": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.18513": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.18609": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.18975": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.19224": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.19921": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.20098": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video"
+  ]
+ },
+ "2612.20225": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.20446": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "3D"
+  ]
+ },
+ "2612.20875": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.21055": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Language"
+  ]
+ },
+ "2612.21260": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.22322": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.22331": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.22573": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.22806": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2612.23371": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.23452": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.24096": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2612.24160": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Structured"
+  ]
+ },
+ "2612.24257": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.24306": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "I-JEPA",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.24874": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "LeJEPA",
+  "modalities": [
+   "Image",
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.26345": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.26477": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.26644": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.26681": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Not stated",
+  "modalities": [
+   "Language",
+   "Structured"
+  ]
+ },
+ "2612.26682": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.26729": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Targets",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.26987": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "LeJEPA",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2612.27831": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action",
+   "Structured"
+  ]
+ },
+ "2612.27869": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Other"
+  ]
+ },
+ "2612.27870": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.27936": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2612.28519": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.28528": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.28582": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.28624": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Unclear",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.28897": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Image",
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.29391": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.29441": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.29447": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Collapse",
+  "family": "Other named",
+  "modalities": [
+   "Image"
+  ]
+ },
+ "2612.29520": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Action"
+  ]
+ },
+ "2612.29741": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.29746": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.29869": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.30832": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.31136": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.32033": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.32411": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Theory",
+  "family": "Not stated",
+  "modalities": [
+   "Unspecified"
+  ]
+ },
+ "2612.32755": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.32781": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.33419": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.33834": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Not stated",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.34388": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.35131": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Investigation",
+  "idea": "Evaluation",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.35193": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.35332": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.35491": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.35523": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video"
+  ]
+ },
+ "2612.35789": {
+  "decision": "exclude",
+  "readings": 2
+ },
+ "2612.36031": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Architecture",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.37399": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Structured"
+  ]
+ },
+ "2612.36131": {
+  "decision": "exclude",
+  "readings": 1
+ },
+ "2612.36753": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "V-JEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.36972": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "Action"
+  ]
+ },
+ "2612.37438": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.37926": {
+  "decision": "include",
+  "readings": 2,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.38557": {
+  "decision": "hold",
+  "readings": 3
+ },
+ "2612.38630": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2612.39159": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2612.39254": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.39328": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Investigation",
+  "idea": "Planning",
+  "family": "LeJEPA",
+  "modalities": [
+   "Video",
+   "Action"
+  ]
+ },
+ "2612.39384": {
+  "decision": "include",
+  "readings": 1,
+  "role": "Extension",
+  "idea": "Planning",
+  "family": "Other named",
+  "modalities": [
+   "Action",
+   "Structured"
+  ]
+ },
+ "2612.39669": {
+  "decision": "include",
+  "readings": 3,
+  "role": "Extension",
+  "idea": "Application",
+  "family": "Other named",
+  "modalities": [
+   "Video",
+   "Language",
+   "3D"
+  ]
+ }
+}

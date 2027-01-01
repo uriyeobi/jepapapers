@@ -1,0 +1,112 @@
+[
+  {
+    "id":"2301.08243", "added":"2026-12-15", "decision":"include", "reason":"Introduces the image architecture.",
+    "name":"I-JEPA", "role":"Core", "modalities":["Image"],
+    "idea":"One visible region gives I-JEPA enough context to predict representations of other regions in the same image.",
+    "detail":"The authors use large target blocks and distribute the visible context across the image. The prediction target is a representation, not the missing pixels.",
+    "evidence":["from a single context block, predict the representations of various target blocks in the same image","sample target blocks with sufficiently large scale","spatially distributed"]
+  },
+  {
+    "id":"2307.12698", "added":"2026-12-15", "decision":"include", "reason":"Introduces a shared encoder for complementary tasks.",
+    "name":"MC-JEPA", "role":"Core", "modalities":["Image","Video"],
+    "idea":"MC-JEPA trains one encoder to recognize what an image contains and estimate how objects move.",
+    "detail":"The model learns content features and optical flow together. The authors argue that each training objective helps the other.",
+    "evidence":["introduce MC-JEPA","jointly learn optical flow and content features within a shared encoder","benefit from each other"]
+  },
+  {
+    "id":"2311.15830", "added":"2026-12-15", "decision":"include", "reason":"Explicitly extends I-JEPA to audio.",
+    "name":"A-JEPA", "role":"Extension", "modalities":["Audio"],
+    "idea":"A-JEPA reads visible patches of an audio spectrogram and predicts representations of the hidden regions.",
+    "detail":"The masking strategy changes during training, moving from random blocks toward masks that account for time and frequency.",
+    "evidence":["Following the design of I-JEPA, our A-JEPA encodes visible audio spectrogram patches","transfer random block masking into time-frequency aware masking"]
+  },
+  {
+    "id":"2404.08471", "added":"2026-12-15", "decision":"include", "reason":"Defines V-JEPA and tests video features.",
+    "name":"V-JEPA", "role":"Core", "modalities":["Video","Image"],
+    "idea":"V-JEPA learns from videos by predicting features rather than reconstructing frames.",
+    "detail":"The authors test motion and appearance tasks with the learned backbone frozen. Training does not require a pretrained image encoder or text.",
+    "evidence":["introduces V-JEPA, a collection of vision models trained solely using a feature prediction objective","without the use of pretrained image encoders, text, negative examples, reconstruction","using a frozen backbone"]
+  },
+  {
+    "id":"2403.00504", "added":"2026-12-15", "decision":"include", "reason":"Changes the JEPA prediction task explicitly.",
+    "name":"Image World Models", "role":"Extension", "modalities":["Image"],
+    "idea":"Image World Models extend JEPA beyond missing regions to predict how a change in lighting or color alters the image representation.",
+    "detail":"The transformation affects the whole image. The authors study how conditioning, prediction difficulty and model capacity influence learning.",
+    "evidence":["generalize the JEPA prediction task","predict the effect of global photometric transformations in latent space","conditioning, prediction difficulty, and capacity"]
+  },
+  {
+    "id":"2506.09985", "added":"2026-12-15", "decision":"include", "reason":"Introduces a distinct generation and its action-conditioned component.",
+    "name":"V-JEPA 2", "role":"Core", "modalities":["Video","Image","Action","Language"],
+    "idea":"V-JEPA 2 learns from images and video without actions. A separate training stage adds action conditioning for robot planning.",
+    "detail":"The authors use robot videos to train V-JEPA 2-AC, then use image goals to plan pick-and-place actions. The initial video model and the planning component have different roles.",
+    "evidence":["action-free joint-embedding-predictive architecture, V-JEPA 2","post-training a latent action-conditioned world model, V-JEPA 2-AC","picking and placing of objects using planning with image goals"]
+  },
+  {
+    "id":"2511.08544", "added":"2026-12-15", "decision":"include", "reason":"Proposes a JEPA-specific training objective.",
+    "name":"LeJEPA", "role":"Extension", "modalities":["Image"],
+    "idea":"LeJEPA pairs prediction with a second training signal that nudges the embeddings toward an isotropic Gaussian distribution.",
+    "detail":"The authors call the regularizer SIGReg. Its purpose is to shape the distribution of representations while the predictive loss trains the model to predict them.",
+    "evidence":["isotropic Gaussian","Combining the JEPA predictive loss with SIGReg yields LeJEPA"]
+  },
+  {
+    "id":"2512.10942", "added":"2026-12-15", "decision":"include", "reason":"Extends JEPA to vision and language.",
+    "name":"VL-JEPA", "role":"Extension", "modalities":["Video","Language"],
+    "idea":"VL-JEPA predicts a continuous representation of the target text and decodes it into words only when needed.",
+    "detail":"The same representation supports retrieval from text to video and visual question answering. The model need not generate a sentence for every prediction.",
+    "evidence":["VL-JEPA predicts continuous embeddings of the target texts","a lightweight text decoder is invoked only when needed","text-to-video retrieval, and discriminative VQA"]
+  },
+  {
+    "id":"2612.24874", "added":"2026-12-16", "decision":"include", "reason":"Modifies the predictor to resolve ambiguity in JEPA representations.",
+    "name":"AP-JEPA", "role":"Extension", "modalities":["Image"],
+    "idea":"AP-JEPA uses differences in how quickly physical factors change to align them with separate coordinates in a learned representation.",
+    "detail":"A representation can rotate without changing predictive performance. The authors introduce an anisotropic predictor to choose a basis and PairSIGReg to regularize consecutive embeddings.",
+    "evidence":["absorb arbitrary rotations, leaving physical factors entangled","aligns coordinates with factors of distinct timescales","PairSIGReg to jointly regularize consecutive embeddings","six dynamical and image benchmarks"]
+  },
+  {
+    "id":"2612.24306", "added":"2026-12-16", "decision":"include", "reason":"Changes JEPA target selection for panoramas.",
+    "name":"SphereShift-JEPA", "role":"Extension", "modalities":["Image"],
+    "idea":"SphereShift-JEPA shifts masks around a panorama toward regions the model finds hard to predict.",
+    "detail":"Past prediction errors form a difficulty map on the sphere. The map changes during training, so the model can adjust where it places its next targets.",
+    "evidence":["historical latent prediction discrepancies across panoramas","continuously updated spherical difficulty field","uses local spherical gradients to guide mask shifting toward increasingly challenging regions"]
+  },
+  {
+    "id":"2612.24257", "added":"2026-12-16", "decision":"include", "reason":"Forecasts frozen V-JEPA 2-AC features in a manipulation policy; no general superiority claim.",
+    "name":"Foresight-JEPA", "role":"Extension", "modalities":["Video","Action","Language"],
+    "idea":"Foresight-JEPA trains a robot policy to predict future video representations so it can act without reference goal images at inference.",
+    "detail":"Training targets come from a frozen V-JEPA 2-AC model. The policy still receives instructions, and the prediction decoder is discarded when the policy runs.",
+    "evidence":["vision-language-action (VLA) manipulation","without online goal templates","frozen V-JEPA 2-AC latents via a decoder discarded at rollout","stage prompt structuring"]
+  },
+  {
+    "id":"2612.24160", "added":"2026-12-16", "decision":"include", "reason":"Studies JEPA pretraining in a game; do not generalize performance across baselines.",
+    "name":"Pokémon Red", "role":"Extension", "modalities":["Image","Structured"],
+    "idea":"A JEPA encoder learns from game pixels and memory during recorded play, then supplies frozen features to a reinforcement learning policy.",
+    "detail":"The authors test the policy from starting states it never saw during training. Keeping the encoder fixed separates the representation learning stage from policy training.",
+    "evidence":["A multimodal JEPA encoder fusing pixels and game RAM is pretrained on offline trajectories and used as a frozen feature extractor for downstream PPO","48 held-out starting states never seen during training"]
+  },
+  {
+    "id":"2612.24096", "added":"2026-12-16", "decision":"include", "reason":"Adapts predictive learning to changes in solar measurements.",
+    "name":"SolarJEPA", "role":"Extension", "modalities":["Image","Structured"],
+    "idea":"SolarJEPA matches cloud motion to later changes in sunlight and solar power, allowing for a variable delay between them.",
+    "detail":"A cloud movement need not coincide with a change in power. The training objective gives weight to nearby times instead of assuming one fixed lag.",
+    "evidence":["cloud dynamics influence subsequent changes in irradiance and photovoltaic power","visual and numerical observations","A temporally weighted alignment objective further incorporates nearby cloud and transition pairs"]
+  },
+  {
+    "id":"2612.23371", "added":"2026-12-16", "decision":"include", "reason":"Directly tests the extra information supplied by the V-JEPA predictor.",
+    "name":"Rollout or Routine?", "role":"Investigation", "modalities":["Video"],
+    "idea":"Can a frozen V-JEPA predictor anticipate surgical steps beyond what the encoder and the usual sequence of steps already reveal?",
+    "detail":"The authors compare predicted future tokens with encoder features and controls on surgical videos. They describe their primary comparison as inconclusive.",
+    "evidence":["beyond the encoder and beyond the procedure's own script","V-JEPA 2.1 encoder tokens, encoder plus predicted future tokens","The primary comparison is inconclusive."]
+  },
+  {
+    "id":"2612.16795", "added":"2026-12-16", "decision":"include", "reason":"Directly tests contextual target alignment with matched controls.",
+    "name":"QuadGlyph-JEPA", "role":"Investigation", "modalities":["Image","Structured"],
+    "idea":"QuadGlyph-JEPA predicts the embedding of one quadrant of a market image from the other three to test whether correctly paired targets matter.",
+    "detail":"The study includes a shuffled-target control. The author reports no detectable benefit from example-level pairing on the daily equity data studied.",
+    "evidence":["predict the embedding of one quadrant of a deterministic four-quadrant market image from the other three","25 numerical features","a shuffled target","On daily listed-equity data, example-level target pairing adds no detectable value."]
+  },
+  {
+    "id":"2612.13120", "added":"2026-12-16", "decision":"hold",
+    "reason":"VLA-JEPA is listed among supported policies, not introduced here. Require a substantive JEPA-specific analysis before reconsideration.",
+    "evidence":["a single HIP inference engine that runs eleven open policies","VLA-JEPA, TurboVLA"]
+  }
+]

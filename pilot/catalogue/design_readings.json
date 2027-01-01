@@ -1,0 +1,3244 @@
+{
+ "rubric": "jepa-design/3",
+ "sample": [
+  "2301.08243",
+  "2404.08471",
+  "2506.09985",
+  "2511.08544",
+  "2603.19312",
+  "2311.15830",
+  "2512.10942",
+  "2603.16281",
+  "2609.04261",
+  "2405.08679",
+  "2610.01947",
+  "2611.31849",
+  "2611.20593",
+  "2609.14561",
+  "2609.32193",
+  "2607.29393",
+  "2608.12944",
+  "2604.16585",
+  "2509.24317",
+  "2611.12137"
+ ],
+ "readings": {
+  "2301.08243": [
+   {
+    "id": "2301.08243",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "I-JEPA",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "The idea behind I-JEPA is simple: from a single context block, predict the representations of various target blocks in the same image.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "the predictor gϕ(·, ·) takes as input the output of the context encoder sx and a mask token for each patch we wish to predict, {mj}j∈Bi",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The target representations cor- respond to the outputs of the target-encoder, the weights of which are updated at each iteration via an exponential moving average of the context encoder weights.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The parameters of the predictor, ϕ, and context encoder, θ, are learned through gradient-based optimization, while the parameters of the target encoder ¯θ are updated via an expo- nential moving average of the context-encoder parameters.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "The use of an exponential moving average target-encoder has proven essential for training JEAs with Vision Trans- formers [18,25,79], we find the same to be true for I-JEPA.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "we report results on various image classification tasks us- ing the linear probing and partial fine-tuning protocols.",
+        "section": "Image Classification",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "I-JEPA predicts masked block embeddings with an EMA target encoder."
+   },
+   {
+    "id": "2301.08243",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "I-JEPA",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "from a single\ncontext block, predict the representations of various target\nblocks in the same image.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "the predictor\ngϕ(·, ·) takes as input the output of the context encoder\nsx and a mask token for each patch we wish to predict,",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The target representations cor-\nrespond to the outputs of the target-encoder, the weights of which\nare updated at each iteration via an exponential moving average of\nthe context encoder weights.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The parameters of the predictor, ϕ, and context encoder, θ,\nare learned through gradient-based optimization, while the\nparameters of the target encoder ¯θ are updated via an expo-\nnential moving average of the context-encoder parameters.",
+        "section": "Method",
+        "other": "",
+        "basis": "inferred",
+        "unsure": true
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "parameters of the target encoder ¯θ are updated via an expo-\nnential moving average of the context-encoder parameters.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "we report results on various image classification tasks us-\ning the linear probing and partial fine-tuning protocols.",
+        "section": "Image Classification",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "I-JEPA; gradient blocked inferred from EMA-only target update, no stop-grad wording."
+   }
+  ],
+  "2404.08471": [
+   {
+    "id": "2404.08471",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "V-JEPA",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "The feature prediction task is based on a masked mod- eling formulation (He et al., 2021; Tong et al., 2022); i.e., regions x and y from the video are sampled using masking.",
+        "section": "Methodology: Video-JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "and is provided specification of the spatio-temporal positions ofy through the conditioning variable z ← ∆y.",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "They-encoder weights are initialized identically to thex-encoder, and subsequently updated as an exponential moving average (EMA) (Tarvainen and Valpola, 2017) of thex-encoder weights",
+        "section": "Pretraining details",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "where sg(·) denotes a stop-gradient operation, which does not backpropagate through its argument, andEθ(·) is an exponential moving average of the networkEθ(·).",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "In practice, we use the following modified objective to prevent representation collapse, minimizeθ,ϕ ∥Pϕ(Eθ(x), ∆y) −sg(Eθ(y))∥1, (1)",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "Our largest model, a ViT-H/16 trained only on videos, obtains 81.9% on Kinetics-400, 72.2% on Something-Something-v2, and 77.9% on ImageNet1K.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "V-JEPA is masked video feature prediction with EMA targets."
+   },
+   {
+    "id": "2404.08471",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "V-JEPA",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "representations computed from one part of\nthe video, y, should be predictable from representations\ncomputed from another part of the video,x.",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "is provided specification of the\nspatio-temporal positions ofy through the conditioning\nvariable z ← ∆y.",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "They-encoder weights are initialized\nidentically to thex-encoder, and subsequently updated as an exponential moving average (EMA)",
+        "section": "Pretraining details",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "where sg(·) denotes a stop-gradient operation, which\ndoes not backpropagate through its argument, andEθ(·)\nis an exponential moving average of the networkEθ(·).",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "where sg(·) denotes a stop-gradient operation, which\ndoes not backpropagate through its argument, andEθ(·)\nis an exponential moving average of the networkEθ(·).",
+        "section": "Training Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "examine downstream performance using a frozen backbone with attentive probing, and report top-1 accuracy using a single\ncenter view.",
+        "section": "Pretraining Data and Evaluation Setup",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "V-JEPA masked video prediction with EMA target and stop-gradient."
+   }
+  ],
+  "2506.09985": [
+   {
+    "id": "2506.09985",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Video pretraining",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "The V-JEPA objective aims to predict the learned represen- tation of a videoy from a viewx of that video that has been masked, i.e., from which patches have been randomly dropped (Figure 2, left).",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "where∆ y is a learnable mask token that indicates the locations of the dropped patches.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The loss uses a stop-gradient operation,sg(·), and an exponential moving average,θ, of the weightsθ of the encoder network to prevent representation collapse.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The loss uses a stop-gradient operation,sg(·), and an exponential moving average,θ, of the weightsθ of the encoder network to prevent representation collapse.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "The loss uses a stop-gradient operation,sg(·), and an exponential moving average,θ, of the weightsθ of the encoder network to prevent representation collapse.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "and leverage this model for downstream tasks such as action classification, object recognition, action anticipation, and Video Question Answering by aligning the model with an LLM backbone.",
+        "section": "Introduction",
+        "other": "video question answering",
+        "basis": "explicit",
+        "unsure": true
+       }
+      }
+     },
+     {
+      "name": "Action-conditioned predictor",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "V-JEPA 2-AC, an autoregressive model that predicts representations of future video observations conditioned on control actions and proprioceptive observations.",
+        "section": "Action-Conditioned World Model Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action",
+         "Other"
+        ],
+        "quote": "V-JEPA 2-AC, an autoregressive model that predicts representations of future video observations conditioned on control actions and proprioceptive observations.",
+        "section": "Action-Conditioned World Model Training",
+        "other": "proprioceptive end-effector state",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "we learn a frame-causal action-conditioned predictor on top of the frozen V-JEPA 2 video encoder (Figure 2, right).",
+        "section": "Action-Conditioned World Model Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "Note that the encoder is kept frozen during this post-training phase.",
+        "section": "Action-Conditioned World Model Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "We deploy V-JEPA 2-AC zero-shot on Franka arms in two different labs and enable picking and placing of objects using planning with image goals.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Two stages: masked video pretraining, then frozen-encoder action-conditioned planning."
+   },
+   {
+    "id": "2506.09985",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Video pretraining",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "The V-JEPA objective aims to predict the learned represen-\ntation of a videoy from a viewx of that video that has been masked, i.e., from which patches have been\nrandomly dropped",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "where∆ y is a learnable mask token that indicates the locations of the dropped patches.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The prediction targets are computed by an ema-encoder, the weights of which are defined as an exponential\nmoving average of the encoder weights.",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The loss uses a\nstop-gradient operation,sg(·), and an exponential moving average,θ, of the weightsθ of the encoder network\nto prevent representation collapse.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "The loss uses a\nstop-gradient operation,sg(·), and an exponential moving average,θ, of the weightsθ of the encoder network\nto prevent representation collapse.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "V-JEPA 2 achieves strong performance on motion understanding (77.3 top-1\naccuracy on Something-Something v2) and state-of-the-art performance on human action anticipation\n(39.7 recall-at-5 on Epic-Kitchens-100)",
+        "section": "Abstract",
+        "other": "action anticipation",
+        "basis": "explicit"
+       }
+      }
+     },
+     {
+      "name": "Action-conditioned predictor",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "V-JEPA 2-AC, an autoregressive model that predicts representations of future video observations conditioned\non control actions and proprioceptive observations.",
+        "section": "Action-Conditioned World Model Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action",
+         "Other"
+        ],
+        "quote": "V-JEPA 2-AC, an autoregressive model that predicts representations of future video observations conditioned\non control actions and proprioceptive observations.",
+        "section": "Action-Conditioned World Model Training",
+        "other": "proprioceptive end-effector states",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "we learn a frame-causal action-conditioned predictor on\ntop of the frozen V-JEPA 2 video encoder",
+        "section": "V-JEPA 2-AC",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "Note that the encoder is\nkept frozen during this post-training phase.",
+        "section": "Action-Conditioned World Model Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "V-JEPA 2-AC can be used within a model-predictive control planning loop to\nplan actions in new environments.",
+        "section": "V-JEPA 2-AC",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Two stages: masked video pretraining and frozen-encoder action-conditioned planning."
+   }
+  ],
+  "2511.08544": [
+   {
+    "id": "2511.08544",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "LeJEPA",
+      "note": "Predictor-free; views predict global-view embeddings.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another view"
+        ],
+        "quote": "The prediction loss is then given by having all views predict the global views as",
+        "section": "LeJEPA: SIGReg + Prediction Loss",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "We thus recommend training without apredictororregistertokens,andoptionallyapplyingSWAwith ViTs for a possible performance gain.",
+        "section": "LeJEPA’s Stability Across",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "heuristics-free, e.g., no stop-gradient, no teacher-student, no hyper-parameter schedulers",
+        "section": "Abstract",
+        "other": "",
+        "basis": "inferred"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "heuristics-free, e.g., no stop-gradient, no teacher-student, no hyper-parameter schedulers",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "Combining the JEPA predictive loss with SIGReg yields LeJEPA with numerous theoretical and practical benefits",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "using imagenet-1k for pretraining and linear evaluation with frozen backbone, LeJEPA reaches 79% with a ViT-H/14.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "LeJEPA trains view prediction with SIGReg and no teacher-student split."
+   },
+   {
+    "id": "2511.08544",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "LeJEPA",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another view"
+        ],
+        "quote": "The prediction loss is then given by having all\nviews predict the global views as",
+        "section": "LeJEPA: SIGReg + Prediction Loss",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "We thus recommend training without\napredictororregistertokens,andoptionallyapplyingSWAwith\nViTs for a possible performance gain.",
+        "section": "LeJEPA's Stability Across",
+        "other": "",
+        "basis": "inferred"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "The\nabsenceofprototypes,stop-gradients,andteacher-student\nnetworks makes(LeJEPA)appealing as it only contains\none hyperparameter,𝜆, balancing the trade-off between\nthe prediction and isotropic Gaussian terms.",
+        "section": "LeJEPA: SIGReg + Prediction Loss",
+        "other": "",
+        "basis": "inferred"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "The\nabsenceofprototypes,stop-gradients,andteacher-student\nnetworks makes(LeJEPA)appealing as it only contains\none hyperparameter,𝜆, balancing the trade-off between\nthe prediction and isotropic Gaussian terms.",
+        "section": "LeJEPA: SIGReg + Prediction Loss",
+        "other": "",
+        "basis": "inferred"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "The final total loss simply combines the\nabove prediction loss along with SIGReg on each views as",
+        "section": "LeJEPA: SIGReg + Prediction Loss",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "using imagenet-1k for pretraining and linear evaluation with frozen backbone, LeJEPA\nreaches 79% with a ViT-H/14.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "LeJEPA predicts global views from all views using SIGReg, no teacher."
+   }
+  ],
+  "2603.19312": [
+   {
+    "id": "2603.19312",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "LeWorldModel",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The predictor models the environment dynamics in latent space by predicting the embedding of the next frame observation 𝒛^t+1\\hat{{\\bm{z}}}_{t+1} given the latent embedding 𝒛t{\\bm{z}}_{t} and an action 𝒂t{\\bm{a}}_{t}.",
+        "section": "Learning the Latent World Model",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action"
+        ],
+        "quote": "Actions are incorporated into the predictor through Adaptive Layer Normalization (AdaLN) [42] applied at each layer.",
+        "section": "Learning the Latent World Model",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "LeWM is built upon two components: an encoder and a predictor. The encoder maps a given frame observation 𝒐t{\\bm{o}}_{t} into a compact, low-dimensional latent representation 𝒛t{\\bm{z}}_{t}.",
+        "section": "Learning the Latent World Model",
+        "other": "",
+        "basis": "inferred"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "We do not employ stop-gradient, exponential moving averages, or additional stabilization heuristics. Gradients are propagated through all components of the loss, and all parameters are optimized jointly in an end-to-end manner",
+        "section": "Learning the Latent World Model",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "Specifically, we adopt the Sketched-Isotropic-Gaussian Regularizer (SIGReg) [6] due to its simplicity, scalability, and stability.",
+        "section": "Learning the Latent World Model",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control",
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "3D control tasks. Beyond control, we show that LeWM's latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.",
+        "section": "Abstract",
+        "other": "surprise and intuitive physics",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "LeWM predicts next-frame embeddings end-to-end with SIGReg and plans with MPC."
+   },
+   {
+    "id": "2603.19312",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "LeWorldModel",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The predictor models the environment dynamics in latent space by predicting the embedding of the next frame observation 𝒛^t+1\\hat{{\\bm{z}}}_{t+1} given the latent embedding 𝒛t{\\bm{z}}_{t} and an action 𝒂t{\\bm{a}}_{t}.",
+        "section": "Method: LeWorldModel",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action"
+        ],
+        "quote": "Actions are incorporated into the predictor through Adaptive Layer Normalization (AdaLN) [42] applied at each layer.",
+        "section": "Method: LeWorldModel",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "The encoder maps a given frame observation 𝒐t{\\bm{o}}_{t} into a compact, low-dimensional latent representation 𝒛t{\\bm{z}}_{t}.",
+        "section": "Method: LeWorldModel",
+        "other": "",
+        "basis": "inferred"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "We do not employ stop-gradient, exponential moving averages, or additional stabilization heuristics. Gradients are propagated through all components of the loss, and all parameters are optimized jointly in an end-to-end manner",
+        "section": "Method: LeWorldModel",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "Specifically, we adopt the Sketched-Isotropic-Gaussian Regularizer (SIGReg) [6] due to its simplicity, scalability, and stability.",
+        "section": "Method: LeWorldModel",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control",
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "control tasks. Beyond control, we show that LeWM’s latent space encodes meaningful physical structure through probing of physical quantities. Surprise evaluation confirms that the model reliably detects physically implausible events.",
+        "section": "Abstract",
+        "other": "surprise event detection",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "End-to-end pixel world model; same encoder supplies next-frame targets."
+   }
+  ],
+  "2311.15830": [
+   {
+    "id": "2311.15830",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "A-JEPA",
+      "note": "Fine-tunes encoder with regularized masking.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "our A-JEPA en- codes visible audio spectrogram patches with a cur- riculum masking strategy via context encoder, and predicts the representations of regions sampled at well-designed locations.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "The encoded patches from the encoder are padded with trainable masked tokens.",
+        "section": "Application to Audio",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The target representations of those regions are extracted by the exponential moving average of context encoder, i.e., target en- coder, on the whole spectrogram.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The parameters of target encoderE˜θ(·) are updated via the exponential moving average of context encoder weights at each iteration. The parameters of context encoder and predic- tor are optimized jointly by minimizing the distance of",
+        "section": "Joint-Embedding Predictive Architecture",
+        "other": "",
+        "basis": "inferred",
+        "unsure": true
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "The parameters of target encoderE˜θ(·) are updated via the exponential moving average of context encoder weights at each iteration.",
+        "section": "Joint-Embedding Predictive Architecture",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "We perform an extensive evaluation on six tasks, including audio classification on AudioSet (AS-2M, AS-20K), Environ- mental Sound Classification (ESC-50),",
+        "section": "Experiments",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "A-JEPA predicts masked spectrogram embeddings from an EMA target encoder."
+   },
+   {
+    "id": "2311.15830",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "A-JEPA",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "Generally, the context encoder extracts the repre-\nsentation of visible audio spectrogram pre-processed by our\nmasking strategy, based on which the predictor outputs the\nrepresentation of target regions in latent space.",
+        "section": "Application to Audio",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "The encoded patches from\nthe encoder are padded with trainable masked tokens.",
+        "section": "Application to Audio",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The parameters of target encoderE˜θ(·) are updated via\nthe exponential moving average of context encoder weights at\neach iteration.",
+        "section": "Joint-Embedding Predictive Architecture",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "Tar-\nget encoder, shares an identical structure and its weights are\nupdated iteratively via an exponential moving average of the\ncontext encoder weights.",
+        "section": "Application to Audio",
+        "other": "",
+        "basis": "inferred"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "The objective is also simply to av-\nerage the L2 distance between the output features of the pre-\ndictor and the target encoder.",
+        "section": "Application to Audio",
+        "other": "",
+        "basis": "inferred"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "We perform an extensive evaluation on six tasks, including\naudio classification on AudioSet (AS-2M, AS-20K), Environ-\nmental Sound Classification (ESC-50), and speech classifica-\ntion on Speech Commands (SPC-1 and SPC-2) and V oxCeleb",
+        "section": "Experiments",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "A-JEPA; mask-token conditioning is clearest in architecture, not the JEPA overview."
+   }
+  ],
+  "2512.10942": [
+   {
+    "id": "2512.10942",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "VL-JEPA",
+      "note": "Optional text decoder at inference only.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another modality"
+        ],
+        "quote": "Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text"
+        ],
+        "quote": "It maps visual embeddings to a predic- tion of target embedding, with a textual query as conditioning.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Other"
+        ],
+        "quote": "3.Y-Encoder(𝑌↦→𝑆 𝑌)embedsthetextualtargetinto a continuous latent space as the prediction target.",
+        "section": "Methodology",
+        "other": "separately trained text encoder",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "We train thePredictor and the Y-Encoder jointly with bi-directional InfoNCE loss, enabling them to mutually learn from each other.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Contrastive"
+        ],
+        "quote": "In this work, we adopt theInfoNCE loss[Radford et al., 2021] due to its maturity in the vision-language domain.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Generation",
+         "Other"
+        ],
+        "quote": "Beyond generation, the VL-JEPA's embedding space naturally supports open-vocabulary classification, text-to-video retrieval, and discriminative VQA without any architecture modification.",
+        "section": "Abstract",
+        "other": "visual question answering",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "VL-JEPA predicts text embeddings from vision, conditioned on queries, with InfoNCE."
+   },
+   {
+    "id": "2512.10942",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "VL-JEPA",
+      "note": "Y-Decoder used only at inference",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another modality"
+        ],
+        "quote": "Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predictscontinuous embeddingsof\nthe target texts.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text"
+        ],
+        "quote": "It maps visual embeddings to a predic-\ntion of target embedding, with a textual query as\nconditioning.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Other"
+        ],
+        "quote": "We train thePredictor\nand the Y-Encoder jointly with bi-directional InfoNCE\nloss, enabling them to mutually learn from each other.",
+        "section": "Methodology",
+        "other": "separately trained text encoder",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "We train thePredictor\nand the Y-Encoder jointly with bi-directional InfoNCE\nloss, enabling them to mutually learn from each other.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Contrastive"
+        ],
+        "quote": "In this work, we adopt theInfoNCE loss[Radford\net al., 2021] due to its maturity in the vision-language\ndomain.",
+        "section": "Methodology",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Generation",
+         "Other"
+        ],
+        "quote": "Beyond generation, the VL-JEPA’s embedding space naturally\nsupports open-vocabulary classification, text-to-video retrieval, and discriminative VQAwithout any architecture\nmodification.",
+        "section": "Abstract",
+        "other": "discriminative VQA",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "VL-JEPA; first stage is query-free, later training uses textual queries."
+   }
+  ],
+  "2603.16281": [
+   {
+    "id": "2603.16281",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Laya",
+      "note": "Adds channel-mixer query specialization loss.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "We mask contiguous blocks of time and task the model with predicting these masked regions in latent space.",
+        "section": "Pretraining Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "Learnable mask tokens are inserted at masked positions before being passed to the predictor.",
+        "section": "Pretraining",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "we use a single shared encoder with no separate teacher network, so StopGrad only decouples target representations from the predictor gradient path while SIGReg prevents dimensional collapse.",
+        "section": "Discussion",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The encoder is applied in two passes: first over the full sequence to produce embeddings 𝐙\\mathbf{Z} and global summary 𝐳cls\\mathbf{z}_{\\mathrm{cls}} (with StopGrad applied to 𝐙\\mathbf{Z}), then over the context-only sequence with target",
+        "section": "Pretraining",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "We adopt two components from LeJEPA: the JEPA latent prediction objective (Eq. 1) and SIGReg for collapse prevention.",
+        "section": "Pretraining Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "We primarily assess representation quality under a linear probing protocol.",
+        "section": "Downstream Evaluation with EEG-Bench",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Laya predicts masked EEG embeddings with a shared encoder and SIGReg."
+   },
+   {
+    "id": "2603.16281",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Laya",
+      "note": "query specialization loss on channel mixer",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "We mask contiguous blocks of time and task the model with predicting these masked regions in latent space.",
+        "section": "Pretraining Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "Learnable mask tokens are inserted at masked positions before being passed to the predictor.",
+        "section": "Methods",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "Here, we use a single shared encoder with no separate teacher network; StopGrad only decouples the target representations from the predictor gradient path, while SIGReg prevents dimensional collapse.",
+        "section": "StopGrad Ablation",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "The encoder is applied in two passes: first over the full sequence to produce embeddings 𝐙\\mathbf{Z} and global summary 𝐳cls\\mathbf{z}_{\\mathrm{cls}} (with StopGrad applied to 𝐙\\mathbf{Z})",
+        "section": "Methods",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "We adopt two components from LeJEPA: the JEPA latent prediction objective (Eq. 1) and SIGReg for collapse prevention.",
+        "section": "Pretraining Objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "We primarily assess representation quality under a linear probing protocol. The pretrained encoder parameters are frozen, and a task-specific linear classification head is trained on the embeddings.",
+        "section": "Experiments",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Laya masked EEG prediction with shared encoder, StopGrad, and SIGReg."
+   }
+  ],
+  "2609.04261": [
+   {
+    "id": "2609.04261",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Molecular LeJEPA",
+      "note": "Predictor-free; descriptors on global views only.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another view"
+        ],
+        "quote": "From each molecule we generate severalviews- lightly corrupted whole-molecule graphs and connected subgraphs - and train the encoder so that the embeddings of all views of a molecule are mutually predictive,",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "Following LeJEPA [10], this is achievedwithouta predictor network, a momentum teacher, or stop-gradients.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "We pretrain a molecular graph encoderfθ that maps a moleculeG= (V, E), with atoms as the verticesV and bonds as the edgesE, to aK-dimensional embeddingz=f θ(G)∈R K.",
+        "section": "Method",
+        "other": "",
+        "basis": "inferred"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "There is no separate predictor network and no stop-gradient; gradients flow through bothµand each zv.",
+        "section": "Prediction loss",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "SIGReg [10] prevents this by driving the batch of embeddings toward an isotropic GaussianN(0,I)- a distribution that is full- rank, unit-variance in every direction, and uncorrelated across dimensions (Figure 2).",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "A frozen probe on the pretrained embedding far exceeds the same architecture at random initialisation on both tasks",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Molecular LeJEPA matches graph-view embeddings with SIGReg and no predictor."
+   },
+   {
+    "id": "2609.04261",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Molecular LeJEPA",
+      "note": "RDKit descriptors on global views only",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another view"
+        ],
+        "quote": "From each molecule we generate\nseveralviews- lightly corrupted whole-molecule graphs and connected subgraphs - and train the encoder\nso that the embeddings of all views of a molecule are mutually predictive",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "Following LeJEPA [10], this is achievedwithouta\npredictor network, a momentum teacher, or stop-gradients.",
+        "section": "Method",
+        "other": "",
+        "basis": "inferred",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "We pretrain a molecular graph encoderfθ that maps a moleculeG= (V, E), with atoms as the verticesV\nand bonds as the edgesE, to aK-dimensional embeddingz=f θ(G)",
+        "section": "Method",
+        "other": "",
+        "basis": "inferred"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "There is no separate predictor network and no stop-gradient; gradients flow through bothµand each\nzv.",
+        "section": "Prediction loss",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "The entire objective is a convex combination\nof a prediction lossL pred and a distributional regulariserL SIGReg, weighted by a single scalarλ",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "A frozen probe on the pretrained embedding far exceeds the same architecture at random\ninitialisation on both tasks",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Predictor-free molecular LeJEPA; descriptors attach to encoder, not a predictor."
+   }
+  ],
+  "2405.08679": [
+   {
+    "id": "2405.08679",
+    "scope": "Study of models",
+    "designs": [],
+    "reason": "Paper studies JEPA masking and duration choices for audio, not a new model."
+   },
+   {
+    "id": "2405.08679",
+    "scope": "Study of models",
+    "designs": [],
+    "reason": "Main contribution compares audio JEPA masking and duration design choices."
+   }
+  ],
+  "2610.01947": [
+   {
+    "id": "2610.01947",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Textual continuation view",
+      "note": "Autoregressive and counterfactual losses also train the reasoner.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The textual view trains the final latent thought to anticipate the remaining solution in the generator’s own representation space.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "A shared predictor Ptext​(hT,ρ)P_{\\mathrm{text}}(h_{T},\\rho) predicts these\nrepresentations from the same final latent thought, with ρ\\rho\nspecifying the relative horizon in the remaining solution.",
+        "section": "4.2 Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "This pass shares the current decoder parameters with the reasoner, but receives only the continuation tokens, without the prompt, source-molecule features, or latent thoughts.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "We apply stop-gradient to the target representations.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "Stop-gradient prevents the prediction loss from directly updating the target branch.",
+        "section": "Predictive learning",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Other",
+         "Recognition or probing"
+        ],
+        "quote": "Latent-JEPA improves molecular optimization and several editing and reaction metrics. Our analyses further show that predictive supervision makes individual molecular outcomes more recoverable from latent thoughts",
+        "section": "Introduction",
+        "other": "chemical reasoning on ChemCoTBench",
+        "basis": "explicit"
+       }
+      }
+     },
+     {
+      "name": "Molecular outcome view",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state",
+         "Another modality"
+        ],
+        "quote": "We complement this supervision with a molecular view of the future outcome, using a pretrained molecular encoder to provide a structural abstraction of the solution.",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "A separate predictor produces z^ichem=Pchem​(hT)\\widehat{z}_{i}^{\\mathrm{chem}}=P_{\\mathrm{chem}}(h_{T}), with",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "inferred",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "from a frozen SMI-TED-based encoder (Soares et al., 2025).",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "from a frozen SMI-TED-based encoder (Soares et al., 2025).",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Other",
+         "Recognition or probing"
+        ],
+        "quote": "Latent-JEPA improves molecular optimization and several editing and reaction metrics. Our analyses further show that predictive supervision makes individual molecular outcomes more recoverable from latent thoughts",
+        "section": "Introduction",
+        "other": "chemical reasoning on ChemCoTBench",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Textual and molecular views use different target encoders. Molecular predictor conditioning is only implied."
+   },
+   {
+    "id": "2610.01947",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Textual continuation view",
+      "note": "Autoregressive and counterfactual losses retained",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The textual view trains the final latent thought to anticipate the remaining solution in the generator’s own representation space.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "A shared predictor Ptext​(hT,ρ)P_{\\mathrm{text}}(h_{T},\\rho) predicts these\nrepresentations from the same final latent thought, with ρ\\rho\nspecifying the relative horizon in the remaining solution.",
+        "section": "4.2 Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "This pass shares the current decoder parameters with the reasoner, but receives only the continuation tokens, without the prompt, source-molecule features, or latent thoughts.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "We apply stop-gradient to the target representations.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "We apply stop-gradient to the target representations.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Generation",
+         "Recognition or probing"
+        ],
+        "quote": "Experiments on ChemCoTBench show gains in molecular optimization and on several editing and reaction metrics. Representation analyses show that future prediction makes latent thoughts more informative about molecular outcomes",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     },
+     {
+      "name": "Molecular outcome view",
+      "note": "Separate molecular predictor on the same thought",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state",
+         "Another modality"
+        ],
+        "quote": "We complement this supervision with a molecular view of the future outcome, using a pretrained molecular encoder to provide a structural abstraction of the solution.",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "A separate predictor produces z^ichem=Pchem​(hT)\\widehat{z}_{i}^{\\mathrm{chem}}=P_{\\mathrm{chem}}(h_{T}), with",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "inferred"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "from a frozen SMI-TED-based encoder (Soares et al., 2025).",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "from a frozen SMI-TED-based encoder (Soares et al., 2025).",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Generation",
+         "Recognition or probing"
+        ],
+        "quote": "Experiments on ChemCoTBench show gains in molecular optimization and on several editing and reaction metrics. Representation analyses show that future prediction makes latent thoughts more informative about molecular outcomes",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Two future views use different target encoders; molecular frozen target leaves collapse unstated."
+   },
+   {
+    "id": "2610.01947",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Textual continuation view",
+      "note": "Autoregressive and counterfactual losses also train the reasoner.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The textual view trains the final latent thought to anticipate the remaining solution in the generator’s own representation space.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "A shared predictor Ptext​(hT,ρ)P_{\\mathrm{text}}(h_{T},\\rho) predicts these\nrepresentations from the same final latent thought, with ρ\\rho\nspecifying the relative horizon in the remaining solution.",
+        "section": "4.2 Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "This pass shares the current decoder parameters with the reasoner, but receives only the continuation tokens, without the prompt, source-molecule features, or latent thoughts.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "We apply stop-gradient to the target representations.",
+        "section": "Decoder-native continuation view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "Stop-gradient prevents the prediction loss from directly updating the target branch.",
+        "section": "Predictive learning",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "Latent-JEPA improves molecular optimization and several editing and reaction metrics. Our analyses further show that predictive supervision makes individual molecular outcomes more recoverable from latent thoughts",
+        "section": "Experiments",
+        "other": "ChemCoTBench chemical reasoning",
+        "basis": "explicit",
+        "unsure": false
+       }
+      }
+     },
+     {
+      "name": "Molecular outcome view",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state",
+         "Another modality"
+        ],
+        "quote": "We complement this supervision with a molecular view of the future outcome, using a pretrained molecular encoder to provide a structural abstraction of the solution.",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "None"
+        ],
+        "quote": "A separate predictor produces z^ichem=Pchem​(hT)\\widehat{z}_{i}^{\\mathrm{chem}}=P_{\\mathrm{chem}}(h_{T}), with",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "inferred",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "from a frozen SMI-TED-based encoder (Soares et al., 2025).",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "from a frozen SMI-TED-based encoder (Soares et al., 2025).",
+        "section": "Structure-native outcome view",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "Latent-JEPA improves molecular optimization and several editing and reaction metrics. Our analyses further show that predictive supervision makes individual molecular outcomes more recoverable from latent thoughts",
+        "section": "Experiments",
+        "other": "ChemCoTBench chemical reasoning",
+        "basis": "explicit",
+        "unsure": false
+       }
+      }
+     }
+    ],
+    "reason": "Textual and molecular views use different target encoders. Molecular predictor conditioning is only implied."
+   }
+  ],
+  "2611.31849": [
+   {
+    "id": "2611.31849",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "JECT",
+      "note": "MSP predicts frozen report-section embeddings.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "at every stage, predicts the features of the hidden parts, so every resolution must carry what the mask hides",
+        "section": "Multiscale prediction conditioned on the report",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text",
+         "Position or mask"
+        ],
+        "quote": "The stage-3 and stage-4 predictors are six-block transformers with 3D rotary positions, each block combining self-attention, text cross-attention and an MLP",
+        "section": "2.3 Multiscale prediction conditioned on the report",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "an EMA copy (ξ\\xi) sees the full volume and gives the targets",
+        "section": "Multiscale prediction conditioned on the report",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "With a stop-gradient target, the gradients of the squared and cosine losses are affine in the target",
+        "section": "The context shortcut",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "with the dense loss of V-JEPA 2.1 [24] on visible tokens near the mask and SIGReg [5] against collapse.",
+        "section": "Training objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "Classification (which findings a scan contains): linear probes on a 1,544-scan CT-RATE validation cohort",
+        "section": "Experimental Setup",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Own CT JEPA with report-conditioned masked prediction and EMA targets."
+   },
+   {
+    "id": "2611.31849",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "JECT",
+      "note": "MSP text targets and weak grounding added",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region",
+         "Another modality"
+        ],
+        "quote": "MSP differs from other ways of learning from report text in that the report is the encoder’s target inside masked feature prediction, alongside the predictor’s report condition.",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text",
+         "Position or mask"
+        ],
+        "quote": "The stage-3 and stage-4 predictors are six-block transformers with 3D rotary positions, each block combining self-attention, text cross-attention and an MLP",
+        "section": "2.3 Multiscale prediction conditioned on the report",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "The online encoder sees the masked volume; an EMA copy (ξ\\xi) sees the full volume and gives the targets",
+        "section": "Multiscale prediction conditioned on the report",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "With ℓ(a,b)=1−cos(a,b)\\ell(a,b)=1-\\cos(a,b) and stop-gradient sg[⋅]\\operatorname{sg}[\\cdot], the prediction loss is",
+        "section": "Multiscale prediction conditioned on the report",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "SIGReg"
+        ],
+        "quote": "with the dense loss of V-JEPA 2.1 [24] on visible tokens near the mask and SIGReg [5] against collapse.",
+        "section": "Training objective",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "Classification (which findings a scan contains): linear probes on a 1,544-scan CT-RATE validation cohort for the Chest-44 [18] and CT-RATE-18 [13] label sets, macro AUROC of the stage-4 token mean.",
+        "section": "Experimental Setup",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Masked CT JEPA plus report-section targets; SIGReg and EMA targets."
+   }
+  ],
+  "2611.20593": [
+   {
+    "id": "2611.20593",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "JEPTERA motion predictor",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The predictor Fϕ(k)F_{\\phi}^{(k)} produces a kk-step-ahead prediction using this representation, the action history 𝒜t\\mathcal{A}_{t}, and the sequence of velocity references 𝐔\\mathbf{U}.",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action"
+        ],
+        "quote": "using this representation, the action history 𝒜t\\mathcal{A}_{t}, and the sequence of velocity references 𝐔\\mathbf{U}.",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "The target latent representations are obtained from target observations using the frozen encoder.",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "During the predictor training phase, with the encoder kept frozen, the parameters",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "The success rate is calculated as the proportion of runs that reach the goal and complete the landing without any collisions",
+        "section": "Evaluation Metrics",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Encoder pretraining recipe is only briefly stated before freezing."
+   },
+   {
+    "id": "2611.20593",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "JEPTERA motion predictor",
+      "note": "Motion readout feeds MPC planning",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The predictor Fϕ(k)F_{\\phi}^{(k)} produces a kk-step-ahead prediction using this representation, the action history 𝒜t\\mathcal{A}_{t}, and the sequence of velocity references 𝐔\\mathbf{U}.",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action",
+         "Other"
+        ],
+        "quote": "The predictor Fϕ(k)F_{\\phi}^{(k)} produces a kk-step-ahead prediction using this representation, the action history 𝒜t\\mathcal{A}_{t}, and the sequence of velocity references 𝐔\\mathbf{U}.",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "action history",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "The target latent representations are obtained from target observations using the frozen encoder.",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "During the predictor training phase, with the encoder kept frozen, the parameters ϕ\\phi are optimized by minimizing the mean absolute error in the latent space:",
+        "section": "JEPA-Based Motion Prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control",
+         "Forecasting"
+        ],
+        "quote": "The complete architecture achieved the highest aggregate success rate, completing 28 of 30 runs.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       }
+      }
+     }
+    ],
+    "reason": "Frozen encoder JEPA for UAV MPC; collapse unstated. L1 forecasting also run."
+   }
+  ],
+  "2609.14561": [
+   {
+    "id": "2609.14561",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "GLaM world model",
+      "note": "Frozen waypoint encoder-decoder supervises plans.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "GLaM jointly predicts future map representations and robot-centric waypoint latents over a fixed-length horizon",
+        "section": "Model Training Paradigm",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text",
+         "Other"
+        ],
+        "quote": "Given historical map tokens, a goal description, and the current robot pose, GLaM jointly predicts future map representations and robot-centric waypoint latents over a fixed-length horizon",
+        "section": "Model Training Paradigm",
+        "other": "current robot pose",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "future-map targets produced by the frozen visual encoder and deterministic map-construction pipeline.",
+        "section": "Training Loss Design",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "future-map targets produced by the frozen visual encoder and deterministic map-construction pipeline.",
+        "section": "Training Loss Design",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "GLaM Nav increases success rate from 78.50% to 86.89% and SPL from 47.70% to 48.35%.",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Frozen visual encoder is unnamed; collapse handling is unstated."
+   },
+   {
+    "id": "2609.14561",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "GLaM world model",
+      "note": "Waypoint decoder used at inference",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "Given historical map tokens, a goal description, and the current robot pose, GLaM jointly predicts future map representations and robot-centric waypoint latents over a fixed-length horizon:",
+        "section": "Model Training Paradigm",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text",
+         "Other"
+        ],
+        "quote": "Given historical map tokens, a goal description, and the current robot pose, GLaM jointly predicts future map representations and robot-centric waypoint latents over a fixed-length horizon:",
+        "section": "Model Training Paradigm",
+        "other": "robot pose",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "contains future-map targets produced by the frozen visual encoder and deterministic map-construction pipeline.",
+        "section": "Training Loss Design",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "contains future-map targets produced by the frozen visual encoder and deterministic map-construction pipeline.",
+        "section": "Training Loss Design",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "We report Success Rate (SR) and Success weighted by Path Length (SPL).",
+        "section": "Experimental Setting",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Goal-conditioned future map and waypoint prediction from frozen targets."
+   }
+  ],
+  "2609.32193": [
+   {
+    "id": "2609.32193",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "JEPA dynamics stream",
+      "note": "Action expert trained with a diffusion loss.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The JEPA dynamics stream performs causal latent autoregressive prediction.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text"
+        ],
+        "quote": "The language instruction specifies what task the model should perform. Since the dynamics stream attends to VL keys and values at every layer, this conditioning is applied at each rollout step",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "trained with an L1 loss against targets from a frozen V-JEPA encoder",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "trained with an L1 loss against targets from a frozen V-JEPA encoder",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "Devol-ONE attains 98.4% average success on LIBERO and 71.4% on zero-shot LIBERO-Plus without fine-tuning on the perturbed data.",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Dynamics targets come from a frozen V-JEPA encoder; collapse is unstated."
+   },
+   {
+    "id": "2609.32193",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Devol-ONE dynamics stream",
+      "note": "Action expert and VL losses trained jointly",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "The JEPA dynamics stream performs causal latent autoregressive prediction. Given the current latent ztz_{t} and its causal history, it predicts future latents",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Text"
+        ],
+        "quote": "Since the dynamics stream attends to VL keys and values at every layer, this conditioning is applied at each rollout step and helps keep the predicted trajectory aligned with the task.",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "and is trained with an L1 loss against targets from a frozen V-JEPA encoder EE:",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "and is trained with an L1 loss against targets from a frozen V-JEPA encoder EE:",
+        "section": "Method",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control"
+        ],
+        "quote": "Devol-ONE attains 98.4% average success on LIBERO and 71.4% on zero-shot LIBERO-Plus without fine-tuning on the perturbed data.",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Language-conditioned latent forecasting against a frozen V-JEPA teacher."
+   }
+  ],
+  "2607.29393": [
+   {
+    "id": "2607.29393",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "AquaJEPA",
+      "note": "Auxiliary velocity and sonar reconstruction heads.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "share a latent objective and receding-horizon control interface that predict future representations and physical dynamics",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action",
+         "Position or mask"
+        ],
+        "quote": "The predictor consumes the current embedding, action summary, and physical horizon:",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Forecasting",
+         "Planning or control"
+        ],
+        "quote": "We answer the first two with held-out prediction and one-factor interventions, and the third with paired closed-loop episodes.",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Family members share one action-conditioned EMA JEPA objective."
+   },
+   {
+    "id": "2607.29393",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "AquaJEPA",
+      "note": "Velocity and sonar auxiliary heads",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "Its members share a latent objective and receding-horizon control interface that predict future representations and physical dynamics from camera, forward-looking sonar, proprioception, and thruster commands.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action",
+         "Position or mask"
+        ],
+        "quote": "The predictor consumes the current embedding, action summary, and physical horizon:",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Other"
+        ],
+        "quote": "This explicitly penalizes locally action-invariant predictions.",
+        "section": "Action-conditioned joint prediction",
+        "other": "action-margin against invariant predictions",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control",
+         "Forecasting"
+        ],
+        "quote": "AquaJEPA-base achieves the strongest aggregate closed-loop performance, improving success over state-only by 12.5 percentage points and reducing final error by 0.189 m; both paired 95% intervals exclude zero.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       }
+      }
+     }
+    ],
+    "reason": "Action-conditioned underwater JEPA; action margin treated as anti-collapse."
+   },
+   {
+    "id": "2607.29393",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "AquaJEPA",
+      "note": "Velocity and sonar heads; action margin",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "predict future representations and physical dynamics from camera, forward-looking sonar, proprioception, and thruster commands",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action",
+         "Position or mask"
+        ],
+        "quote": "The predictor consumes the current embedding, action summary, and physical horizon",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "An EMA copy of the multimodal encoder builds a stop-gradient target",
+        "section": "Action-conditioned joint prediction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control",
+         "Forecasting"
+        ],
+        "quote": "Prediction outcomes are future-velocity MAE, sonar-profile MAE, latent cosine error, and executed-versus-zero-action ranking. Closed-loop outcomes are success, final and mean goal error",
+        "section": "Metrics and uncertainty",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "EMA stop-gradient; loss adds heads and action margin, not a collapse term."
+   }
+  ],
+  "2608.12944": [
+   {
+    "id": "2608.12944",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Intra-modal JEPA",
+      "note": "Phase term predicts intra-beat phase from anchors.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "We predict masked regions in latent space rather than reconstructing the waveform",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "encode the visible context, and let a light predictor qθq_{\\theta} match the momentum encoder’s code at the masked positions",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "inferred",
+        "unsure": true
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "A momentum encoder g¯θ¯\\bar{g}_{\\bar{\\theta}}, an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets.",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "is the prediction, 𝐳¯i\\bar{\\mathbf{z}}^{\\,i} the stop-gradient target",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "A momentum encoder g¯θ¯\\bar{g}_{\\bar{\\theta}}, an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets.",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "the pooled code is read by a linear head, so every result measures transfer without encoder adaptation.",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     },
+     {
+      "name": "Cross-modal JEPA",
+      "note": "Delay supervision anchors the learned offset.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another modality"
+        ],
+        "quote": "Stage II predicts one modality from another on paired recordings",
+        "section": "Stage II: Delay-Aware Cross-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Other"
+        ],
+        "quote": "comes from the same predictor qθq_{\\theta} as in Eq. (2), now conditioned on τi\\tau^{\\,i}",
+        "section": "Stage II: Delay-Aware Cross-Modal JEPA",
+        "other": "learned physiological delay offset",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "A momentum encoder g¯θ¯\\bar{g}_{\\bar{\\theta}}, an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets.",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "is the prediction, 𝐳¯i\\bar{\\mathbf{z}}^{\\,i} the stop-gradient target",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Variance/covariance"
+        ],
+        "quote": "a cross-modal VICReg [5] term ℒstate\\mathcal{L}_{\\text{state}} pulls paired modalities into the same space while preventing collapse",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "the pooled code is read by a linear head, so every result measures transfer without encoder adaptation.",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Two stages differ in prediction and collapse terms. Stage I mask conditioning is inferred."
+   },
+   {
+    "id": "2608.12944",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Intra-modal JEPA",
+      "note": "Phase auxiliary active in Stage I",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "We predict masked regions in latent space rather than reconstructing the waveform, because reconstruction rewards fitting sensor noise and fine morphology, exactly the nuisance we want the code to forget.",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets.",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "the stop-gradient target, LN\\mathrm{LN} LayerNorm, and ℋ\\mathcal{H} the Smooth-L1 loss.",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets.",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "At test time the encoder is frozen: a signal passes through its tokenizer, the shared encoder, and the projector, and the pooled code is read by a linear head, so every result measures transfer without encoder adaptation.",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     },
+     {
+      "name": "Cross-modal JEPA",
+      "note": "Delay supervision and phase term",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another modality"
+        ],
+        "quote": "Stage II predicts one modality from another on paired recordings, introduced after Stage I because alignment is meaningful only once each modality has reliable structure.",
+        "section": "Stage II: Delay-Aware Cross-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "now conditioned on τi\\tau^{\\,i}; sharing the predictor keeps both objectives in one space, with the two differing only in how the predictor is conditioned.",
+        "section": "Stage II: Delay-Aware Cross-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets.",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "Form stop-gradient targets with g¯θ¯\\bar{g}_{\\bar{\\theta}} on the unmasked signal",
+        "section": "Training Procedure",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Variance/covariance"
+        ],
+        "quote": "a cross-modal VICReg [5] term ℒstate\\mathcal{L}_{\\text{state}} pulls paired modalities into the same space while preventing collapse",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "At test time the encoder is frozen: a signal passes through its tokenizer, the shared encoder, and the projector, and the pooled code is read by a linear head, so every result measures transfer without encoder adaptation.",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Two stages: masked intra-modal JEPA, then delay-aware cross-modal JEPA with VICReg."
+   },
+   {
+    "id": "2608.12944",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "Intra-modal JEPA",
+      "note": "Phase term active in Stage I",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "We predict masked regions in latent space rather than reconstructing the waveform",
+        "section": "Stage I: Intra-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Not stated"
+        ],
+        "quote": "",
+        "section": "",
+        "other": "",
+        "basis": ""
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Stop-gradient or EMA only"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "All methods are evaluated under a linear probing protocol where the pretrained encoder is frozen and only a task-specific linear head is trained.",
+        "section": "Baselines and Evaluation Protocol",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     },
+     {
+      "name": "Cross-modal JEPA",
+      "note": "Delay supervision; VICReg state alignment",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Another modality"
+        ],
+        "quote": "Stage II predicts one modality from another on paired recordings",
+        "section": "Stage II: Delay-Aware Cross-Modal JEPA",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Other"
+        ],
+        "quote": "comes from the same predictor qθq_{\\theta} as in Eq. (2), now conditioned on τi\\tau^{\\,i}",
+        "section": "Stage II: Delay-Aware Cross-Modal JEPA",
+        "other": "learned physiological delay",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Moving-average copy"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Blocked"
+        ],
+        "quote": "an exponential moving average of the tokenizers, encoder, and projector, is run without gradients on the unmasked signal to supply stable targets",
+        "section": "Modality Tokenizers and Shared Encoder",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Variance/covariance"
+        ],
+        "quote": "a cross-modal VICReg [5] term ℒstate\\mathcal{L}_{\\text{state}} pulls paired modalities into the same space while preventing collapse",
+        "section": "Auxiliary Objectives and Training",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing"
+        ],
+        "quote": "All methods are evaluated under a linear probing protocol where the pretrained encoder is frozen and only a task-specific linear head is trained.",
+        "section": "Baselines and Evaluation Protocol",
+        "other": "",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Intra-modal extra predictor inputs unstated; cross-modal predictor conditioned on delay."
+   }
+  ],
+  "2604.16585": [
+   {
+    "id": "2604.16585",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "GNWM",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "the GNWM predicts the latent representation of the future state.",
+        "section": "Spatial Transition Predictor (Action-Conditioned JEPA)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action"
+        ],
+        "quote": "The discrete action vector is broadcast across the latent state and processed via spatial convolutions.",
+        "section": "Spatial Transition Predictor (Action-Conditioned JEPA)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "the Encoder utilizes exact shared weights across all time steps.",
+        "section": "The Topological Probability Simplex",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "entirely eliminating the need for the asymmetric Exponential Moving Average (EMA) target networks and stop-gradients required by standard JEPA architectures.",
+        "section": "The Topological Probability Simplex",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Other"
+        ],
+        "quote": "Without ℒc​o​l​l​a​p​s​e\\mathcal{L}_{collapse}, representations trivially collapse. Without ℒW​T​A\\mathcal{L}_{WTA}, predictions revert to conditional blur.",
+        "section": "The Topological Probability Simplex",
+        "other": "entropy collapse and WTA losses",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Forecasting"
+        ],
+        "quote": "Evaluated over a 100-step autoregressive horizon, continuous baselines decayed to a high-entropy mean",
+        "section": "Drift-Free Autoregressive Rollouts",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       }
+      }
+     }
+    ],
+    "reason": "Evaluations are rollouts and imagination trees, not closed-loop control."
+   },
+   {
+    "id": "2604.16585",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "GNWM",
+      "note": "",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Future state"
+        ],
+        "quote": "Rather than relying on pixel-level decoders, the GNWM predicts the latent representation of the future state.",
+        "section": "Spatial Transition Predictor (Action-Conditioned JEPA)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Action"
+        ],
+        "quote": "The discrete action vector is broadcast across the latent state and processed via spatial convolutions.",
+        "section": "Spatial Transition Predictor (Action-Conditioned JEPA)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Same encoder"
+        ],
+        "quote": "the Encoder utilizes exact shared weights across all time steps.",
+        "section": "The Topological Probability Simplex",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Flows through"
+        ],
+        "quote": "entirely eliminating the need for the asymmetric Exponential Moving Average (EMA) target networks and stop-gradients required by standard JEPA architectures.",
+        "section": "The Topological Probability Simplex",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "Other"
+        ],
+        "quote": "Without ℒc​o​l​l​a​p​s​e\\mathcal{L}_{collapse}, representations trivially collapse.",
+        "section": "The Unified Objective Function",
+        "other": "entropy collapse and WTA losses",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Planning or control",
+         "Forecasting"
+        ],
+        "quote": "We validate the GNWM across passive observation, active agent control, and abstract sequence regimes",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       }
+      }
+     }
+    ],
+    "reason": "Shared-encoder action-conditioned JEPA with entropy anti-collapse terms."
+   }
+  ],
+  "2509.24317": [
+   {
+    "id": "2509.24317",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "SALT student training",
+      "note": "Teacher trained by pixel reconstruction then frozen.",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "freeze this encoder and train a student with the JEPA objective to predict the teacher’s latents on masked regions",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "the predictor sees the union of mask tokens used for missing regions and context tokens used for visible regions.",
+        "section": "Appendix",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "The weights of the teacher from Stage 1 are frozen and used to train a student and predictor network",
+        "section": "Static-teacher Asymmetric Latent Training (SALT)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "The weights of the teacher from Stage 1 are frozen and used to train a student and predictor network",
+        "section": "Static-teacher Asymmetric Latent Training (SALT)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "None used"
+        ],
+        "quote": "This leads to a two-stage, unregularized scheme that we refer to as SALT (Static-teacher Asymmetric Latent Training).",
+        "section": "Introduction",
+        "other": "",
+        "basis": "explicit",
+        "unsure": true
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "For image classification, we adopt the same protocol on ImageNet-1K (Russakovsky et al., 2015), replicating each image 16 times to form the input sequence. Furthermore, we evaluate our models on intuitive physics understanding benchmarks",
+        "section": "Evaluation",
+        "other": "intuitive physics surprise scores",
+        "basis": "explicit"
+       }
+      }
+     }
+    ],
+    "reason": "Frozen teacher; unregularized claim could also be read as Not stated."
+   },
+   {
+    "id": "2509.24317",
+    "scope": "Own model",
+    "designs": [
+     {
+      "name": "SALT student",
+      "note": "Stage 1 trains a reconstruction teacher",
+      "parts": {
+       "prediction": {
+        "values": [
+         "Masked region"
+        ],
+        "quote": "we (i) train a target encoder with a simple pixel-reconstruction objective under V-JEPA masking, then (ii) freeze it and train a student to predict the teacher’s latents on masked regions.",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "condition": {
+        "values": [
+         "Position or mask"
+        ],
+        "quote": "In other words, the predictor sees the union of mask tokens used for missing regions and context tokens used for visible regions.",
+        "section": "Implementation details",
+        "other": "",
+        "basis": "explicit"
+       },
+       "target_encoder": {
+        "values": [
+         "Frozen pretrained"
+        ],
+        "quote": "Stage 2 - The weights of the teacher from Stage 1 are frozen and used to train a student and predictor network, as shown in Figure 1.",
+        "section": "Static-teacher Asymmetric Latent Training (SALT)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "gradient_to_target": {
+        "values": [
+         "Not applicable (frozen)"
+        ],
+        "quote": "Stage 2 - The weights of the teacher from Stage 1 are frozen and used to train a student and predictor network, as shown in Figure 1.",
+        "section": "Static-teacher Asymmetric Latent Training (SALT)",
+        "other": "",
+        "basis": "explicit"
+       },
+       "anti_collapse": {
+        "values": [
+         "None used"
+        ],
+        "quote": "This leads to a two-stage, unregularized scheme that we refer to as SALT (Static-teacher Asymmetric Latent Training).",
+        "section": "Abstract",
+        "other": "",
+        "basis": "explicit"
+       },
+       "evaluated_on": {
+        "values": [
+         "Recognition or probing",
+         "Other"
+        ],
+        "quote": "by freezing the backbone and training an attentive classifier to assess performance.",
+        "section": "Experimental Setup",
+        "other": "intuitive physics",
+        "basis": "explicit",
+        "unsure": true
+       }
+      }
+     }
+    ],
+    "reason": "Frozen reconstruction teacher; student predicts masked latents without extra regularizer."
+   }
+  ],
+  "2611.12137": [
+   {
+    "id": "2611.12137",
+    "scope": "Theory or survey",
+    "designs": [],
+    "reason": "Counterexamples and proofs about Gaussian-regularized JEPA objectives."
+   },
+   {
+    "id": "2611.12137",
+    "scope": "Theory or survey",
+    "designs": [],
+    "reason": "Counterexamples and proofs about Gaussian-regularized JEPAs, no new trainable model."
+   }
+  ]
+ }
+}

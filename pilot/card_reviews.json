@@ -1,0 +1,96 @@
+{
+  "reviewer": "jepa-auditor:c20c1388-c07d-40b0-9258-4fd7d3b0d764",
+  "date": "2026-12-25",
+  "records": [
+    {
+      "id": "2301.08243",
+      "revision": "db748a49a974964f0038bd503af82d23356f5474581d5f23531b6836a50eac8d",
+      "verdict": "clear",
+      "reason": "I-JEPA's prediction target, masking choices and training hardware and time match the v3 abstract."
+    },
+    {
+      "id": "2307.12698",
+      "revision": "41fb1ced70a34f59af9b6d1c71c839af7b1179a703a8d255b73b285c442d5858",
+      "verdict": "clear",
+      "reason": "The shared MC-JEPA encoder, optical flow and content objectives, and reported mutual benefit are directly supported."
+    },
+    {
+      "id": "2311.15830",
+      "revision": "9c5c01639f1b50ebc435cfcd632bf0b4684a8b30879556a38c736ac43a3a9298",
+      "verdict": "clear",
+      "reason": "A-JEPA's visible patches, full-spectrogram target encoder and masking curriculum are accurately described."
+    },
+    {
+      "id": "2403.00504",
+      "revision": "ac6d37ded6d482afdd0e3bbcb3d5a3bdf6b19752e68d6eaf90a2622470a89aa5",
+      "verdict": "clear",
+      "reason": "Explicit JEPA generalization to photometric changes; brightness is a valid example, and the training factors and representation properties are supported."
+    },
+    {
+      "id": "2404.08471",
+      "revision": "e41fe3811c8b8124fe1028a18b4c44238d6852a72654327c93270faa72c77f4f",
+      "verdict": "clear",
+      "reason": "The stand-alone V-JEPA feature objective, two-million-video training set and frozen-backbone evaluations match the abstract."
+    },
+    {
+      "id": "2506.09985",
+      "revision": "bfb6cd1374af1270c38697f00e3f71d9527527fb23439f7921cb42697deaded5",
+      "verdict": "clear",
+      "reason": "Correctly separates action-free V-JEPA 2 pretraining from action-conditioned post-training and preserves the two-lab deployment conditions."
+    },
+    {
+      "id": "2511.08544",
+      "revision": "40e9ab3b754afadaef393cebaec0a0f0809de659acd7c4bc2aaf1d6b15521379",
+      "verdict": "clear",
+      "reason": "Attributes the Gaussian optimum to the authors' theory and accurately identifies SIGReg and the frozen ViT-H/14 evaluation."
+    },
+    {
+      "id": "2512.10942",
+      "revision": "53f650f296a67e15e74c2305604d706cddfb889a7fa1d2d0115b6ce4b1676682",
+      "verdict": "clear",
+      "reason": "Embedding prediction and selective decoding are supported; 35% correctly converts the reported 2.85-fold reduction, and average-performance comparators are named."
+    },
+    {
+      "id": "2612.16795",
+      "revision": "1c0641498f4501cb73c6df9a90302b0c696a874a8d44026266158a756c3d0f4c",
+      "verdict": "clear",
+      "reason": "Correctly limits the 3.0% return to the primary panel, names the shuffled control and distinguishes the empirical null from the planted-signal simulation."
+    },
+    {
+      "id": "2612.23371",
+      "revision": "497ee8da7ea457b15d9490821266a1ae37dfb010e566a1455c6d666f3b74c794",
+      "verdict": "clear",
+      "reason": "Correctly scopes the macro-F1 result to folds 1 and 2, preserves the inconclusive primary comparison and distinguishes the label-only baseline from the follow-up analysis."
+    },
+    {
+      "id": "2612.24096",
+      "revision": "74a9fe94a3d4e4944d51aaff01bbbb3bb2d0812b5925df3390694012ada06894",
+      "verdict": "clear",
+      "reason": "SolarJEPA's cloud-conditioned prediction, temporal weighting and three evaluation settings are supported without claiming unsubstantiated comparative gains."
+    },
+    {
+      "id": "2612.24160",
+      "revision": "0d1a2e1284668e0a7a5340d812cce94e3e1a120f864be06f25c69dc24cf21bf8",
+      "verdict": "clear",
+      "reason": "The frozen JEPA/PPO setup, 48 held-out starts, reward comparators and separately qualified DINOv3-initialized DreamerV3 comparison are supported."
+    },
+    {
+      "id": "2612.24257",
+      "revision": "23d4f01e17bb1be400192e7990fb2b3250226843a0b08d91f76791024b82b6a1",
+      "verdict": "clear",
+      "reason": "The simulated setting, ten-step latent target, matched starts, Stage-Text and RGB-L2 comparisons, and unreliable additional gains are preserved."
+    },
+    {
+      "id": "2612.24306",
+      "revision": "3d346874841246e24f4c64948b8aaab3e4ffc2d7dd8e868098160901c664b4a2",
+      "verdict": "clear",
+      "reason": "The evolving spherical difficulty pattern, adaptive masking and both error reductions against equally post-trained I-JEPA match the abstract."
+    },
+    {
+      "id": "2612.24874",
+      "revision": "d24c3bd8758e39d25cafa34b64371fce22b2aeeb972d3d17ae11f574b8aa37a8",
+      "verdict": "clear",
+      "reason": "The loss decomposition, distinct timescales, nonlinear-encoder limitation, PairSIGReg and frozen-model single-coordinate readout comparison are supported."
+    }
+  ]
+}

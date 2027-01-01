@@ -1,0 +1,8776 @@
+{
+ "2211.10831": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2301.08243": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2306.02572": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2307.12698": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2308.10135": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2309.16014": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2311.15153": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2311.15830": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2403.00504": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2403.06432": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2403.11772": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2403.18843": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2404.08471": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2404.16432": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2405.08679": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2405.10093": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2405.17995": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2406.04853": {
+  "use": "Robots and planning",
+  "votes": [
+   "Science and engineering",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2406.12913": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Science and engineering",
+   "Other uses"
+  ]
+ },
+ "2407.03475": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2407.10311": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2407.10733": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2408.02514": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2408.07514": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2409.04081": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Language",
+   "Other uses"
+  ]
+ },
+ "2409.05929": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2409.10045": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2409.15803": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2409.19407": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2410.03755": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2410.05016": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2410.05203": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2410.08559": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2410.10773": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2410.13867": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2410.19560": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2411.14808": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2411.16695": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2411.19806": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2412.05333": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2412.10925": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2412.14123": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2501.04969": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2501.14622": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2502.01684": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2502.03933": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2502.04892": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2502.14819": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2502.18056": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2503.01411": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2503.05774": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2503.06380": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2504.01928": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2504.03169": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2504.10512": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2504.12721": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2504.14151": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2504.16140": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2504.16591": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2505.03176": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2505.14543": {
+  "use": "Other uses",
+  "votes": [
+   "Science and engineering",
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2506.09985": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Robots and planning",
+   "Vision and video"
+  ]
+ },
+ "2506.14373": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2506.16216": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2506.18194": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2506.20795": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2507.00028": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Science and engineering",
+   "Other uses"
+  ]
+ },
+ "2507.01080": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2507.02915": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2507.03633": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2507.15216": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2507.18424": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2507.20491": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2508.02829": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2508.10489": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2509.06831": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2509.12193": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Vision and video",
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2509.12249": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2509.13349": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2509.14252": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2509.15470": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2509.23238": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2509.24317": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2509.25449": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2510.00739": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2510.00974": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2510.03706": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2510.05949": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2510.21840": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2511.05622": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2511.08544": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2511.09675": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Vision and video",
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2511.09783": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2511.10894": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2511.16567": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2511.17354": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2511.18424": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2512.06232": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2512.07168": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2512.10942": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2512.15885": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2512.19171": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2512.19605": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2512.21881": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2512.24497": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2601.00366": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2601.00844": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2601.01577": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2601.03665": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2601.06212": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2601.09524": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2601.14354": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "2601.15891": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2601.17216": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2601.19822": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2601.20190": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2601.22032": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2601.22128": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.00653": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.01456": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2602.02093": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.02620": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.03604": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2602.04643": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Science and engineering",
+   "Other uses"
+  ]
+ },
+ "2602.05638": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.07000": {
+  "use": "Robots and planning",
+  "votes": [
+   "Science and engineering",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.07016": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2602.09040": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2602.09985": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.10098": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.11322": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2602.11389": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.11832": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.12245": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2602.12540": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.14672": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.14771": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2602.17162": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.18639": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2602.19322": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2602.22617": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2602.23058": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.00049": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2603.02263": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2603.02650": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.07083": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.12231": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.13227": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2603.13265": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2603.13943": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2603.14131": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2603.14482": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2603.15553": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2603.16281": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2603.19100": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2603.19312": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.20048": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2603.20111": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2603.20327": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2603.22281": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Vision and video",
+   "Robots and planning"
+  ]
+ },
+ "2603.22649": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2603.23308": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2603.24327": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.25216": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2603.25981": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2603.29796": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2603.29966": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2604.00383": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2604.01349": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2604.08065": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2604.13518": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2604.16086": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2604.16585": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2604.17228": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2604.21046": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2604.22618": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2604.23336": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2604.27411": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2604.27743": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2605.00126": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.00933": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2605.03245": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.04943": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.05586": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.07554": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2605.09241": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2605.10840": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2605.11130": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2605.11304": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2605.13013": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2605.14120": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.14171": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.14759": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.15394": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2605.15466": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.15618": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.17165": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.17671": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2605.20107": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2605.20811": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2605.20901": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.20904": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.21075": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.24631": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2605.25313": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "2605.26900": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2605.27734": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2605.31068": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2605.31111": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2605.31580": {
+  "use": "Other uses",
+  "votes": [
+   "Science and engineering",
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2606.00091": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2606.00662": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2606.00694": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2606.00706": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.01372": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.01443": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.01909": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2606.02572": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.03787": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.05173": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2606.05700": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.06373": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.07031": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2606.07687": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.07770": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.08164": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2606.09311": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.09646": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2606.11500": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2606.11860": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.12471": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.12979": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.13315": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2606.13856": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.14380": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.14813": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.14957": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2606.16076": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.17603": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.18688": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.19398": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2606.20104": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.20627": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.21775": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.23256": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2606.23444": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.25225": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2606.26217": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.26410": {
+  "use": "Science and engineering",
+  "votes": [
+   "Vision and video",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.27014": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.28127": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2606.28383": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.28446": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.29723": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2606.30068": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "2606.31232": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2606.31736": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.00277": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.00288": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.00514": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.00889": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.00958": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2607.01145": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.01537": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.03558": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.04044": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.04139": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.04500": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.04978": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.05238": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.06629": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.07127": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.07545": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.08465": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.09078": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.09205": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.09798": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.11064": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.11772": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2607.11962": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.11998": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.13612": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2607.13651": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.14537": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2607.15295": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2607.16274": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.16314": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.16350": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.16681": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.17574": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.18412": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses"
+  ]
+ },
+ "2607.20202": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2607.21644": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Robots and planning",
+   "Science and engineering"
+  ]
+ },
+ "2607.22000": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2607.22351": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.22430": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2607.23531": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2607.23969": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.24485": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.25337": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.26196": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2607.26600": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.27017": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.28443": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.29031": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2607.29180": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2607.29393": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.00114": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.00491": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.01049": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.01336": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.01926": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.02208": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.04060": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.04378": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2608.04381": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.05523": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.05720": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.05774": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.05928": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.06062": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.06799": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.07409": {
+  "use": null,
+  "votes": [
+   "Robots and planning",
+   "Vision and video",
+   "Theory and training"
+  ]
+ },
+ "2608.09381": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.10222": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2608.10780": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.12050": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.12748": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2608.12939": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.12944": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.13621": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.14763": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.15456": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2608.15651": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.16287": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.16955": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.17178": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.17496": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.17542": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.18746": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.19084": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2608.19085": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.20065": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.20516": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.20974": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.21160": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.22358": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2608.22583": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.22642": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.22764": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.24044": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.24093": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.24855": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.25674": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2608.26354": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2608.27367": {
+  "use": "Theory and training",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2608.27395": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.28216": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.28787": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.29029": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.29434": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.29904": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2608.30378": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2608.30974": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2608.30975": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2608.31048": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.00956": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2609.01551": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2609.03565": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.04261": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.04264": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.04851": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.05461": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.07915": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.08509": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.09630": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.09757": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Audio",
+   "Medicine and biology"
+  ]
+ },
+ "2609.10464": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.11445": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.12441": {
+  "use": null,
+  "votes": [
+   "Robots and planning",
+   "Science and engineering",
+   "Theory and training"
+  ]
+ },
+ "2609.13595": {
+  "use": "Robots and planning",
+  "votes": [
+   "Audio",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.13845": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.14561": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.15770": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.16551": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.16778": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2609.17029": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.18462": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.18562": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2609.19483": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2609.20277": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.20800": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.21379": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Robots and planning",
+   "Vision and video"
+  ]
+ },
+ "2609.21656": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.21906": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.22674": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.23269": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.23881": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.24385": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.24749": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.25036": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2609.25541": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.26299": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.27455": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.29376": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.29403": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.30214": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.30264": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.31024": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2609.31161": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.31680": {
+  "use": "Theory and training",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.31868": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.32193": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.32481": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.32512": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.32517": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.32592": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2609.32908": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.32921": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.32928": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.33110": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.33148": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.33347": {
+  "use": "Theory and training",
+  "votes": [
+   "Science and engineering",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.33487": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.33497": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.33563": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.33940": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.34085": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.34375": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.34407": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2609.34715": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.35138": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.35288": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.35603": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.36305": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.36366": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2609.36438": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.36471": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.36833": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.36952": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2609.37250": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.37378": {
+  "use": "Theory and training",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2609.37441": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2609.37798": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "2609.38926": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2609.38927": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Vision and video",
+   "Robots and planning"
+  ]
+ },
+ "2609.40129": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.00003": {
+  "use": "Science and engineering",
+  "votes": [
+   "Vision and video",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.00368": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.00722": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.00727": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.01373": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.01947": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.02344": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.02860": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.02864": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.02922": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.03106": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.03137": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.03587": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.04585": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.05043": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.05240": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses"
+  ]
+ },
+ "2610.05409": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses"
+  ]
+ },
+ "2610.05543": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.05731": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.05996": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.06008": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.06805": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.06965": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.07006": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2610.07025": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.07355": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.07540": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.08192": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.08400": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.09194": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.09457": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.09940": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.10515": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.10571": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.12349": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.12407": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.12818": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.13237": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.13315": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.13912": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.13956": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.14324": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.14400": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.14871": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.15267": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.15429": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.15556": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.15891": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.17584": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.19375": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.19411": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.19683": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.20904": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.21922": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.21985": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.22792": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2610.23127": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.23615": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.23896": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.23968": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.23982": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.24681": {
+  "use": "Theory and training",
+  "votes": [
+   "Audio",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.25163": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.25296": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.26179": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.26780": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.27364": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.27851": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.27890": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.27921": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.28074": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.28458": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.28483": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.28519": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Science and engineering",
+   "Robots and planning"
+  ]
+ },
+ "2610.29061": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.29246": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.29385": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2610.29528": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.30160": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2610.31194": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.31762": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.32562": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.32657": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.33310": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.34033": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2610.35636": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.36121": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.36493": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.36662": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.36877": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.37391": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2610.37963": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses"
+  ]
+ },
+ "2610.38445": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses"
+  ]
+ },
+ "2610.38508": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2610.39302": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2610.40280": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2610.40356": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.00241": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.00427": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.02489": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.04392": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.05570": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.05577": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.05847": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.06093": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.06247": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.06901": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.08156": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.08989": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.09302": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.10806": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.12137": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.12732": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.13572": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2611.14420": {
+  "use": "Robots and planning",
+  "votes": [
+   "Vision and video",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.14496": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.14961": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.15082": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.15143": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.16182": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.16534": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.16579": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.16639": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.17146": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.17529": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.17586": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.17831": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2611.17905": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.18097": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.18668": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2611.18979": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.19183": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.19542": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.19771": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.20458": {
+  "use": "Robots and planning",
+  "votes": [
+   "Science and engineering",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.20510": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.20575": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.20593": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.20916": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Language",
+   "Robots and planning"
+  ]
+ },
+ "2611.21596": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.21846": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.21882": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.22077": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.22470": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.22483": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.22686": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.22981": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.23492": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.23608": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.24062": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.24409": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.24778": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.24781": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.25172": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.25194": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.25347": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.25415": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.25671": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.25679": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.25927": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.26825": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.27124": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.27149": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.27173": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.27299": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Science and engineering",
+   "Medicine and biology"
+  ]
+ },
+ "2611.27515": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.27516": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.27871": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.28175": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.28350": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.28485": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.28508": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.28978": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.29096": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.29167": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.29453": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.29609": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.30516": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.30530": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.30659": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.30891": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.30955": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.31575": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.31836": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.31849": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.31910": {
+  "use": "Theory and training",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.32113": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.32811": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2611.34509": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.34830": {
+  "use": "Theory and training",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.35007": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.35067": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.35136": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.35165": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.36561": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Science and engineering",
+   "Robots and planning"
+  ]
+ },
+ "2611.36798": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.37579": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Audio",
+   "Vision and video"
+  ]
+ },
+ "2611.38023": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.38780": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.39342": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.39434": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.39709": {
+  "use": "Theory and training",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2611.39990": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.40012": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2611.40377": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2611.40543": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.40608": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2611.41048": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2611.41120": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.41220": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2611.41299": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.41319": {
+  "use": "Other uses",
+  "votes": [
+   "Vision and video",
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2611.41536": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2611.41561": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2611.41696": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2612.01209": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.01242": {
+  "use": "Robots and planning",
+  "votes": [
+   "Language",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.03235": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.04116": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.04158": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.04640": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.04983": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.05238": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.05262": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.05651": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.05724": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.06223": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.06501": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.06840": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.06903": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.07358": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.07580": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.07779": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.07818": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.07941": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.09329": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.09657": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.10944": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.11450": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2612.11606": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.13337": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.14080": {
+  "use": "Robots and planning",
+  "votes": [
+   "Other uses",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.14476": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.16079": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.16452": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.16728": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.16795": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2612.18513": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.18609": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.18975": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.19092": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.19163": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.19224": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.19921": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.20098": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.20225": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.20446": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.20875": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.21055": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2612.21260": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.22322": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.22331": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.22573": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.22806": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.23060": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.23371": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.24096": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.24160": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.24257": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.24306": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.24874": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.26477": {
+  "use": "Vision and video",
+  "votes": [
+   "Robots and planning",
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.26644": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.26681": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses"
+  ]
+ },
+ "2612.26729": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.26987": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.27272": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.27688": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.27831": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.27869": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.27870": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.27936": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.28519": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.28528": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.28582": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.28624": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.28897": {
+  "use": "Other uses",
+  "votes": [
+   "Vision and video",
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2612.29441": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.29447": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.29520": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.29741": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.29746": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.29869": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.30832": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.31136": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.32411": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.32755": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.32781": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.33834": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.34388": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.35131": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.35193": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.35332": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "2612.35523": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.36031": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.36753": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.36972": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.37399": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.37438": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.37926": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.38630": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.39159": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.39254": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.39328": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.39384": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.39669": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.40207": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.40732": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.40796": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.41145": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.41268": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "2612.41937": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.42044": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.42200": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.42507": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.42557": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.42631": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.43184": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.43483": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.43734": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.43888": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "2612.44082": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "2612.44194": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "2612.44217": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "2612.45006": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.45081": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1007-978-3-031-73411-3-21": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1007-978-3-031-78398-2-24": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1007-978-3-032-09318-9-14": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-1007-978-3-032-31673-8-1": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1007-978-3-032-37013-6-7": {
+  "use": "Science and engineering",
+  "votes": [
+   "Vision and video",
+   "Science and engineering",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1007-978-3-032-37258-1-7": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1007-978-3-032-37595-7-38": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1007-978-981-92-0068-9-7": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1007-978-981-92-2014-4-16": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1007-978-981-92-2600-9-2": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1007-978-981-92-2885-0-13": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1007-978-981-92-2885-0-15": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Science and engineering",
+   "Other uses",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1007-978-981-92-2891-1-17": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1007-978-981-92-5870-3-16": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1007-978-981-92-5870-3-2": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1007-978-981-92-5870-3-26": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-1007-978-981-92-5870-3-27": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1007-s11063-026-11865-y": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1007-s13534-026-00620-w": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1016-j-aei-2026-104598": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1016-j-autcon-2026-107075": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1016-j-autcon-2026-107169": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1016-j-cviu-2025-104595": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1016-j-dt-2026-06-008": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1016-j-media-2026-104393": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1016-j-neucom-2026-135279": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-1016-j-oceaneng-2026-129506": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1016-j-patrec-2026-07-005": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1016-j-patrec-2026-08-007": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1016-j-rsase-2026-102136": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1038-s41598-026-76391-2": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1038-s41746-026-02496-7": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1093-neuonc-noag189-819": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1093-sleep-zsag091-0359": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1093-sleep-zsag091-1171": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1101-2025-10-14-682378": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1101-2025-11-25-690220": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-access-2025-3545768": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-access-2026-3716809": {
+  "use": "Language",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-1109-access-2026-3753538": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-aetcse69203-2026-11504088": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-aipmv72034-2026-11832487": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-asyu71790-2026-11772237": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-bigdata62323-2024-10826081": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-bigdia71496-2026-11684540": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-cis-ram71614-2026-11668547": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-fair71071-2026-11826158": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1109-icaici70322-2026-11780888": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-icaita71179-2026-11737164": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-icc59461-2026-11587635": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-iccc70295-2026-11680306": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-iccvw69036-2025-00702": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-icecai72248-2026-11809185": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-icip61757-2026-11630226": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686495": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686580": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686614": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686623": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686699": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1109-icmlcn64995-2025-11140469": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-ictc71249-2026-11797224": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Other uses",
+   "Medicine and biology",
+   "Other uses"
+  ]
+ },
+ "doi-10-1109-idap71869-2026-11728010": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-ijcb69177-2026-11800909": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-ijcnn69854-2026-11728612": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-ijcnn69854-2026-11729833": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-1109-ijcnn69854-2026-11729896": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-ines69513-2026-11661184": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-iros61738-2026-11776302": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-iros61738-2026-11777350": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-iscsic71840-2026-11796295": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-jbhi-2026-3766908": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-jiot-2026-3660030": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-lsp-2026-3704065": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "doi-10-1109-mcna69896-2026-11574369": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-meco70748-2026-11579082": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1109-neuront71829-2026-11650778": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1109-nfv-sdn70549-2026-11824006": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-ojcoms-2026-3725271": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-sibgrapi72550-2026-11799092": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Vision and video",
+   "Medicine and biology",
+   "Medicine and biology",
+   "Theory and training"
+  ]
+ },
+ "doi-10-1109-sibgrapi72550-2026-11799154": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-1109-siu71813-2026-11636521": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-smc63593-2026-11788448": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-swc69865-2026-11763879": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1109-tgrs-2026-3665747": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-tkde-2026-3731233": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-1109-tnsm-2024-3454777": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-tsg-2025-3578842": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-twc-2025-3644600": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-vtc2026-fall68024-2026-11758470": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-wacv61042-2026-00424": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-waspaa66052-2025-11230951": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "doi-10-1109-wccst67302-2026-11495622": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Robots and planning",
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1109-wf-iot70431-2026-11842060": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1109-yac71005-2026-11616559": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1117-12-3052411": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1117-12-3085326": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1117-12-3115128": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1117-12-3115196": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1145-3746252-3761206": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "doi-10-1145-3757279-3785551": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1145-3767308-3835350": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1145-3770855-3819000": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1145-3770855-3819056": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1145-3799682-3839934": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1145-3803291-3803358": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1145-3805862-3805867": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-1145-3805862-3805904": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-1145-3805862-3805932": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-1145-3806096-3844874": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-1145-3841453-3841504": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-1145-3856815": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-1177-27556662261493621": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-13140-rg-2-2-13638-92482": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-13140-rg-2-2-15353-84322": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-13140-rg-2-2-16491-20003": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-13140-rg-2-2-17904-62728": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-13140-rg-2-2-23123-75049": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-13140-rg-2-2-26780-53122": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-13140-rg-2-2-27828-51841": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-13140-rg-2-2-31908-54402": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-1609-aaai-v40i45-41242": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-17605-osf-io-t432p": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-17605-osf-io-wdbjn": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-17613-0r381-xgb16": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-17613-5azwc-g1019": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-17613-awg6e-dy786": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-17613-b12e6-4ce59": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-18130-82ff-nb30": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-18130-jc9r-cr20": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-18419-opus-19653": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-18653-2026-aacl-long-232": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-18653-2026-findings-emnlp-2316": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-20944-preprints202606-0409-v1": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-20944-preprints202606-1501-v1": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Science and engineering",
+   "Other uses",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-20944-preprints202609-0981-v3": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "doi-10-20944-preprints202609-2310-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-20944-preprints202610-0229-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-20944-preprints202610-2122-v1": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-20944-preprints202610-2899-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "doi-10-20944-preprints202612-2016-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-20944-preprints202612-2267-v1": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10511499-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10545715-v1": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10758423-v1": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10938506-v1": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10991925-v1": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11120622-v1": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11130462-v1": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11353338-v1": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11826406-v1": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-12180804-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-8166797-v1": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-9323275-v1": {
+  "use": "Science and engineering",
+  "votes": [
+   "Vision and video",
+   "Science and engineering",
+   "Language",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-9701984-v1": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-2139-ssrn-5772122": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-2139-ssrn-6482015": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-2139-ssrn-6521219": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-2139-ssrn-6855118": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-2139-ssrn-7046638": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-2139-ssrn-7158998": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-2139-ssrn-7173858": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-2139-ssrn-7198799": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-2139-ssrn-7535986": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-2139-ssrn-7536198": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-2139-ssrn-7816682": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Theory and training",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-2196-83318": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-22489-cinc-2025-219": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-22541-au-174733728-85380545-v1": {
+  "use": "Science and engineering",
+  "votes": [
+   "Theory and training",
+   "Science and engineering",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-23919-fusion67272-2026-11726651": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-25593-open-fau-3540": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-25772-cv2m-6t69": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-26434-chemrxiv-2024-vcppg": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-29327-1989232-26-674": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-3103-s0005105526700238": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-31223-x56n4b": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-31223-x5cn6n": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-31223-x5f539": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-31224-7375": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-3233-faia251203": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-3389-frobt-2025-1566623": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-3390-app16178530": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-3390-buildings16193866": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-3390-electronics15091878": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-3390-math14213846": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-3390-rs17142481": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-3390-s26154894": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-36227-techrxiv-176469421-19270944-v2": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-36227-techrxiv-177162481-14794715-v1": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-4119-unibi-3017322": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-48448-3frp-5g57": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5075-epfl-thesis-11980": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-51483-ijaiml-6-12s-2026-1052-1058": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-5194-egusphere-egu25-4523": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5244-c-40-173": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5244-c-40-278": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-17755791": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-17777620": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-5281-zenodo-17790849": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18195957": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18200699": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18235528": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18288483": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-18367066": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18488363": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18794775": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Vision and video",
+   "Other uses",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-18922324": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-18975566": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19143610": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Language",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-19245327": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-19303950": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19308830": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19323214": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19484645": {
+  "use": "Science and engineering",
+  "votes": [
+   "Robots and planning",
+   "Science and engineering",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-19604549": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-19658667": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-19695321": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-19799073": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19821413": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19889189": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-19914272": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-19999137": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20017428": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20017759": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20051164": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Vision and video",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20059581": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20072997": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Science and engineering",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20076739": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-5281-zenodo-20081520": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20086940": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20101619": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-20102674": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20102762": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20162473": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20173025": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20237489": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20369145": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-20414033": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20419181": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20474625": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20480619": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20484951": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-20519070": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20556967": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-20586695": {
+  "use": "Language",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Language",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20586703": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Vision and video",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20630119": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-20668192": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668330": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668720": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668728": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Vision and video",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-20668730": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668732": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Vision and video",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20668777": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668806": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668854": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668864": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668903": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20668936": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Vision and video",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20668980": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20693697": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20693764": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Vision and video",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20693807": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-20698038": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20711952": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-20748219": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-20819156": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Science and engineering",
+   "Vision and video",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-20933161": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-21201888": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-21201956": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-21358986": {
+  "use": "Language",
+  "votes": [
+   "Vision and video",
+   "Language",
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-21365500": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-21499248": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-21499760": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "doi-10-5281-zenodo-21829807": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Science and engineering",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-21983544": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-22052924": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-22092355": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Science and engineering",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-22493914": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-22883994": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Science and engineering",
+   "Other uses",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-22990632": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-22990634": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-22992228": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-22992565": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23111733": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23125811": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Theory and training",
+   "Other uses",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23144571": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-23376220": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-23416376": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-23449951": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-23498810": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-23504231": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-23540676": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-23550292": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-23669702": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23676054": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-23679373": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-23890643": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23890646": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-23890649": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23890653": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-23890657": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-23890659": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23890661": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23890663": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-23890665": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23890667": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-23946699": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-24149530": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-24259038": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-24392775": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-24500295": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-24501083": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Theory and training",
+   "Robots and planning",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-24545364": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-24650185": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-24683070": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-5281-zenodo-24819349": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-24879904": {
+  "use": "Theory and training",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Science and engineering",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25102834": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25133581": {
+  "use": "Robots and planning",
+  "votes": [
+   "Language",
+   "Robots and planning",
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25182497": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25198542": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25229678": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-25238541": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25258412": {
+  "use": "Science and engineering",
+  "votes": [
+   "Language",
+   "Science and engineering",
+   "Robots and planning",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-25277404": {
+  "use": "Science and engineering",
+  "votes": [
+   "Language",
+   "Science and engineering",
+   "Robots and planning",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-25281284": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Theory and training",
+   "Language",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25289733": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25292372": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25297729": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25306989": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25311262": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25314993": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25316850": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25321661": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25331658": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25366239": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25387133": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25392446": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25394631": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25412200": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25417230": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-5281-zenodo-25423628": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25432471": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25438232": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25445355": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25452948": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25464877": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25472865": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25486987": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25490837": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25499489": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25522652": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25582814": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25596278": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25600097": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-5281-zenodo-25611904": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25620539": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Theory and training",
+   "Vision and video",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25626112": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25630944": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25667587": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25673931": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-5281-zenodo-25674631": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-5281-zenodo-25708936": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-5281-zenodo-25727321": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-55041-ijsmt-v2i5-169": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-55092-am20260007": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-55092-bi20260001": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-58940-2374-6793-1971": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Science and engineering",
+   "Medicine and biology",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-6084-m9-figshare-35173690": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-6084-m9-figshare-35199826": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-6084-m9-figshare-35200093": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-64898-2026-03-17-712534": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-03-20-26348834": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-04-02-716255": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-06-18-733163": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-07-21-739810": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-08-03-741845": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-08-03-742168": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-08-03-742606": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-08-14-744901": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-10-02-26362554": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-10-07-757484": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Vision and video",
+   "Medicine and biology",
+   "Science and engineering",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-10-12-758273": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-10-13-758713": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-10-24-761590": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-11-25-769343": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-64898-2026-12-09-772517": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-67037-epinova-rc-2026-001": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-70675-10b0b415ze7eaz49dbz8e70z80e5e966046c": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "doi-10-70675-1ab84a9fza5e4z455cz9b84zcb0b0d957633": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "doi-10-70675-5ae3f366z0eccz4a6ez8d4dz076ebafce1e7": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "doi-10-71590-1992-77925": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-7554-elife-110827-2-sa0": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "doi-10-83197-4814": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-83249-3n7p-k160": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "doi-10-83249-6z4m-2240": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "doi-10-83249-ynzq-aj35": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "title-033eaedceef8": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-0d07d059a258": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "title-1030165c9505": {
+  "use": "Audio",
+  "votes": [
+   "Audio",
+   "Audio"
+  ]
+ },
+ "title-115c1cd435b8": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-160d2883abce": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-16a2fbcce5fe": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "title-1ce09a21a2f5": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-216fdc402da7": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-2e73cf773820": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-30c4ecc314a6": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-341e0bdff153": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-358bb49be605": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-4dc023804e1b": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "title-52e9913118f1": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-59a396dc40eb": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "title-5cabe9c4cdb9": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "title-5f4bb8ab7c16": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-645bdd1a2845": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-65a4468f9fef": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-6a4d848ecae4": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-762ee6d245d4": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "title-76e08f96b0d1": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-7e7368e39647": {
+  "use": "Theory and training",
+  "votes": [
+   "Language",
+   "Theory and training",
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "title-8075bda0b76a": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-8731ac7aeba4": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-8e0e926b917e": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "title-908bfb69d2c7": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-97045247128c": {
+  "use": "Other uses",
+  "votes": [
+   "Other uses",
+   "Other uses"
+  ]
+ },
+ "title-985734b8bee9": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-9b1e510d0085": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-ac588f3d5e4f": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "title-ac9a3303f28d": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "title-b31e0e88faef": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-ba197515931d": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "title-bd1fe0856623": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-c3ada9968bb2": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-c574978642b4": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-c66afe33684a": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-ca9c973d2b8d": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-cc8c8f2441b8": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-cca1437f750c": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "title-cfede98ae58c": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Robots and planning",
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-d64b68366a10": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "title-dabf225b7e4b": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-dfb3fe73b397": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
+ "title-e451adccb38b": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
+ "title-e8d066ad7626": {
+  "use": "Medicine and biology",
+  "votes": [
+   "Medicine and biology",
+   "Medicine and biology"
+  ]
+ },
+ "title-e997a49e4bf3": {
+  "use": "Vision and video",
+  "votes": [
+   "Vision and video",
+   "Vision and video"
+  ]
+ },
+ "title-ed45845a7d8b": {
+  "use": "Language",
+  "votes": [
+   "Language",
+   "Language"
+  ]
+ },
+ "title-fdc1fbcc8d68": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ }
+}

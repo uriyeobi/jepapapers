@@ -1,0 +1,52 @@
+{
+ "sample": {
+  "papers": 100,
+  "both_included": 74,
+  "decision": [
+   1.0,
+   1.0
+  ],
+  "role": [
+   1.0,
+   1.0
+  ],
+  "idea": [
+   0.973,
+   0.96
+  ],
+  "family": [
+   0.973,
+   0.96
+  ],
+  "modality_group": [
+   0.919,
+   0.89
+  ],
+  "modality_exact": 0.676
+ },
+ "uncertain": {
+  "papers": 481,
+  "both_included": 416,
+  "decision": [
+   0.965,
+   0.84
+  ],
+  "role": [
+   0.983,
+   0.94
+  ],
+  "idea": [
+   0.812,
+   0.76
+  ],
+  "family": [
+   0.889,
+   0.83
+  ],
+  "modality_group": [
+   0.916,
+   0.88
+  ],
+  "modality_exact": 0.69
+ }
+}

@@ -1,0 +1,301 @@
+{
+  "reviewer": "jepa-auditor (independent subagent)",
+  "date": "2026-12-29",
+  "rubric": "jepa-questions/1",
+  "records": [
+    {
+      "id": "collapse/2603.15553",
+      "verdict": "clear",
+      "reason": "Removing the EMA teacher collapsed Bootleg; Table 29 Patch is 8.5 without EMA versus 67.8 with it.",
+      "revision": "d619298b82e3a97d07b06568b4b2e71185ace8e3d3738a34a94cfd01b9f20d21"
+    },
+    {
+      "id": "collapse/2603.16281",
+      "verdict": "clear",
+      "reason": "SIGReg weight below 0.02 collapsed Laya to a constant embedding.",
+      "revision": "0b50191f23a03a50aaae1580ed104b1da15cac7947dbaf1f5da7630cea0e923d"
+    },
+    {
+      "id": "collapse/2608.17542",
+      "verdict": "clear",
+      "reason": "TwoRoom NoReg collapsed to the constant-latent solution; AC-MTM did not.",
+      "revision": "0452ce8e64af699cbcadae80838410c6f3e3426aee66913d297b5b50026cd99e"
+    },
+    {
+      "id": "collapse/2610.12818",
+      "verdict": "clear",
+      "reason": "Without SIGReg, LeWAM still kept decodable Push-T state and action information.",
+      "revision": "25607f7c9ffbed2d74c9d1a027dd4d4249c3cce1055ff19c9197a7eb37819d05"
+    },
+    {
+      "id": "collapse/2607.00514",
+      "verdict": "clear",
+      "reason": "Removing the variance term left the probe statistically unchanged at 0.821 versus 0.836.",
+      "revision": "60fa004e9b54debcae93799b3d555a06c1f5a2c9f9e56c0015b626f67ae8c288"
+    },
+    {
+      "id": "collapse/2605.25313",
+      "verdict": "clear",
+      "reason": "Stop-gradient-only and EMA-plus-VICReg both stayed non-collapsed.",
+      "revision": "fa1d434bd9702c4005d10b9c93b25b6764cdd87efc9cd1f994f2bb1246396323"
+    },
+    {
+      "id": "collapse",
+      "verdict": "clear",
+      "reason": "Standing counts match 845 full texts and 72 settled results, 68 mattered and 4 unneeded.",
+      "revision": "35dff245f3afe084e301135c30bb13e3ee0fb56f4be6251dd53272cbdebaf3c5"
+    },
+    {
+      "id": "physics/2612.44217",
+      "verdict": "clear",
+      "reason": "IntPhys ViT-L surprise is 0.67 of 180 pairs against chance 0.5.",
+      "revision": "bf169a68a82c7ffb2408877a67fe49343789b15fc38b2de0cbfbd08351b264c1"
+    },
+    {
+      "id": "physics/2603.19312",
+      "verdict": "clear",
+      "reason": "Teleportation surprise rose across environments, paired t-test p<0.01.",
+      "revision": "74e1c3a503fe334f2831f16d6001dfb5d88862396542e915ce1a443e2f013acd"
+    },
+    {
+      "id": "physics/2610.23982",
+      "verdict": "clear",
+      "reason": "GRASP pair accuracy is 57.8% against 50% chance.",
+      "revision": "04f9da852f647ef93298613aec68209863cf9471d8c17a85ad15f801d5aafd99"
+    },
+    {
+      "id": "physics/2609.01551",
+      "verdict": "clear",
+      "reason": "IntPhys 2 validation ROC-AUC is 49.5 against chance 50; quote is an exact slice.",
+      "revision": "61526c7b1e690c5596ad14111110f8a512262b4fd79f3b80b0c0d94a6b14332d"
+    },
+    {
+      "id": "physics",
+      "verdict": "clear",
+      "reason": "Five listed results: four above chance, one near chance. Off-list settled records stay off for scope or a matching control.",
+      "revision": "2c26d64a4016ed943bf9681ca6be960220982b991e25dd37c4464244186e8a3e"
+    },
+    {
+      "id": "prediction-error/2610.19375",
+      "verdict": "clear",
+      "reason": "Post-epoch-1 PushT one-step error versus planning success is r=-0.010.",
+      "revision": "a591f476ef9d867182f06c93938d0533cfe743354158710a7c3c69b485380f4f"
+    },
+    {
+      "id": "prediction-error/2609.30264",
+      "verdict": "clear",
+      "reason": "LeWM has the lowest one-step MSE and the lowest hard-start success.",
+      "revision": "04a725c508af98d0a94a5e4e7f69db2f7a080d5c06bd3805867869dd9e761472"
+    },
+    {
+      "id": "prediction-error/2606.09311",
+      "verdict": "clear",
+      "reason": "LIBERO-Goal open-loop error does not order success.",
+      "revision": "d6afd0847eb1d046de72e5dfb0e36e9e5ca444357fea9ffb595829f540853fba"
+    },
+    {
+      "id": "prediction-error/2607.29393",
+      "verdict": "clear",
+      "reason": "Supervised dynamics has the lowest velocity MAE and fewer successes than AquaJEPA-base.",
+      "revision": "dfa359826bda0b5c44de0855beb1a70013e71746c9b486cbed7dea26fddde46b"
+    },
+    {
+      "id": "prediction-error/2611.27173",
+      "verdict": "clear",
+      "reason": "Fast-LeWM has lower RMSE and lower success than LeWM.",
+      "revision": "b0d927f3ef9462957e59d91bd5b931b37ac05eef13dd72f41a4f7960478737fd"
+    },
+    {
+      "id": "prediction-error/2610.13956",
+      "verdict": "clear",
+      "reason": "Lowest energy score is not highest planning success.",
+      "revision": "9bf5de505449a65c722b5552d34a8fa5af628a181b59b4766db89487517c4c93"
+    },
+    {
+      "id": "prediction-error",
+      "verdict": "clear",
+      "reason": "Listed evidence is 14 papers: 0 yes, 5 no, 9 mixed. Six settled papers stay off.",
+      "revision": "49be13419fdf96b3eddfdebfd5d64c1b4479a0a09684007e701f11749d232411"
+    },
+    {
+      "id": "reconstruction/2404.08471",
+      "verdict": "clear",
+      "reason": "Matched feature prediction beat pixel prediction on all four Table 1 tests.",
+      "revision": "80cbbced9d8ba4bacfee0b736ee6c17809eee5212ef99bc2f4ea5cb314ab83bd"
+    },
+    {
+      "id": "reconstruction/2603.15553",
+      "verdict": "clear",
+      "reason": "Spaced concatenated targets beat pixel targets on all six probes.",
+      "revision": "8531aa40e88a7b4bce0e04ea972ef607561175093f73ec6bc3c625064cb59f01"
+    },
+    {
+      "id": "reconstruction/2603.16281",
+      "verdict": "clear",
+      "reason": "Laya-S beat Laya-MAE-Decoder on BCI and clinical means under identical training.",
+      "revision": "d7153d0eb74969705e9187ca093e8ab4e9fb7d69e626ff9d3eeeaf4b9d4071c0"
+    },
+    {
+      "id": "reconstruction/2610.29528",
+      "verdict": "clear",
+      "reason": "Future JEPA trailed MLM on all eight AUROC and AUPRC tests.",
+      "revision": "4713833285d8c9bd4846df4d9adacacd66f07f335c63e3c4d7ac3be9b2019833"
+    },
+    {
+      "id": "reconstruction/2603.29966",
+      "verdict": "clear",
+      "reason": "SurgRec-JEPA Overall Macro Acc@1 was 35.39; SurgRec-MAE scored 43.55.",
+      "revision": "f196bdd5410469390aac48faa327e110a5220a2303206a0610dc2f81c2dce3fa"
+    },
+    {
+      "id": "reconstruction/2606.30068",
+      "verdict": "clear",
+      "reason": "JEPA cell-4 probe accuracy was 0.51; reconstruction reached 1.00.",
+      "revision": "ac96ba8f19ac9369c76656be21a845d982c0dced7be8de5007e0eb268c245129"
+    },
+    {
+      "id": "reconstruction/2509.25449",
+      "verdict": "clear",
+      "reason": "TS-JEPA beat MAE on two datasets and trailed on three.",
+      "revision": "d06a2377e5b25355cb96bb5d25c38e92847340f06e8d87d8d86a797d13230558"
+    },
+    {
+      "id": "reconstruction/2608.27395",
+      "verdict": "clear",
+      "reason": "LeVJEPA beat VideoMAEv2 on ImageNet and Kinetics and trailed on SSv2.",
+      "revision": "a9a214e549a367e866b2f4167175d1090f0c49ec7151ae7cdd2bffa0f92ea242"
+    },
+    {
+      "id": "reconstruction/2605.11130",
+      "verdict": "clear",
+      "reason": "HEPA beat MAE on nine datasets, tied on two, and trailed on three.",
+      "revision": "c519060365e31863344ee773a66fc2f9a6e378ca494d9438b23a16aeb2f074a7"
+    },
+    {
+      "id": "reconstruction",
+      "verdict": "clear",
+      "reason": "Listed evidence is 160 papers: 119 ahead, 8 behind, 33 mixed. Unclear and three other settled results stay off.",
+      "revision": "23197013d6012ec61db6d6904e32e0c95bb8a17f17d610b06300b0b0fedc3b41"
+    },
+    {
+      "id": "scale/2506.09985",
+      "verdict": "clear",
+      "reason": "Average accuracy rose from 86.0 to 86.4 to 87.5.",
+      "revision": "c4426ac33413374c9303170747ec9e12679ea2d22d55180339edc97b637c90b9"
+    },
+    {
+      "id": "scale/2610.10571",
+      "verdict": "clear",
+      "reason": "LP averages rose from 0.584 to 0.684; last gain is not a shrink.",
+      "revision": "9e9f8494a2fd0902384db1a13d0d8a3d59304fcb8d90eec5be00169dc150281a"
+    },
+    {
+      "id": "scale/2610.14324",
+      "verdict": "clear",
+      "reason": "SSv2 top-1 rose from 56.0 to 63.5; last gain is not a shrink.",
+      "revision": "8e63263573d9613a6cdeee9df003516949b978bbac535ddccffadeb6fa4538a8"
+    },
+    {
+      "id": "scale/2612.06223",
+      "verdict": "clear",
+      "reason": "ImageNet probe scores keep rising with smaller later gains.",
+      "revision": "27c78900ed3e44dac5ae7e0ae9ee2164800ea0c93bcbb5294bfd60bc6f16bd85"
+    },
+    {
+      "id": "scale/2606.23444",
+      "verdict": "clear",
+      "reason": "State RMSE drops shrink after 100k.",
+      "revision": "7f67cc5a3ba442a15a381f86c66b0f533b03978225496ceabb9601f6914575ed"
+    },
+    {
+      "id": "scale/2612.22573",
+      "verdict": "clear",
+      "reason": "Rotated mIoU rises at every size; last gain is less than half the earlier average.",
+      "revision": "386a80eac274baf5c1c74c1586f63f7cd6e192f0a24cd0aed3c3291216311c90"
+    },
+    {
+      "id": "scale/2410.13867",
+      "verdict": "clear",
+      "reason": "Largest model AUC is below ViT-S.",
+      "revision": "4d3d8e70f8972d4216c99e16ffe20f4a2e0933a94e35bc20e9f51f3c390fce95"
+    },
+    {
+      "id": "scale/2501.04969",
+      "verdict": "clear",
+      "reason": "1M-frame AP is below the 500k score.",
+      "revision": "b8739623925ab8d33b728aa972d678c54222f35ae51c5584b8437f7208edc726"
+    },
+    {
+      "id": "scale/2610.05240",
+      "verdict": "clear",
+      "reason": "Tiny MASE is best; every larger size is worse.",
+      "revision": "7edd0911ae0e0352d2ed9f205337c949e828935c67d90db1fac757d1fb27691d"
+    },
+    {
+      "id": "scale",
+      "verdict": "clear",
+      "reason": "63 settled scale results; 62 listed as 24 / 20 / 18; one stays off.",
+      "revision": "cc1284d97b523144a0098bc2ece49acf4f403cb1d955370cfecabef986c1d215"
+    },
+    {
+      "id": "language/2512.10942",
+      "verdict": "clear",
+      "reason": "VL-JEPA beat the matched VLM on CIDEr and top-5 at 15M samples.",
+      "revision": "90278ed4300e04fdd6bc7de19281549df771ef5a4e40196211312a8db07a5a90"
+    },
+    {
+      "id": "language/2611.17831",
+      "verdict": "clear",
+      "reason": "Ours-2B-Q averaged 66.02 against 52.45; Qwen won MotionBench, NExT-QA, and TemporalBench.",
+      "revision": "409a25a01c2bd335c46a4fa53b52a820a83e6ab65c6571600c1ea23d9e92df3b"
+    },
+    {
+      "id": "language/2409.05929",
+      "verdict": "clear",
+      "reason": "M3-JEPA beat BLIP-2 ViT-g on 10 of 12 recall scores and tied the other two.",
+      "revision": "84b0f1641ffc7ed0f6f860905cb55a6321f6b6fa33472663574c02bd08088220"
+    },
+    {
+      "id": "language/2612.06840",
+      "verdict": "clear",
+      "reason": "PAST-WM trailed GPT-6 Astra on the three printed scores.",
+      "revision": "4a2102e453ebb35a38e4c05aef292fc1da8c1367bd595453ab46ea60cc16ae49"
+    },
+    {
+      "id": "language/2610.36877",
+      "verdict": "clear",
+      "reason": "Qwen2.5-VL-7B scored above GUI-JEPA on both IDD settings.",
+      "revision": "890b9511d5319a0c301617f11a750eb90504f28334681faf6409a20125fdf124"
+    },
+    {
+      "id": "language/2507.01080",
+      "verdict": "clear",
+      "reason": "URGENTIAPARSE composite 2.514 beat EMERGINET 0.438.",
+      "revision": "55f63f576b296183ec9f3f7cb1d362a3c590729b0d3d46e3d0cf601eeae7e983"
+    },
+    {
+      "id": "language/2605.15394",
+      "verdict": "clear",
+      "reason": "BYOL-LLM add-on gain is inside seed noise.",
+      "revision": "10984fa89f93c4f43455279536cdcdc18e9a474b2fe5dfd72a92d7ac9783fe48"
+    },
+    {
+      "id": "language/2611.23608",
+      "verdict": "clear",
+      "reason": "Swarm-JEPA won CartPole and Swimmer; the LLM won InvertedPendulum and MountainCarContinuous.",
+      "revision": "c5b5b81b4cf45c36f3dc3125eed03e0c8db93c955de9294949c441152c8a60a7"
+    },
+    {
+      "id": "language/2611.37579",
+      "verdict": "clear",
+      "reason": "Averages are close; Gemini won synthetic size and material and real count, size, and material.",
+      "revision": "e89bc1698a3d26c8149be4ee14ee45b4aaf2ccd75e67f1546ed785f664f77927"
+    },
+    {
+      "id": "language",
+      "verdict": "clear",
+      "reason": "159 settled language results: 119 / 13 / 18, plus 9 unclear. Add-on findings are marked.",
+      "revision": "d4d7a9560686a36d238252118fc1ae0518d773c8d6628f3d44e78568e99c7899"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+---
+description: Evidence and provenance standards for JEPA research records
+globs: research/**,pilot/**,data/**,pipeline/**
+alwaysApply: false
+---
+
+# Evidence & Provenance Standards
+
+- Ground every claim in a versioned primary source with an explicit locator (`source_version` + `locator`).
+- Never coerce string booleans; use strict booleans for screening decisions.
+- Distinguish author code (`code_url`) from project pages (`project_url`, e.g. `*.github.io`).
+- Comparative results must name the comparator; do not overstate abstract evidence.
+- Reviewers must be independent of producers; a source version change invalidates prior approval.

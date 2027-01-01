@@ -1,0 +1,17 @@
+{
+  "id": "2612.23371",
+  "version": 1,
+  "submitted": "2026-12-14",
+  "title": "Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation",
+  "authors": [
+    "Garcia, Luis Gerardo Rodriguez",
+    "Moreno, Sebastian Morelli",
+    "Gomez, Marien Escobar",
+    "Krzywdziak, Justyna",
+    "Vitkovska, Anna-Mariia",
+    "Kwarciak, Kamil",
+    "Hemmerling, Daria"
+  ],
+  "abstract": "Latent world models such as V-JEPA pair a video encoder with a predictor trained to fill in masked regions in representation space. We ask whether the frozen predictor of a general-purpose video model carries information about how a surgical procedure will unfold, beyond the encoder and beyond the procedure's own script. On GraSP (13 robot-assisted radical prostatectomies, 21 steps), we anticipate the step under way 30 s, 2, 5 and 10 min ahead. Attentive probes with one shared recipe read four frozen feature sets: V-JEPA 2.1 encoder tokens, encoder plus predicted future tokens, a token-matched control with predictor outputs at observed positions, and InternVideo2. They are compared with label-only workflow priors that use the recognized or the ground-truth current step, under a decision rule fixed before probe training (exact paired sign-flip tests over procedures). On fold 1 $\\leftrightarrow$ fold 2, future predictor tokens change macro-F1 by less than one point at every horizon, as does the token-matched control. The primary comparison is inconclusive. No frozen video arm beats the best label-only prior that knows the current step, which leads by at least 26 and 12 points at 30 s and 2 min. From 5 min the comparison is inconclusive. Post hoc, given the ground-truth current step and its timing, video features add about 7 points at 5 and 10 min and then beat the prior.",
+  "retrieved": "2026-12-24T18:44:35+00:00"
+}

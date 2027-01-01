@@ -1,0 +1,20 @@
+{
+  "id": "2512.10942",
+  "version": 2,
+  "submitted": "2025-12-11",
+  "title": "VL-JEPA: Joint Embedding Predictive Architecture for Vision-language",
+  "authors": [
+    "Chen, Delong",
+    "Shukor, Mustafa",
+    "Moutakanni, Theo",
+    "Chung, Willy",
+    "Yu, Jade",
+    "Kasarla, Tejaswi",
+    "Bang, Yejin",
+    "Bolourchi, Allen",
+    "LeCun, Yann",
+    "Fung, Pascale"
+  ],
+  "abstract": "We introduce VL-JEPA, a vision-language model built on a Joint Embedding Predictive Architecture (JEPA). Instead of autoregressively generating tokens as in classical VLMs, VL-JEPA predicts continuous embeddings of the target texts. By learning in an abstract representation space, the model focuses on task-relevant semantics while abstracting away surface-level linguistic variability. In a strictly controlled comparison against standard token-space VLM training with the same vision encoder and training data, VL-JEPA achieves stronger performance while having 50% fewer trainable parameters. At inference time, a lightweight text decoder is invoked only when needed to translate VL-JEPA predicted embeddings into text. We show that VL-JEPA natively supports selective decoding that reduces the number of decoding operations by 2.85x while maintaining similar performance compared to non-adaptive uniform decoding. Beyond generation, the VL-JEPA's embedding space naturally supports open-vocabulary classification, text-to-video retrieval, and discriminative VQA without any architecture modification. On eight video classification and eight video retrieval datasets, the average performance VL-JEPA surpasses that of CLIP, SigLIP2, and Perception Encoder. At the same time, the model achieves comparable performance as classical VLMs (InstructBLIP, QwenVL) on four VQA datasets: GQA, TallyQA, POPE and POPEv2, despite only having 1.6B parameters.",
+  "retrieved": "2026-12-24T18:44:07+00:00"
+}

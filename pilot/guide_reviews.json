@@ -1,0 +1,205 @@
+{
+  "reviewer": "jepa-auditor:942c317b-e64c-45ac-9c2b-93549e44d377",
+  "date": "2026-12-24",
+  "scope": "Private preview only. Independent AI reading of full texts in two passes: 23 clear and 10 held, then all 33 clear after revision. Not human review or publication approval.",
+  "records": [
+    {
+      "id": "idea-core",
+      "verdict": "clear",
+      "revision": "a9ae52473711863bd132f0b5fe373d295a146949dc6bb7aae8693ae113e42954",
+      "reason": "Loss in embedding space supported; plain gloss is fair."
+    },
+    {
+      "id": "idea-why",
+      "verdict": "clear",
+      "revision": "4ac06a0b667f8c3e8993253ecdca5135a85c84c2dcacba116e4ebf34e03cf36a",
+      "reason": "Matches 'flexibility to eliminate'."
+    },
+    {
+      "id": "idea-diagram",
+      "verdict": "clear",
+      "revision": "ea3045bdd9bbd33ae04a37d58f6995c19f71c05ed821321e564aef2fba6572ac",
+      "reason": "Training without predictor or teacher-student pair supported."
+    },
+    {
+      "id": "contrast-pixels",
+      "verdict": "clear",
+      "revision": "37e3b9c66dae56c79708024b51876a5b16f84f2dbb7ea168fe06476ff492cc7e",
+      "reason": "Supported in the introduction."
+    },
+    {
+      "id": "contrast-contrastive",
+      "verdict": "clear",
+      "revision": "9384c2559d011cae6ecf6257ccdfee719e696fbef9619a018f9257b06e79fa19",
+      "reason": "Rechecked: covers both pulling together and pushing apart."
+    },
+    {
+      "id": "contrast-tokens",
+      "verdict": "clear",
+      "revision": "bc60a55bf4749e333c089ad825afb3e48d8f9ff7d7b8bb91e266627de2581641",
+      "reason": "Abstract supports both sentences."
+    },
+    {
+      "id": "target-ijepa",
+      "verdict": "clear",
+      "revision": "b4b3fe22e6f9c5ef46f2493bbcf82ecd780ee5135080116375d2e710466a64da",
+      "reason": "Direct match."
+    },
+    {
+      "id": "target-vjepa",
+      "verdict": "clear",
+      "revision": "fa25f9290851f7044e1c0411dace1a45af8d3f1711ea4331250d65edb61740f8",
+      "reason": "Supported by the methodology."
+    },
+    {
+      "id": "target-ajepa",
+      "verdict": "clear",
+      "revision": "945943ebc5943f904eef538eb43a84cb1900d486f03ebef97d460b0041ce7316",
+      "reason": "Visible patches encoded, other regions predicted."
+    },
+    {
+      "id": "target-vljepa",
+      "verdict": "clear",
+      "revision": "3f09e3fad2ce8cab1cca08bea9f1b22f1e28eb78e76045a1269f467217774c46",
+      "reason": "Query is a question, target is the answer; label rechecked."
+    },
+    {
+      "id": "collapse-what",
+      "verdict": "clear",
+      "revision": "37a1814439aa4c6fa94f9049be6de7231b683a72a71974c4476aa7a5745d1e97",
+      "reason": "Rechecked: covers complete and dimensional collapse."
+    },
+    {
+      "id": "collapse-vjepa",
+      "verdict": "clear",
+      "revision": "4e7991fd6fa00247f096b959fc360aec8c0e3bfd3c5683bbacce0c800b1bb05c",
+      "reason": "Rechecked: includes all three parts of the strategy."
+    },
+    {
+      "id": "collapse-lejepa",
+      "verdict": "clear",
+      "revision": "e594ca37bc96ee05af107596bbe625982e01f213c0a2a992c3e586e455f8e0f7",
+      "reason": "Accurate gloss of isotropic Gaussian."
+    },
+    {
+      "id": "collapse-vljepa",
+      "verdict": "clear",
+      "revision": "867f32676c97a24f10eb0cb832ed506bca0180d942ddb3b26dce398a7201a195",
+      "reason": "Uniformity part of InfoNCE; label rechecked."
+    },
+    {
+      "id": "condition-what",
+      "verdict": "clear",
+      "revision": "9156c28bd5c42d1999617a6bc32485b1107d02d5a9e32f9652d8bce6aeb904cb",
+      "reason": "Rechecked: position now covered."
+    },
+    {
+      "id": "condition-iwm",
+      "verdict": "clear",
+      "revision": "030e43171cabbc151107767c704eb5719ade3f60b5ce00ec302808cb944a2bf4",
+      "reason": "Brightness, contrast, saturation and hue confirmed."
+    },
+    {
+      "id": "condition-vjepa2",
+      "verdict": "clear",
+      "revision": "0073cf298630759007fbaf39c625928294ef4e91b7c144f55f7bf22bd8f62429",
+      "reason": "Simplifies a state that includes orientation and gripper; label rechecked."
+    },
+    {
+      "id": "use-vjepa2",
+      "verdict": "clear",
+      "revision": "fc9206265e7d856319e74adc7e631d8b8156828f62da9744465257012660062f",
+      "reason": "Supported."
+    },
+    {
+      "id": "use-foresight",
+      "verdict": "clear",
+      "revision": "0250173aa5a24e12b927eed6e6e50979f1b25660dd4e80c740fe0ff7f69157e0",
+      "reason": "Simulated tasks, no goal images at rollout."
+    },
+    {
+      "id": "use-solar",
+      "verdict": "clear",
+      "revision": "3977e4300b8c3d43e4601c2ea62a9cd49e6db876d2320aaae264c1bf828882e4",
+      "reason": "Sky images plus measurements confirmed."
+    },
+    {
+      "id": "use-pokemon",
+      "verdict": "clear",
+      "revision": "afef6d63f68bed9d0a57e096d2a474d62d71a450440c2ab7e78905fe7ce12b7b",
+      "reason": "Frozen encoder over pixels and game RAM."
+    },
+    {
+      "id": "start-ijepa",
+      "verdict": "clear",
+      "revision": "abc6bfd002f607863bd01cb64180b03ca69b435a37d30c97b401a51bbd87fc1d",
+      "reason": "Rechecked: superlative removed; Table 3 supports the caveat."
+    },
+    {
+      "id": "start-vjepa",
+      "verdict": "clear",
+      "revision": "414d06571084d846557a7b7aecbb9811769fa6a93c26de5824f2a16e61b48c3a",
+      "reason": "'Suspect' reflects 'we hypothesize'."
+    },
+    {
+      "id": "start-vjepa2",
+      "verdict": "clear",
+      "revision": "3546e7eb1fd8bec4d866a4a82d7e76185497c19253ff263d898837a0df49f655",
+      "reason": "Rechecked: both parts of the caveat are quoted."
+    },
+    {
+      "id": "start-lejepa",
+      "verdict": "clear",
+      "revision": "f3042f0cd624d5998b04525bf2055bfa64b6ebe9e0af794875da0ebff4c6d307",
+      "reason": "Rechecked: caveat fully quoted."
+    },
+    {
+      "id": "know-latent",
+      "verdict": "clear",
+      "revision": "7d34d3fd4e713f166483a7be544703166ce1d877f7243213e5a0b8b43cd7a90c",
+      "reason": "Rechecked: supported; training differences and author overlap disclosed."
+    },
+    {
+      "id": "know-collapse",
+      "verdict": "clear",
+      "revision": "3f4fa15d6eb5e45feae31f9da5ee4de27f8c21333360098d4d3bb627b599a158",
+      "reason": "Several papers agree."
+    },
+    {
+      "id": "know-predictor",
+      "verdict": "clear",
+      "revision": "5310a8a2d2205fa622e1c69d999471cb19a40e0d44f8e47a83a503a1bd61c0bc",
+      "reason": "Rechecked: open, not contested; tasks are not directly comparable."
+    },
+    {
+      "id": "know-pairing",
+      "verdict": "clear",
+      "revision": "7c3a3f05d56572f0e15a91761b3e63abda2d963035eaa3daa5e5602e6885d074",
+      "reason": "Rechecked: question matches the test and names comparators."
+    },
+    {
+      "id": "know-planning",
+      "verdict": "clear",
+      "revision": "bb36aa9e2a26e00de2ff3d434a5d6c4bc1fb92b097a403705552db5d78a6ea65",
+      "reason": "Rechecked: 'was given' replaces untested 'needed'."
+    },
+    {
+      "id": "alias-collapse",
+      "verdict": "clear",
+      "revision": "45d8325157ecfe64952125d5e340cf7bafca99b86e822a4382e648582efd826e",
+      "reason": "All seven papers discuss collapse."
+    },
+    {
+      "id": "alias-robotics",
+      "verdict": "clear",
+      "revision": "2315b963fc5418b75eb37bb1d4c39f3e07c0724b8bf80c5c8d0d0d2adfa764ba",
+      "reason": "Both papers are substantively about robotics."
+    },
+    {
+      "id": "alias-world-model",
+      "verdict": "clear",
+      "revision": "f16c55fd0ebb9e37fafeaf2005d2d6872e708ebb30514a193c0b3d8d254c192e",
+      "reason": "Central term in all three papers."
+    }
+  ]
+}

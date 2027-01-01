@@ -1,0 +1,576 @@
+import json
+import unittest
+from collections import Counter
+from datetime import date, timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.parse import parse_qs, urlsplit
+
+from bs4 import BeautifulSoup
+
+import collect
+import front_page
+import labels
+import latest_issue
+import news
+import news_page
+from build_site import build
+from evidence import ROOT, CARD_VERSIONS, approved, approved_cards, read
+from layout import ADDRESS, NAV_PAGES
+from papers_page import COLORS, chart_group_order, modality_label_order, papers_page
+from plain_text import clean_quote, detex
+from questions import approved_questions
+
+
+def soup(path):
+    return BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+
+
+class SiteTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        work = TemporaryDirectory()
+        cls.addClassCleanup(work.cleanup)
+        cls.out = Path(work.name) / "preview"
+        cls.out.mkdir()
+        (cls.out / "stale.html").touch()
+        build(cls.out)
+        cls.front, cls.papers_page, cls.methods = (soup(cls.out / f"{n}.html") for n in ("index", "papers", "methods"))
+        cls.news = soup(cls.out / "news.html")
+        cls.claim = front_page.load()
+        cls.cleared = approved_questions()
+        cls.reviewed = approved()
+        script = (cls.out / "assets" / "papers.js").read_text(encoding="utf-8")
+        cls.data = json.loads(script[len("window.JEPA="):].rstrip().rstrip(";"))
+        cls.papers = cls.data["papers"]
+
+    def test_export_and_pages_match_the_catalogue(self):
+        self.assertFalse((self.out / "stale.html").exists())
+        self.assertEqual(read(self.out / "site_papers.json"), {"papers": self.reviewed})
+        self.assertEqual(len(self.reviewed), 15)
+        ids = [p["id"] for p in self.papers]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue({p["id"] for p in self.reviewed} <= set(ids))
+        # Only arXiv papers from the first capture ever had pages of their own.
+        self.assertEqual({p.stem for p in (self.out / "paper").glob("*.html")}, set(labels.load("modalities.json")))
+        self.assertNotIn("2612.13120", ids)
+        self.assertEqual([p["date"] for p in self.papers], sorted((p["date"] for p in self.papers), reverse=True))
+
+    def test_chart_table_and_small_charts_count_the_same_papers(self):
+        shown = self.papers
+        self.assertIsNone(self.papers_page.select_one("#self"))
+        self.assertNotIn("Self-posted", self.papers_page.get_text())
+        months = Counter(p["date"][:7] for p in shown)
+        table = {r.th.text: int(r.td.text) for r in self.papers_page.select("#numbers tbody tr")}
+        self.assertEqual(table, months)
+        self.assertEqual(int(self.papers_page.select_one("#total").text), len(shown))
+        for key, colors in COLORS.items():
+            self.assertTrue({p["g"][key] for p in self.papers} <= set(colors), key)
+        self.assertNotIn("Mixed", COLORS["modality"])
+        for p in self.papers:
+            self.assertIn(p["g"]["modality"], p["modalities"])
+        for mini in self.papers_page.select(".mini"):
+            count = sum(mini["data-use"] == p["g"]["use"] for p in shown)
+            self.assertEqual(int(mini.span.text), count)
+
+    def test_tags_are_boxed_and_in_order(self):
+        rank = {name: i for i, name in enumerate(modality_label_order(self.papers))}
+        details = labels.load("modalities.json")
+        for p in self.papers:
+            tags = BeautifulSoup(p["tags"], "html.parser").select(".tag")
+            kinds = [t["class"][1] for t in tags]
+            before = kinds[:kinds.index("use")]
+            self.assertIn(before, (["venue"], ["arxiv"], ["venue", "arxiv"]), p["id"])       # always says where it is
+            self.assertEqual("venue" in before, bool(p["venue"]))
+            self.assertEqual(set(kinds[len(before) + 1:]) - {"modality"}, set())
+            self.assertEqual(tags[kinds.index("use")].text, p["g"]["use"])
+            if p["id"][0].isdigit():
+                self.assertIn(f"arXiv {p['id']}", [t.text for t in tags])
+            after = [t.text for t in tags[kinds.index("use") + 1:]]
+            primary = [t for t in after if t != "Action-conditioned"]
+            self.assertEqual(primary, sorted(p["modalities"], key=lambda name: (rank.get(name, 99), name)), p["id"])
+            self.assertNotIn("Action", after)
+            conditioned = any(f["use"] == "condition" and f["form"] == "Action"
+                              for f in details.get(p["id"], {}).get("forms", []))
+            self.assertEqual("Action-conditioned" in after, conditioned, p["id"])
+            if conditioned:
+                self.assertEqual(after[-1], "Action-conditioned", p["id"])
+            for m in p["modalities"]:
+                self.assertIn(m, self.data["colors"]["modality"])
+                self.assertNotEqual(m, "Not stated")
+
+    def test_modality_labels_map_to_public_forms(self):
+        v2 = labels.load("modalities.json")
+        added = {p["id"] for p in read(ROOT / "catalogue" / "added.json")["papers"]}
+        self.assertEqual(set(v2) | added, {p["id"] for p in self.papers})
+        self.assertFalse(set(v2) & added)
+        for pid, detail in v2.items():
+            forms = detail["forms"]
+            self.assertTrue(forms)
+            for form in forms:
+                self.assertIn(form["form"], labels.MODES)
+                self.assertIn(form["use"], labels.USES)
+                if detail.get("from_abstract"):
+                    continue
+                self.assertGreaterEqual(len(form.get("quote") or ""), 10)
+            self.assertIn(pid, {p["id"] for p in self.papers})
+        by_id = {p["id"]: p for p in self.papers}
+        full = read(ROOT / "catalogue" / "fulltext_data.json")
+        for pid, detail in v2.items():
+            row = by_id[pid]
+            settled = full.get(pid, {})
+            if settled.get("status") in ("agreed", "settled") and settled.get("data"):
+                self.assertEqual(row["modalities"], settled["data"])
+            for m in row["modalities"]:
+                self.assertIn(m, (*labels.PUBLIC_MODES, "Theory / no data"))
+                self.assertNotEqual(m, "Action")
+        self.assertTrue(self.papers_page.select("#modality input"))
+        self.assertFalse(self.papers_page.select("#source, #idea, #family, #role"))
+        values = [box["value"] for box in self.papers_page.select("#modality input")]
+        expected = [m for m in modality_label_order(self.papers) if m in COLORS["modality"] and m != "Action"]
+        self.assertEqual(values, expected)
+        self.assertEqual(values, [m for m in chart_group_order(self.papers) if m != "Action"])
+        self.assertIn("Structured", values)
+        self.assertNotIn("Action", values)
+        self.assertNotIn("Mixed", values)
+        for p in self.papers:
+            self.assertNotIn("Modality evidence", p["note"])
+            self.assertNotIn("Venue source", p["note"])
+            self.assertNotIn(" only", p["tags"])
+
+    def test_latex_is_plain_text_on_paper_pages(self):
+        by_id = {p["id"]: p for p in self.papers}
+        self.assertIn("S²-JEPA", by_id["2612.29447"]["title"])
+        self.assertNotIn("$", by_id["2612.29447"]["title"])
+        self.assertIn("D-JEPA·T2I", by_id["2411.14808"]["abstract"])
+        self.assertNotIn(r"\textbf", by_id["2411.14808"]["abstract"])
+        self.assertNotIn("$", by_id["2411.14808"]["abstract"])
+        self.assertNotIn(r"\mathrm", by_id["2611.05847"]["note"])
+        self.assertNotIn(r"\mathbb", by_id["2611.05847"]["note"])
+        self.assertEqual(detex(r"S$^2$-JEPA"), "S²-JEPA")
+        self.assertEqual(detex(r"\textbf{D-JEPA$\cdot$T2I}"), "D-JEPA·T2I")
+
+    def test_question_cards_and_abstract_fallback(self):
+        cards = approved_cards(self.reviewed)
+        self.assertEqual(set(cards), set(CARD_VERSIONS))
+        by_id = {p["id"]: p for p in self.papers}
+        for pid, card in cards.items():
+            row = by_id[pid]
+            self.assertTrue(row["card"])
+            self.assertEqual(row["question"], card["question"])
+            self.assertEqual(row["bullets"], card["bullets"])
+            self.assertIn(card["question"], row["note"])
+            self.assertIn("Key idea", row["note"])
+            self.assertIn("Abstract", row["note"])
+            self.assertIn(row["abstract"], BeautifulSoup(row["note"], "html.parser").get_text())
+            self.assertNotIn("Longer version", row["note"])
+            self.assertNotIn("Evidence from the abstract", row["note"])
+            self.assertNotIn("Not yet reviewed", row["note"])
+            self.assertNotIn(">Role<", row["note"])
+            self.assertNotIn("Data source", row["note"])
+        for p in self.papers:
+            old = self.out / "paper" / f"{p['id']}.html"
+            if old.exists():
+                self.assertTrue(soup(old).find("a", href=f"../papers.html?paper={p['id']}"))
+            if not p["card"]:
+                self.assertFalse(p["question"])
+                self.assertIn("Abstract", p["note"])
+                self.assertNotIn("Key idea", p["note"])
+        facet_ids = {f["id"] for f in self.papers_page.select(".facet")}
+        self.assertEqual(facet_ids, {"use", "modality", "published", "year"})
+        self.assertIsNotNone(self.papers_page.select_one("#discovery"))
+        self.assertEqual([b["data-group"] for b in self.papers_page.select("[data-group]")], ["use", "modality", "published"])
+
+    def test_links_between_pages(self):
+        ids = {p["id"] for p in self.papers}
+        for path in self.out.rglob("*.html"):
+            page = soup(path)
+            found = [item["id"] for item in page.select("[id]")]
+            self.assertEqual(len(found), len(set(found)))
+            for tag in page.select("[href], [src]"):
+                link = urlsplit(tag.get("href") or tag.get("src"))
+                if link.scheme:
+                    self.assertEqual(link.scheme, "https")
+                    continue
+                base = "/" + ADDRESS.split("/", 3)[3]       # the 404 page links from the site root
+                local = self.out / link.path[len(base):] if link.path.startswith(base) else path.parent / link.path if link.path else path
+                target = local.resolve()
+                self.assertTrue(target.is_relative_to(self.out.resolve()) and target.is_file(), target)
+                self.assertTrue(set(parse_qs(link.query).get("paper", [])) <= ids)
+                if link.fragment:
+                    self.assertIn(f'id="{link.fragment}"', target.read_text(encoding="utf-8"))
+        nav = [f"{name}.html" for name, _ in NAV_PAGES]
+        self.assertEqual(nav, ["index.html", "papers.html", "news.html"])
+        self.assertEqual([label for _, label in NAV_PAGES], ["Home", "Papers", "Latest"])
+        self.assertEqual(self.news.h1.text, "Latest")
+        for page, current in ((self.front, "index.html"), (self.papers_page, "papers.html"), (self.news, "news.html"), (self.methods, None)):
+            self.assertEqual([a["href"] for a in page.select("header nav a")], nav)
+            self.assertEqual([a["href"] for a in page.select("nav [aria-current]")], [current] if current else [])
+            self.assertEqual(page.select_one(".brand")["href"], "index.html")
+            self.assertTrue(page.select_one('footer a[href="methods.html"]'))
+
+    def test_old_pages_are_gone(self):
+        self.assertEqual({p.name for p in self.out.glob("*.html")}, {"index.html", "playground.html", "papers.html", "news.html", "methods.html", "404.html"})
+        for path in [*self.out.glob("*.html"), *(p for p in (self.out / "assets").iterdir() if p.suffix != ".png")]:
+            text = path.read_text(encoding="utf-8")
+            for old in ("explore.html", "guide.html", "questions.html", "landscape.html", "assets/figures"):
+                self.assertNotIn(old, text, path.name)
+
+    def test_pages_are_separate_and_search_follows_the_chart(self):
+        self.assertEqual([s["id"] for s in self.papers_page.select("main > section")],
+                         ["boom", "open-questions", "papers"])
+        self.assertIsNotNone(self.papers_page.select_one("#papers > #discovery #q"))
+        self.assertEqual([s["id"] for s in self.front.select("main section[id]:not(.lane)")],
+                         ["claim", "problems", "guess", *(["week"] if self.front.select_one("#week") else []), "next", "debates"])
+        # Search still uses the reviewed guide aliases.
+        self.assertTrue(any(p["extra"] for p in self.papers))
+        # Old homepage links to a paper are sent on, before the page draws.
+        self.assertIn('has("paper")) location.replace("papers.html"', self.front.select_one("head script").string)
+
+    def test_playground_is_gone_and_its_old_address_opens_the_front_page(self):
+        moved = soup(self.out / "playground.html")
+        self.assertEqual(moved.select_one('meta[http-equiv="refresh"]')["content"], "0;url=index.html")
+        self.assertFalse(list((self.out / "assets").glob("playground*")))
+        for page in (self.front, self.papers_page, self.methods):
+            self.assertFalse(page.select('a[href*="playground"]'))
+            self.assertNotIn("Playground", page.get_text())
+
+    def test_disagreements_show_only_cleared_questions_and_evidence(self):
+        views = {v["id"]: v for v in self.front.select("article.debate")}
+        self.assertEqual(list(views), [q["id"] for q in self.cleared])
+        self.assertTrue(views)
+        for q in read(ROOT / "questions.json"):
+            if q["id"] not in views:
+                self.assertNotIn(q["question"], self.front.get_text())
+        # Every view is reachable from the front page.
+        links = self.front.select("#problems .deeper, #problems .also a")
+        self.assertEqual(sorted(a["href"].split("#")[1] for a in links), sorted(views))
+        for q in self.cleared:
+            view = views[q["id"]]
+            with self.subTest(question=q["id"]):
+                for field in ("question", "why", "standing", "settle"):
+                    self.assertIn(q[field], view.get_text())
+                self.assertIn("not a vote", view.get_text())
+                self.assertEqual([l["data-side"] for l in view.select(".lane")], [s["id"] for s in q["sides"]])
+                self.assertEqual(len(view.select(".ev")), len(q["evidence"]))
+                self.assertEqual(len(view.select(".dot")), len(q["evidence"]))
+                for i in q["evidence"]:
+                    row = view.select_one(f'[id="ev-{q["id"]}-{i["paper"]}"]')
+                    self.assertEqual(row.find_parent(class_="lane")["data-side"], i["side"])
+                    self.assertIsNotNone(view.select_one(f'.dot[data-show="{row["id"]}"]'))
+                    self.assertIsNotNone(row.find("a", href=f"papers.html?paper={i['paper']}"))
+                    href, _ = front_page.source_link(i["paper"], i, {p["id"]: p for p in self.papers})
+                    self.assertIsNotNone(row.find("a", href=href))
+                    self.assertEqual(row.blockquote.text, clean_quote(i["quote"]))
+                    for field in ("finding", "setting", "section"):
+                        self.assertIn(i[field], row.get_text())
+                missing = urlsplit(view.select_one('a[href*="issues/new"]')["href"])
+                self.assertEqual(missing.path, "/uriyeobi/jepapapers/issues/new")
+                query = parse_qs(missing.query)
+                self.assertIn(q["short"], query["title"][0])
+                self.assertIn(q["question"], query["body"][0])
+
+    def test_new_questions_join_the_row_and_none_leaves_no_gap(self):
+        by_id = {p["id"]: p for p in self.reviewed + self.papers}
+        added = dict(self.cleared[0], id="made-up", short="Made-up question")
+        page = BeautifulSoup(front_page.page(self.claim, [*self.cleared, added], by_id), "html.parser")
+        self.assertEqual(page.select(".also a")[-1]["href"], "#made-up")
+        empty = BeautifulSoup(front_page.page(self.claim, [], {}), "html.parser")
+        self.assertFalse(empty.select("#problems, #debates"))
+        self.assertIsNotNone(empty.select_one("#claim"))
+
+    def test_guess_cards_have_a_source_and_one_correct_answer(self):
+        import guesses
+        deck = guesses.check()
+        self.assertEqual(len(deck), 12)
+        self.assertEqual({c["problem"] for c in deck}, set(guesses.PROBLEMS))
+        data = json.loads(self.front.select_one("#guess-data").string)
+        self.assertEqual([c["id"] for c in data], [c["id"] for c in deck])
+        self.assertIn("enhanced", self.front.select_one("#guess")["class"])
+        self.assertEqual(self.front.h1.get_text(" ").split(), self.claim["headline"].split())
+        for card in deck:
+            with self.subTest(card=card["id"]):
+                self.assertEqual(sum(c["id"] == card["answer"] for c in card["choices"]), 1)
+                self.assertTrue(card["paper"])
+                self.assertIsNotNone(self.front.select_one(f'a[href="index.html?card={card["id"]}"]'))
+                shown = next(c for c in data if c["id"] == card["id"])
+                self.assertEqual(shown["answer"], card["answer"])
+                self.assertEqual(shown["result"], card["result"])
+                self.assertEqual(shown["quote"], card["quote"])
+        script = (self.out / "assets" / "front.js").read_text(encoding="utf-8")
+        self.assertIn("jepa-guess-seen", script)
+        self.assertIn("searchParams.set('card'", script)
+        self.assertIn("Math.random()", script)
+
+    def test_a_full_guess_pass_shows_every_card_once(self):
+        import random
+        import guesses
+        deck = guesses.check()
+        for seed in range(20):
+            order = guesses.full_pass(deck, random.Random(seed))
+            self.assertEqual(sorted(order), sorted(c["id"] for c in deck))
+        pinned = guesses.draw(deck, [], random.Random(1), pinned="planning-after-epoch")
+        self.assertEqual(pinned["id"], "planning-after-epoch")
+        self.assertIn("before fine-tuning", pinned["setup"].lower())
+        self.assertIn("-0.010", pinned["result"])
+        self.assertIn("-0.88", pinned["result"])
+
+    def test_front_page_quotes_the_post_and_stays_short(self):
+        c, text = self.claim, lambda el: " ".join(el.get_text(" ").split())
+        opening = self.front.select_one("#claim")
+        self.assertEqual(opening.h1.get_text(" ").split(), c["headline"].split())
+        self.assertEqual([p["id"] for p in opening.select(".post")], ["post", "reply"])
+        self.assertEqual(opening.select_one("#reply blockquote").text, c["reply"]["text"])
+        counts = news.load_views()
+        for box, key in (("#post", "post"), ("#reply", "reply")):
+            frame = opening.select_one(box)
+            self.assertIsNotNone(frame.select_one(f'a[href="{c[key]["url"]}"]'))
+            self.assertIn(f'{front_page.short_count(counts[c[key]["id"]]["views"])} Views', text(frame.select_one(".sent")))       # inside the frame
+        for line in c["post"]["lines"]:
+            self.assertIn(line, text(opening.blockquote))
+        for page in self.out.glob("*.html"):
+            self.assertNotIn("twitter.com/widgets", page.read_text(encoding="utf-8"), page.name)
+        # The page is about JEPA, not the author of the post, and gives no verdict on him.
+        self.assertIsNone(self.front.select_one("#so-far"))
+        self.assertIn("have not tested the method behind the claim", self.methods.get_text())
+        for word in ("fraud", "debunk", "fake", "liar", "false"):
+            self.assertNotIn(word, text(self.front.select_one("#front")).lower())
+
+    def test_counts_are_cut_the_way_x_cuts_them(self):
+        for n, short in ((999, "999"), (1_000, "1K"), (36_364, "36.3K"), (788_340, "788K"), (999_999, "999K"), (12_925_135, "12.9M")):
+            self.assertEqual(front_page.short_count(n), short)
+
+    def test_front_page_problems_show_every_reviewed_paper(self):
+        cleared = {q["id"]: q for q in self.cleared}
+        self.assertEqual([w["data-pick"] for w in self.front.select(".word")], [p["id"] for p in self.claim["problems"]])
+        for p in self.claim["problems"]:
+            view, q = self.front.select_one(f"#pick-{p['id']}"), cleared[p["id"]]
+            self.assertIn(p["answer"], view.get_text())
+            for side, got in zip(q["sides"], view.select(".side-of")):
+                self.assertEqual(got.p.text, side["label"])
+                front = [e for e in q["evidence"] if e["side"] == side["id"] and e.get("front")]
+                if not front:
+                    front = [e for e in q["evidence"] if e["side"] == side["id"]][:3]
+                self.assertEqual([a["href"] for a in got.select(".fall")],
+                                 [f"#ev-{q['id']}-{e['paper']}" for e in front])
+            self.assertEqual(view.select_one(".deeper")["href"], f"#{q['id']}")
+
+    def test_changed_front_page_wording_needs_a_new_check(self):
+        c = self.claim
+        self.assertEqual(c["review"]["revision"], front_page.revision(c))
+        self.assertEqual(front_page.revision({**c, "headline": "Another headline"}), front_page.revision(c))
+        edited = json.loads(json.dumps(c))
+        edited["problems"][0]["answer"] += " Really."
+        self.assertNotEqual(front_page.revision(edited), front_page.revision(c))
+
+    def test_disagreements_read_as_a_list_without_javascript(self):
+        self.assertFalse(self.front.select("article.debate[hidden], .lane-papers[hidden], .picked[hidden]"))
+
+    def test_papers_previews_all_questions_as_one_line_links(self):
+        section = self.papers_page.select_one("#open-questions")
+        self.assertEqual([a["href"] for a in section.select(".qstrip a")],
+                         [f"index.html#{q['id']}" for q in self.cleared])
+        for q, item in zip(self.cleared, section.select(".qstrip li")):
+            self.assertNotIn(q["why"], item.text)
+            self.assertIn(f"{len(q['evidence'])} papers", item.text)
+        since = self.papers_page.select_one("#papers > #since")
+        self.assertTrue(since.has_attr("hidden"))
+        self.assertEqual(since.find_next_sibling()["id"], "list")
+
+    def test_paper_cards_link_questions_but_not_citations(self):
+        notes = {p["id"]: BeautifulSoup(p["note"], "html.parser") for p in self.papers}
+        expected = {pid: [] for pid in notes}
+        for q in self.cleared:
+            for i in q["evidence"]:
+                side = next(s["label"] for s in q["sides"] if s["id"] == i["side"])
+                expected[i["paper"]].append((f"index.html#{q['id']}", q["short"], side))
+        for pid, note in notes.items():
+            found = [(li.a["href"], li.a.text, li.span.text) for li in note.select(".card-questions li")]
+            self.assertEqual(found, expected[pid], pid)
+        self.assertFalse(any("cites" in p for p in self.papers))
+        for text in ((self.out / "assets" / "app.js").read_text(encoding="utf-8"), self.methods.get_text()):
+            self.assertNotIn("Citations in this collection", text)
+            self.assertNotIn("Cited by", text)
+
+    def test_repeated_formulas_are_shown_once(self):
+        for raw, shown in {
+            r"(p<0.01p<0.01)": "(p<0.01)", r"r=−0.010r=-0.010.": "r=-0.010.", r"R2=0.00R^{2}=0.00": "R²=0.00",
+            r"by 30×30\times,": "by 30×,", r"32%32\% and 4.44.4 pp": "32% and 4.4 pp", r"wcotw_{\text{cot}}": "w_cot",
+            "22 million (VM22M) in 2020": "22 million (VM22M) in 2020",
+        }.items():
+            self.assertEqual(clean_quote(raw), shown)
+
+    def test_methods_and_noscript(self):
+        self.assertIn("How this was made", self.methods.select_one("h1").get_text())
+        self.assertIsNotNone(self.methods.select_one(".method-summary"))
+        self.assertIn("/uriyeobi/jepapapers/issues/new", self.methods.select_one('a[href*="issues/new"]')["href"])
+        noscript = self.papers_page.select_one("noscript").get_text()
+        for p in self.papers:
+            if len(p["abstract"]) > 300:       # some abstracts start by repeating the title
+                self.assertNotIn(p["abstract"][200:280], noscript, p["id"])
+
+    def test_added_papers_say_where_they_were_posted(self):
+        by_id = {p["id"]: p for p in self.papers}
+        added = read(ROOT / "catalogue" / "added.json")["papers"]
+        self.assertFalse({p["id"] for p in added} & set(collect.SAME_WORK))
+        waiting = 0
+        for p in added:
+            row = by_id[p["id"]]
+            self.assertEqual(row["g"]["published"], p["where"])
+            self.assertEqual(bool(row["venue"]), p["where"] in labels.KINDS)
+            full = read(ROOT / "catalogue" / "fulltext_data.json").get(p["id"], {})
+            settled = read(ROOT / "catalogue" / "added_modalities.json").get(p["id"], {})
+            if full.get("status") in ("agreed", "settled") and full.get("data"):
+                self.assertEqual(row["modalities"], full["data"])
+            elif settled.get("status") in ("agreed", "settled") and settled.get("data"):
+                self.assertEqual(row["modalities"], settled["data"])
+            else:
+                self.assertEqual(row["modalities"], ["Other"])
+                waiting += 1
+        self.assertGreater(waiting, 0)
+        self.assertIn(f"The other {waiting} have not been labelled yet, so they are counted under Other", self.methods.get_text())
+        self.assertNotIn("Not labeled yet", (self.out / "papers.html").read_text(encoding="utf-8"))
+        self.assertEqual(len(added), 272)
+        self.assertFalse(any(p["where"] == "Self-posted" for p in added))
+        self.assertNotIn("Other uses", {p["g"]["use"] for p in self.papers})
+        self.assertNotIn("Readers disagreed", {p["g"]["use"] for p in self.papers})
+        self.assertIn("Others", COLORS["use"])
+
+    def test_only_approved_news_is_shown(self):
+        good = dict(news.item("https://x.com/a/status/12", "2026-12-28", "A post", "private note"), line="A says B.")
+        draft = {**good, "id": "draft", "line": "Not approved."}
+        good["approved"] = news.digest(good)
+        edited = {**good, "id": "edited", "line": "Changed after approval."}
+        shown = news.approved_news({"items": [good, draft, edited]})
+        self.assertEqual([i["line"] for i in shown], ["A says B."])
+        page = BeautifulSoup(news_page.page(shown), "html.parser")
+        self.assertEqual(len(page.select(".story")), 1)
+        self.assertEqual(page.select_one(".story .mark")["class"], ["mark", "mark-post"])
+        self.assertNotIn("private note", page.text)
+        self.assertIn("28 Dec 2026", page.text)
+        self.assertIn("A says B.", news_page.strip(shown, date(2026, 12, 29)))
+        self.assertEqual(news_page.strip(shown, date(2027, 3, 1)), "")
+        for change in ({"line": "word " * 26}, {"date": ""}, {"date": "2999-01-01"}, {"url": "http://a.com"}):
+            self.assertTrue(news.problems({**good, **change}), change)
+
+    def test_latest_leaves_papers_to_the_papers_page(self):
+        paper = dict(news.item("https://arxiv.org/abs/2612.44217", "2026-12-28", "A JEPA paper"), line="A reports B.")
+        paper["approved"] = news.digest(paper)
+        self.assertEqual(news.approved_news({"items": [paper]}), [])
+        box = {"items": []}
+        self.assertEqual(news.merge(box, [paper]), [])
+        self.assertFalse(self.news.select('.story a[href*="arxiv.org"]') + self.front.select('#week a[href*="arxiv.org"]'))
+        stories = self.news.select(".story")
+        self.assertTrue(all(s.select_one(".mark svg") for s in stories))       # a quiet month may leave the page empty
+        self.assertTrue(all((self.out / img["src"]).exists() for img in self.news.select(".story .shot img")))
+        # An article's photo usually belongs to someone else, so only videos and projects show one.
+        for story in stories:
+            if story.select_one(".mark-article, .mark-news, .mark-post"):
+                self.assertIsNone(story.select_one(".shot"))
+
+    def test_latest_is_a_rolling_month_with_one_item_per_source(self):
+        today = date(2026, 12, 30)
+        def made(url, days, line="A says B."):
+            i = dict(news.item(url, (today - timedelta(days=days)).isoformat(), "JEPA"), line=line)
+            return dict(i, approved=news.digest(i))
+        shown = lambda *items: [i["url"] for i in news.latest({"items": list(items)}, today)]
+        self.assertEqual(shown(made("https://a.com/old", 31), made("https://b.com/edge", 30), made("https://c.com/new", 1)), ["https://c.com/new", "https://b.com/edge"])
+        self.assertEqual(shown(made("https://a.com/1", 5), made("https://www.a.com/2", 2)), ["https://www.a.com/2"])
+        self.assertEqual(shown(made("https://lab.github.io/x/", 5), made("https://github.com/Lab/x", 2), made("https://github.com/other/y", 3)),
+                         ["https://github.com/Lab/x", "https://github.com/other/y"])
+        many = [made(f"https://www.youtube.com/watch?v={n:011d}", n % 20) for n in range(40)]
+        self.assertEqual(len(shown(*many)), news.CAP)       # several videos may share a channel, up to the cap
+        self.assertIn(shown(*many)[0][-2:], ("00", "20"))       # the two from today lead
+
+    def test_ticked_boxes_are_the_only_approvals(self):
+        waiting = dict(news.item("https://a.com/1", date.today().isoformat(), "JEPA [x](http://evil) @someone <!-- fake -->"))
+        text = latest_issue.body([waiting], [])
+        self.assertEqual(latest_issue.ticked(text), [])
+        self.assertNotIn("@someone", text)
+        self.assertNotIn("<!-- fake", text)
+        self.assertEqual(latest_issue.ticked(text.replace("- [ ]", "- [x]")), [waiting["id"]])
+
+    def test_public_pages_can_be_found_and_shared(self):
+        for page in (self.front, self.papers_page, self.news, self.methods):
+            self.assertIsNone(page.select_one("meta[name=robots]"))
+            self.assertNotIn("Private preview", page.get_text())
+            self.assertTrue(page.select_one("meta[property='og:image']")["content"].startswith(ADDRESS))
+        self.assertIsNotNone(soup(self.out / "404.html").select_one("meta[name=robots]"))
+        self.assertTrue((self.out / "assets" / "share.png").exists())
+
+    def test_latest_leaves_out_introductions(self):
+        for title in ("JEPA explained in 10 minutes", "What is JEPA?", "JEPA: The Complete Guide", "Intro to JEPA"):
+            self.assertTrue(news.INTRO.search(title), title)
+        for title in ("AI 101: The State of JEPA", "Is JEPA open source?", "I Tested V-JEPA 2 on a Home GPU", "Why Everyone Suddenly Cares About JEPA"):
+            self.assertFalse(news.INTRO.search(title), title)
+
+    def test_latest_leaves_out_medium_and_keeps_english_youtube(self):
+        post = dict(news.item("https://medium.com/@a/jepa-abc", "2026-12-28", "A JEPA post"), line="A writes B.")
+        post["approved"] = news.digest(post)
+        self.assertEqual(news.approved_news({"items": [post]}), [])
+        self.assertEqual(news.merge({"items": []}, [post]), [])
+        english = {"videoDetails": {"shortDescription": "A talk about JEPA."},
+                   "captions": {"playerCaptionsTracklistRenderer": {"captionTracks": [{"languageCode": "en", "kind": "asr"}]}}}
+        dubbed = {"streamingData": {"adaptiveFormats": [{"audioTrack": {"id": "zh.1", "displayName": "Chinese original", "audioIsDefault": True}}]}}
+        spoken = {"captions": {"playerCaptionsTracklistRenderer": {"captionTracks": [
+            {"languageCode": "zh"}, {"languageCode": "en"}]}}}
+        self.assertTrue(news.english_video("JEPA explained", english))
+        self.assertFalse(news.english_video("JEPA 讲解", english))
+        french = {"videoDetails": {"shortDescription": "Une plongée sous le capot de JEPA et le bilan réel des promesses de la recherche"}}
+        self.assertFalse(news.english_video("What JEPA is worth", french))       # YouTube translates titles
+        self.assertFalse(news.english_video("JEPA explained", dubbed))
+        self.assertFalse(news.english_video("JEPA explained", spoken))
+
+    def test_feeds_keep_only_recent_items_about_jepa(self):
+        entry = "<item><title>{}</title><link>https://a.com/{}</link><description>x</description><pubDate>{} 10:00:00 GMT</pubDate></item>"
+        rss = "<rss><channel>" + entry.format("JEPA now", 1, "Mon, 28 Dec 2026") + entry.format("JEPA then", 2, "Tue, 01 Dec 2026") \
+            + entry.format("Japan", 3, "Mon, 28 Dec 2026") + "</channel></rss>"
+        self.assertEqual([f[:3] for f in news.feed(rss, "2026-12-16")], [("https://a.com/1", "2026-12-28", "JEPA now")])
+
+    def test_news_search_ignores_lookalikes(self):
+        self.assertTrue(news.WORD.search("Is JEPA solved?"))
+        self.assertFalse(news.WORD.search("Tokyo, Japan"))
+
+    def test_empty_states(self):
+        self.assertIn("No papers have cleared screening", papers_page([], {}))
+
+
+class LabelTests(unittest.TestCase):
+    def test_labels_follow_from_the_saved_readings(self):
+        readings = labels.load("readings.json")["readings"]
+        self.assertEqual({p: labels.settle(r) for p, r in readings.items()}, labels.load("labels.json"))
+        records = {r["id"]: r for r in labels.load("arxiv.json")["records"]}
+        self.assertEqual(set(readings), set(records))
+        for pid, reads in readings.items():
+            text = " ".join((records[pid]["title"] + " " + records[pid]["abstract"]).split())
+            for read_ in reads:
+                self.assertIn(" ".join((read_["quote"] or "").split()), text)
+
+    def test_unsettled_inclusion_is_held(self):
+        read_ = dict(role="Extension", idea="Theory", family="I-JEPA", modalities=["Image"])
+        votes = [dict(read_, decision=d) for d in ("include", "exclude", "hold")]
+        self.assertEqual(labels.settle(votes)["decision"], "hold")
+        self.assertEqual(labels.settle(votes[:2])["decision"], "hold")
+
+    def test_every_venue_has_a_statement_from_its_source(self):
+        records = {r["id"]: r for r in labels.load("arxiv.json")["records"]}
+        crossref = labels.load("crossref.json")
+        for pid, venue in labels.load("venues.json").items():
+            with self.subTest(pid=pid):
+                self.assertTrue(labels.venue_ok(venue))
+                record = records[pid]
+                source = f"{record['journal']} {record['comment']}"
+                if venue["source"] == "Crossref":
+                    source = f"{crossref[pid]['container']} ({crossref[pid]['year']})"
+                self.assertIn(venue["statement"], " ".join(source.split()))
+
+    def test_pending_and_repository_venues_are_rejected(self):
+        good = {"label": "NeurIPS 2026", "kind": "Conference", "statement": "Accepted at NeurIPS 2026"}
+        self.assertTrue(labels.venue_ok(good))
+        for change in ({"statement": "Submitted to IEEE ICRA 2027"}, {"statement": "Under review at ICLR 2027"}, {"statement": ""},
+                       {"statement": "Zenodo (2026)"}, {"label": "SSRN"}, {"kind": "Repository"}):
+            self.assertFalse(labels.venue_ok({**good, **change}), change)
+
+
+if __name__ == "__main__":
+    unittest.main()

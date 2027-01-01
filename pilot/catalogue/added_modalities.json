@@ -1,0 +1,4292 @@
+{
+ "title-8075bda0b76a": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-ac9a3303f28d": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "title-ac9a3303f28d",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The title-only record names no kind of data."
+  }
+ },
+ "doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Video"
+  ],
+  "b": [
+   "Image",
+   "Video"
+  ]
+ },
+ "doi-10-1109-tnsm-2024-3454777": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-26434-chemrxiv-2024-vcppg": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1007-978-3-031-73411-3-21": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-3-031-73411-3-21",
+   "data": [
+    "3D"
+   ],
+   "hold": false,
+   "reason": "Skeletal action recognition uses one form of data, body joint configurations, which both readers place under 3D."
+  }
+ },
+ "doi-10-1007-978-3-031-78398-2-24": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-70675-5ae3f366z0eccz4a6ez8d4dz076ebafce1e7": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "doi-10-70675-5ae3f366z0eccz4a6ez8d4dz076ebafce1e7",
+   "data": [],
+   "hold": true,
+   "reason": "The thesis reports empirical results but never names the kind of data used."
+  }
+ },
+ "doi-10-2139-ssrn-7198799": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-31224-7375": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-8731ac7aeba4": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-20944-preprints202606-1501-v1": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "title-e8d066ad7626": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-ed45845a7d8b": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-64898-2026-06-18-733163": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1016-j-patrec-2026-07-005": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1016-j-rsase-2026-102136": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686495": {
+  "data": [
+   "Video",
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video",
+   "3D"
+  ],
+  "b": [
+   "Video",
+   "3D"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686580": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Structured"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "doi-10-1109-icivc70586-2026-11686580",
+   "data": [
+    "Image",
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The framework is built for dermoscopic images with I-JEPA, and the reported results use structured metadata features."
+  }
+ },
+ "doi-10-1109-icivc70586-2026-11686614": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "Text"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1109-icivc70586-2026-11686614",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "All described data is field video of the pond surface, and no text input is mentioned."
+  }
+ },
+ "doi-10-1109-icivc70586-2026-11686623": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-icivc70586-2026-11686699": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-ines69513-2026-11661184": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-siu71813-2026-11636521": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-160d2883abce": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1007-978-981-92-2014-4-16": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-981-92-2014-4-16",
+   "data": [],
+   "hold": true,
+   "reason": "The title-only record does not say what data the rail robot world model uses."
+  }
+ },
+ "doi-10-1007-978-981-92-2891-1-17": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Video"
+  ],
+  "b": [
+   "Image",
+   "Video"
+  ]
+ },
+ "doi-10-1007-978-981-92-2885-0-13": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1007-978-981-92-2885-0-15": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "title-fdc1fbcc8d68": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-64898-2026-07-21-739810": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-2139-ssrn-7173858": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "agreed",
+  "a": [
+   "Theory / no data"
+  ],
+  "b": [
+   "Theory / no data"
+  ]
+ },
+ "2607.27017": {
+  "data": [
+   "Time series",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Video",
+   "Time series",
+   "Other"
+  ],
+  "c": {
+   "id": "2607.27017",
+   "data": [
+    "Time series",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The world models forecast visual scenes over time together with touch, joint effort and force sensor readings."
+  }
+ },
+ "doi-10-1016-j-autcon-2026-107169": {
+  "data": [
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10511499-v1": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-10511499-v1",
+   "data": [
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The legged-robot dynamics model works with numerical physical states such as position, velocity and joint configuration."
+  }
+ },
+ "doi-10-25593-open-fau-3540": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-1030165c9505": {
+  "data": [
+   "Video",
+   "Audio"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video",
+   "Audio"
+  ],
+  "b": [
+   "Video",
+   "Audio"
+  ]
+ },
+ "title-762ee6d245d4": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1016-j-patrec-2026-08-007": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-bigdia71496-2026-11684540": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-cis-ram71614-2026-11668547": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-icaita71179-2026-11737164": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1109-icaita71179-2026-11737164",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The visual world model learns transitions between pixel observations over time."
+  }
+ },
+ "doi-10-1109-iccc70295-2026-11680306": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-3390-s26154894": {
+  "data": [
+   "3D",
+   "Image",
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "3D",
+   "Structured"
+  ],
+  "b": [
+   "Video",
+   "3D",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-3390-s26154894",
+   "data": [
+    "3D",
+    "Image",
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The model encodes camera, LiDAR, radar and map inputs for object detection, with no temporal video modeling described."
+  }
+ },
+ "title-8e0e926b917e": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "agreed",
+  "a": [
+   "Theory / no data"
+  ],
+  "b": [
+   "Theory / no data"
+  ]
+ },
+ "doi-10-1007-978-3-032-31673-8-1": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-3-032-31673-8-1",
+   "data": [],
+   "hold": true,
+   "reason": "The title-only record does not reveal the form of the weather data."
+  }
+ },
+ "doi-10-21203-rs-3-rs-10545715-v1": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-10545715-v1",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The abstract discusses a regularization dilemma in general terms and names no kind of data."
+  }
+ },
+ "doi-10-64898-2026-08-03-742168": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D",
+   "Structured"
+  ],
+  "b": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "doi-10-64898-2026-08-03-741845": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1145-3770855-3819000": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1145-3770855-3819056": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1145-3770855-3819056",
+   "data": [
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The method models composite material features and is compared against tabular learning methods."
+  }
+ },
+ "doi-10-64898-2026-08-03-742606": {
+  "data": [
+   "Structured",
+   "3D",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "3D",
+   "Text"
+  ],
+  "b": [
+   "Text",
+   "3D",
+   "Structured"
+  ]
+ },
+ "doi-10-1007-978-981-92-2600-9-2": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-18130-jc9r-cr20": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-18130-jc9r-cr20",
+   "data": [
+    "3D"
+   ],
+   "hold": false,
+   "reason": "The radar-only detector uses a sparse three-dimensional backbone, and the bird's-eye-view map is internal to it."
+  }
+ },
+ "doi-10-1109-icip61757-2026-11630226": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-31223-x56n4b": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-64898-2026-08-14-744901": {
+  "data": [
+   "Structured",
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "3D"
+  ],
+  "b": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "doi-10-83197-4814": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "2608.24855": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "2608.24855",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The planner works with a visual world model that rolls out pixel observations over time."
+  }
+ },
+ "doi-10-3390-app16178530": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-1145-3806096-3844874": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-1145-3806096-3844874",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "This position paper offers a conceptual blueprint and an explicitly non-empirical design sketch."
+  }
+ },
+ "title-30c4ecc314a6": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-aipmv72034-2026-11832487": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-asyu71790-2026-11772237": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-icaici70322-2026-11780888": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1109-icaici70322-2026-11780888",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The study reproduces the LeWorldModel baseline on the PushT and TwoRoom visual control tasks."
+  }
+ },
+ "doi-10-1109-idap71869-2026-11728010": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-ijcb69177-2026-11800909": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-iros61738-2026-11776302": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Structured"
+  ],
+  "b": [
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-iros61738-2026-11776302",
+   "data": [
+    "Structured",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The model predicts dynamics from proprioceptive inputs and from temporally dense egocentric visual observations."
+  }
+ },
+ "doi-10-1109-iros61738-2026-11777350": {
+  "data": [
+   "Text",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "Text"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1109-iros61738-2026-11777350",
+   "data": [
+    "Text",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The vision-language-action model combines V-JEPA 2 video context with the language capabilities of a VLM."
+  }
+ },
+ "doi-10-1109-iscsic71840-2026-11796295": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "Structured"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1109-iscsic71840-2026-11796295",
+   "data": [
+    "Structured",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The policy fuses four-frame video clips with structured UAV state."
+  }
+ },
+ "doi-10-1109-sibgrapi72550-2026-11799092": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-sibgrapi72550-2026-11799154": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-swc69865-2026-11763879": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-vtc2026-fall68024-2026-11758470": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "title-ba197515931d": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-tkde-2026-3731233": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Text",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-tkde-2026-3731233",
+   "data": [
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The learned representations are cell embeddings of tables, and table understanding is the sole data domain."
+  }
+ },
+ "doi-10-21203-rs-3-rs-10758423-v1": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1007-978-3-032-37595-7-38": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1007-978-3-032-37013-6-7": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image",
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-3-032-37013-6-7",
+   "data": [],
+   "hold": true,
+   "reason": "The title-only record hints at thermal and geometric inputs but does not establish their form."
+  }
+ },
+ "doi-10-20944-preprints202609-0981-v3": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-20944-preprints202609-0981-v3",
+   "data": [
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The only encoder inputs described are numerical states and proprioception."
+  }
+ },
+ "doi-10-21203-rs-3-rs-10938506-v1": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-10938506-v1",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The model is trained on chest CT scans, and the abstract does not say they are processed as 3D volumes."
+  }
+ },
+ "doi-10-20944-preprints202609-2310-v1": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-20944-preprints202609-2310-v1",
+   "data": [],
+   "hold": true,
+   "reason": "The declared state machines define the evaluation world, but the form of the model's observations is unstated."
+  }
+ },
+ "doi-10-3390-buildings16193866": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "title-97045247128c": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1007-978-981-92-5870-3-16": {
+  "data": [
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-981-92-5870-3-16",
+   "data": [
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "Multi-criteria recommender systems work on structured user, item and rating data."
+  }
+ },
+ "doi-10-1007-978-981-92-5870-3-2": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1007-978-981-92-5870-3-26": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-981-92-5870-3-26",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The title-only record describes a general optimization method and names no kind of data."
+  }
+ },
+ "doi-10-1007-978-981-92-5870-3-27": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1016-j-neucom-2026-135279": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-1016-j-neucom-2026-135279",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "A critical review surveys the literature and uses no data of its own."
+  }
+ },
+ "doi-10-1109-fair71071-2026-11826158": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-icecai72248-2026-11809185": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1109-ictc71249-2026-11797224": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1109-smc63593-2026-11788448": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Image",
+   "Time series",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-smc63593-2026-11788448",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The model forecasts cyclone track and intensity over time, and the other meteorological modalities are not identified."
+  }
+ },
+ "doi-10-1109-wf-iot70431-2026-11842060": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1007-978-3-032-37258-1-7": {
+  "data": [
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ]
+ },
+ "doi-10-20944-preprints202610-0229-v1": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Text"
+  ],
+  "c": {
+   "id": "doi-10-20944-preprints202610-0229-v1",
+   "data": [
+    "Text"
+   ],
+   "hold": true,
+   "reason": "Language instructions are the only named input, and the abstract gives no experiments or observation data."
+  }
+ },
+ "doi-10-64898-2026-10-02-26362554": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-10991925-v1": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-10991925-v1",
+   "data": [
+    "3D"
+   ],
+   "hold": false,
+   "reason": "The CT-based system is presented as a 3D localization and visualization tool that outputs 3D spatial coordinates."
+  }
+ },
+ "doi-10-64898-2026-10-12-758273": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1007-s13534-026-00620-w": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11130462-v1": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-11130462-v1",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The model encodes brain MRI scans, and the abstract does not say they are processed as 3D volumes."
+  }
+ },
+ "doi-10-1038-s41598-026-76391-2": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "doi-10-1038-s41598-026-76391-2",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The data consists of static images that are only replicated to fit a frozen video backbone."
+  }
+ },
+ "title-c574978642b4": {
+  "data": [
+   "Image",
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "3D"
+  ],
+  "b": [
+   "Image",
+   "3D"
+  ]
+ },
+ "doi-10-64898-2026-10-13-758713": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-20944-preprints202610-2122-v1": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-20944-preprints202610-2122-v1",
+   "data": [],
+   "hold": true,
+   "reason": "The title-only record names VJEPA without making clear whether it refers to video or variational JEPA."
+  }
+ },
+ "doi-10-20944-preprints202610-2899-v1": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-31223-x5cn6n": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Text",
+   "Time series",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-31223-x5cn6n",
+   "data": [
+    "Structured",
+    "Text"
+   ],
+   "hold": false,
+   "reason": "Graph-based JEPA models are queried in natural language, while the temporal analysis precedes them."
+  }
+ },
+ "doi-10-1016-j-media-2026-104393": {
+  "data": [
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ]
+ },
+ "doi-10-1093-neuonc-noag189-819": {
+  "data": [
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ]
+ },
+ "doi-10-1109-nfv-sdn70549-2026-11824006": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-nfv-sdn70549-2026-11824006",
+   "data": [
+    "Other"
+   ],
+   "hold": true,
+   "reason": "The predictor recovers compressed model updates, and the underlying datasets are not identified."
+  }
+ },
+ "doi-10-1145-3856815": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "Text"
+  ],
+  "b": [
+   "Text",
+   "Structured"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11120622-v1": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-64898-2026-10-24-761590": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-64898-2026-10-24-761590",
+   "data": [
+    "Other"
+   ],
+   "hold": false,
+   "reason": "The model reads raw RNA sequencing reads directly and avoids gene count matrices."
+  }
+ },
+ "doi-10-21203-rs-3-rs-11353338-v1": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1145-3799682-3839934": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1145-3767308-3835350": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "3D",
+   "Image",
+   "Video"
+  ],
+  "b": [
+   "Image",
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1145-3767308-3835350",
+   "data": [
+    "Image",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The inputs are reference images and source video, and the 3D-rendered pairs are synthetic renderings."
+  }
+ },
+ "doi-10-1145-3841453-3841504": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-64898-2026-10-07-757484": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-64898-2026-11-25-769343": {
+  "data": [
+   "3D",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D",
+   "Structured"
+  ],
+  "b": [
+   "3D",
+   "Structured"
+  ]
+ },
+ "doi-10-1016-j-oceaneng-2026-129506": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-11826406-v1": {
+  "data": [
+   "Image",
+   "Structured",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Structured",
+   "Time series",
+   "Video"
+  ],
+  "b": [
+   "Image",
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-11826406-v1",
+   "data": [
+    "Image",
+    "Structured",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The method models image and video patches and dependency graphs, and no experiment is described as a time series."
+  }
+ },
+ "title-0d07d059a258": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-9701984-v1": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-36227-techrxiv-176469421-19270944-v2": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video",
+   "Audio",
+   "3D",
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-36227-techrxiv-176469421-19270944-v2",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "This tutorial surveys other work's modalities and uses no data of its own."
+  }
+ },
+ "doi-10-83249-ynzq-aj35": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-2139-ssrn-7816682": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Time series"
+  ],
+  "c": {
+   "id": "doi-10-2139-ssrn-7816682",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "Early warning of tipping points against classical statistics is a time-series task."
+  }
+ },
+ "2612.43734": {
+  "data": [
+   "Image",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Structured"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ]
+ },
+ "doi-10-67037-epinova-rc-2026-001": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "agreed",
+  "a": [
+   "Theory / no data"
+  ],
+  "b": [
+   "Theory / no data"
+  ]
+ },
+ "doi-10-20944-preprints202612-2016-v1": {
+  "data": [
+   "3D",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video",
+   "3D"
+  ],
+  "b": [
+   "Video",
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-20944-preprints202612-2016-v1",
+   "data": [
+    "3D",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "JEPA4R works from 3D point clouds, and the comparison encoders read frames or clips as video."
+  }
+ },
+ "doi-10-64898-2026-12-09-772517": {
+  "data": [
+   "3D",
+   "Other",
+   "Structured"
+  ],
+  "status": "settled",
+  "a": [
+   "Structured",
+   "3D",
+   "Other"
+  ],
+  "b": [
+   "3D",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-64898-2026-12-09-772517",
+   "data": [
+    "3D",
+    "Other",
+    "Structured"
+   ],
+   "hold": false,
+   "reason": "The model pairs molecules and their 3D geometries with analytical spectra, which fit none of the named forms."
+  }
+ },
+ "2612.43184": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video",
+   "3D"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "2612.43184",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The method learns from panoramic images, with depth used only to evaluate the learned geometry."
+  }
+ },
+ "doi-10-83249-6z4m-2240": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-20944-preprints202612-2267-v1": {
+  "data": [
+   "3D",
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "3D",
+   "Structured",
+   "Other"
+  ],
+  "b": [
+   "3D",
+   "Time series"
+  ],
+  "c": {
+   "id": "doi-10-20944-preprints202612-2267-v1",
+   "data": [
+    "3D",
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The model reconstructs 3D body motion from sequences of sparse VR sensor measurements."
+  }
+ },
+ "doi-10-1109-bigdata62323-2024-10826081": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-access-2025-3545768": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-18419-opus-19653": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-2139-ssrn-5772122": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-2139-ssrn-5772122",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "A survey reviews the literature and uses no data of its own."
+  }
+ },
+ "doi-10-25772-cv2m-6t69": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "Text"
+  ],
+  "b": [
+   "Text",
+   "Structured"
+  ]
+ },
+ "doi-10-58940-2374-6793-1971": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "title-216fdc402da7": {
+  "data": [
+   "3D",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "3D",
+   "Video",
+   "Image"
+  ],
+  "b": [
+   "Video",
+   "3D"
+  ],
+  "c": {
+   "id": "title-216fdc402da7",
+   "data": [
+    "3D",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The dissertation covers 3D pose and motion data and video recordings, with no separate still-image data."
+  }
+ },
+ "title-5f4bb8ab7c16": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-70675-10b0b415ze7eaz49dbz8e70z80e5e966046c": {
+  "data": [
+   "Audio"
+  ],
+  "status": "agreed",
+  "a": [
+   "Audio"
+  ],
+  "b": [
+   "Audio"
+  ]
+ },
+ "doi-10-5194-egusphere-egu25-4523": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Image",
+   "Time series"
+  ]
+ },
+ "doi-10-22541-au-174733728-85380545-v1": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-22541-au-174733728-85380545-v1",
+   "data": [
+    "Other"
+   ],
+   "hold": false,
+   "reason": "The paper models quantum phenomena in simulated examples, a form outside the named categories."
+  }
+ },
+ "doi-10-1109-icmlcn64995-2025-11140469": {
+  "data": [
+   "Image",
+   "Other"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Image",
+   "Other"
+  ],
+  "c": {
+   "id": "doi-10-1109-icmlcn64995-2025-11140469",
+   "data": [
+    "Image",
+    "Other"
+   ],
+   "hold": false,
+   "reason": "The dataset pairs camera images with Wi-Fi CSI radio measurements, which are not described as a time series."
+  }
+ },
+ "title-16a2fbcce5fe": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-1117-12-3052411": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-tsg-2025-3578842": {
+  "data": [
+   "Structured",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured",
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-3389-frobt-2025-1566623": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-3390-rs17142481": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Image",
+   "Time series"
+  ]
+ },
+ "doi-10-2196-83318": {
+  "data": [
+   "Audio",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "Audio",
+   "Structured"
+  ],
+  "b": [
+   "Audio",
+   "Text",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-2196-83318",
+   "data": [
+    "Audio",
+    "Structured",
+    "Text"
+   ],
+   "hold": false,
+   "reason": "The study uses audio recordings and structured data, and its Doc2Vec and FlauBERT models operate on text."
+  }
+ },
+ "title-cfede98ae58c": {
+  "data": [
+   "Time series",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "Time series"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "title-cfede98ae58c",
+   "data": [
+    "Time series",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The thesis predicts control states over time and encodes sequences of visual frames."
+  }
+ },
+ "doi-10-1109-waspaa66052-2025-11230951": {
+  "data": [
+   "Audio"
+  ],
+  "status": "agreed",
+  "a": [
+   "Audio"
+  ],
+  "b": [
+   "Audio"
+  ]
+ },
+ "doi-10-1101-2025-10-14-682378": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-iccvw69036-2025-00702": {
+  "data": [
+   "3D",
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "Text",
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-1109-iccvw69036-2025-00702",
+   "data": [
+    "3D",
+    "Text"
+   ],
+   "hold": false,
+   "reason": "The model aligns volumetric chest CT scans with text from radiology reports."
+  }
+ },
+ "doi-10-3233-faia251203": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "2612.41268": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-12180804-v1": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-31223-x5f539": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-jbhi-2026-3766908": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-83249-3n7p-k160": {
+  "data": [
+   "Image",
+   "Other"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Other"
+  ],
+  "b": [
+   "Image",
+   "Other"
+  ]
+ },
+ "2612.40207": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "Text",
+   "3D"
+  ],
+  "c": {
+   "id": "2612.40207",
+   "data": [
+    "3D"
+   ],
+   "hold": false,
+   "reason": "The model works on 3D tooth geometry, and no text data is described."
+  }
+ },
+ "2612.40732": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.40732",
+   "data": [
+    "Video"
+   ],
+   "hold": true,
+   "reason": "The control benchmarks suggest visual input, but the abstract never states the observation form."
+  }
+ },
+ "2612.40796": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.40796",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The model learns from long physical interaction sequences, and actions do not add a separate form."
+  }
+ },
+ "2612.41145": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "2612.41937": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Image",
+   "Time series"
+  ]
+ },
+ "2612.42044": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.42044",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The planner observes visual input, and actions only condition its dynamics."
+  }
+ },
+ "2612.42200": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "2612.42507": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.42507",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The model forecasts from an initial image, and commands only condition the rollouts."
+  }
+ },
+ "2612.42557": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "2612.42631": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "2612.43483": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.43483",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The planner encodes visual features with a CNN, and actions only condition the predictor."
+  }
+ },
+ "2612.43888": {
+  "data": [
+   "3D",
+   "Other"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "3D",
+   "Other"
+  ],
+  "c": {
+   "id": "2612.43888",
+   "data": [
+    "3D",
+    "Other"
+   ],
+   "hold": false,
+   "reason": "The model learns from mmWave Doppler radar measurements and estimates 3D human pose."
+  }
+ },
+ "2612.44082": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "2612.44194": {
+  "data": [
+   "3D",
+   "Structured",
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "3D",
+   "Text",
+   "Structured"
+  ],
+  "b": [
+   "Text",
+   "3D"
+  ],
+  "c": {
+   "id": "2612.44194",
+   "data": [
+    "3D",
+    "Structured",
+    "Text"
+   ],
+   "hold": false,
+   "reason": "The model generates 3D MRI volumes from report findings plus separately encoded metadata and ventricular widths."
+  }
+ },
+ "2612.44217": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "2612.45006": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.45006",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The model uses only front-view camera observations, and the planned trajectories are action outputs."
+  }
+ },
+ "2612.45081": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "2612.45081",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The JEPA learns from cross-frame camera observations and driving videos, while ego-conditioned trajectory tokens serve planning."
+  }
+ },
+ "doi-10-1007-978-3-032-09318-9-14": {
+  "data": [
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1007-978-3-032-09318-9-14",
+   "data": [
+    "Text"
+   ],
+   "hold": false,
+   "reason": "The title describes a text JEPA converting natural language into logic formulas, with no separate structured data indicated."
+  }
+ },
+ "doi-10-1145-3746252-3761206": {
+  "data": [
+   "Audio",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Audio",
+   "Text"
+  ],
+  "b": [
+   "Audio",
+   "Text"
+  ]
+ },
+ "doi-10-1101-2025-11-25-690220": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1101-2025-11-25-690220",
+   "data": [
+    "Other"
+   ],
+   "hold": true,
+   "reason": "The abstract mentions only continuous sensory streams of moving objects and never identifies their form."
+  }
+ },
+ "doi-10-1016-j-cviu-2025-104595": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-65a4468f9fef": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-8166797-v1": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled",
+  "a": [
+   "3D",
+   "Text"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-8166797-v1",
+   "data": [
+    "3D"
+   ],
+   "hold": false,
+   "reason": "The volumetric JEPA learns from MRI and CT volumes, and text appears only in downstream report generation."
+  }
+ },
+ "doi-10-22489-cinc-2025-219": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1109-twc-2025-3644600": {
+  "data": [
+   "Image",
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Time series"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-twc-2025-3644600",
+   "data": [
+    "Image",
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "One JEPA models image states and a second forecasts the evolving wireless channel state over time."
+  }
+ },
+ "doi-10-1109-access-2026-3716809": {
+  "data": [
+   "Structured",
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "Text",
+   "Structured"
+  ],
+  "b": [
+   "Text",
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-1109-access-2026-3716809",
+   "data": [
+    "Structured",
+    "Text"
+   ],
+   "hold": false,
+   "reason": "The model generates sign-pose motion from glosses, and the abstract does not describe 3D geometry."
+  }
+ },
+ "doi-10-1109-access-2026-3753538": {
+  "data": [
+   "Video",
+   "Audio",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video",
+   "Audio",
+   "Text"
+  ],
+  "b": [
+   "Video",
+   "Audio",
+   "Text"
+  ]
+ },
+ "doi-10-1109-lsp-2026-3704065": {
+  "data": [
+   "Audio"
+  ],
+  "status": "agreed",
+  "a": [
+   "Audio"
+  ],
+  "b": [
+   "Audio"
+  ]
+ },
+ "doi-10-1109-ojcoms-2026-3725271": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-tgrs-2026-3665747": {
+  "data": [
+   "Other"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "doi-10-1109-tgrs-2026-3665747",
+   "data": [
+    "Other"
+   ],
+   "hold": false,
+   "reason": "The model predicts spectral regions from leaf spectra, and no imagery or spatial content is described."
+  }
+ },
+ "doi-10-17613-0r381-xgb16": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Structured",
+   "Text"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-17613-0r381-xgb16",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The paper is a commentary analyzing existing JEPA variants and uses no data of its own."
+  }
+ },
+ "doi-10-17613-5azwc-g1019": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Text"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-17613-5azwc-g1019",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The monograph discusses agency, causality and alignment conceptually without using data."
+  }
+ },
+ "doi-10-17613-b12e6-4ce59": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-17613-b12e6-4ce59",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "This is a theoretical and philosophical essay on LeCun's proposal for autonomous intelligence."
+  }
+ },
+ "doi-10-18653-2026-aacl-long-232": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Text"
+  ],
+  "b": [
+   "Image",
+   "Text"
+  ]
+ },
+ "doi-10-18653-2026-findings-emnlp-2316": {
+  "data": [
+   "Time series",
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Structured"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ]
+ },
+ "doi-10-2139-ssrn-6482015": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-2139-ssrn-6521219": {
+  "data": [
+   "Image",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video"
+  ],
+  "b": [
+   "Image"
+  ],
+  "c": {
+   "id": "doi-10-2139-ssrn-6521219",
+   "data": [
+    "Image",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The title applies V-JEPA v2 as a process model for persistent monitoring of a satellite area over time."
+  }
+ },
+ "doi-10-2139-ssrn-6855118": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-2139-ssrn-7046638": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-2139-ssrn-7046638",
+   "data": [],
+   "hold": true,
+   "reason": "The title reports empirical evidence on an embodied JEPA but names no kind of data."
+  }
+ },
+ "doi-10-2139-ssrn-7158998": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-2139-ssrn-7158998",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The title indicates a theoretical study of identifiability and latent geometry and names no data."
+  }
+ },
+ "doi-10-2139-ssrn-7535986": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-2139-ssrn-7536198": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-2139-ssrn-7536198",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The title concerns collapse-avoidance geometry in general and names no kind of data."
+  }
+ },
+ "doi-10-29327-1989232-26-674": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-29327-1989232-26-674",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The encoder reads a stream of delayed and intermittently missing measurements from a control process."
+  }
+ },
+ "doi-10-4119-unibi-3017322": {
+  "data": [
+   "Image",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video",
+   "Text"
+  ],
+  "b": [
+   "Image",
+   "Video",
+   "Text",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-4119-unibi-3017322",
+   "data": [
+    "Image",
+    "Structured",
+    "Text",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "Besides the thesis's vision and language work, the JEPA is adapted to classical reinforcement learning, which implies numerical states."
+  }
+ },
+ "doi-10-5075-epfl-thesis-11980": {
+  "data": [
+   "Audio",
+   "Structured",
+   "Text",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "Structured",
+   "Text",
+   "Audio"
+  ],
+  "b": [
+   "Video",
+   "Audio",
+   "Text",
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-5075-epfl-thesis-11980",
+   "data": [
+    "Audio",
+    "Structured",
+    "Text",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "Skeletal joint coordinates are pose data, and the abstract does not specify 3D geometry."
+  }
+ },
+ "doi-10-51483-ijaiml-6-12s-2026-1052-1058": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-5244-c-40-173": {
+  "data": [
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ]
+ },
+ "doi-10-5244-c-40-278": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-2e73cf773820": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "title-358bb49be605": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-c66afe33684a": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-d64b68366a10": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video",
+   "3D"
+  ],
+  "c": {
+   "id": "title-d64b68366a10",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "V-JEPA 2 anticipates collisions from streaming video, and the added depth maps are per-frame maps."
+  }
+ },
+ "doi-10-1609-aaai-v40i45-41242": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Other"
+  ],
+  "c": {
+   "id": "doi-10-1609-aaai-v40i45-41242",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "Both the radar-sensed chest vibrations and the reconstructed ECG are signals over time."
+  }
+ },
+ "doi-10-71590-1992-77925": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-71590-1992-77925",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The reproduction learns from robotic videos, and actions only condition prediction."
+  }
+ },
+ "doi-10-1109-jiot-2026-3660030": {
+  "data": [
+   "3D",
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D",
+   "Image"
+  ],
+  "b": [
+   "Image",
+   "3D"
+  ]
+ },
+ "doi-10-3103-s0005105526700238": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-36227-techrxiv-177162481-14794715-v1": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-36227-techrxiv-177162481-14794715-v1",
+   "data": [
+    "Structured"
+   ],
+   "hold": true,
+   "reason": "The abstract describes simulated manipulation planning without saying what observations the JEPA receives."
+  }
+ },
+ "title-645bdd1a2845": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Text"
+  ],
+  "b": [
+   "Image",
+   "Text"
+  ]
+ },
+ "doi-10-1038-s41746-026-02496-7": {
+  "data": [
+   "3D"
+  ],
+  "status": "settled",
+  "a": [
+   "Image",
+   "Video",
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-1038-s41746-026-02496-7",
+   "data": [
+    "3D"
+   ],
+   "hold": false,
+   "reason": "The data are OCT volumes, while video and image describe the architectures applied to them."
+  }
+ },
+ "doi-10-1145-3805862-3805867": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1145-3805862-3805904": {
+  "data": [
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "3D"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1145-3805862-3805904",
+   "data": [
+    "Video"
+   ],
+   "hold": false,
+   "reason": "The framework is built on V-JEPA, and 3D detection is a downstream task with no 3D input stated."
+  }
+ },
+ "doi-10-1145-3805862-3805932": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1109-wacv61042-2026-00424": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1145-3803291-3803358": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1145-3757279-3785551": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-aetcse69203-2026-11504088": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-aetcse69203-2026-11504088",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The model forecasts sequences of agent positions from their observed motion history."
+  }
+ },
+ "doi-10-64898-2026-03-17-712534": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-64898-2026-03-20-26348834": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1016-j-aei-2026-104598": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Video"
+  ],
+  "c": {
+   "id": "doi-10-1016-j-aei-2026-104598",
+   "data": [],
+   "hold": true,
+   "reason": "The title announces a survey on autonomous vehicles without naming any kind of data."
+  }
+ },
+ "doi-10-1109-wccst67302-2026-11495622": {
+  "data": [
+   "Image",
+   "Text",
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Text",
+   "3D"
+  ],
+  "b": [
+   "Image",
+   "Text",
+   "3D"
+  ]
+ },
+ "title-59a396dc40eb": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1117-12-3085326": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-17613-awg6e-dy786": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "agreed",
+  "a": [
+   "Theory / no data"
+  ],
+  "b": [
+   "Theory / no data"
+  ]
+ },
+ "doi-10-64898-2026-04-02-716255": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-9323275-v1": {
+  "data": [
+   "Image",
+   "Text"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image",
+   "Text"
+  ],
+  "c": {
+   "id": "doi-10-21203-rs-3-rs-9323275-v1",
+   "data": [
+    "Image",
+    "Text"
+   ],
+   "hold": false,
+   "reason": "The benchmark is built from paired text and image inputs with equal information content."
+  }
+ },
+ "doi-10-55092-bi20260001": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-3390-electronics15091878": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-3390-electronics15091878",
+   "data": [
+    "Structured"
+   ],
+   "hold": true,
+   "reason": "The abstract refers to operator and machine behavior without describing the form of that data."
+  }
+ },
+ "doi-10-1093-sleep-zsag091-0359": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1093-sleep-zsag091-1171": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-1109-yac71005-2026-11616559": {
+  "data": [
+   "Image",
+   "Text",
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Text",
+   "3D"
+  ],
+  "b": [
+   "Image",
+   "Text",
+   "3D"
+  ]
+ },
+ "doi-10-1177-27556662261493621": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "doi-10-18130-82ff-nb30": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-55041-ijsmt-v2i5-169": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-55041-ijsmt-v2i5-169",
+   "data": [],
+   "hold": true,
+   "reason": "The simulated reaching and pushing experiments mention only raw observations of unspecified form."
+  }
+ },
+ "doi-10-1109-mcna69896-2026-11574369": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1109-mcna69896-2026-11574369",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The single dataset is 54 hours of multivariate pipeline measurements with a temporal split."
+  }
+ },
+ "doi-10-55092-am20260007": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "title-908bfb69d2c7": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-76e08f96b0d1": {
+  "data": [
+   "Image"
+  ],
+  "status": "settled",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "title-76e08f96b0d1",
+   "data": [
+    "Image"
+   ],
+   "hold": false,
+   "reason": "The model reads and predicts image patches, and fixation actions only condition the transition."
+  }
+ },
+ "title-cca1437f750c": {
+  "data": [
+   "Time series",
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series",
+   "Text"
+  ],
+  "b": [
+   "Text",
+   "Time series"
+  ]
+ },
+ "title-4dc023804e1b": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-1109-icc59461-2026-11587635": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-70675-1ab84a9fza5e4z455cz9b84zcb0b0d957633": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-70675-1ab84a9fza5e4z455cz9b84zcb0b0d957633",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The JEPA predicts the next correction field from measurements that arrive sequentially over time."
+  }
+ },
+ "doi-10-1007-978-981-92-0068-9-7": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1016-j-dt-2026-06-008": {
+  "data": [
+   "Time series"
+  ],
+  "status": "settled",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1016-j-dt-2026-06-008",
+   "data": [
+    "Time series"
+   ],
+   "hold": false,
+   "reason": "The model forecasts air-target trajectories 10 and 30 seconds ahead."
+  }
+ },
+ "doi-10-1109-ijcnn69854-2026-11728612": {
+  "data": [
+   "Structured",
+   "Video"
+  ],
+  "status": "settled",
+  "a": [
+   "Video",
+   "Structured"
+  ],
+  "b": [
+   "Video",
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-1109-ijcnn69854-2026-11728612",
+   "data": [
+    "Structured",
+    "Video"
+   ],
+   "hold": false,
+   "reason": "Kinect joint data are skeletal poses combined with V-JEPA 2 video features."
+  }
+ },
+ "doi-10-1109-ijcnn69854-2026-11729833": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-ijcnn69854-2026-11729896": {
+  "data": [
+   "Structured"
+  ],
+  "status": "agreed",
+  "a": [
+   "Structured"
+  ],
+  "b": [
+   "Structured"
+  ]
+ },
+ "doi-10-1109-neuront71829-2026-11650778": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "doi-10-23919-fusion67272-2026-11726651": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-985734b8bee9": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-9b1e510d0085": {
+  "data": [
+   "Video"
+  ],
+  "status": "agreed",
+  "a": [
+   "Video"
+  ],
+  "b": [
+   "Video"
+  ]
+ },
+ "title-dfb3fe73b397": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "title-e451adccb38b": {
+  "data": [
+   "Time series"
+  ],
+  "status": "agreed",
+  "a": [
+   "Time series"
+  ],
+  "b": [
+   "Time series"
+  ]
+ },
+ "title-341e0bdff153": {
+  "data": [
+   "3D"
+  ],
+  "status": "agreed",
+  "a": [
+   "3D"
+  ],
+  "b": [
+   "3D"
+  ]
+ },
+ "doi-10-20944-preprints202606-0409-v1": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-7554-elife-110827-2-sa0": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Theory / no data"
+  ],
+  "c": {
+   "id": "doi-10-7554-elife-110827-2-sa0",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "The JEPA-based cortical model is a proposal, and the experimental data only constrain which algorithms are plausible."
+  }
+ },
+ "doi-10-1109-meco70748-2026-11579082": {
+  "data": [
+   "Text"
+  ],
+  "status": "agreed",
+  "a": [
+   "Text"
+  ],
+  "b": [
+   "Text"
+  ]
+ },
+ "doi-10-1117-12-3115128": {
+  "data": [
+   "Theory / no data"
+  ],
+  "status": "settled",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Image",
+   "Structured"
+  ],
+  "c": {
+   "id": "doi-10-1117-12-3115128",
+   "data": [
+    "Theory / no data"
+   ],
+   "hold": false,
+   "reason": "This conceptual proposal calls its agents multimodal but names no data and reports no experiments."
+  }
+ },
+ "doi-10-1117-12-3115196": {
+  "data": [
+   "Image",
+   "Other"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image",
+   "Other"
+  ],
+  "b": [
+   "Image",
+   "Other"
+  ]
+ },
+ "title-6a4d848ecae4": {
+  "data": [
+   "Other"
+  ],
+  "status": "agreed",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "Other"
+  ]
+ },
+ "doi-10-1007-s11063-026-11865-y": {
+  "data": [
+   "Image"
+  ],
+  "status": "agreed",
+  "a": [
+   "Image"
+  ],
+  "b": [
+   "Image"
+  ]
+ },
+ "doi-10-1016-j-autcon-2026-107075": {
+  "data": null,
+  "status": "held",
+  "a": [
+   "Other"
+  ],
+  "b": [
+   "3D"
+  ],
+  "c": {
+   "id": "doi-10-1016-j-autcon-2026-107075",
+   "data": [
+    "3D"
+   ],
+   "hold": true,
+   "reason": "The title does not say whether the model uses BIM geometry or other element attributes."
+  }
+ }
+}

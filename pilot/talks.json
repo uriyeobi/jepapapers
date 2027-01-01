@@ -1,0 +1,2721 @@
+[
+  {
+    "id": "kYkIdXwW2AE",
+    "youtube_id": "kYkIdXwW2AE",
+    "title": "Intro to JEPA, Part 1: Learning without labels",
+    "byline": "Welch Labs · Yann LeCun’s $1B Bet Against LLMs, 2026",
+    "duration": "37:25",
+    "section": "Intro to JEPA",
+    "jepa_wiki_url": "https://jepa.wiki/talks/kYkIdXwW2AE/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "LeCun’s bet on world models"
+      },
+      {
+        "t": 257,
+        "label": "How much can a machine learn without labels?"
+      },
+      {
+        "t": 480,
+        "label": "Why predictions turn blurry"
+      },
+      {
+        "t": 810,
+        "label": "What if the target isn’t a picture?"
+      },
+      {
+        "t": 916,
+        "label": "Two views, two branches: Siamese networks"
+      },
+      {
+        "t": 974,
+        "label": "Genuine signatures and forgeries: what the pairs teach"
+      },
+      {
+        "t": 1073,
+        "label": "The constant answer and representation collapse"
+      },
+      {
+        "t": 1194,
+        "label": "Barlow Twins and redundant features"
+      },
+      {
+        "t": 1269,
+        "label": "Reading the cross-correlation matrix feature by feature"
+      },
+      {
+        "t": 1642,
+        "label": "How DINO trains a student and a teacher"
+      },
+      {
+        "t": 1738,
+        "label": "Adding a predictor: from joint embeddings to JEPA"
+      },
+      {
+        "t": 1937,
+        "label": "Predicting the effect of a robot arm’s commands"
+      },
+      {
+        "t": 2049,
+        "label": "What would count as success?"
+      }
+    ]
+  },
+  {
+    "id": "v_jDvpEGTIg",
+    "youtube_id": "v_jDvpEGTIg",
+    "title": "Intro to JEPA, Part 2: Planning with world models",
+    "byline": "Welch Labs · Yann LeCun’s $1B Bet Against LLMs, 2026",
+    "duration": "40:57",
+    "section": "Intro to JEPA",
+    "jepa_wiki_url": "https://jepa.wiki/talks/v_jDvpEGTIg/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "The problem with choosing the next action"
+      },
+      {
+        "t": 150,
+        "label": "V-JEPA and masked video"
+      },
+      {
+        "t": 498,
+        "label": "VL-JEPA: predicting a language embedding"
+      },
+      {
+        "t": 845,
+        "label": "Vision-language-action models"
+      },
+      {
+        "t": 1034,
+        "label": "LeCun’s objection to direct action prediction"
+      },
+      {
+        "t": 1362,
+        "label": "LeWorldModel and the Push-T task"
+      },
+      {
+        "t": 1640,
+        "label": "Cross-entropy method (CEM): sample, score and refit"
+      },
+      {
+        "t": 1775,
+        "label": "What the planner sees in latent space"
+      },
+      {
+        "t": 1821,
+        "label": "Where the VLA still wins"
+      },
+      {
+        "t": 1841,
+        "label": "Hierarchical JEPA and longer plans"
+      },
+      {
+        "t": 2095,
+        "label": "Comparing the approaches"
+      },
+      {
+        "t": 2157,
+        "label": "Where JEPA could go next"
+      }
+    ]
+  },
+  {
+    "id": "gTSJS0UfM2A",
+    "youtube_id": "gTSJS0UfM2A",
+    "title": "Counterfactual JEPAs for World Models in the Real World",
+    "byline": "Randall Balestriero · CRUNCH Seminar, 2026",
+    "duration": "2:02:45",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/gTSJS0UfM2A/",
+    "chapters": [
+      {
+        "t": 46,
+        "label": "Balestriero’s introduction"
+      },
+      {
+        "t": 381,
+        "label": "Foundation models and transfer to new tasks"
+      },
+      {
+        "t": 910,
+        "label": "Why equal reconstructions can hide unequal features"
+      },
+      {
+        "t": 1149,
+        "label": "Latent prediction and the collapse problem"
+      },
+      {
+        "t": 1293,
+        "label": "Why SIGReg targets an isotropic Gaussian"
+      },
+      {
+        "t": 1747,
+        "label": "Sketching the distribution with random projections"
+      },
+      {
+        "t": 2004,
+        "label": "Resampling projection directions each minibatch"
+      },
+      {
+        "t": 2347,
+        "label": "Counterfactuals under unobserved disturbances"
+      },
+      {
+        "t": 2713,
+        "label": "Reusing factual residuals with a frozen predictor"
+      },
+      {
+        "t": 2926,
+        "label": "Q&A: preserving small scales without reconstruction"
+      },
+      {
+        "t": 3596,
+        "label": "Q&A: interventions versus individual counterfactuals"
+      },
+      {
+        "t": 3948,
+        "label": "Q&A: embedding size and projection count"
+      }
+    ]
+  },
+  {
+    "id": "HToj4mAXZcM",
+    "youtube_id": "HToj4mAXZcM",
+    "title": "Counterfactual World Models for Real World Deployment",
+    "byline": "Randall Balestriero · Harvard CMSA · Geometry of Machine Learning, 2026",
+    "duration": "46:29",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/HToj4mAXZcM/",
+    "chapters": [
+      {
+        "t": 61,
+        "label": "Frozen encoders and affine downstream probes"
+      },
+      {
+        "t": 568,
+        "label": "Masked reconstruction as a pretraining baseline"
+      },
+      {
+        "t": 801,
+        "label": "JEPA invariance and representation collapse"
+      },
+      {
+        "t": 1139,
+        "label": "A worst-case argument for Gaussian embeddings"
+      },
+      {
+        "t": 1314,
+        "label": "SIGReg via one-dimensional projections"
+      },
+      {
+        "t": 1550,
+        "label": "Reading prediction and SIGReg loss together"
+      },
+      {
+        "t": 1851,
+        "label": "LeWorldModel: latent dynamics from actions"
+      },
+      {
+        "t": 1951,
+        "label": "Planning toward a target-frame embedding"
+      },
+      {
+        "t": 2284,
+        "label": "Deriving a sample-affinity graph from probe targets"
+      },
+      {
+        "t": 2664,
+        "label": "Graph estimation errors and open problems"
+      }
+    ]
+  },
+  {
+    "id": "PkaYC3fwEsc",
+    "youtube_id": "PkaYC3fwEsc",
+    "title": "How to Train JEPA World Models Without Headache",
+    "byline": "Randall Balestriero · WM@Booth · University of Chicago Booth, 2026",
+    "duration": "7:48:35",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/PkaYC3fwEsc/",
+    "chapters": [
+      {
+        "t": 307,
+        "label": "Tutorial introduction"
+      },
+      {
+        "t": 757,
+        "label": "DreamerV4 and masked autoencoders"
+      },
+      {
+        "t": 1120,
+        "label": "Two autoencoders with equal error and different features"
+      },
+      {
+        "t": 1475,
+        "label": "Pixel covariance and reconstruction’s frequency bias"
+      },
+      {
+        "t": 1892,
+        "label": "What joint embedding predicts instead of pixels"
+      },
+      {
+        "t": 2198,
+        "label": "LeJEPA’s Gaussian target and collapse prevention"
+      },
+      {
+        "t": 2368,
+        "label": "SIGReg with one-dimensional characteristic functions"
+      },
+      {
+        "t": 2542,
+        "label": "Reading the two losses together"
+      },
+      {
+        "t": 2757,
+        "label": "ImageNette LeJEPA code walkthrough"
+      },
+      {
+        "t": 2906,
+        "label": "Action-conditioned LeWorldModel"
+      },
+      {
+        "t": 3112,
+        "label": "Detached decoders as a rollout diagnostic"
+      },
+      {
+        "t": 3171,
+        "label": "Choosing actions by searching latent rollouts"
+      },
+      {
+        "t": 3550,
+        "label": "PushT and evaluating planning separately from prediction"
+      },
+      {
+        "t": 3745,
+        "label": "Moving MNIST code and open-loop drift"
+      },
+      {
+        "t": 4000,
+        "label": "Inverse dynamics and what the embedding preserves"
+      },
+      {
+        "t": 4369,
+        "label": "Deriving affinity graphs from least-squares probes"
+      },
+      {
+        "t": 4660,
+        "label": "Using captions to build a richer affinity graph"
+      },
+      {
+        "t": 4948,
+        "label": "LeVJEPA for video without action labels"
+      }
+    ]
+  },
+  {
+    "id": "4at0EpnYiWY",
+    "youtube_id": "4at0EpnYiWY",
+    "title": "JEPA with Randall Balestriero",
+    "byline": "Randall Balestriero · The Information Bottleneck · Episode 11, 2025",
+    "duration": "1:18:04",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/4at0EpnYiWY/",
+    "chapters": [
+      {
+        "t": 14,
+        "label": "Introduction and the research news roundup"
+      },
+      {
+        "t": 534,
+        "label": "What current benchmarks miss"
+      },
+      {
+        "t": 1728,
+        "label": "Why JEPA predicts embeddings instead of observations"
+      },
+      {
+        "t": 1950,
+        "label": "Choosing which details to discard"
+      },
+      {
+        "t": 2148,
+        "label": "Video prediction with actions as side information"
+      },
+      {
+        "t": 2439,
+        "label": "Spectral embedding as a lens on JEPA"
+      },
+      {
+        "t": 2670,
+        "label": "Cross-validation without labels or reconstruction"
+      },
+      {
+        "t": 2990,
+        "label": "Avoiding collapse with a Gaussianity test"
+      },
+      {
+        "t": 3232,
+        "label": "Evaluating embeddings by whether they support planning"
+      },
+      {
+        "t": 3508,
+        "label": "Latent variables and the limits of mean prediction"
+      },
+      {
+        "t": 3627,
+        "label": "Tools for pretraining and evaluating JEPAs"
+      },
+      {
+        "t": 4432,
+        "label": "What multimodal JEPAs handle so far"
+      }
+    ]
+  },
+  {
+    "id": "8xss1gkTFYQ",
+    "youtube_id": "8xss1gkTFYQ",
+    "title": "A Self-Supervised Tour of Representation Learning",
+    "byline": "Randall Balestriero · SSL4EO Summer School · Copenhagen, 2024",
+    "duration": "2:30:31",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/8xss1gkTFYQ/",
+    "chapters": [
+      {
+        "t": 382,
+        "label": "Where self-supervision fits in unsupervised learning"
+      },
+      {
+        "t": 700,
+        "label": "Writing a supervised network as features plus a readout"
+      },
+      {
+        "t": 1100,
+        "label": "Eliminating the bias and linear readout"
+      },
+      {
+        "t": 1890,
+        "label": "From individual target errors to pairwise affinities"
+      },
+      {
+        "t": 2510,
+        "label": "When pairwise judgments are cheaper than labels"
+      },
+      {
+        "t": 2880,
+        "label": "From supervised labels to a proxy affinity matrix"
+      },
+      {
+        "t": 3235,
+        "label": "View transformations and where their invariances fail"
+      },
+      {
+        "t": 3710,
+        "label": "Matching related samples without global collapse"
+      },
+      {
+        "t": 3970,
+        "label": "VICReg and explicit dispersion penalties"
+      },
+      {
+        "t": 4115,
+        "label": "BYOL and the delayed target network"
+      },
+      {
+        "t": 4820,
+        "label": "Combining affinity signals beyond image augmentations"
+      },
+      {
+        "t": 5530,
+        "label": "Linear evaluation of a frozen encoder"
+      },
+      {
+        "t": 6190,
+        "label": "Rank as a diagnostic for downstream capacity"
+      },
+      {
+        "t": 6750,
+        "label": "Inspecting retained information with conditional generation"
+      },
+      {
+        "t": 7570,
+        "label": "Where to cut between backbone and projector"
+      },
+      {
+        "t": 8030,
+        "label": "How affinity errors bias the features you learn"
+      }
+    ]
+  },
+  {
+    "id": "9dLd6n9yT8U",
+    "youtube_id": "9dLd6n9yT8U",
+    "title": "Self-Supervised Learning as Spectral Embedding",
+    "byline": "Randall Balestriero · Machine Learning Street Talk · NeurIPS 2022, 2022",
+    "duration": "30:29",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/9dLd6n9yT8U/",
+    "chapters": [
+      {
+        "t": 1118,
+        "label": "Balestriero introduces the spectral embedding result"
+      },
+      {
+        "t": 1198,
+        "label": "What a positive pair says about the relation graph"
+      },
+      {
+        "t": 1362,
+        "label": "Learning new positive pairs with nearest neighbors"
+      },
+      {
+        "t": 1560,
+        "label": "When contrastive and non-contrastive features coincide"
+      }
+    ]
+  },
+  {
+    "id": "adE7uNG4rCw",
+    "youtube_id": "adE7uNG4rCw",
+    "title": "The State of Self-Supervised Learning and How to Move Forward",
+    "byline": "Randall Balestriero · Archimédia SpeaksScience, 2022",
+    "duration": "1:17:31",
+    "section": "Randall Balestriero",
+    "jepa_wiki_url": "https://jepa.wiki/talks/adE7uNG4rCw/",
+    "chapters": [
+      {
+        "t": 320,
+        "label": "What a label tells an encoder to preserve"
+      },
+      {
+        "t": 720,
+        "label": "Why reconstruction retains unwanted information"
+      },
+      {
+        "t": 1255,
+        "label": "Joint embedding with Siamese encoders"
+      },
+      {
+        "t": 1440,
+        "label": "What ImageNet linear probes do and don't measure"
+      },
+      {
+        "t": 1755,
+        "label": "Visualizing representations by conditional diffusion"
+      },
+      {
+        "t": 2130,
+        "label": "What a random projector does to the loss"
+      },
+      {
+        "t": 2310,
+        "label": "Connecting SSL objectives to spectral embedding"
+      },
+      {
+        "t": 2470,
+        "label": "How positive pairs define the spectral graph"
+      },
+      {
+        "t": 3040,
+        "label": "Class imbalance and the implicit uniform prior"
+      },
+      {
+        "t": 3415,
+        "label": "Sensitivity to training and augmentation choices"
+      }
+    ]
+  },
+  {
+    "id": "72Xj8k5WQX4",
+    "youtube_id": "72Xj8k5WQX4",
+    "title": "World Models: Enabling the Next AI Revolution",
+    "byline": "Yann LeCun · ETH Zürich, 2026",
+    "duration": "58:54",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/72Xj8k5WQX4/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Learning from experience"
+      },
+      {
+        "t": 480,
+        "label": "What babies learn by dropping toys"
+      },
+      {
+        "t": 826,
+        "label": "Why search can spend more computation on a hard problem"
+      },
+      {
+        "t": 1115,
+        "label": "Model predictive control"
+      },
+      {
+        "t": 1141,
+        "label": "The airport example: hierarchical planning"
+      },
+      {
+        "t": 1310,
+        "label": "Learning from corrupted inputs"
+      },
+      {
+        "t": 1510,
+        "label": "JEPA: which details can a prediction leave out?"
+      },
+      {
+        "t": 1695,
+        "label": "Why the encoder can collapse"
+      },
+      {
+        "t": 1910,
+        "label": "Energy functions for many possible answers"
+      },
+      {
+        "t": 2047,
+        "label": "Two ways to prevent energy collapse"
+      },
+      {
+        "t": 2280,
+        "label": "How physicists choose a level of abstraction"
+      },
+      {
+        "t": 2570,
+        "label": "LeJEPA and SIGReg: testing Gaussianity with random projections"
+      },
+      {
+        "t": 2998,
+        "label": "DINO as a visual encoder"
+      },
+      {
+        "t": 3119,
+        "label": "V-JEPA and the disappearing object"
+      },
+      {
+        "t": 3340,
+        "label": "Questions about learning a control objective"
+      }
+    ]
+  },
+  {
+    "id": "M8iBx7rTsdY",
+    "youtube_id": "M8iBx7rTsdY",
+    "title": "World models and the choice of state variables",
+    "byline": "Yann LeCun · WM@Booth · Chicago Booth, Day 1 keynote, 2026",
+    "duration": "9:37:23",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/M8iBx7rTsdY/",
+    "chapters": [
+      {
+        "t": 26220,
+        "label": "LeCun’s keynote begins"
+      },
+      {
+        "t": 26640,
+        "label": "Intuitive physics and rapid adaptation"
+      },
+      {
+        "t": 27000,
+        "label": "Reactive behavior versus planning"
+      },
+      {
+        "t": 27540,
+        "label": "Predicting pixels versus predicting a representation"
+      },
+      {
+        "t": 27720,
+        "label": "The box of gas and its useful state variables"
+      },
+      {
+        "t": 28020,
+        "label": "Keeping representations informative across a batch"
+      },
+      {
+        "t": 28140,
+        "label": "Gaussian projections and SIGReg"
+      },
+      {
+        "t": 28320,
+        "label": "Distillation and the target encoder"
+      },
+      {
+        "t": 28500,
+        "label": "Conditioning JEPA on actions"
+      },
+      {
+        "t": 28680,
+        "label": "Masked video and physical violations"
+      },
+      {
+        "t": 28800,
+        "label": "Robot planning and implicit depth"
+      },
+      {
+        "t": 28920,
+        "label": "Questions on reinforcement learning and video masks"
+      }
+    ]
+  },
+  {
+    "id": "wsP2f65pcVI",
+    "youtube_id": "wsP2f65pcVI",
+    "title": "World Models for Healthcare",
+    "byline": "Yann LeCun, Alex LeBrun and Graham Walker · How I Doctor, Offcall, 2026",
+    "duration": "35:15",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/wsP2f65pcVI/",
+    "chapters": [
+      {
+        "t": 135,
+        "label": "What world models predict"
+      },
+      {
+        "t": 315,
+        "label": "Clinical intuition and learning from observation"
+      },
+      {
+        "t": 690,
+        "label": "Clinical planning and the limits of medical records"
+      },
+      {
+        "t": 1050,
+        "label": "Healthcare data, privacy and reliability"
+      },
+      {
+        "t": 1425,
+        "label": "AI scribes and clinical adoption"
+      },
+      {
+        "t": 1845,
+        "label": "Continuous patient states versus discrete rules"
+      }
+    ]
+  },
+  {
+    "id": "nqDHPpKha_A",
+    "youtube_id": "nqDHPpKha_A",
+    "title": "Perspectives on AI",
+    "byline": "Yann LeCun · WinterWeek, Université Gustave Eiffel · French, 2026",
+    "duration": "2:06:20",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/nqDHPpKha_A/",
+    "chapters": [
+      {
+        "t": 225,
+        "label": "LeCun begins: the next AI revolution"
+      },
+      {
+        "t": 585,
+        "label": "Physical intelligence and autonomous driving"
+      },
+      {
+        "t": 795,
+        "label": "Text training versus visual experience"
+      },
+      {
+        "t": 1005,
+        "label": "World models, planning and cost functions"
+      },
+      {
+        "t": 1500,
+        "label": "Control theory and model predictive control"
+      },
+      {
+        "t": 2055,
+        "label": "Video prediction and generative-model limits"
+      },
+      {
+        "t": 2385,
+        "label": "JEPA and abstract representation"
+      },
+      {
+        "t": 2625,
+        "label": "Robot dynamics and planning"
+      },
+      {
+        "t": 2745,
+        "label": "Scientific abstraction versus simulation"
+      },
+      {
+        "t": 3225,
+        "label": "Energy-based learning and avoiding collapse"
+      },
+      {
+        "t": 3600,
+        "label": "DINO and planning with learned representations"
+      },
+      {
+        "t": 3825,
+        "label": "Video JEPA and physical understanding"
+      },
+      {
+        "t": 4290,
+        "label": "Discussion: AI risks and open source"
+      },
+      {
+        "t": 4755,
+        "label": "World models for scientific applications"
+      },
+      {
+        "t": 6285,
+        "label": "Causality and action-conditioned prediction"
+      },
+      {
+        "t": 6840,
+        "label": "AMI Labs and real-world AI"
+      }
+    ]
+  },
+  {
+    "id": "vJKC31YpA8c",
+    "youtube_id": "vJKC31YpA8c",
+    "title": "Special Lecture on AI and World Models",
+    "byline": "Yann LeCun · Al-Khwarizmi Applied Mathematics Webinar, 2026",
+    "duration": "1:44:59",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/vJKC31YpA8c/",
+    "chapters": [
+      {
+        "t": 180,
+        "label": "LeCun opens with AMI Labs and the case for world models"
+      },
+      {
+        "t": 585,
+        "label": "Learning by observation: infants, intuitive physics, and visual bandwidth"
+      },
+      {
+        "t": 1125,
+        "label": "Fast policies versus planning by optimization"
+      },
+      {
+        "t": 1440,
+        "label": "Objective-driven AI and model predictive control"
+      },
+      {
+        "t": 1560,
+        "label": "Hierarchical planning across timescales"
+      },
+      {
+        "t": 1710,
+        "label": "Self-supervised learning and the limits of pixel prediction"
+      },
+      {
+        "t": 1905,
+        "label": "JEPA: predicting in a learned embedding space"
+      },
+      {
+        "t": 2130,
+        "label": "Picking state variables for airflow, engines, and patients"
+      },
+      {
+        "t": 2610,
+        "label": "Avoiding embedding collapse with Gaussian projections"
+      },
+      {
+        "t": 3045,
+        "label": "Simulated planning, moving-average encoders, and action conditioning"
+      },
+      {
+        "t": 3390,
+        "label": "V-JEPA: impossible events, robot manipulation, and learned 3D cues"
+      },
+      {
+        "t": 4140,
+        "label": "Q&A: energy-based models and first-principles engineering"
+      },
+      {
+        "t": 5265,
+        "label": "Q&A: what counts as a state in a world model?"
+      }
+    ]
+  },
+  {
+    "id": "8LKgvrNYZz0",
+    "youtube_id": "8LKgvrNYZz0",
+    "title": "How Should AI Learn to Understand the World? JEPA vs. GLP",
+    "byline": "Yann LeCun and Eric Xing · Spring School AI For Impact, UM6P, Benguerir, 2026",
+    "duration": "2:31:31",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/8LKgvrNYZz0/",
+    "chapters": [
+      {
+        "t": 210,
+        "label": "Xing: world models beyond book intelligence"
+      },
+      {
+        "t": 960,
+        "label": "Agents, simulation and thought experiments"
+      },
+      {
+        "t": 1500,
+        "label": "Multimodal data and stateful representations"
+      },
+      {
+        "t": 2040,
+        "label": "Pan world model and visual simulation"
+      },
+      {
+        "t": 2400,
+        "label": "Evaluating forecasts and planning"
+      },
+      {
+        "t": 2880,
+        "label": "Model-based agents and planning"
+      },
+      {
+        "t": 4440,
+        "label": "Action-conditioned prediction and planning"
+      },
+      {
+        "t": 4740,
+        "label": "JEPA: predict representations, not pixels"
+      },
+      {
+        "t": 4860,
+        "label": "Abstraction across levels of physics"
+      },
+      {
+        "t": 5100,
+        "label": "Xing responds: reconstruction and information loss"
+      },
+      {
+        "t": 6300,
+        "label": "LeCun responds: entropy and irrelevant detail"
+      },
+      {
+        "t": 6780,
+        "label": "Xing argues for retaining useful information"
+      },
+      {
+        "t": 7320,
+        "label": "Audience: physical simulation and abstraction"
+      },
+      {
+        "t": 8100,
+        "label": "Generative prediction versus learned representations"
+      },
+      {
+        "t": 8640,
+        "label": "Intelligence, learning efficiency and world models"
+      }
+    ]
+  },
+  {
+    "id": "ngBraLDqzdI",
+    "youtube_id": "ngBraLDqzdI",
+    "title": "What Comes After LLMs?",
+    "byline": "Yann LeCun · Unsupervised Learning with Jacob Effron, 2026",
+    "duration": "1:21:56",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/ngBraLDqzdI/",
+    "chapters": [
+      {
+        "t": 90,
+        "label": "Conversation begins: AMI and the limits of LLMs"
+      },
+      {
+        "t": 480,
+        "label": "Why robotics needs action prediction"
+      },
+      {
+        "t": 660,
+        "label": "Planning and abstract world models"
+      },
+      {
+        "t": 780,
+        "label": "JEPA and self-supervised representation learning"
+      },
+      {
+        "t": 960,
+        "label": "Imitation learning and robotics data efficiency"
+      },
+      {
+        "t": 1260,
+        "label": "AMI’s Paris base and industrial applications"
+      },
+      {
+        "t": 1710,
+        "label": "Sovereign AI and the Tapestry proposal"
+      },
+      {
+        "t": 2400,
+        "label": "Where LeCun diverges from Hinton and Bengio"
+      },
+      {
+        "t": 2700,
+        "label": "LLM safety and objective-driven agents"
+      },
+      {
+        "t": 3720,
+        "label": "How the decision to leave Meta developed"
+      },
+      {
+        "t": 4380,
+        "label": "From video prediction to JEPA"
+      },
+      {
+        "t": 4560,
+        "label": "Representation collapse and regularization"
+      }
+    ]
+  },
+  {
+    "id": "YAFjys3pn50",
+    "youtube_id": "YAFjys3pn50",
+    "title": "Hack the World(s) Keynote: World Models and JEPA",
+    "byline": "Yann LeCun · Hack the World(s) · French, 2026",
+    "duration": "1:46:46",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/YAFjys3pn50/",
+    "chapters": [
+      {
+        "t": 405,
+        "label": "LeCun’s keynote: what AI still cannot learn efficiently"
+      },
+      {
+        "t": 780,
+        "label": "Intelligence as adaptation rather than accumulated knowledge"
+      },
+      {
+        "t": 1305,
+        "label": "What sensory experience provides that text does not"
+      },
+      {
+        "t": 1485,
+        "label": "Feedforward inference versus search and optimization"
+      },
+      {
+        "t": 1845,
+        "label": "Planning with action-conditioned world models"
+      },
+      {
+        "t": 2355,
+        "label": "Hierarchical planning: from New York to Paris"
+      },
+      {
+        "t": 2640,
+        "label": "Why generating video frames is a poor learning objective"
+      },
+      {
+        "t": 3000,
+        "label": "JEPA: predicting representations instead of pixels"
+      },
+      {
+        "t": 3135,
+        "label": "Representation collapse and how to prevent it"
+      },
+      {
+        "t": 3690,
+        "label": "Why prediction requires the right level of abstraction"
+      },
+      {
+        "t": 4215,
+        "label": "SIGReg: Gaussian regularization through projections"
+      },
+      {
+        "t": 4515,
+        "label": "V-JEPA: intuitive physics and depth"
+      },
+      {
+        "t": 4740,
+        "label": "Audience Q&A with LeCun"
+      }
+    ]
+  },
+  {
+    "id": "m7ywFu3Yqh8",
+    "youtube_id": "m7ywFu3Yqh8",
+    "title": "World Models: AI After LLMs",
+    "byline": "Yann LeCun · À la French, 2026",
+    "duration": "1:32:02",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/m7ywFu3Yqh8/",
+    "chapters": [
+      {
+        "t": 225,
+        "label": "From Lisp and the Amiga to convolutional networks at Bell Labs"
+      },
+      {
+        "t": 1230,
+        "label": "LeCun’s 2016 world-model pitch and early video prediction experiments"
+      },
+      {
+        "t": 1395,
+        "label": "JEPA: learning what to predict instead of predicting every pixel"
+      },
+      {
+        "t": 1575,
+        "label": "What a world model predicts: state, action, and next state"
+      },
+      {
+        "t": 2280,
+        "label": "The token bottleneck and reasoning with mental models"
+      },
+      {
+        "t": 2850,
+        "label": "Representation collapse, from video prediction to signature verification"
+      },
+      {
+        "t": 3210,
+        "label": "Beyond contrastive learning: distillation and moving-average encoders"
+      },
+      {
+        "t": 3390,
+        "label": "SIGReg and the case for regularizing embeddings"
+      },
+      {
+        "t": 3795,
+        "label": "Gaussian projections, intrinsic dimension, and latent topology"
+      },
+      {
+        "t": 4095,
+        "label": "Training on real video versus simulation and what cats learn about physics"
+      },
+      {
+        "t": 4575,
+        "label": "Why AMI Labs is based in France"
+      },
+      {
+        "t": 4800,
+        "label": "Project Tapestry: federated training and local control of data"
+      },
+      {
+        "t": 5265,
+        "label": "LeCun’s role in opening Llama"
+      }
+    ]
+  },
+  {
+    "id": "Y4s8NadbZfU",
+    "youtube_id": "Y4s8NadbZfU",
+    "title": "Where Is Artificial Intelligence Heading?",
+    "byline": "Yann LeCun · Sciences Po, Amphithéâtre Émile Boutmy · French, 2026",
+    "duration": "1:28:30",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/Y4s8NadbZfU/",
+    "chapters": [
+      {
+        "t": 600,
+        "label": "Why LeCun opposes an AI research pause"
+      },
+      {
+        "t": 870,
+        "label": "Why LeCun pursued neural networks in the 1980s"
+      },
+      {
+        "t": 1650,
+        "label": "Why predictive learning works so well for language"
+      },
+      {
+        "t": 1995,
+        "label": "What text-trained models miss about the physical world"
+      },
+      {
+        "t": 2445,
+        "label": "JEPA: predicting representations instead of pixels"
+      },
+      {
+        "t": 2685,
+        "label": "World models and planning by predicting the effects of actions"
+      },
+      {
+        "t": 2925,
+        "label": "Open models, AI sovereignty, and Project Tapestry"
+      },
+      {
+        "t": 3150,
+        "label": "Why robot interaction data is harder to collect than video"
+      },
+      {
+        "t": 3480,
+        "label": "Regulating AI deployments rather than research"
+      },
+      {
+        "t": 3870,
+        "label": "Touch, tactile sensors, and robotic manipulation"
+      },
+      {
+        "t": 4740,
+        "label": "Animal intelligence and the limits of the human benchmark"
+      },
+      {
+        "t": 4995,
+        "label": "Can JEPA preserve the causal variables needed for planning?"
+      }
+    ]
+  },
+  {
+    "id": "8qXfXu2bsE4",
+    "youtube_id": "8qXfXu2bsE4",
+    "title": "Are World Models a Game Changer?",
+    "byline": "Yann LeCun · AIM · French, 2026",
+    "duration": "49:01",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/8qXfXu2bsE4/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Opening and AMI Labs’ research status"
+      },
+      {
+        "t": 225,
+        "label": "The sailing analogy and the limits of LLMs"
+      },
+      {
+        "t": 555,
+        "label": "JEPA: predicting what matters instead of every pixel"
+      },
+      {
+        "t": 750,
+        "label": "Industrial process control and learned digital twins"
+      },
+      {
+        "t": 1035,
+        "label": "From research papers to industrial deployments and robotics"
+      },
+      {
+        "t": 1620,
+        "label": "The AI investment bubble and the economics of LLMs"
+      },
+      {
+        "t": 1860,
+        "label": "Tapestry and the case for open foundation models"
+      },
+      {
+        "t": 2370,
+        "label": "Europe’s AI priorities: sovereignty, compute, and research"
+      }
+    ]
+  },
+  {
+    "id": "awyjqG5KGcQ",
+    "youtube_id": "awyjqG5KGcQ",
+    "title": "What World Models Mean for Work and Robotics",
+    "byline": "Yann LeCun · AI and Future of Work, 2026",
+    "duration": "49:02",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/awyjqG5KGcQ/",
+    "chapters": [
+      {
+        "t": 120,
+        "label": "The case against an AI pause"
+      },
+      {
+        "t": 570,
+        "label": "Open models and why scaling language alone falls short"
+      },
+      {
+        "t": 795,
+        "label": "Formal proof search versus inventing mathematical concepts"
+      },
+      {
+        "t": 1305,
+        "label": "The future of work: supervising teams of AI agents"
+      },
+      {
+        "t": 1485,
+        "label": "Why robot imitation breaks in unfamiliar situations"
+      },
+      {
+        "t": 1845,
+        "label": "What AMI Labs is building and why text prediction works"
+      },
+      {
+        "t": 2190,
+        "label": "Why pixels are hard to predict: the gas-law analogy"
+      },
+      {
+        "t": 2505,
+        "label": "JEPA for planning and the economics of scaling LLMs"
+      }
+    ]
+  },
+  {
+    "id": "LYZCbAyssgw",
+    "youtube_id": "LYZCbAyssgw",
+    "title": "World Models and the Next AI Revolution",
+    "byline": "Yann LeCun · NTU IAS and College of Computing and Data Science Distinguished Public Lecture, NTU Singapore, 2026",
+    "duration": "2:12:12",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/LYZCbAyssgw/",
+    "chapters": [
+      {
+        "t": 780,
+        "label": "World models and the gap between benchmarks and physical competence"
+      },
+      {
+        "t": 1140,
+        "label": "How infants acquire intuitive physics"
+      },
+      {
+        "t": 1410,
+        "label": "Comparing the scale of text and visual experience"
+      },
+      {
+        "t": 1590,
+        "label": "Inference by optimization versus feed-forward prediction"
+      },
+      {
+        "t": 1860,
+        "label": "Action-conditioned world models, task costs, and safety constraints"
+      },
+      {
+        "t": 2085,
+        "label": "Planning across levels of abstraction"
+      },
+      {
+        "t": 2265,
+        "label": "Why most pixels in a future video are unpredictable"
+      },
+      {
+        "t": 2445,
+        "label": "JEPA and the role of abstraction in scientific models"
+      },
+      {
+        "t": 3000,
+        "label": "Training a JEPA without representation collapse"
+      },
+      {
+        "t": 3450,
+        "label": "SigReg: Gaussian projections and learned world models"
+      },
+      {
+        "t": 4005,
+        "label": "Robot planning and V-JEPA’s visual surprise tests"
+      },
+      {
+        "t": 4500,
+        "label": "Hierarchical JEPA experiments and maze subgoals"
+      },
+      {
+        "t": 5250,
+        "label": "Fireside chat: search versus imitation"
+      },
+      {
+        "t": 6000,
+        "label": "The red cup problem: generalizing to tasks with new objectives"
+      },
+      {
+        "t": 7485,
+        "label": "Audience Q&A: end-to-end hierarchies and model size"
+      }
+    ]
+  },
+  {
+    "id": "yUmDRxV0krg",
+    "youtube_id": "yUmDRxV0krg",
+    "title": "Self-Supervised Learning, JEPA, World Models, and the Future of AI",
+    "byline": "Yann LeCun · Harvard CMSA, 2025",
+    "duration": "1:08:37",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/yUmDRxV0krg/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Geometry of Machine Learning lecture"
+      },
+      {
+        "t": 180,
+        "label": "What current systems still struggle to learn"
+      },
+      {
+        "t": 530,
+        "label": "How infants learn intuitive physics"
+      },
+      {
+        "t": 884,
+        "label": "Inference by energy minimization"
+      },
+      {
+        "t": 1410,
+        "label": "Action-conditioned video prediction"
+      },
+      {
+        "t": 1780,
+        "label": "Joint embeddings and the orbit of Jupiter"
+      },
+      {
+        "t": 2140,
+        "label": "Optimizing a sequence of imagined actions"
+      },
+      {
+        "t": 2437,
+        "label": "Planning when outcomes are uncertain"
+      },
+      {
+        "t": 2475,
+        "label": "Plans at several time scales"
+      },
+      {
+        "t": 2698,
+        "label": "From joint embeddings to predictors and latent variables"
+      },
+      {
+        "t": 2745,
+        "label": "One input, several compatible outputs"
+      },
+      {
+        "t": 2820,
+        "label": "How the energy surface collapses"
+      },
+      {
+        "t": 3285,
+        "label": "DINO and self-supervised recognition"
+      },
+      {
+        "t": 3404,
+        "label": "DINO-WM: planning from images"
+      },
+      {
+        "t": 3680,
+        "label": "I-JEPA and masked image patches"
+      },
+      {
+        "t": 3733,
+        "label": "V-JEPA, physical surprise and robot actions"
+      },
+      {
+        "t": 3870,
+        "label": "Regularizing the geometry of the embeddings"
+      }
+    ]
+  },
+  {
+    "id": "PKMVoowl6Hc",
+    "youtube_id": "PKMVoowl6Hc",
+    "title": "Self-Supervised Learning, JEPA and the Future of AI: Vision Seminar",
+    "byline": "Yann LeCun · Harvard Ophthalmology AI Lab, 2025",
+    "duration": "1:36:28",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/PKMVoowl6Hc/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "The role of vision"
+      },
+      {
+        "t": 390,
+        "label": "Infants and intuitive physics"
+      },
+      {
+        "t": 660,
+        "label": "What changes when inference uses search?"
+      },
+      {
+        "t": 1290,
+        "label": "Predicting missing video and uncertain traffic"
+      },
+      {
+        "t": 1530,
+        "label": "Choosing a representation"
+      },
+      {
+        "t": 1605,
+        "label": "How a constant encoder tricks the loss"
+      },
+      {
+        "t": 2100,
+        "label": "World models at multiple time scales"
+      },
+      {
+        "t": 2580,
+        "label": "Low energy on the data manifold"
+      },
+      {
+        "t": 3060,
+        "label": "Breaking symmetry between encoders"
+      },
+      {
+        "t": 3300,
+        "label": "Planning with DINOv2"
+      },
+      {
+        "t": 3540,
+        "label": "Video prediction and distillation"
+      },
+      {
+        "t": 4020,
+        "label": "Regularization versus contrastive learning"
+      },
+      {
+        "t": 4260,
+        "label": "Audience questions"
+      },
+      {
+        "t": 4980,
+        "label": "The three-body problem"
+      }
+    ]
+  },
+  {
+    "id": "qvNCVYkHKfg",
+    "youtube_id": "qvNCVYkHKfg",
+    "title": "Why Can’t AI Make Its Own Discoveries?",
+    "byline": "Yann LeCun · Big Technology Podcast, 2025",
+    "duration": "59:23",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/qvNCVYkHKfg/",
+    "chapters": [
+      {
+        "t": 60,
+        "label": "Remembering research versus inventing hypotheses"
+      },
+      {
+        "t": 420,
+        "label": "Why chain-of-thought is a kind of search"
+      },
+      {
+        "t": 780,
+        "label": "Selecting action sequences to meet a goal"
+      },
+      {
+        "t": 1260,
+        "label": "What happens if model scaling slows"
+      },
+      {
+        "t": 1875,
+        "label": "Planning with an abstract model of the world"
+      },
+      {
+        "t": 2700,
+        "label": "Predicting tokens versus learning from images"
+      },
+      {
+        "t": 3015,
+        "label": "Joint embeddings and video JEPA"
+      },
+      {
+        "t": 3135,
+        "label": "Prediction errors on impossible events"
+      }
+    ]
+  },
+  {
+    "id": "ETZfkkv6V7Y",
+    "youtube_id": "ETZfkkv6V7Y",
+    "title": "Mathematical Obstacles on the Way to Human-Level AI",
+    "byline": "Yann LeCun · AMS Josiah Willard Gibbs Lecture, Joint Mathematics Meetings, 2025",
+    "duration": "56:23",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/ETZfkkv6V7Y/",
+    "chapters": []
+  },
+  {
+    "id": "eyrDM3A_YFc",
+    "youtube_id": "eyrDM3A_YFc",
+    "title": "Frontiers of AI and Computing",
+    "byline": "Yann LeCun and Bill Dally · NVIDIA GTC 2025, 2025",
+    "duration": "53:14",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/eyrDM3A_YFc/",
+    "chapters": [
+      {
+        "t": 30,
+        "label": "Beyond LLMs: physical understanding and planning"
+      },
+      {
+        "t": 105,
+        "label": "World models and prediction in representation space"
+      },
+      {
+        "t": 450,
+        "label": "Planning versus token-level search"
+      },
+      {
+        "t": 900,
+        "label": "AI risks and open platforms"
+      },
+      {
+        "t": 1230,
+        "label": "Research culture and the origins of Llama"
+      },
+      {
+        "t": 1755,
+        "label": "Reasoning architectures and hardware efficiency"
+      },
+      {
+        "t": 2085,
+        "label": "Language versus visual experience"
+      },
+      {
+        "t": 2250,
+        "label": "Analog computing and hardware limitations"
+      },
+      {
+        "t": 2595,
+        "label": "Self-supervision, video JEPA and intuitive physics"
+      },
+      {
+        "t": 2910,
+        "label": "Training deep networks and future AI"
+      }
+    ]
+  },
+  {
+    "id": "m3H2q6MXAzs",
+    "youtube_id": "m3H2q6MXAzs",
+    "title": "Shaping the Future of AI Innovations",
+    "byline": "Yann LeCun · NUS120 Distinguished Speaker Series, 2025",
+    "duration": "2:00:00",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/m3H2q6MXAzs/",
+    "chapters": [
+      {
+        "t": 420,
+        "label": "Opening: the case for smarter assistants"
+      },
+      {
+        "t": 1260,
+        "label": "Where text-trained systems fall short"
+      },
+      {
+        "t": 2250,
+        "label": "Reasoning by searching over action sequences"
+      },
+      {
+        "t": 2700,
+        "label": "Planning a trip at multiple levels"
+      },
+      {
+        "t": 3510,
+        "label": "JEPA: learning where to predict"
+      },
+      {
+        "t": 3960,
+        "label": "DINO features for action-conditioned rollouts"
+      },
+      {
+        "t": 4395,
+        "label": "Impossible events and video prediction error"
+      },
+      {
+        "t": 4485,
+        "label": "Preventing the encoder from collapsing"
+      },
+      {
+        "t": 5100,
+        "label": "Q&A: AI and work"
+      },
+      {
+        "t": 5700,
+        "label": "Q&A: scientific models beyond LLMs"
+      },
+      {
+        "t": 6600,
+        "label": "Q&A: learning constraints from observation"
+      }
+    ]
+  },
+  {
+    "id": "Z208NMP7_-0",
+    "youtube_id": "Z208NMP7_-0",
+    "title": "Deep Learning and Beyond: The New Challenges of AI",
+    "byline": "Yann LeCun · École nationale des ponts et chaussées · French, 2025",
+    "duration": "1:12:15",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/Z208NMP7_-0/",
+    "chapters": [
+      {
+        "t": 210,
+        "label": "Opening: AI as an amplifier of human intelligence"
+      },
+      {
+        "t": 705,
+        "label": "Learning to classify letters with linear regression"
+      },
+      {
+        "t": 1305,
+        "label": "From linear models to deep networks and backpropagation"
+      },
+      {
+        "t": 1710,
+        "label": "Convolutional networks, Transformers, and GPT training"
+      },
+      {
+        "t": 2295,
+        "label": "What language models lack: physical understanding, memory, and planning"
+      },
+      {
+        "t": 2475,
+        "label": "World models that predict the consequences of actions"
+      },
+      {
+        "t": 2670,
+        "label": "JEPA: learning abstract states and planning toward a goal"
+      },
+      {
+        "t": 2850,
+        "label": "Continual learning and how planning can drive self-improvement"
+      },
+      {
+        "t": 3090,
+        "label": "Why human-level intelligence is not general intelligence"
+      },
+      {
+        "t": 3420,
+        "label": "Preparing for AI research: doctorates and durable foundations"
+      },
+      {
+        "t": 3690,
+        "label": "AI energy demand, catalyst discovery, and robustness"
+      },
+      {
+        "t": 4080,
+        "label": "Europe’s AI talent and access to capital"
+      }
+    ]
+  },
+  {
+    "id": "SQ_H26yRDG8",
+    "youtube_id": "SQ_H26yRDG8",
+    "title": "Training World Models",
+    "byline": "Yann LeCun · Global AI Frontiers Symposium 2025, Seoul, 2025",
+    "duration": "2:21:48",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/SQ_H26yRDG8/",
+    "chapters": [
+      {
+        "t": 1965,
+        "label": "LeCun keynote begins"
+      },
+      {
+        "t": 2130,
+        "label": "Animal intelligence and learning from observation"
+      },
+      {
+        "t": 2385,
+        "label": "Limits of text training and autoregression"
+      },
+      {
+        "t": 2580,
+        "label": "Learning predictive world models from video"
+      },
+      {
+        "t": 2745,
+        "label": "JEPA: prediction in abstract representations"
+      },
+      {
+        "t": 2940,
+        "label": "Objective-driven architecture and planning"
+      },
+      {
+        "t": 3345,
+        "label": "DINO world models for action planning"
+      },
+      {
+        "t": 3600,
+        "label": "Robot manipulation and research recommendations"
+      }
+    ]
+  },
+  {
+    "id": "7u-DXVADyhc",
+    "youtube_id": "7u-DXVADyhc",
+    "title": "Why LLMs Will Never Get Us to AGI",
+    "byline": "Yann LeCun · The Information Bottleneck podcast, 2025",
+    "duration": "1:50:06",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/7u-DXVADyhc/",
+    "chapters": [
+      {
+        "t": 105,
+        "label": "Why launch AMI now"
+      },
+      {
+        "t": 405,
+        "label": "World models and action prediction"
+      },
+      {
+        "t": 600,
+        "label": "Early self-supervised learning and its limitations"
+      },
+      {
+        "t": 960,
+        "label": "Siamese networks and representation collapse"
+      },
+      {
+        "t": 1260,
+        "label": "Barlow Twins and regularization"
+      },
+      {
+        "t": 1440,
+        "label": "Why text is a limited source of world knowledge"
+      },
+      {
+        "t": 1740,
+        "label": "Physics simulation and abstraction"
+      },
+      {
+        "t": 2220,
+        "label": "Object permanence and video prediction"
+      },
+      {
+        "t": 2400,
+        "label": "Game agents and partially observed planning"
+      },
+      {
+        "t": 2820,
+        "label": "Moravec’s paradox and robotics"
+      },
+      {
+        "t": 3180,
+        "label": "AI safety and engineering guardrails"
+      },
+      {
+        "t": 3720,
+        "label": "Objective-driven architectures and constrained generation"
+      },
+      {
+        "t": 3840,
+        "label": "Meta’s reorganization and FAIR"
+      },
+      {
+        "t": 4260,
+        "label": "Silicon Valley research monoculture"
+      },
+      {
+        "t": 4500,
+        "label": "Chinese open models"
+      },
+      {
+        "t": 5760,
+        "label": "Career advice and durable fundamentals"
+      },
+      {
+        "t": 6300,
+        "label": "Earlier AI hype cycles"
+      }
+    ]
+  },
+  {
+    "id": "tIVfdztqvNk",
+    "youtube_id": "tIVfdztqvNk",
+    "title": "Beyond LLMs: World Models and Embodied Agents",
+    "byline": "Yann LeCun and Pim de Witte; moderated by Aude Durand · ai-PULSE 2025, Paris, 2025",
+    "duration": "29:35",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/tIVfdztqvNk/",
+    "chapters": [
+      {
+        "t": 15,
+        "label": "LeCun: the origins of the world-model approach"
+      },
+      {
+        "t": 225,
+        "label": "De Witte: interaction and game data"
+      },
+      {
+        "t": 360,
+        "label": "LeCun: action-conditioned prediction and planning"
+      },
+      {
+        "t": 840,
+        "label": "JEPA versus generative prediction"
+      },
+      {
+        "t": 1380,
+        "label": "Action data and learning from video"
+      },
+      {
+        "t": 1500,
+        "label": "Open research and the geopolitical case"
+      }
+    ]
+  },
+  {
+    "id": "5t1vTLU7s40",
+    "youtube_id": "5t1vTLU7s40",
+    "title": "JEPA, the limits of language models and open source",
+    "byline": "Yann LeCun · Lex Fridman Podcast #416, 2024",
+    "duration": "2:47:17",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/5t1vTLU7s40/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Opening exchange"
+      },
+      {
+        "t": 550,
+        "label": "What is missing from language models?"
+      },
+      {
+        "t": 1247,
+        "label": "Bilingualism and thought"
+      },
+      {
+        "t": 1479,
+        "label": "Uncertainty in video prediction"
+      },
+      {
+        "t": 1919,
+        "label": "Joint-Embedding Predictive Architecture"
+      },
+      {
+        "t": 2108,
+        "label": "JEPA and language models"
+      },
+      {
+        "t": 2664,
+        "label": "DINO and I-JEPA"
+      },
+      {
+        "t": 2744,
+        "label": "What changes with V-JEPA?"
+      },
+      {
+        "t": 3075,
+        "label": "Hierarchy and planning"
+      },
+      {
+        "t": 3453,
+        "label": "Autoregressive generation"
+      },
+      {
+        "t": 4379,
+        "label": "Why models hallucinate"
+      },
+      {
+        "t": 4703,
+        "label": "Can inference itself do the reasoning?"
+      },
+      {
+        "t": 5755,
+        "label": "Where reinforcement learning fits"
+      },
+      {
+        "t": 6641,
+        "label": "The case for open source"
+      },
+      {
+        "t": 7489,
+        "label": "Llama 3"
+      },
+      {
+        "t": 7873,
+        "label": "General intelligence"
+      },
+      {
+        "t": 9344,
+        "label": "Humanoid robots"
+      }
+    ]
+  },
+  {
+    "id": "d_bdU3LsLzE",
+    "youtube_id": "d_bdU3LsLzE",
+    "title": "Objective-Driven AI: Towards Machines That Can Learn, Reason, and Plan",
+    "byline": "Yann LeCun · University of Washington, Dean W. Lytle Lecture, 2024",
+    "duration": "1:35:57",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/d_bdU3LsLzE/",
+    "chapters": [
+      {
+        "t": 900,
+        "label": "Requirements for an advanced assistant"
+      },
+      {
+        "t": 1650,
+        "label": "What autoregressive models learn"
+      },
+      {
+        "t": 1800,
+        "label": "Language models and planning failures"
+      },
+      {
+        "t": 2250,
+        "label": "Perception, world model and separate costs"
+      },
+      {
+        "t": 2400,
+        "label": "Rolling the same predictor forward"
+      },
+      {
+        "t": 2550,
+        "label": "Hierarchical planning across time scales"
+      },
+      {
+        "t": 2850,
+        "label": "Why generating pixels is the wrong target"
+      },
+      {
+        "t": 3750,
+        "label": "Teacher–student training"
+      },
+      {
+        "t": 3900,
+        "label": "I-JEPA: predicting masked patch features"
+      },
+      {
+        "t": 4200,
+        "label": "Open platforms for AI assistants"
+      },
+      {
+        "t": 4800,
+        "label": "Audience questions"
+      }
+    ]
+  },
+  {
+    "id": "EvSe0ktD95k",
+    "youtube_id": "EvSe0ktD95k",
+    "title": "A Path Towards Autonomous Machine Intelligence",
+    "byline": "Yann LeCun · AFRL/AFOSR Chief Scientist Distinguished Lecture Series, 2024",
+    "duration": "1:03:04",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/EvSe0ktD95k/",
+    "chapters": [
+      {
+        "t": 351,
+        "label": "Self-supervision from observed data"
+      },
+      {
+        "t": 1147,
+        "label": "Autoregressive models and their limits"
+      },
+      {
+        "t": 1438,
+        "label": "An agent that plans against objectives"
+      },
+      {
+        "t": 1714,
+        "label": "Searching over action sequences"
+      },
+      {
+        "t": 1990,
+        "label": "Subgoals at different abstraction levels"
+      },
+      {
+        "t": 2141,
+        "label": "JEPA and predictable latent features"
+      },
+      {
+        "t": 2245,
+        "label": "Energy scores for plausible predictions"
+      },
+      {
+        "t": 2417,
+        "label": "Preventing collapse without negatives"
+      },
+      {
+        "t": 2608,
+        "label": "I-JEPA and masked regions"
+      },
+      {
+        "t": 2963,
+        "label": "Audience questions"
+      }
+    ]
+  },
+  {
+    "id": "JAgHUDhaTU0",
+    "youtube_id": "JAgHUDhaTU0",
+    "title": "What Is Artificial Intelligence Really?",
+    "byline": "Yann LeCun · People by WTF with Nikhil Kamath, Episode 4, 2024",
+    "duration": "1:36:05",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/JAgHUDhaTU0/",
+    "chapters": [
+      {
+        "t": 793,
+        "label": "Defining intelligence"
+      },
+      {
+        "t": 1874,
+        "label": "Learning paradigms"
+      },
+      {
+        "t": 1999,
+        "label": "Self-supervision and prediction targets"
+      },
+      {
+        "t": 3000,
+        "label": "How neural language models work"
+      },
+      {
+        "t": 3595,
+        "label": "The gap between language and physical understanding"
+      },
+      {
+        "t": 3800,
+        "label": "The limits of context as memory"
+      },
+      {
+        "t": 3885,
+        "label": "Learning a world model like a child"
+      },
+      {
+        "t": 4226,
+        "label": "How JEPA predicts in latent space"
+      },
+      {
+        "t": 4318,
+        "label": "Abstraction at longer prediction horizons"
+      },
+      {
+        "t": 4590,
+        "label": "What must change beyond LLMs"
+      }
+    ]
+  },
+  {
+    "id": "_a3L4dJytV4",
+    "youtube_id": "_a3L4dJytV4",
+    "title": "Filling the Gap in Large Language Models",
+    "byline": "Yann LeCun · Eye on AI, 2023",
+    "duration": "55:29",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/_a3L4dJytV4/",
+    "chapters": [
+      {
+        "t": 136,
+        "label": "What text prediction leaves out"
+      },
+      {
+        "t": 331,
+        "label": "Predicting representations of images"
+      },
+      {
+        "t": 517,
+        "label": "What a model must retain about reality"
+      },
+      {
+        "t": 684,
+        "label": "Image experiments and VICRegL"
+      },
+      {
+        "t": 996,
+        "label": "Adding sensory modalities to language models"
+      },
+      {
+        "t": 1445,
+        "label": "Where the world model fits in an agent"
+      },
+      {
+        "t": 1861,
+        "label": "Consciousness and a shared workspace"
+      },
+      {
+        "t": 2225,
+        "label": "How LeCun develops research ideas"
+      }
+    ]
+  },
+  {
+    "id": "AgLW288bO1Q",
+    "youtube_id": "AgLW288bO1Q",
+    "title": "Will Machine Intelligence Surpass Human Intelligence?",
+    "byline": "Yann LeCun · Aspen Center for Physics, 2023",
+    "duration": "1:03:04",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/AgLW288bO1Q/",
+    "chapters": [
+      {
+        "t": 230,
+        "label": "Learning a function from examples"
+      },
+      {
+        "t": 735,
+        "label": "Deep learning in science"
+      },
+      {
+        "t": 1040,
+        "label": "Three learning paradigms"
+      },
+      {
+        "t": 1273,
+        "label": "What self-supervision can learn"
+      },
+      {
+        "t": 1669,
+        "label": "Autoregressive language models"
+      },
+      {
+        "t": 2362,
+        "label": "World models and an alternative to pixel prediction"
+      },
+      {
+        "t": 2859,
+        "label": "Audience discussion"
+      }
+    ]
+  },
+  {
+    "id": "_A-w6V2_IuI",
+    "youtube_id": "_A-w6V2_IuI",
+    "title": "Do Large Language Models Need Sensory Grounding for Meaning and Understanding?",
+    "byline": "Yann LeCun · CAiRE Seminar, 2023",
+    "duration": "1:14:39",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/_A-w6V2_IuI/",
+    "chapters": [
+      {
+        "t": 96,
+        "label": "What text-only models do not observe"
+      },
+      {
+        "t": 640,
+        "label": "Intuitive physics and persistent memory"
+      },
+      {
+        "t": 855,
+        "label": "Planning with an internal predictor"
+      },
+      {
+        "t": 1131,
+        "label": "Predictive embeddings and collapse prevention"
+      },
+      {
+        "t": 1472,
+        "label": "Questions about planning and control"
+      },
+      {
+        "t": 2280,
+        "label": "Alignment and objectives"
+      },
+      {
+        "t": 2640,
+        "label": "General intelligence and tool use"
+      },
+      {
+        "t": 3130,
+        "label": "What training data gives a model"
+      }
+    ]
+  },
+  {
+    "id": "vq8FugL-VdI",
+    "youtube_id": "vq8FugL-VdI",
+    "title": "Fireside Chat with Aparna Ramani",
+    "byline": "Yann LeCun · @Scale, 2023",
+    "duration": "30:31",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/vq8FugL-VdI/",
+    "chapters": [
+      {
+        "t": 315,
+        "label": "What generalized AI would require"
+      },
+      {
+        "t": 543,
+        "label": "Learning from unlabeled observations"
+      },
+      {
+        "t": 725,
+        "label": "Predicting video in an abstract space"
+      },
+      {
+        "t": 1303,
+        "label": "Transformers and what comes next"
+      },
+      {
+        "t": 1509,
+        "label": "Assistants, robotics and energy-based learning"
+      }
+    ]
+  },
+  {
+    "id": "jnzA0VatfrI",
+    "youtube_id": "jnzA0VatfrI",
+    "title": "What's Next for AI?",
+    "byline": "Yann LeCun · Zetta AI Native 2023, 2023",
+    "duration": "51:21",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/jnzA0VatfrI/",
+    "chapters": [
+      {
+        "t": 361,
+        "label": "Why FAIR adopted open research"
+      },
+      {
+        "t": 742,
+        "label": "Open research and model access"
+      },
+      {
+        "t": 1015,
+        "label": "Safety and the scaling debate"
+      },
+      {
+        "t": 1559,
+        "label": "Why fluent models still cannot plan"
+      },
+      {
+        "t": 1777,
+        "label": "Planning with objectives and guardrails"
+      },
+      {
+        "t": 2252,
+        "label": "AI as a tool for science"
+      }
+    ]
+  },
+  {
+    "id": "_K0h7oEe8BQ",
+    "youtube_id": "_K0h7oEe8BQ",
+    "title": "A Path Towards Human-Level Intelligence",
+    "byline": "Yann LeCun · IAIFI Colloquium, 2022",
+    "duration": "1:17:35",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/_K0h7oEe8BQ/",
+    "chapters": [
+      {
+        "t": 128,
+        "label": "What current systems cannot learn"
+      },
+      {
+        "t": 376,
+        "label": "Learning by observation"
+      },
+      {
+        "t": 599,
+        "label": "Perception, world model and costs"
+      },
+      {
+        "t": 1153,
+        "label": "Energy models for uncertain outcomes"
+      },
+      {
+        "t": 1450,
+        "label": "Training an energy landscape"
+      },
+      {
+        "t": 2013,
+        "label": "How the energy landscape can collapse"
+      },
+      {
+        "t": 2692,
+        "label": "Joint embeddings for prediction"
+      },
+      {
+        "t": 3050,
+        "label": "Training embeddings with VICReg"
+      },
+      {
+        "t": 3383,
+        "label": "World models at multiple scales"
+      },
+      {
+        "t": 3671,
+        "label": "Audience questions"
+      }
+    ]
+  },
+  {
+    "id": "_IqJCWsSo6M",
+    "youtube_id": "_IqJCWsSo6M",
+    "title": "From Machine Learning to Autonomous Intelligence: Lecture 1",
+    "byline": "Yann LeCun · Les Houches, 2022",
+    "duration": "1:30:09",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/_IqJCWsSo6M/",
+    "chapters": [
+      {
+        "t": 167,
+        "label": "The gap between perception and autonomy"
+      },
+      {
+        "t": 450,
+        "label": "Content moderation as an application"
+      },
+      {
+        "t": 1294,
+        "label": "Open Catalyst and scientific applications"
+      },
+      {
+        "t": 1588,
+        "label": "Requirements for future AI"
+      },
+      {
+        "t": 2271,
+        "label": "Reasoning as optimization"
+      },
+      {
+        "t": 2427,
+        "label": "Learning efficiently from observation"
+      },
+      {
+        "t": 2837,
+        "label": "Imagining outcomes with a world model"
+      },
+      {
+        "t": 3018,
+        "label": "Model predictive control"
+      },
+      {
+        "t": 3180,
+        "label": "Optimal control and learned models"
+      },
+      {
+        "t": 3640,
+        "label": "Predictive coding"
+      },
+      {
+        "t": 3769,
+        "label": "Energy-based models"
+      }
+    ]
+  },
+  {
+    "id": "v2mUQWeCFjE",
+    "youtube_id": "v2mUQWeCFjE",
+    "title": "From Machine Learning to Autonomous Intelligence",
+    "byline": "Yann LeCun · ÖAW–ISTA Lecture, 2022",
+    "duration": "1:06:55",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/v2mUQWeCFjE/",
+    "chapters": [
+      {
+        "t": 626,
+        "label": "Training a machine from examples"
+      },
+      {
+        "t": 1184,
+        "label": "Backpropagation and deep networks"
+      },
+      {
+        "t": 1831,
+        "label": "Speech and driving applications"
+      },
+      {
+        "t": 2418,
+        "label": "Scientific applications of deep learning"
+      },
+      {
+        "t": 2737,
+        "label": "Where deployed AI falls short"
+      },
+      {
+        "t": 3229,
+        "label": "Choosing actions with a learned model"
+      },
+      {
+        "t": 3321,
+        "label": "Why accurate video prediction is hard"
+      },
+      {
+        "t": 3671,
+        "label": "Predicting across joint embeddings"
+      },
+      {
+        "t": 3843,
+        "label": "Configuring an autonomous agent"
+      }
+    ]
+  },
+  {
+    "id": "xIn-Czj1g2Q",
+    "youtube_id": "xIn-Czj1g2Q",
+    "title": "Joint Embeddings and Latent-Variable Energy-Based Models",
+    "byline": "Yann LeCun · NYU Deep Learning, 2021",
+    "duration": "1:51:31",
+    "section": "Yann LeCun",
+    "jepa_wiki_url": "https://jepa.wiki/talks/xIn-Czj1g2Q/",
+    "chapters": [
+      {
+        "t": 0,
+        "label": "Many valid outputs for one input"
+      },
+      {
+        "t": 480,
+        "label": "Energy as a compatibility score"
+      },
+      {
+        "t": 720,
+        "label": "Implicit functions and inference"
+      },
+      {
+        "t": 1190,
+        "label": "From energies to probabilities"
+      },
+      {
+        "t": 1499,
+        "label": "Joint embedding architectures"
+      },
+      {
+        "t": 1725,
+        "label": "Latent variables for ambiguous predictions"
+      },
+      {
+        "t": 2100,
+        "label": "Handwriting and segmentation"
+      },
+      {
+        "t": 2360,
+        "label": "Free energy: minimizing versus integrating"
+      },
+      {
+        "t": 3110,
+        "label": "K-means as an energy model"
+      },
+      {
+        "t": 3475,
+        "label": "How to shape the energy landscape"
+      },
+      {
+        "t": 3840,
+        "label": "The likelihood gradient"
+      },
+      {
+        "t": 4315,
+        "label": "Monte Carlo sampling"
+      },
+      {
+        "t": 5030,
+        "label": "Contrastive loss and margins"
+      },
+      {
+        "t": 5510,
+        "label": "What makes joint embeddings collapse?"
+      },
+      {
+        "t": 5750,
+        "label": "Denoising autoencoders"
+      },
+      {
+        "t": 6475,
+        "label": "Which training methods require negatives?"
+      }
+    ]
+  },
+  {
+    "id": "7Gyuar7nMz0",
+    "youtube_id": "7Gyuar7nMz0",
+    "title": "V-JEPA 2 at the Mila World Modeling Workshop",
+    "byline": "Mahmoud (Mido) Assran · Mila World Modeling Workshop, day 1 (final talk), 2026",
+    "duration": "8:43:01",
+    "section": "Other researchers",
+    "jepa_wiki_url": "https://jepa.wiki/talks/7Gyuar7nMz0/",
+    "chapters": [
+      {
+        "t": 29655,
+        "label": "Start of Assran's V-JEPA 2 talk"
+      },
+      {
+        "t": 30045,
+        "label": "Training on masked, unlabelled video"
+      },
+      {
+        "t": 30405,
+        "label": "Frozen probes for action anticipation"
+      },
+      {
+        "t": 30555,
+        "label": "Testing for physical surprise"
+      },
+      {
+        "t": 30765,
+        "label": "Visualizing the cost of candidate robot actions"
+      },
+      {
+        "t": 31140,
+        "label": "Planning representations and concluding Q&A"
+      }
+    ]
+  },
+  {
+    "id": "GBd7iuJkW08",
+    "youtube_id": "GBd7iuJkW08",
+    "title": "Causal-JEPA and LeWorldModel: From Representation Learning to World Modeling",
+    "byline": "Hazel Nam and Lucas Maes · Stanford CS25: Transformers United, V6, 2026",
+    "duration": "1:11:03",
+    "section": "Other researchers",
+    "jepa_wiki_url": "https://jepa.wiki/talks/GBd7iuJkW08/",
+    "chapters": []
+  },
+  {
+    "id": "oWrx791w88M",
+    "youtube_id": "oWrx791w88M",
+    "title": "Next-Latent Prediction Transformers Learn Compact World Models",
+    "byline": "Jayden Teoh · Deep Learning with Yacine, 2026",
+    "duration": "2:08:14",
+    "section": "Other researchers",
+    "jepa_wiki_url": "https://jepa.wiki/talks/oWrx791w88M/",
+    "chapters": [
+      {
+        "t": 285,
+        "label": "Host's overview: auxiliary next-latent prediction"
+      },
+      {
+        "t": 1890,
+        "label": "From belief-state transformers to NextLat"
+      },
+      {
+        "t": 2400,
+        "label": "The latent transition head and its objective"
+      },
+      {
+        "t": 2535,
+        "label": "Stop-gradient and degenerate prediction shortcuts"
+      },
+      {
+        "t": 2910,
+        "label": "NextLat versus multi-token training objectives"
+      },
+      {
+        "t": 3060,
+        "label": "Reconstructing a Manhattan road network"
+      },
+      {
+        "t": 3625,
+        "label": "Path-Star planning and longer graph arms"
+      },
+      {
+        "t": 3900,
+        "label": "Why predictive latents resemble belief states"
+      },
+      {
+        "t": 4080,
+        "label": "What NextLat shares with JEPA and LeWorldModel"
+      },
+      {
+        "t": 4530,
+        "label": "Language-modeling and reasoning benchmarks"
+      },
+      {
+        "t": 4750,
+        "label": "Recursive latent drafting for speculative decoding"
+      },
+      {
+        "t": 5280,
+        "label": "State tracking and recurrent-model directions"
+      },
+      {
+        "t": 5870,
+        "label": "Token grounding versus Gaussian regularization"
+      }
+    ]
+  },
+  {
+    "id": "dUETiG-6TQM",
+    "youtube_id": "dUETiG-6TQM",
+    "title": "Intuitive Physics in Video World Models",
+    "byline": "Quentin Garrido · TwelveLabs Multimodal Weekly #87, 2025",
+    "duration": "59:12",
+    "section": "Other researchers",
+    "jepa_wiki_url": "https://jepa.wiki/talks/dUETiG-6TQM/",
+    "chapters": [
+      {
+        "t": 238,
+        "label": "Which physical intuitions can a video model learn?"
+      },
+      {
+        "t": 553,
+        "label": "Masked video pretraining in latent space"
+      },
+      {
+        "t": 855,
+        "label": "Measuring surprise on impossible events"
+      },
+      {
+        "t": 1072,
+        "label": "Latent prediction versus pixel and language baselines"
+      },
+      {
+        "t": 1423,
+        "label": "Effects of training data, objective, and model size"
+      },
+      {
+        "t": 1851,
+        "label": "IntPhys 2 and harder matched video pairs"
+      },
+      {
+        "t": 2030,
+        "label": "Failures on the harder benchmark"
+      },
+      {
+        "t": 2385,
+        "label": "Q&A on interpretation and failure modes"
+      }
+    ]
+  },
+  {
+    "id": "o8Cexk56oBk",
+    "youtube_id": "o8Cexk56oBk",
+    "title": "V-JEPA 2: Video Pretraining to Zero-Shot Robot Planning",
+    "byline": "Nicolas Ballas · alphaXiv AI4Science, 2025",
+    "duration": "56:45",
+    "section": "Other researchers",
+    "jepa_wiki_url": "https://jepa.wiki/talks/o8Cexk56oBk/",
+    "chapters": [
+      {
+        "t": 240,
+        "label": "World models and the shortage of action annotations"
+      },
+      {
+        "t": 650,
+        "label": "Two-stage V-JEPA 2 recipe"
+      },
+      {
+        "t": 905,
+        "label": "Masked latent prediction and collapse"
+      },
+      {
+        "t": 1135,
+        "label": "Curating video for action diversity"
+      },
+      {
+        "t": 1485,
+        "label": "Evaluating video understanding and anticipation"
+      },
+      {
+        "t": 1800,
+        "label": "Action-conditioned training on robot trajectories"
+      },
+      {
+        "t": 2025,
+        "label": "Goal-image costs and closed-loop action search"
+      },
+      {
+        "t": 2205,
+        "label": "Zero-shot manipulation results and limits"
+      },
+      {
+        "t": 2715,
+        "label": "Q&A on training loss and dense features"
+      }
+    ]
+  },
+  {
+    "id": "q-vCGIQDoPc",
+    "youtube_id": "q-vCGIQDoPc",
+    "title": "V-JEPA: AI Reasoning from a Non-Generative Architecture",
+    "byline": "Mahmoud (Mido) Assran · The TWIML AI Podcast, episode 677, 2024",
+    "duration": "48:27",
+    "section": "Other researchers",
+    "jepa_wiki_url": "https://jepa.wiki/talks/q-vCGIQDoPc/",
+    "chapters": [
+      {
+        "t": 170,
+        "label": "From I-JEPA to predicting video features"
+      },
+      {
+        "t": 615,
+        "label": "Avoiding representation collapse"
+      },
+      {
+        "t": 765,
+        "label": "Masking large regions to prevent local shortcuts"
+      },
+      {
+        "t": 1190,
+        "label": "Spacetime patches and the video encoder"
+      },
+      {
+        "t": 1455,
+        "label": "Attentive probes for action recognition"
+      },
+      {
+        "t": 1710,
+        "label": "Prediction at different horizons and abstraction levels"
+      },
+      {
+        "t": 2085,
+        "label": "Using the learned predictor beyond pretraining"
+      },
+      {
+        "t": 2595,
+        "label": "Video datasets and scaling bottlenecks"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "headline": "Solved what?",
+  "post": {
+    "id": "2132123317746499813",
+    "url": "https://x.com/DavidSunok47/status/2132123317746499813",
+    "author": "Junhan Sun",
+    "date": "2026-12-13",
+    "lines": [
+      "I’ve completely solved JEPA.",
+      "A new era—the multimodal era—is coming.",
+      "I will open-source it."
+    ]
+  },
+  "reply": {
+    "id": "2132212969824227661",
+    "url": "https://x.com/ylecun/status/2132212969824227661",
+    "author": "Yann LeCun",
+    "date": "2026-12-13",
+    "text": "👀"
+  },
+  "problems": [
+    {
+      "id": "collapse",
+      "word": "Collapse",
+      "ask": "What stops collapse, and is that enough?",
+      "answer": "Safeguards often stop collapse. A few setups stay fine without the tested safeguard."
+    },
+    {
+      "id": "physics",
+      "word": "Physics",
+      "ask": "Does it understand physics?",
+      "answer": "Some tests score above chance. One IntPhys 2 test sits near chance."
+    },
+    {
+      "id": "prediction-error",
+      "word": "Planning",
+      "ask": "Does better prediction mean better planning?",
+      "answer": "Sometimes. Lower error can go with better plans, and sometimes it does not."
+    },
+    {
+      "id": "reconstruction",
+      "word": "Pixels",
+      "ask": "Does it beat rebuilding the input?",
+      "answer": "JEPA wins many matched tests. Reconstruction still wins some, and some tests split."
+    },
+    {
+      "id": "scale",
+      "word": "Scale",
+      "ask": "Does it keep improving with scale?",
+      "answer": "Sometimes. Later gains can also shrink, stop, or reverse."
+    },
+    {
+      "id": "language",
+      "word": "Language",
+      "ask": "Does it help language models?",
+      "answer": "Sometimes. Some JEPA models beat an LLM, VLM, or VLA. Others trail, and many gains are add-ons."
+    }
+  ],
+  "review": {
+    "reviewer": "jepa-auditor",
+    "date": "2026-12-29",
+    "verdict": "clear",
+    "not_verified": [
+      "The two quoted posts were not reopened in this check; they are unchanged since commit ceb16e3."
+    ],
+    "revision": "2c3cb007a4d8816a"
+  }
+}

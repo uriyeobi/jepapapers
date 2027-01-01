@@ -1,0 +1,210 @@
+{
+  "status": "approved",
+  "cards": [
+    {
+      "id": "collapse-ema",
+      "problem": "collapse",
+      "paper": "2603.15553",
+      "setup": "I-JEPA and two Bootleg variants were pretrained on ImageNet-1K for 300 epochs. Stop-gradient was kept. The authors then removed the EMA teacher. No regularizer arm was run.",
+      "ask": "What happened to training after the EMA teacher was removed?",
+      "choices": [
+        {"id": "collapsed", "text": "Training collapsed"},
+        {"id": "stable", "text": "Training stayed stable"},
+        {"id": "better", "text": "Accuracy rose"}
+      ],
+      "answer": "collapsed",
+      "result": "Removing the EMA teacher collapsed I-JEPA and both Bootleg variants. ImageNet-1K accuracy fell by 45 to 62 percentage points.",
+      "caveat": "Stop-gradient alone was not enough here. The authors note that another collapse-prevention method could replace EMA. No regularizer was tested.",
+      "quote": "removing the EMA teacher causes training to collapse for I-JEPA, for Bootleg with its four distillation targets, and for a Bootleg variant distilling only the final block, with IN-1k accuracy falling by 45–62 percentage points in each case.",
+      "section": "§I.5, Table 29"
+    },
+    {
+      "id": "collapse-static",
+      "problem": "collapse",
+      "paper": "2611.06901",
+      "setup": "LeWM was trained with its SIGReg regularizer on OGBench-Cube. Each episode got its own background image, which stayed fixed throughout that episode.",
+      "ask": "What did the encoder mostly represent?",
+      "choices": [
+        {"id": "state", "text": "The positions of the robot and cube"},
+        {"id": "static", "text": "Each episode's background"},
+        {"id": "constant", "text": "The same embedding for every input"}
+      ],
+      "answer": "static",
+      "result": "On Cube-RB, embeddings clustered by background identity. Planning success was 52%. Adding the authors' motion-guided loss raised it to 78%.",
+      "caveat": "These numbers come from one simulated task with added backgrounds, scored on 50 start-goal pairs. The added loss is the authors' own method. On four simpler settings it made little difference.",
+      "quote": "In contrast, on Cube-RB, embeddings cluster primarily according to background identity, causing visually distinct manipulation states to collapse into compact episode-specific groups despite substantial changes in the robot and cube configurations.",
+      "section": "§3"
+    },
+    {
+      "id": "physics-intphys2",
+      "problem": "physics",
+      "paper": "2512.06232",
+      "setup": "Three V-JEPA models trained on very different video were scored on IntPhys 2 with prediction error. Chance on this test is 0.50. VideoMAE was scored the same way.",
+      "ask": "Where did the V-JEPA scores land?",
+      "choices": [
+        {"id": "near", "text": "Near chance, around 0.50 to 0.54"},
+        {"id": "above", "text": "Well above chance"},
+        {"id": "below", "text": "Below chance"}
+      ],
+      "answer": "near",
+      "result": "The three V-JEPA models scored 0.50 to 0.54. VideoMAE scored 0.53, so the failure is not specific to JEPA.",
+      "caveat": "This is a prediction-error test from an opinion paper. Models include V-JEPA 2 ViT-H and a V-JEPA trained on child head-camera video.",
+      "quote": "Despite sharing similar architectures and being trained on drastically different datasets, the models show consistently poor overall performance.",
+      "section": "§3"
+    },
+    {
+      "id": "physics-splice",
+      "problem": "physics",
+      "paper": "2611.37579",
+      "setup": "V-JEPA 2 ViT-H was scored on IntPhys v1 pairs with prediction error. A later audit found that a detector blind to physics could solve nearly all pairs from a noise jump at the splice. The authors then removed that cue and scored the same model again.",
+      "ask": "What happened to ViT-H's score after the splice cue was removed?",
+      "choices": [
+        {"id": "fell", "text": "It fell sharply"},
+        {"id": "same", "text": "It stayed near the original score"},
+        {"id": "rose", "text": "It rose"}
+      ],
+      "answer": "fell",
+      "result": "ViT-H fell from 87.3% to 69.4%. ViT-L fell from 70.3% to 58.4%. ViT-g barely moved, from 64.3% to 64.7%.",
+      "caveat": "The authors built the repaired benchmark and rank their own model first. After repair, the released V-JEPA 2 and 2.1 models tested still scored above chance.",
+      "quote": "This finding suggests that scores on the official release largely measure sensitivity to the splice, which would explain the near-ceiling numbers reported on it, including our own.",
+      "section": "Appendix H.4 and Table S11"
+    },
+    {
+      "id": "planning-after-epoch",
+      "problem": "prediction-error",
+      "paper": "2610.19375",
+      "setup": "LeWM was fine-tuned on Push-T for five epochs with three seeds. The authors compared one-step prediction error with planning success across the fifteen checkpoints from epochs 1 to 5. The checkpoint from before fine-tuning was left out.",
+      "ask": "Across those fifteen checkpoints, how did one-step error track planning success?",
+      "choices": [
+        {"id": "none", "text": "It did not: the correlation was about zero"},
+        {"id": "strong", "text": "Lower error went with higher success"},
+        {"id": "inverse", "text": "Lower error went with lower success, strongly"}
+      ],
+      "answer": "none",
+      "result": "Mean one-step error fell a further 11.2% from epoch 1 to epoch 5, but the correlation with planning success was r = -0.010. Including the baseline gives r = -0.88, which the authors attribute to the first epoch.",
+      "caveat": "The correlation is Push-T only. Error is one-step, not a multi-step rollout. TwoRoom and OGBench-Cube were tested separately.",
+      "quote": "Across the fifteen post-epoch-1 checkpoints — epochs 1–5 at three training seeds, spanning a further 15%15\\% range of EpredE_{\\mathrm{pred}} within a single task — the correlation between one-step error and planning success is r=−0.010r=-0.010",
+      "section": "§6, Table 1; limits in §9"
+    },
+    {
+      "id": "planning-four",
+      "problem": "prediction-error",
+      "paper": "2609.24749",
+      "setup": "On matched Push-T decisions, predicted latent cost was compared with realized latent cost. The comparison was first over all candidates, then only among the preferred four. The model asked about here is LeWM.",
+      "ask": "What happened to the within-start Spearman correlation when the set narrowed to the preferred four?",
+      "choices": [
+        {"id": "fell", "text": "It fell sharply"},
+        {"id": "held", "text": "It stayed high"},
+        {"id": "rose", "text": "It rose"}
+      ],
+      "answer": "fell",
+      "result": "For LeWM the correlation fell from 0.90 to 0.11. For TD-JEPA it fell from 0.80 to 0.13. Narrowing the range lowers correlation even for a good predictor.",
+      "caveat": "Both costs are latent distances, not task success. A rank correlation over four items is noisy.",
+      "quote": "On matched PushT decisions, within-start Spearman correlation between predicted and realized latent costs falls from 0.90 to 0.11 for LeWM and 0.80 to 0.13 for TD-JEPA as the full set narrows to the preferred four (Figure 2).",
+      "section": "§1"
+    },
+    {
+      "id": "pixels-decoder",
+      "problem": "reconstruction",
+      "paper": "2603.19312",
+      "setup": "LeWorldModel was trained on Push-T. The authors added a decoder and a reconstruction loss, then compared planning success with the same model trained without a decoder.",
+      "ask": "Did adding the decoder help planning?",
+      "choices": [
+        {"id": "worse", "text": "No. Success was slightly lower with the decoder"},
+        {"id": "better", "text": "Yes. Success rose with the decoder"},
+        {"id": "same", "text": "The two models tied"}
+      ],
+      "answer": "worse",
+      "result": "Success was 86.0% with the decoder and 96.0% without it.",
+      "caveat": "This tests an extra loss on the authors' own model, not a replacement of embedding prediction. The reported spreads are 7.54 and 2.83 points.",
+      "quote": "incorporating a decoder and a reconstruction objective does not improve downstream control performance. In fact, performance slightly decreases compared to the model trained without a decoder.",
+      "section": "Appendix G, Table 7"
+    },
+    {
+      "id": "pixels-noise",
+      "problem": "reconstruction",
+      "paper": "2211.10831",
+      "setup": "Toy 28 by 28 pixel videos showed a moving dot. JEPA methods were compared with reconstruction. In one condition the background noise changed every time step. In the other the noise stayed fixed.",
+      "ask": "When did JEPA match or beat reconstruction at locating the dot?",
+      "choices": [
+        {"id": "changing", "text": "When the noise changed every step"},
+        {"id": "fixed", "text": "When the noise stayed fixed"},
+        {"id": "both", "text": "In both conditions"},
+        {"id": "neither", "text": "In neither condition"}
+      ],
+      "answer": "changing",
+      "result": "JEPA matched or beat reconstruction when the distractor noise changed every time step, and failed when the noise stayed fixed. The authors' explanation: a fixed background is the easiest thing to predict.",
+      "caveat": "These are toy videos, using VICReg and SimCLR versions of JEPA.",
+      "quote": "We find that JEPA methods perform on par or better than reconstruction when distractor noise changes every time step, but fail when the noise is fixed.",
+      "section": "Abstract"
+    },
+    {
+      "id": "scale-ecg",
+      "problem": "scale",
+      "paper": "2410.13867",
+      "setup": "An ECG JEPA was trained with all available data. The authors compared ViT-S and ViT-B on the PTB-XL all-statements task. ViT-B is the larger model. The score is AUC.",
+      "ask": "Which model scored higher?",
+      "choices": [
+        {"id": "small", "text": "ViT-S, the smaller model"},
+        {"id": "large", "text": "ViT-B, the larger model"},
+        {"id": "tie", "text": "They tied"}
+      ],
+      "answer": "small",
+      "result": "ViT-B scored 0.940 AUC. ViT-S scored 0.945. More data helped ViT-S, from 0.930 to 0.945, but one large database gave nearly all of that gain.",
+      "caveat": "This is one heart-signal task, the mean of ten runs. Model sizes ran from 3.6M to 85.2M parameters.",
+      "quote": "Moreover, increasing the size of the model beyond a certain capacity does not yield benefits; in fact, ViT-B, the largest model, records a lower AUC of 0.940 compared to ViT-S (0.945 AUC).",
+      "section": "§4.1, Table 2"
+    },
+    {
+      "id": "scale-vjepa2",
+      "problem": "scale",
+      "paper": "2506.09985",
+      "setup": "V-JEPA 2 was scaled in two steps, added in sequence: first the dataset grew from 2 million to 22 million videos, then the model grew from 300 million to 1 billion parameters. The score is average accuracy on six classification tasks.",
+      "ask": "How large were those two gains?",
+      "choices": [
+        {"id": "small", "text": "About 1 point, then about 1.5 points"},
+        {"id": "large", "text": "About 10 points, then about 15 points"},
+        {"id": "reverse", "text": "The larger model scored lower"}
+      ],
+      "answer": "small",
+      "result": "Going from 2 million to 22 million videos gave a 1.0-point improvement. Scaling from 300 million to 1 billion parameters gave another 1.5-point gain.",
+      "caveat": "The steps are cumulative, not a full grid of sizes and data. The score is an average of six classification tasks.",
+      "quote": "Increasing the dataset from 2 million to 22 million videos (VM22M) yields a 1.0-point improvement. Scaling the model from 300 million to 1 billion parameters (ViT-g/16) provides an additional 1.5-point gain.",
+      "section": "§2, Scaling Ingredients, Figure 3"
+    },
+    {
+      "id": "language-audit",
+      "problem": "language",
+      "paper": "2605.15394",
+      "setup": "An audit fine-tuned Llama-3.2-1B-Instruct with LoRA and tested 22 JEPA-style auxiliary losses on NL-RX-TURK. It also tested 18 of them on NL-RX-SYNTH. Exact-match gains were checked with Bonferroni or Holm-Bonferroni correction.",
+      "ask": "How many of those losses showed a gain that survived the correction?",
+      "choices": [
+        {"id": "none", "text": "None"},
+        {"id": "most", "text": "Most of them"},
+        {"id": "all", "text": "All of them"}
+      ],
+      "answer": "none",
+      "result": "None of the 22 losses gave an exact-match gain that survived the correction. One loss, retested with full fine-tuning and five seeds, also showed no reliable gain.",
+      "caveat": "Most tests used three seeds and one loss weight, too few seeds to detect gains of 2 points or less. Two-view LLM-JEPA was not tested, and SYNTH is near its ceiling.",
+      "quote": "With Bonferroni or Holm–Bonferroni correction at the relevant family-wise threshold, none of these cells survives. BYOL-LLM, the direct test of predictor + EMA target + stop-gradient asymmetry, remains inside seed noise on both benchmarks.",
+      "section": "§I; §V, §VI-E, §VI-F, Appendices B-C"
+    },
+    {
+      "id": "language-longest",
+      "problem": "language",
+      "paper": "2609.36952",
+      "setup": "A separate group reran LLM-JEPA against token-only fine-tuning of Llama-3.2-1B on NL-RX-SYNTH. They split the regexes by length and scored the longest group. Training used LoRA and five seeds.",
+      "ask": "On the longest regexes, which training scored higher?",
+      "choices": [
+        {"id": "jepa", "text": "LLM-JEPA"},
+        {"id": "tokens", "text": "Token-only fine-tuning"},
+        {"id": "tie", "text": "They tied"}
+      ],
+      "answer": "jepa",
+      "result": "On the longest regexes LLM-JEPA scored 56.76%, against 33.53% for token-only fine-tuning. On the shortest, it scored 85.15% against 83.64%.",
+      "caveat": "This group reran LLM-JEPA as the baseline for its own extension. Compute matching is not stated for the length results. A token-matched LLM-JEPA control was unstable.",
+      "quote": "Its mean accuracy drops from 83.64%83.64\\% in the shortest group to 33.53%33.53\\% in the longest group, a decrease of 50.1150.11 percentage points. LLM-JEPA reduces this gap, but its accuracy still falls from 85.15%85.15\\% to 56.76%56.76\\%.",
+      "section": "§3.4, Figure 9; §3.3"
+    }
+  ]
+}
