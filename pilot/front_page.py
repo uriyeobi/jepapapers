@@ -12,6 +12,7 @@ from urllib.parse import quote, urlencode
 from evidence import ROOT, read
 import guesses
 import news_page
+import theme
 from layout import ISSUES, shell, when
 from plain_text import clean_quote
 
@@ -46,7 +47,7 @@ def load():
 
 
 X_MARK = '<svg class="x-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2.3h3.4l-7.4 8.4L23 21.8h-6.8l-5.3-7-6.1 7H1.4l7.9-9L1 2.3h7l4.8 6.4zm-1.2 17.5h1.9L7 4.2H5z" fill="currentColor"/></svg>'
-HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15.4 2 12 2 8.1A5.1 5.1 0 0 1 7.1 3c2 0 3.8 1.1 4.9 2.9C13.1 4.1 14.9 3 16.9 3A5.1 5.1 0 0 1 22 8.1C22 12 19 15.4 12 21z" fill="#e0246a"/></svg>'
+HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15.4 2 12 2 8.1A5.1 5.1 0 0 1 7.1 3c2 0 3.8 1.1 4.9 2.9C13.1 4.1 14.9 3 16.9 3A5.1 5.1 0 0 1 22 8.1C22 12 19 15.4 12 21z" fill="' + theme.EXCEPTIONS["heart"] + '"/></svg>'
 
 
 def short_count(n):
@@ -103,7 +104,7 @@ def problem(item, q, papers_by_id):
 <p class="answer"><b>Still open.</b> {h(item['answer'])}</p>
 <div class="sides">{lanes}</div>
 <p class="paper-note" aria-live="polite">Each dot is a paper. More dots is not a vote.</p>
-<p><a class="deeper" href="#{q['id']}">Read all {n} findings →</a></p></article>"""
+<p><a class="deeper btn main" href="#{q['id']}">Read all {n} findings →</a></p></article>"""
 
 
 def evidence(item, papers_by_id, clean):
@@ -134,7 +135,7 @@ def debate(q, papers_by_id, clean, issues):
         "body": f'Question: {q["question"]}\n\nPaper (arXiv ID):\n\nWhat it shows, with the relevant passage:\n',
     }, quote_via=quote)
     return f"""<article class="debate" id="{q['id']}" tabindex="-1" aria-labelledby="{q['id']}-title">
-<p class="enhanced"><a class="back" href="#problems">← All problems</a></p>
+<p class="enhanced"><a class="back btn" href="#problems">← All problems</a></p>
 <h2 id="{q['id']}-title">{h(q['question'])}</h2>
 <p class="fine">Each dot is a paper. More dots is not a vote.</p>
 <div class="lanes">{lanes}</div>
@@ -171,7 +172,7 @@ def guess_game(deck, papers_by_id):
 <p class="fine" id="guess-caveat"></p>
 <blockquote id="guess-quote"></blockquote>
 <p class="fine" id="guess-source"></p>
-<p><a id="guess-share" href="index.html">Link to this card</a> · <button type="button" id="guess-next">Try another</button></p>
+<p><button type="button" class="btn main" id="guess-next">Try another</button> <a id="guess-share" href="index.html">Link to this card</a></p>
 </div></article>
 <p class="fine guess-links">{links}</p>
 <script type="application/json" id="guess-data">{data}</script>

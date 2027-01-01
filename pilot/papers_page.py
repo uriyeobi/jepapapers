@@ -3,19 +3,11 @@ from collections import Counter, defaultdict
 from datetime import date
 from html import escape as h
 
+import theme
 from layout import SITE, shell, when
 
-# Chart and tag colors for the remaining reader-facing groups.
-COLORS = {
-    "use": {"Robots and planning": "#2f6fe0", "Medicine and biology": "#d6336c", "Vision and video": "#f2872f",
-            "Theory and training": "#7b4bd1", "Science and engineering": "#1f9d61", "Language": "#0e8fa3",
-            "Audio": "#b99300", "Others": "#8c5a2b"},
-    # Multi-form papers count in each form (plot legend and filters).
-    "modality": {"Image": "#2f6fe0", "Video": "#d6336c", "Time series": "#0e8fa3",
-                 "Structured": "#7b4bd1", "Text": "#1f9d61", "Audio": "#b99300", "3D": "#8c5a2b",
-                 "Action": "#6c3483", "Other": "#5d6b7a", "Theory / no data": "#8593a3"},
-    "published": {"Conference": "#2f6fe0", "Workshop": "#f2872f", "Journal": "#1f9d61", "No venue found": "#8593a3"},
-}
+# Chart and tag colours for the reader-facing groups. Multi-form papers count in each form.
+COLORS = {group: theme.colours(group) for group in ("use", "modality", "published")}
 GROUPS = [("use", "Use"), ("modality", "Data type"), ("published", "Published")]
 NO_DATA, OTHER, PAGE = "Theory / no data", "Other", "Paper page"
 
@@ -142,17 +134,17 @@ def payload(papers, guide, data):
                      "question": p.get("question", ""), "bullets": p.get("bullets") or [],
                      "abstract": p["abstract"], "tags": tags(p, modality_rank),
                      "note": note, "links": links(p), "card": bool(p.get("question"))})
-    return {"captured": data["captured"][:10], "colors": COLORS, "papers": rows}
+    return {"captured": data["captured"][:10], "colors": COLORS, "diamond": NO_DATA, "papers": rows}
 
 
 def facet(key, label, values):
     choices = "".join(f'<label><input type="checkbox" value="{h(v)}">{h(v)}</label>' for v in values)
-    return f"""<details class="facet" id="{key}" data-label="{label}"><summary>{label}</summary>
+    return f"""<details class="facet" id="{key}" data-label="{label}"><summary class="btn">{label}</summary>
 <div role="group" aria-label="{label}">{choices}</div></details>"""
 
 
 def minis(papers):
-    """Small monthly charts on one shared scale, one per use."""
+    """Small monthly charts on one shared scale, one per use. The script moves each into its legend button."""
     months = sorted({p["submitted"][:7] for p in papers})
     first, last = months[0], months[-1]
     span = (int(last[:4]) - int(first[:4])) * 12 + int(last[5:]) - int(first[5:]) + 1
@@ -163,8 +155,7 @@ def minis(papers):
     out = ""
     for m in sorted(shown, key=lambda m: -sum(counts[m].values())):
         bars = "".join(f"M{slot(k)} 40h.8v-{n / top * 40:.2f}h-.8z" for k, n in sorted(counts[m].items()))
-        out += f"""<button type="button" class="mini" data-use="{m}" style="--c:{COLORS['use'][m]}" aria-pressed="false">
-<b>{m}</b> <span>{sum(counts[m].values())}</span><svg viewBox="0 0 {span} 40" preserveAspectRatio="none" aria-hidden="true"><path d="{bars}"/></svg></button>"""
+        out += f"""<span class="mini" data-use="{m}"><span>{sum(counts[m].values())}</span><svg viewBox="0 0 {span} 40" preserveAspectRatio="none" aria-hidden="true"><path d="{bars}"/></svg></span>"""
     return out
 
 
@@ -196,7 +187,7 @@ def papers_page(every, data, questions=()):
     values = lambda key: chart_group_order(papers, key)
     # Same multi-label set and size order as the main-plot legend.
     modalities = [m for m in modality_label_order(every) if m in COLORS["modality"] and m != "Action"]
-    tabs = "".join(f'<button type="button" data-group="{k}" aria-pressed="false">{label}</button>' for k, label in GROUPS)
+    tabs = "".join(f'<button type="button" class="btn" data-group="{k}" aria-pressed="false">{label}</button>' for k, label in GROUPS)
     months = Counter(p["submitted"][:7] for p in papers)
     rows = "".join(f'<tr><th scope="row">{m}</th><td>{n}</td></tr>' for m, n in sorted(months.items(), reverse=True))
     plain = "".join(
@@ -204,29 +195,29 @@ def papers_page(every, data, questions=()):
         + (f'<p>{h(p["question"])}</p>' if p.get("question") else "")
         + '</li>' for p in papers)
     return shell("JEPA papers", f"""<section id="boom" aria-labelledby="headline">
-<div class="tools enhanced"><div class="tabs" role="group" aria-label="Group papers by"><span>Group by</span>{tabs}</div>
-<button type="button" id="replay">Replay ↻</button></div>
+<div class="tools enhanced"><div class="tabs" role="group" aria-label="Group papers by"><span>Group by</span><div class="switches">{tabs}</div></div>
+<button type="button" class="btn" id="replay">Replay ↻</button></div>
 <div class="stage"><div class="headline"><h1 id="headline"><span id="total">{len(papers)}</span> JEPA papers</h1>
 <p id="story">{recent} of them, {recent / len(papers):.0%}, appeared in {year}.</p></div>
 <div id="plot" class="enhanced"><canvas id="dots" role="img" aria-label="Papers per month, one dot per paper. The table below has the same numbers."></canvas><div id="tip" hidden></div></div>
 <div id="months" class="enhanced" role="toolbar" aria-label="Filter by month. Use the arrow keys to move."></div>
 <div id="years" class="enhanced" aria-hidden="true"></div></div>
 <div id="legend" class="enhanced" role="group" aria-label="Filter by group"></div>
+<div class="minis" hidden>{minis(papers)}</div>
 <p class="fine caption">Each dot is one paper, placed by the month it first appeared. Found on arXiv, Semantic Scholar and OpenAlex; searched {when(data["searched"])}, so {date.fromisoformat(latest).strftime("%B")} is incomplete. <a href="methods.html">How papers are counted</a></p>
 <details id="numbers"><summary>Show the numbers as a table</summary><div class="table" tabindex="0" role="region" aria-label="Papers per month"><table>
 <thead><tr><th scope="col">Month</th><th scope="col">Papers</th></tr></thead><tbody>{rows}</tbody></table></div></details></section>
-{home_questions(questions)}
 <section id="papers" tabindex="-1" aria-labelledby="catalogue">
 <div class="discovery enhanced" id="discovery">
 <label class="search"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
 <input type="search" aria-label="Search papers" placeholder="Search titles, questions, abstracts, authors, venues or arXiv IDs" id="q"></label>
 <div class="facets">{facet("use", "Use", values("use"))}{facet("modality", "Data type", modalities)}{facet("published", "Published", chart_group_order(every, "published"))}{facet("year", "Year", sorted({p["submitted"][:4] for p in papers}, reverse=True))}</div>
-<div class="minis" role="group" aria-label="Papers per month by use, on one shared scale. Select one to filter.">{minis(papers)}</div>
 </div>
 <div class="section-head"><h2 id="catalogue">Papers <span id="count" aria-live="polite">{len(papers)}</span></h2>
-<div id="active" hidden><span></span><button type="button" id="clear">Clear filters ×</button></div></div>
+<div id="active" hidden><span></span><button type="button" class="btn" id="clear">Clear filters ×</button></div></div>
 <p id="empty" hidden role="status">No matching papers. Try a different term or clear the filters.</p>
 <div id="since" hidden></div>
-<ul id="list"></ul><button type="button" id="more" class="enhanced" hidden>Show more papers</button>
-<noscript><ul class="plain">{plain}</ul></noscript></section>""", page="papers",
+<ul id="list"></ul><button type="button" id="more" class="btn main enhanced" hidden>Show more papers</button>
+<noscript><ul class="plain">{plain}</ul></noscript></section>
+{home_questions(questions)}""", page="papers",
                  scripts='<script src="assets/papers.js"></script><script src="assets/app.js"></script>')

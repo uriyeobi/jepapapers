@@ -58,6 +58,7 @@
       choiceBox.replaceChildren(...shuffle(card.choices).map(choice => {
         const button = document.createElement('button');
         button.type = 'button';
+        button.className = 'btn';
         button.dataset.choice = choice.id;
         button.textContent = choice.text;
         button.addEventListener('click', () => answer(choice.id));

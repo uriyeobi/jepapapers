@@ -8,7 +8,7 @@
   const all = selector => [...document.querySelectorAll(selector)];
   const list = $('#list');
   if (!list || !window.JEPA) return;
-  const {papers, colors, captured} = window.JEPA;
+  const {papers, colors, captured, diamond} = window.JEPA;
   const BATCH = 25;
   const byId = new Map(papers.map(p => [p.id, p]));
   const facets = all('.facet');
@@ -50,7 +50,8 @@
   /* Chart */
   const context = canvas.getContext('2d');
   const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
-  const GREY = [230, 235, 241];
+  const css = getComputedStyle(document.documentElement); const named = n => css.getPropertyValue('--' + n).trim();
+  const GREY = rgb(named('faint'));
   const dots = papers.map(p => ({p, x: 0, y: 0, c: GREY, a: 0, tx: 0, ty: 0, tc: GREY, ta: 0, bucket: 0, off: true}));
   const dotOf = new Map(dots.map(d => [d.p, d]));
   let buckets = [];
@@ -100,7 +101,7 @@
     canvas.height = height * ratio;
     context.setTransform(ratio, 0, 0, ratio, 0, 0);
     const discovery = $('#discovery');
-    if (discovery) document.documentElement.style.setProperty('--discovery-h', `${discovery.offsetHeight}px`);
+    if (discovery) document.documentElement.style.setProperty('--discovery-h', `${getComputedStyle(discovery).position === 'sticky' ? discovery.offsetHeight : 0}px`);
   }
 
   function inGroup(p, group, value) {
@@ -145,6 +146,7 @@
         d.tx = left + (n % across) * step;
         d.ty = height - 3 - step / 2 - Math.floor(n / across) * step;
         d.tc = active.has(d.p) ? rgb(colors[group][tone(d.p)]) : GREY;
+        d.diamond = active.has(d.p) && tone(d.p) === diamond;
         d.ta = active.has(d.p) && !chosen.has(d.p) ? .22 : 1;
       });
       const n = stack.filter(d => active.has(d.p)).length;
@@ -154,7 +156,7 @@
 
   function paint(labels = 1) {
     context.clearRect(0, 0, width, height);
-    context.fillStyle = '#8697ac';
+    context.fillStyle = named('edge');
     context.fillRect(0, height - 1, width, 1);
     const radius = step * .43;
     for (const d of dots) {
@@ -162,34 +164,51 @@
       context.globalAlpha = d.a;
       context.fillStyle = `rgb(${d.c.map(Math.round)})`;
       context.beginPath();
-      context.arc(d.x, d.y, radius, 0, 7);
+      if (d.diamond) {
+        // A diamond, so this group differs from the grey one by shape.
+        const r = radius * 1.15;
+        context.moveTo(d.x, d.y - r);
+        context.lineTo(d.x + r, d.y);
+        context.lineTo(d.x, d.y + r);
+        context.lineTo(d.x - r, d.y);
+      } else context.arc(d.x, d.y, radius, 0, 7);
       context.fill();
     }
     context.globalAlpha = labels;
-    context.fillStyle = '#42536a';
+    context.fillStyle = named('muted');
     context.textAlign = 'center';
     context.font = `500 ${compact.matches ? 10 : 11}px "IBM Plex Mono", monospace`;
     const top = Math.max(...counts.map(c => c.n));
+    const keep = new Set();
+    if (compact.matches) {
+      const taken = [];
+      const order = counts.map((c, i) => i).filter(i => counts[i].n).sort((a, b) => (b === 0 || b === counts.length - 1) - (a === 0 || a === counts.length - 1) || counts[b].n - counts[a].n);
+      for (const i of order) {
+        const c = counts[i], w = context.measureText(c.n).width;
+        const clash = taken.some(o => Math.abs(o.x - c.x) < w + 4 && Math.abs(o.y - c.y) < 14) || counts.some((o, j) => j !== i && Math.abs(o.x - c.x) < w && o.y < c.y - 4);
+        if (!clash) { taken.push(c); keep.add(i); }
+      }
+    }
     counts.forEach((c, i) => {
-      if (!c.n || (compact.matches && i && i < counts.length - 1 && c.n !== top)) return;
+      if (!c.n || (compact.matches && !keep.has(i))) return;
       const x = Math.min(width - 10, Math.max(8, c.x));
       if (c.n < c.some) {
         // Clear the grey dots behind the number.
         const half = context.measureText(c.n).width / 2 + 2;
-        context.fillStyle = '#fff';
+        context.fillStyle = named('paper');
         context.fillRect(x - half, c.y - 16, half * 2, 14);
-        context.fillStyle = '#42536a';
+        context.fillStyle = named('muted');
       }
       // A white outline keeps the number readable beside a taller column.
       context.lineWidth = 4;
-      context.strokeStyle = '#fff';
+      context.strokeStyle = named('paper');
       context.strokeText(c.n, x, c.y - 5);
       context.fillText(c.n, x, c.y - 5);
     });
     context.globalAlpha = 1;
     const focus = hovered || dotOf.get(byId.get(params.get('paper')));
     if (focus && !motion) {
-      context.strokeStyle = '#162537';
+      context.strokeStyle = named('ink');
       context.lineWidth = 2;
       context.beginPath();
       context.arc(focus.x, focus.y, radius + 2.5, 0, 7);
@@ -316,7 +335,7 @@
     // Markup below is escaped when the site is built.
     li.innerHTML = `${p.tags}<h3><a class="open" id="open-${p.id}" href="?paper=${p.id}" role="button" aria-controls="note-${p.id}"></a></h3>
 <p class="teaser"></p><div id="note-${p.id}" class="note" hidden></div>
-<div class="links"><time datetime="${p.date}"></time>${p.links}<button type="button" class="close" hidden>Close ↑</button></div>`;
+<div class="links"><time datetime="${p.date}"></time>${p.links}<button type="button" class="close btn" hidden>Close ↑</button></div>`;
     li.querySelector('.open').textContent = p.title;
     li.querySelector('.teaser').textContent = p.question || p.abstract;
     li.querySelector('.teaser').classList.toggle('raw', !p.card);
@@ -381,10 +400,12 @@
   function drawLegend(base) {
     const group = grouping();
     const pick = params.get('pick');
+    document.body.dataset.group = group;
     const focused = document.activeElement?.dataset?.pick;
     $('#legend').replaceChildren(...groupOrder(group, base).map(value => {
       const button = document.createElement('button');
       button.type = 'button';
+      button.className = value === diamond ? 'btn diamond' : 'btn';
       button.id = `pick-${normalize(value).replace(/ /g, '-')}`;
       button.dataset.pick = value;
       button.style.setProperty('--c', colors[group][value]);
@@ -392,6 +413,8 @@
       const n = document.createElement('span');
       n.textContent = base.filter(p => inGroup(p, group, value)).length;
       button.append(value, ' ', n);
+      const mini = group === 'use' && $(`.mini[data-use="${value}"] svg`);
+      if (mini) n.before(mini.cloneNode(true));
       return button;
     }));
     if (focused) $(`#legend [data-pick="${focused}"]`)?.focus({preventScroll: true});
@@ -454,8 +477,6 @@
     drawLegend(base);
     drawTable();
     for (const button of all('[data-group]')) button.setAttribute('aria-pressed', button.dataset.group === group);
-    const picked = params.getAll('use');
-    for (const button of all('.mini')) button.setAttribute('aria-pressed', picked.includes(button.dataset.use.toLowerCase()));
     let stop = null;
     for (const button of $('#months').children) {
       const key = button.dataset.month;
@@ -601,11 +622,6 @@
     buttons[next].tabIndex = 0;
     buttons[next].focus();
   });
-  for (const button of all('.mini')) button.addEventListener('click', () => {
-    const box = $(`#use input[value="${button.dataset.use}"]`);
-    box.checked = !box.checked;
-    box.dispatchEvent(new Event('change', {bubbles: true}));
-  });
   canvas.addEventListener('pointermove', e => { if (e.pointerType !== 'touch') hover(dotAt(e).dot); });
   canvas.addEventListener('pointerleave', () => hover(null));
   canvas.addEventListener('click', e => {
@@ -667,6 +683,7 @@
     const button = (label, act) => {
       const item = document.createElement('button');
       item.type = 'button';
+      item.className = 'btn';
       item.textContent = label;
       item.onclick = () => {
         act();
@@ -693,7 +710,7 @@
   document.fonts?.ready.then(() => { if (!motion) paint(); });
 
   document.documentElement.classList.add('ready');
-  sinceLastVisit();
+    sinceLastVisit();
   buildMonths();
   measure();
   const fresh = !location.search && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward';

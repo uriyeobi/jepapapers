@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from collections import Counter
 from datetime import date, timedelta
@@ -14,6 +15,7 @@ import labels
 import latest_issue
 import news
 import news_page
+import theme
 from build_site import build
 from evidence import ROOT, CARD_VERSIONS, approved, approved_cards, read
 from layout import ADDRESS, NAV_PAGES
@@ -69,9 +71,50 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("Mixed", COLORS["modality"])
         for p in self.papers:
             self.assertIn(p["g"]["modality"], p["modalities"])
+        self.assertTrue(self.papers_page.select(".mini"))
         for mini in self.papers_page.select(".mini"):
             count = sum(mini["data-use"] == p["g"]["use"] for p in shown)
             self.assertEqual(int(mini.span.text), count)
+
+    def test_every_colour_comes_from_the_named_set(self):
+        allowed = set(theme.PALETTE.values()) | set(theme.EXCEPTIONS.values())
+        literal = re.compile(r"#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b|\b(?:rgba?|hsla?)\(")
+        styles = (ROOT / "assets" / "styles.css").read_text(encoding="utf-8")
+        rest = re.sub(r"--[\w-]+: #[0-9a-f]{6};", "", styles)
+        for name, text in (("styles.css", rest), ("front.css", (ROOT / "assets" / "front.css").read_text(encoding="utf-8"))):
+            self.assertEqual(literal.findall(text), [], name)
+            self.assertIsNone(re.search(r"(?:color|background|fill|stroke)\s*:\s*(?:white|black|red|blue|gr[ae]y)\b", text), name)
+        for name in ("app.js", "front.js"):
+            text = (ROOT / "assets" / name).read_text(encoding="utf-8")
+            self.assertEqual(re.findall(r"['\"]#[0-9a-fA-F]{3,8}['\"]", text), [], name)
+        for name in ("layout.py", "papers_page.py", "front_page.py", "news_page.py", "methods_page.py"):
+            self.assertEqual(re.findall(r"#[0-9a-fA-F]{6}\b|\"#fff\"", (ROOT / name).read_text(encoding="utf-8")), [], name)
+        for page in (self.front, self.papers_page, self.news, self.methods):
+            for item in page.select("[fill], [stroke], [style]"):
+                for value in re.findall(r"#[0-9a-fA-F]{3,8}", " ".join(item.get(k, "") for k in ("fill", "stroke", "style"))):
+                    self.assertIn(value, allowed)
+
+    def test_named_colours_have_enough_contrast(self):
+        c = theme.PALETTE
+        for ground in ("paper", "soft"):
+            for text in ("ink", "muted", "action", "right", "wrong"):
+                self.assertGreaterEqual(theme.contrast(c[text], c[ground]), 4.5, (text, ground))
+            for mark in ["edge", *(k for k in c if k.startswith(("use-", "side-")))]:
+                self.assertGreaterEqual(theme.contrast(c[mark], c[ground]), 3, (mark, ground))
+        for text in ("ink", "muted"):
+            self.assertGreaterEqual(theme.contrast(c[text], c["line"]), 4.5, (text, "line"))
+        for side in (k for k in c if k.startswith("side-")):       # the + inside each dot on Home
+            self.assertGreaterEqual(theme.contrast(c["paper"], c[side]), 4.5, side)
+
+    def test_chart_and_tags_share_one_colour_per_use(self):
+        self.assertEqual(len(set(COLORS["use"].values())), len(COLORS["use"]))
+        self.assertEqual(COLORS["use"]["Others"], COLORS["modality"]["Other"])
+        for group in ("modality", "published"):
+            solid = [v for k, v in COLORS[group].items() if k not in ("Action", self.data["diamond"])]
+            self.assertEqual(len(set(solid)), len(solid), group)
+        for p in self.papers:
+            self.assertIn(f'class="tag use" style="--c:{self.data["colors"]["use"][p["g"]["use"]]}"', p["tags"])
+        self.assertIn("button.style.setProperty('--c', colors[group][value])", (ROOT / "assets" / "app.js").read_text(encoding="utf-8"))
 
     def test_tags_are_boxed_and_in_order(self):
         rank = {name: i for i, name in enumerate(modality_label_order(self.papers))}
@@ -218,7 +261,7 @@ class SiteTests(unittest.TestCase):
 
     def test_pages_are_separate_and_search_follows_the_chart(self):
         self.assertEqual([s["id"] for s in self.papers_page.select("main > section")],
-                         ["boom", "open-questions", "papers"])
+                         ["boom", "papers", "open-questions"])
         self.assertIsNotNone(self.papers_page.select_one("#papers > #discovery #q"))
         self.assertEqual([s["id"] for s in self.front.select("main section[id]:not(.lane)")],
                          ["claim", "problems", "guess", *(["week"] if self.front.select_one("#week") else []), "next", "debates"])

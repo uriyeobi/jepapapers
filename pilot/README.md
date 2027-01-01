@@ -184,3 +184,15 @@ with the filters intact, and distinguish backfills from new submissions.
 Record errors and timing separately from scientific corrections. Ask again
 after a week. These are proposed tests, not reader results.
 
+
+## Look and feel
+
+- **Colours** are named once at the top of `assets/styles.css`: `--paper`, `--ink` (text), `--muted` (quiet text),
+  `--line` (dividers), `--edge` (borders of controls), `--soft` (soft background), `--faint` (dots left out by a filter),
+  `--action`, `--select` with `--on-select`, `--right`, `--wrong`, `--use-*` (one per use) and `--side-1` to `--side-4`
+  (sides of a debate). `theme.py` maps chart groups to these names and lists the few exceptions. Tests check contrast.
+- **Spacing and type:** `--s1` to `--s7` and `--t1` to `--t6`.
+- **Buttons:** `class="btn"` is quiet, `btn main` is the main action, `aria-pressed="true"` marks a selected one,
+  and several inside `<div class="switches">` form a switch.
+- **Tags:** `class="tag"` plus `venue`, `use` (with `style="--c:…"`), `modality`, `new` or `added`.
+  A tag that is a link (`<a class="tag arxiv">`) is drawn as a link.

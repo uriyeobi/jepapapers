@@ -5,18 +5,20 @@ The file and its address keep the old name, news.html, so existing links work.
 from datetime import date, timedelta
 from html import escape as h
 
+import theme
 from evidence import ROOT
 from layout import shell, when
 
 # One mark per kind of source, so a video, a post and an article can be told apart at a glance.
 MARKS = {
-    "video": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#e23b3b"/><path d="M10 9.2v5.6L15.2 12z" fill="#fff"/></svg>',
-    "post": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="#16324f"/><path d="M7 7.5h2.3l2.4 3.3 2.7-3.3H17l-3.7 4.4L17.2 16.5h-2.3l-2.6-3.6-3 3.6H6.8l4-4.7z" fill="#fff"/></svg>',
-    "paper": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" fill="#f4efe6" stroke="#8a5a2b" stroke-width="1.4"/><path d="M14 3v5h5" fill="none" stroke="#8a5a2b" stroke-width="1.4"/><path d="M9.5 12h7M9.5 15.5h7" stroke="#8a5a2b" stroke-width="1.3"/></svg>',
-    "project": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#e7f3ee" stroke="#1f7a4d" stroke-width="1.4"/><path d="M3.5 12h17M12 3.5c2.4 2.6 3.6 5.4 3.6 8.5S14.4 17.9 12 20.5C9.6 17.9 8.4 15.1 8.4 12S9.6 6.1 12 3.5z" fill="none" stroke="#1f7a4d" stroke-width="1.3"/></svg>',
-    "news": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="#eef3f8" stroke="#2c5278" stroke-width="1.4"/><path d="M6.5 9h7M6.5 12h11M6.5 15h9" stroke="#2c5278" stroke-width="1.3"/></svg>',
-    "article": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" fill="#f7f1e8" stroke="#8a6232" stroke-width="1.4"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h5" stroke="#8a6232" stroke-width="1.3"/></svg>',
+    "video": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="{youtube}"/><path d="M10 9.2v5.6L15.2 12z" fill="{mark-white}"/></svg>',
+    "post": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="{x}"/><path d="M7 7.5h2.3l2.4 3.3 2.7-3.3H17l-3.7 4.4L17.2 16.5h-2.3l-2.6-3.6-3 3.6H6.8l4-4.7z" fill="{mark-white}"/></svg>',
+    "paper": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" class="ground" stroke="currentColor" stroke-width="1.4"/><path d="M14 3v5h5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9.5 12h7M9.5 15.5h7" stroke="currentColor" stroke-width="1.3"/></svg>',
+    "project": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" class="ground" stroke="currentColor" stroke-width="1.4"/><path d="M3.5 12h17M12 3.5c2.4 2.6 3.6 5.4 3.6 8.5S14.4 17.9 12 20.5C9.6 17.9 8.4 15.1 8.4 12S9.6 6.1 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>',
+    "news": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" class="ground" stroke="currentColor" stroke-width="1.4"/><path d="M6.5 9h7M6.5 12h11M6.5 15h9" stroke="currentColor" stroke-width="1.3"/></svg>',
+    "article": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" class="ground" stroke="currentColor" stroke-width="1.4"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h5" stroke="currentColor" stroke-width="1.3"/></svg>',
 }
+MARKS = {k: v.format(**theme.EXCEPTIONS) for k, v in MARKS.items()}
 NEWS = {"thestar.com.my"}
 
 
@@ -59,7 +61,7 @@ def strip(items, today=None):
     if not recent:
         return ""
     return f"""<section id="week" aria-labelledby="week-title"><div class="wide"><h2 id="week-title">This week</h2>
-<ul class="stories">{"".join(row(i) for i in recent)}</ul><p><a class="deeper" href="news.html">All latest →</a></p></div></section>"""
+<ul class="stories">{"".join(row(i) for i in recent)}</ul><p><a class="deeper btn main" href="news.html">All latest →</a></p></div></section>"""
 
 
 def page(items):
