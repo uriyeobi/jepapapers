@@ -194,7 +194,7 @@ after a week. These are proposed tests, not reader results.
 - **Spacing and type:** `--s1` to `--s7` and `--t1` to `--t6`.
 - **Buttons:** `class="btn"` is quiet, `btn main` is the main action, `aria-pressed="true"` marks a selected one,
   and several inside `<div class="switches">` form a switch.
-- **Tags:** `class="tag"` plus `venue`, `use` (with `style="--c:…"`), `modality`, `new` or `added`.
+- **Tags:** `class="tag"` plus `venue`, `use` (with `style="--c:…"`), `modality` or `new`.
   A tag that is a link (`<a class="tag arxiv">`) is drawn as a link.
 
 ## New papers each day

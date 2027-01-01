@@ -8,7 +8,7 @@
   const all = selector => [...document.querySelectorAll(selector)];
   const list = $('#list');
   if (!list || !window.JEPA) return;
-  const {papers, colors, diamond, week} = window.JEPA;
+  const {papers, colors, diamond} = window.JEPA;
   const BATCH = 25;
   const byId = new Map(papers.map(p => [p.id, p]));
   const facets = all('.facet');
@@ -63,14 +63,8 @@
   let counts = [];
   const stamp = p => p.added.length === 10 ? `${p.added}T00:00:00Z` : p.added;
   const unseen = p => Boolean(window.JEPA_VISIT?.isNew(p.added));
-  const thisWeek = p => Boolean(p.recent && week && p.added.slice(0, 10) >= week);
-  // The one outline marks this week's papers, or everything since the last visit when that reaches further back.
-  const away = papers.some(p => unseen(p) && !thisWeek(p));
-  const isNew = away ? unseen : thisWeek;
-  const outline = away ? window.JEPA_VISIT.from : week;
   const STAMP = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}Z)?$/;
   const realDay = s => STAMP.test(s) && !isNaN(Date.parse(s)) && new Date(s.slice(0, 10)).toISOString().startsWith(s.slice(0, 10));
-  const anyNew = papers.some(isNew);
 
   const grouping = () => colors[params.get('group')] ? params.get('group') : 'use';
 
@@ -183,16 +177,6 @@
         context.lineTo(d.x - r, d.y);
       } else context.arc(d.x, d.y, radius, 0, 7);
       context.fill();
-    }
-    // Papers added this week get an outline; colour already means the group.
-    context.strokeStyle = named('ink');
-    context.lineWidth = 1.5;
-    for (const d of dots) {
-      if (d.a <= 0 || d.tc === GREY || !isNew(d.p)) continue;
-      context.globalAlpha = d.a;
-      context.beginPath();
-      context.arc(d.x, d.y, radius + 1.5, 0, 7);
-      context.stroke();
     }
     context.globalAlpha = labels;
     context.fillStyle = named('muted');
@@ -358,11 +342,7 @@
 <div class="links"><time datetime="${p.date}"></time>${p.links}<button type="button" class="close btn" hidden>Close ↑</button></div>`;
     li.querySelector('.open').textContent = p.title;
     if (unseen(p)) {
-      const tags = li.querySelector('.tags');
-      const late = Date.parse(stamp(p)) - Date.parse(p.date) > 30 * 864e5;
-      const text = late ? `Added ${dayName(p.added.slice(0, 10)).replace(/ \d{4}$/, '')}` : 'New';
-      tags.querySelector('.tag.added')?.remove();
-      tags.prepend(Object.assign(document.createElement('span'), {id: `new-${p.id}`, className: late ? 'tag added' : 'tag new', textContent: text}));
+      li.querySelector('.tags').prepend(Object.assign(document.createElement('span'), {id: `new-${p.id}`, className: 'tag new', textContent: 'New'}));
       li.querySelector('.open').setAttribute('aria-describedby', `new-${p.id}`);
     }
     li.querySelector('.teaser').textContent = p.question || p.abstract;
@@ -445,17 +425,6 @@
       if (mini) n.before(mini.cloneNode(true));
       return button;
     }));
-    if (anyNew) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'btn outlined';
-      button.id = 'added-week';
-      button.setAttribute('aria-pressed', params.get('added') === outline);
-      const n = document.createElement('span');
-      n.textContent = matches.filter(isNew).length;
-      button.append(away ? 'Added since your last visit ' : 'Added in the last 7 days ', n);
-      $('#legend').append(button);
-    }
     if (focused) $(`#legend [data-pick="${focused}"]`)?.focus({preventScroll: true});
   }
 
@@ -651,11 +620,6 @@
     update();
   });
   $('#legend').addEventListener('click', e => {
-    if (e.target.closest('#added-week')) {
-      toggle('added', outline);
-      $('#added-week').focus({preventScroll: true});
-      return;
-    }
     const button = e.target.closest('[data-pick]');
     if (button) toggle('pick', button.dataset.pick);
   });

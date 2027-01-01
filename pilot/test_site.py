@@ -141,9 +141,6 @@ class SiteTests(unittest.TestCase):
         details = labels.load("modalities.json")
         for p in self.papers:
             tags = BeautifulSoup(p["tags"], "html.parser").select(".tag")
-            if tags[0]["class"][1] == "added":
-                self.assertTrue(p.get("recent"), p["id"])
-                tags = tags[1:]
             kinds = [t["class"][1] for t in tags]
             before = kinds[:kinds.index("use")]
             self.assertIn(before, (["venue"], ["arxiv"], ["venue", "arxiv"]), p["id"])       # always says where it is

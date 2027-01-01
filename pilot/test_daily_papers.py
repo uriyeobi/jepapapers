@@ -164,7 +164,7 @@ class DailyTests(unittest.TestCase):
         got = {p["id"]: p for p in rows}
         self.assertNotIn(C, got)
         self.assertEqual((got[A]["g"]["use"], got[A]["modalities"], got[B]["date"]), ("Others", ["Other"], "2026-06-15"))
-        self.assertIn('class="tag added">Added ', got[A]["tags"])
+        self.assertNotIn("Added", got[A]["tags"])
         self.assertTrue(got[by_hand["id"]]["added"].endswith("Z"))       # the by-hand record keeps the time
         self.assertEqual(got[by_hand["id"]]["authors"], ", ".join(papers_page.author(a) for a in by_hand["authors"]))
         self.assertTrue(all(p["added"] for p in rows))
@@ -179,8 +179,7 @@ class DailyTests(unittest.TestCase):
         self.assertIn("2 papers came from the daily arXiv search", methods)
         self.assertIn("Mostly read and labelled by AI", site.footer.text)
 
-    def test_the_tag_lasts_thirty_days(self):
+    def test_added_papers_have_no_date_tag(self):
         p = {"arxiv": A, "use": "Others", "modalities": ["Other"], "added": "2027-01-01T10:00:00Z", "recent": True}
-        self.assertIn("Added 1 Jan", papers_page.tags(p, today="2027-01-30"))
-        self.assertNotIn("Added", papers_page.tags(p, today="2027-01-31"))
-        self.assertNotIn("Added", papers_page.tags({**p, "recent": False}, today="2027-01-02"))
+        self.assertNotIn("Added", papers_page.tags(p))
+        self.assertNotIn('class="tag added"', papers_page.tags(p))

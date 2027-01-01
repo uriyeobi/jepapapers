@@ -49,12 +49,10 @@ def primary_modality(modalities, rank):
     return min(modalities, key=lambda m: (rank.get(m, 99), m))
 
 
-def tags(p, modality_rank=None, today=None):
+def tags(p, modality_rank=None):
     """Boxed tags: venue, source, one Use, then settled Data types, then Action if it only conditions."""
     venue = p.get("venue")
     out = ""
-    if p.get("recent") and today and p["added"][:10] > days_before(today, 30):
-        out = f'<span class="tag added">Added {when(p["added"][:10]).rsplit(" ", 1)[0]}</span>'
     out += f'<span class="tag venue">{h(venue["label"])}</span>' if venue else ""
     out += (f'<a class="tag arxiv" href="https://arxiv.org/abs/{p["arxiv"]}">arXiv {p["arxiv"]}</a>' if p["arxiv"]
             else f'<a class="tag arxiv" href="{h(p["source"])}">{h(p["place"])}</a>' if p["place"] != PAGE or not venue else "")
@@ -139,7 +137,7 @@ def payload(papers, guide, data):
                      "venue": p["venue"]["label"] if p["venue"] else "",
                      "authors": ", ".join(author(a) for a in p["authors"]), "extra": aliases[p["id"]].strip(),
                      "question": p.get("question", ""), "bullets": p.get("bullets") or [],
-                     "abstract": p["abstract"], "tags": tags(p, modality_rank, data.get("today")),
+                     "abstract": p["abstract"], "tags": tags(p, modality_rank),
                      "added": p.get("added", ""), **({"recent": True} if p.get("recent") else {}),
                      "note": note, "links": links(p), "card": bool(p.get("question"))})
     return {"week": week_start(data), "colors": COLORS, "diamond": NO_DATA, "papers": rows}
