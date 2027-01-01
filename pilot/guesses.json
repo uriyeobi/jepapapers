@@ -36,40 +36,6 @@
       "section": "§3"
     },
     {
-      "id": "physics-intphys2",
-      "problem": "physics",
-      "paper": "2512.06232",
-      "setup": "Three V-JEPA models trained on very different video were scored on IntPhys 2 with prediction error. Chance on this test is 0.50. VideoMAE was scored the same way.",
-      "ask": "Where did the V-JEPA scores land?",
-      "choices": [
-        {"id": "near", "text": "Near chance, around 0.50 to 0.54"},
-        {"id": "above", "text": "Well above chance"},
-        {"id": "below", "text": "Below chance"}
-      ],
-      "answer": "near",
-      "result": "The three V-JEPA models scored 0.50 to 0.54. VideoMAE scored 0.53, so the failure is not specific to JEPA.",
-      "caveat": "This is a prediction-error test from an opinion paper. Models include V-JEPA 2 ViT-H and a V-JEPA trained on child head-camera video.",
-      "quote": "Despite sharing similar architectures and being trained on drastically different datasets, the models show consistently poor overall performance.",
-      "section": "§3"
-    },
-    {
-      "id": "physics-splice",
-      "problem": "physics",
-      "paper": "2611.37579",
-      "setup": "V-JEPA 2 ViT-H was scored on IntPhys v1 pairs with prediction error. A later audit found that a detector blind to physics could solve nearly all pairs from a noise jump at the splice. The authors then removed that cue and scored the same model again.",
-      "ask": "What happened to ViT-H's score after the splice cue was removed?",
-      "choices": [
-        {"id": "fell", "text": "It fell sharply"},
-        {"id": "same", "text": "It stayed near the original score"},
-        {"id": "rose", "text": "It rose"}
-      ],
-      "answer": "fell",
-      "result": "ViT-H fell from 87.3% to 69.4%. ViT-L fell from 70.3% to 58.4%. ViT-g barely moved, from 64.3% to 64.7%.",
-      "caveat": "The authors built the repaired benchmark and rank their own model first. After repair, the released V-JEPA 2 and 2.1 models tested still scored above chance.",
-      "quote": "This finding suggests that scores on the official release largely measure sensitivity to the splice, which would explain the near-ceiling numbers reported on it, including our own.",
-      "section": "Appendix H.4 and Table S11"
-    },
-    {
       "id": "planning-after-epoch",
       "problem": "prediction-error",
       "paper": "2610.19375",

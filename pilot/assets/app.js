@@ -137,10 +137,10 @@
     }
     const active = new Set(eligible);
     const chosen = new Set(matches);
-    const pick = params.get('pick');
+    const picked = [...($('#modality')?.querySelectorAll(':checked') || [])].map(box => box.value);
     counts = [];
     stacks.forEach((stack, i) => {
-      const tone = p => (group === 'modality' && pick && inGroup(p, group, pick) ? pick : p.g[group]);
+      const tone = p => (group === 'modality' && picked.length === 1 && inGroup(p, group, picked[0]) ? picked[0] : p.g[group]);
       const rank = d => active.has(d.p) ? order.indexOf(tone(d.p)) : 99;
       stack.sort((a, b) => rank(a) - rank(b) || a.p.date.localeCompare(b.p.date) || a.p.id.localeCompare(b.p.id));
       const left = column * (i + .5) - (across - 1) * step / 2;
@@ -288,12 +288,12 @@
   }
 
   function headline() {
-    const recent = matches.filter(p => p.date.startsWith(lastMonth.slice(0, 4))).length;
     const whole = matches.length === pool.length;
     $('#total').textContent = matches.length;
     $('#story').textContent = !matches.length ? `No papers match, out of ${pool.length}.`
-      : whole ? `${recent} of them, ${Math.round(recent / matches.length * 100)}%, appeared in ${lastMonth.slice(0, 4)}.`
-        : `match, out of ${pool.length}. ${recent} of these are from ${lastMonth.slice(0, 4)}.`;
+      : whole ? '' : `match, out of ${pool.length}.`;
+    $('#story').hidden = !$('#story').textContent;
+    $('#month-back').hidden = !params.get('month');
   }
 
   function dotAt(event) {
@@ -383,31 +383,9 @@
     return selected;
   }
 
-  function drawTable() {
-    if (!$('#numbers').open) return;
-    const group = grouping();
-    const names = groupOrder(group, eligible);
-    const cell = (tag, text, scope) => {
-      const item = document.createElement(tag);
-      item.textContent = text;
-      if (scope) item.scope = scope;
-      return item;
-    };
-    const line = (label, set) => {
-      const tr = document.createElement('tr');
-      tr.append(cell('th', label, 'row'), ...names.map(v => cell('td', set.filter(p => inGroup(p, group, v)).length)), cell('td', set.length));
-      return tr;
-    };
-    const head = document.createElement('tr');
-    head.append(...['Month', ...names, 'All'].map(v => cell('th', v, 'col')));
-    $('#numbers thead').replaceChildren(head);
-    $('#numbers tbody').replaceChildren(line('Total', eligible), ...everyMonth.slice().reverse()
-      .map(key => line(monthName(key, 'short') + (key === lastMonth ? ' so far' : ''), eligible.filter(p => inMonth(p, key)))));
-  }
-
   function drawLegend(base) {
     const group = grouping();
-    const pick = params.get('pick');
+    const chosen = new Set([...($(`#${group}`)?.querySelectorAll(':checked') || [])].map(box => box.value));
     document.body.dataset.group = group;
     const focused = document.activeElement?.dataset?.pick;
     $('#legend').replaceChildren(...groupOrder(group, base).map(value => {
@@ -417,7 +395,7 @@
       button.id = `pick-${normalize(value).replace(/ /g, '-')}`;
       button.dataset.pick = value;
       button.style.setProperty('--c', colors[group][value]);
-      button.setAttribute('aria-pressed', pick === value);
+      button.setAttribute('aria-pressed', chosen.has(value));
       const n = document.createElement('span');
       n.textContent = base.filter(p => inGroup(p, group, value)).length;
       button.append(value, ' ', n);
@@ -473,10 +451,12 @@
     }
     const terms = query.split(' ');
     const base = pool.filter(p => terms.every(t => p.key.includes(t)) && tests.every(test => test(p)));
-    const pick = params.get('pick');
-    if (pick && !(pick in colors[group])) params.delete('pick');
-    else if (pick) labels.push(pick);
-    eligible = params.get('pick') ? base.filter(p => inGroup(p, group, pick)) : base;
+    const groupMenu = $(`#${group}`);
+    const withoutGroup = pool.filter(p => terms.every(t => p.key.includes(t)) && tests.every((test, i) => {
+      const menu = facets.filter(m => m.querySelectorAll(':checked').length)[i];
+      return menu === groupMenu || test(p);
+    }));
+    eligible = base;
     let month = params.get('month');
     if (month && month !== EARLY && !everyMonth.includes(month)) { params.delete('month'); month = null; }
     if (month) labels.push(monthName(month));
@@ -488,8 +468,7 @@
     }
     if (params.get('paper') && !matches.some(p => p.id === params.get('paper'))) params.delete('paper');
     const selected = drawList();
-    drawLegend(base);
-    drawTable();
+    drawLegend(withoutGroup);
     for (const button of all('[data-group]')) button.setAttribute('aria-pressed', button.dataset.group === group);
     let stop = null;
     for (const button of $('#months').children) {
@@ -529,6 +508,13 @@
     const legacy = {language: ['text'], unspecified: ['theory / no data'], 'not stated': ['theory / no data'], 'not labeled yet': ['other'],
       table: ['structured'], 'graph or molecule': ['structured'], 'state vector': ['structured'],
       action: []};
+    // Older links used pick= for one group. It now joins the matching menu.
+    const pick = params.get('pick');
+    if (pick) {
+      const group = grouping();
+      if (pick in colors[group]) params.append(group, pick.toLowerCase());
+      params.delete('pick');
+    }
     for (const menu of facets) {
       const values = params.getAll(menu.id).map(v => v.toLowerCase())
         .flatMap(v => menu.id === 'modality' ? (legacy[v] || [v]) : [v]);
@@ -578,14 +564,50 @@
     search.value = '';
   }
 
-  const toggle = (key, value) => {
-    if (params.get(key) === value) params.delete(key);
-    else params.set(key, value);
+  function writeFacets() {
+    for (const menu of facets) {
+      params.delete(menu.id);
+      for (const box of menu.querySelectorAll(':checked')) params.append(menu.id, box.value.toLowerCase());
+    }
+  }
+
+  function reveal(p) {
+    const query = normalize(params.get('q') || '').replace(/^arxiv /, '').replace(/^(\d{4} \d{4,5})v\d+$/, '$1');
+    if (query && !query.split(' ').every(t => p.key.includes(t))) {
+      params.delete('q');
+      search.value = '';
+    }
+    for (const menu of facets) {
+      const values = [...menu.querySelectorAll(':checked')].map(box => box.value);
+      if (!values.length) continue;
+      const ok = values.some(v => menu.id === 'year' ? p.date.startsWith(v)
+        : menu.id === 'modality' ? p.modalities.includes(v) : p.g[menu.id] === v);
+      if (!ok) for (const input of menu.querySelectorAll('input')) input.checked = false;
+    }
+    writeFacets();
+    const since = params.get('since');
+    if (since && !(p.date > since)) params.delete('since');
+    const added = params.get('added');
+    if (added && !(added.length === 10 ? p.recent && p.added.slice(0, 10) >= added : stamp(p) > added)) params.delete('added');
+    if (params.get('month') && !inMonth(p, params.get('month'))) params.delete('month');
+  }
+
+  function chooseMonth(key) {
+    if (params.get('month') === key) params.delete('month');
+    else {
+      params.set('month', key);
+      const years = [...$('#year').querySelectorAll(':checked')].map(box => box.value);
+      const year = key === EARLY ? null : key.slice(0, 4);
+      if (years.length && (key === EARLY ? years.every(y => y >= '2025') : !years.includes(year))) {
+        params.delete('year');
+        for (const input of $('#year').querySelectorAll('input')) input.checked = false;
+      }
+    }
     update();
-  };
+  }
 
   function openPaper(p) {
-    if (!matches.includes(p)) reset();
+    if (!matches.includes(p)) reveal(p);
     params.set('paper', p.id);
     update({keep: true});
     focusRow(p);
@@ -614,19 +636,26 @@
   });
   for (const button of all('[data-group]')) button.addEventListener('click', () => {
     if (button.dataset.group === grouping()) return;
-    params.delete('pick');
     if (button.dataset.group === 'use') params.delete('group');
     else params.set('group', button.dataset.group);
     update();
   });
   $('#legend').addEventListener('click', e => {
     const button = e.target.closest('[data-pick]');
-    if (button) toggle('pick', button.dataset.pick);
+    if (!button) return;
+    const menu = $(`#${grouping()}`);
+    for (const box of menu.querySelectorAll('input')) if (box.value === button.dataset.pick) box.checked = !box.checked;
+    writeFacets();
+    update();
   });
   $('#months').addEventListener('click', e => {
     const button = e.target.closest('[data-month]');
-    if (button) toggle('month', button.dataset.month);
+    if (button) chooseMonth(button.dataset.month);
   });
+  $('#all-months').onclick = () => {
+    params.delete('month');
+    update();
+  };
   $('#months').addEventListener('keydown', e => {
     const buttons = [...$('#months').children];
     const i = buttons.indexOf(e.target);
@@ -644,10 +673,9 @@
     hover(null);
     // Phone dots are too small to hit reliably, so a tap picks the month.
     if (dot && !compact.matches && e.pointerType !== 'touch') openPaper(dot.p);
-    else toggle('month', month);
+    else chooseMonth(month);
   });
   $('#replay').onclick = () => play();
-  $('#numbers').addEventListener('toggle', drawTable);
   $('#clear').onclick = () => {
     reset();
     update();
@@ -655,10 +683,11 @@
   };
   let typing;
   search.oninput = () => {
+    const had = Boolean(params.get('q'));
     if (search.value.trim()) params.set('q', search.value.trim());
     else params.delete('q');
     clearTimeout(typing);
-    typing = setTimeout(() => update({replace: true}), 120);
+    typing = setTimeout(() => update({replace: had || !params.get('q')}), 120);
   };
   $('#more').onclick = () => {
     const next = matches[shown];

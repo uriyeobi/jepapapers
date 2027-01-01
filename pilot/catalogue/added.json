@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-29",
+ "captured": "2026-12-31",
  "papers": [
   {
    "id": "title-8075bda0b76a",
@@ -6197,6 +6197,49 @@
    "date": "2026-06-12",
    "version": null,
    "where": "Journal"
+  },
+  {
+   "id": "doi-10-20944-preprints202612-3192-v1",
+   "title": "Joint-Embedding Predictive Architectures: A Survey of Objectives, Theory, and Applications",
+   "authors": [
+    "Cong Wang",
+    "Wei Wang",
+    "Wanshu Fan",
+    "Jinshan Pan"
+   ],
+   "abstract": "Joint-embedding predictive architectures are trained to predict the representation of a hidden or future part of a signal from the visible part, rather than to reconstruct the signal itself. The idea was first demonstrated on images and video, and it is now also used for robot world models, audio, language, graphs, medical data, and problems in the physical sciences. Several hundred papers have appeared in the last year alone, but they follow different evaluation protocols and sometimes report conflicting findings. In this paper we survey the field. We describe masked prediction, multi-view prediction, and action-conditioned world models within a common formulation and compare how existing methods choose the prediction target, the condition of the predictor, and the mechanism that prevents representation collapse. We then review the theory of latent prediction, in particular which features it favors, when a given embedding distribution is optimal, and when the underlying latent variables can be recovered. For each area of application we compile results from the original papers together with their evaluation protocols, with an emphasis on studies that compare latent prediction with reconstruction and contrastive learning on the same data. We close with a discussion of evaluation practice and open problems.",
+   "arxiv": "",
+   "doi": "10.20944/preprints202612.3192.v1",
+   "venue": "Preprints.org",
+   "url": "https://doi.org/10.20944/preprints202612.3192.v1",
+   "pdf": "",
+   "found_in": [
+    "OpenAlex"
+   ],
+   "date": "2026-12-29",
+   "version": null,
+   "where": "No venue found",
+   "added": "2026-12-31T22:29:05Z"
+  },
+  {
+   "id": "doi-10-21203-rs-3-rs-12244278-v1",
+   "title": "Smoothing Shortcuts, Loss-Scale Confounds, and Compression Trade-Offs: A Controlled Audit of Multi-Scale Temporal Prediction and Hyperbolic JEPA on Frozen Video Features",
+   "authors": [
+    "Maskat Ibne Wahid"
+   ],
+   "abstract": "Recent video world models and joint-embedding predictive architectures (JEPAs) explore multi-scale recurrent predictors or hyperbolic geometry for future representation forecasting. Evaluating whether geometry or recurrence genuinely helps on frozen features is difficult, however, because smoothing shortcuts, mismatched loss scales, feature compression, and repeated-view dependence can confound comparisons. We conduct a controlled, action-free, subject-disjoint audit across Breakfast Actions (frozen V-JEPA 2 and CLIP-ViT-B/32) and 50Salads (pre-extracted I3D; Short excluded from causal claims due to unverified extraction provenance), separating original held-out evaluations from exploratory analyses on consumed subjects. We independently verify the 27 principal Breakfast comparisons (21 archived v5.1 plus six retrospective headline tests) in double precision from preserved subject-level errors, while noting historical runs without persisted subject arrays. Three findings emerge. First, on deduplicated Breakfast V-JEPA 2 features, a 48-parameter convex temporal smoother cuts Medium error from 0.033657 to 0.024910 (-26.0%) and Long error from 0.034108 to 0.024049 (-29.5%), outperforming persistence and a tuned PCA-32 Euclidean multi-scale GRU (p_Holm,6 = 0.00293, pooled p_Holm,27 = 0.01318; Short gains do not survive pooled adjustment). Second, correcting an exact 32.000x hyperbolic-versus-MSE loss-scale mismatch under symmetric fold-local cross-validation leaves all nine geometry comparisons statistically inconclusive (p_Holm,21 >= 0.220). Third, a descriptive bootstrap decomposition attributes roughly 56%–57% of Medium and Long gaps to PCA-32 compression (95% intervals crossing 50%) and 82% at Short. Frozen-feature benchmarks should therefore control for objective scaling, dimensionality, subject dependence, and smoothing baselines.",
+   "arxiv": "",
+   "doi": "10.21203/rs.3.rs-12244278/v1",
+   "venue": "Research Square",
+   "url": "https://doi.org/10.21203/rs.3.rs-12244278/v1",
+   "pdf": "",
+   "found_in": [
+    "OpenAlex"
+   ],
+   "date": "2026-12-30",
+   "version": null,
+   "where": "No venue found",
+   "added": "2026-12-31T22:29:05Z"
   }
  ]
 }

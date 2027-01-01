@@ -5535,6 +5535,27 @@
    "Robots and planning"
   ]
  },
+ "2612.48468": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.48619": {
+  "use": "Robots and planning",
+  "votes": [
+   "Robots and planning",
+   "Robots and planning"
+  ]
+ },
+ "2612.48890": {
+  "use": "Science and engineering",
+  "votes": [
+   "Science and engineering",
+   "Science and engineering"
+  ]
+ },
  "doi-10-1007-978-3-031-73411-3-21": {
   "use": "Vision and video",
   "votes": [
@@ -6548,6 +6569,13 @@
    "Vision and video"
   ]
  },
+ "doi-10-20944-preprints202612-3192-v1": {
+  "use": "Theory and training",
+  "votes": [
+   "Theory and training",
+   "Theory and training"
+  ]
+ },
  "doi-10-21203-rs-3-rs-10511499-v1": {
   "use": "Robots and planning",
   "votes": [
@@ -6616,6 +6644,14 @@
   "votes": [
    "Robots and planning",
    "Robots and planning"
+  ]
+ },
+ "doi-10-21203-rs-3-rs-12244278-v1": {
+  "use": "Vision and video",
+  "votes": [
+   "Theory and training",
+   "Vision and video",
+   "Vision and video"
   ]
  },
  "doi-10-21203-rs-3-rs-8166797-v1": {

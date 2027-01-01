@@ -17283,6 +17283,636 @@
      "reader": "b"
     }
    ]
+  },
+  "doi-10-32388-l4x34r": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-32388-l4x34r",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Semantic alignment via JEPA and contrastive loss",
+     "reason": "This review of a gesture paper mentions JEPA only as an unanalyzed component of the reviewed system.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-32388-l4x34r",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Semantic alignment via JEPA and contrastive loss is not analyzed qualitatively",
+     "reason": "This is a review of a gesture paper that only notes JEPA in passing.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-6084-m9-figshare-35423494": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-6084-m9-figshare-35423494",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "In V-JEPA 2 (Assran et al., 2025), human understanding enters at every stage of the pipeline",
+     "reason": "The paper is a critique of V-JEPA 2 world-modelling claims.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-6084-m9-figshare-35423494",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "How V-JEPA 2 Smuggles Human Carving Into Claims of Machine World-Modelling",
+     "reason": "The work is a critique centred on V-JEPA 2 world-modelling claims.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-21345186": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-21345186",
+     "decision": "exclude",
+     "use": null,
+     "quote": "nine models worth knowing, including Genie 4, Cosmos 3, V-JEPA 2-AC and DreamerV3",
+     "reason": "V-JEPA 2-AC is one of several world models in a general landscape report.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-21345186",
+     "decision": "exclude",
+     "use": null,
+     "quote": "nine models worth knowing, including Genie 4, Cosmos 3, V-JEPA 2-AC and DreamerV3",
+     "reason": "V-JEPA 2-AC is one of several world models listed in a landscape report.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-24980992": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-24980992",
+     "decision": "exclude",
+     "use": null,
+     "quote": "adapters for a DIAMOND-style diffusion world model (#348) and V-JEPA 2-AC (#354)",
+     "reason": "This simulator release lists V-JEPA 2-AC as one adapter among many world-model families.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-24980992",
+     "decision": "exclude",
+     "use": null,
+     "quote": "adapters for a DIAMOND-style diffusion world model (#348) and V-JEPA 2-AC (#354)",
+     "reason": "V-JEPA 2-AC is one adapter among several in a simulator changelog.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-64898-2026-12-15-774420": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-64898-2026-12-15-774420",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Jupyter notebook and supporting files accompanying the article",
+     "reason": "The record is a notebook and code release accompanying a CNN-JEPA article, not the paper itself.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-64898-2026-12-15-774420",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Jupyter notebook and supporting files accompanying the article",
+     "reason": "The record is a notebook and code deposit, not the paper itself.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.45727": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.45727",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "We introduce JEPA's Last Exam (JLE), a benchmark of which distinctions survive prediction",
+     "reason": "The paper introduces a benchmark that evaluates JEPA world-model checkpoints.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.45727",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+     "reason": "The paper introduces a benchmark that evaluates JEPA world models.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.46051": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.46051",
+     "decision": "include",
+     "use": "Medicine and biology",
+     "quote": "adapts a frozen, video-pretrained V-JEPA 2.1 encoder to EEG",
+     "reason": "The method centres on adapting a V-JEPA 2.1 encoder for EEG classification.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.46051",
+     "decision": "include",
+     "use": "Medicine and biology",
+     "quote": "adapts a frozen, video-pretrained V-JEPA 2.1 encoder to EEG",
+     "reason": "The method centres on adapting a V-JEPA 2.1 encoder to EEG.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.46309": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "2612.46309",
+     "decision": "exclude",
+     "use": null,
+     "quote": "evaluated on four EEG foundation models",
+     "reason": "EEG-JEPA is one of four frozen EEG foundation-model backbones used to test a fusion method.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.46309",
+     "decision": "exclude",
+     "use": null,
+     "quote": "With EEG-JEPA frozen as the encoder",
+     "reason": "EEG-JEPA is one of four frozen encoders used to test a fusion method.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.46327": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.46327",
+     "decision": "include",
+     "use": "Medicine and biology",
+     "quote": "fine-tune a pretrained encoder with a JEPA objective on pairs of clips that share a concept",
+     "reason": "The proposed surgical-encoder fine-tuning uses a JEPA objective as its training method.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.46327",
+     "decision": "include",
+     "use": "Medicine and biology",
+     "quote": "fine-tune a pretrained encoder with a JEPA objective",
+     "reason": "The proposed surgical encoder fine-tuning uses a JEPA objective.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.46358": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.46358",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "In a finite spectral model of joint-embedding predictive architectures (JEPAs)",
+     "reason": "The paper develops theory about alignment in spectral JEPAs.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.46358",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "More Information Can Worsen Alignment in Spectral JEPAs",
+     "reason": "The paper is a theoretical study of alignment in spectral JEPAs.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.47036": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.47036",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA)",
+     "reason": "The paper analyses optimality conditions for linear JEPA.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.47036",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "On JEPA Isotropy",
+     "reason": "The paper studies optimality conditions for linear JEPA.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-20944-preprints202612-3192-v1": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-20944-preprints202612-3192-v1",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "Joint-Embedding Predictive Architectures: A Survey of Objectives, Theory, and Applications",
+     "reason": "This is a survey of joint-embedding predictive architectures.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-20944-preprints202612-3192-v1",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "Joint-Embedding Predictive Architectures: A Survey of Objectives, Theory, and Applications",
+     "reason": "The paper surveys joint-embedding predictive architectures.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25735845": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25735845",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Public reproduction package for the pre-registered negative-result working paper",
+     "reason": "The record is a reproduction package and code archive, not the paper itself.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25735845",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Public reproduction package for the pre-registered negative-result working paper",
+     "reason": "This record is a reproduction package, not the paper itself.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25737730": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25737730",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "The proposed JEPA should predict action feasibility, reachability, stability, path obstruction, and potential damage",
+     "reason": "The paper proposes a JEPA world model for embodied action and closed-loop control.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25737730",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "The proposed JEPA should predict action feasibility",
+     "reason": "The paper proposes a JEPA world model for embodied action.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25750429": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25750429",
+     "decision": "exclude",
+     "use": null,
+     "quote": "The design comes from the idea that models like JEPA",
+     "reason": "JEPA is cited as loose inspiration for a different predictive-memory design.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25750429",
+     "decision": "exclude",
+     "use": null,
+     "quote": "The design comes from the idea that models like JEPA",
+     "reason": "JEPA is loose inspiration for a different predictive-memory design.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-83249-kwzq-s203": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-83249-kwzq-s203",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "A genuine JEPA should predict not the next image frame, but whether an action is feasible",
+     "reason": "The paper proposes a JEPA world model for embodied action prediction and control.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-83249-kwzq-s203",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "A genuine JEPA should predict not the next image frame",
+     "reason": "The paper proposes a JEPA world model for embodied action.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.47561": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.47561",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Using frozen H-JEPA models, SHSE achieves positive success-rate gains",
+     "reason": "The planning method is applied to frozen H-JEPA hierarchical world models.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.47561",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Using frozen H-JEPA models, SHSE achieves positive success-rate gains",
+     "reason": "The planning method is built and tested on frozen H-JEPA models.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.47654": {
+   "decision": "hold",
+   "readings": [
+    {
+     "id": "2612.47654",
+     "decision": "hold",
+     "use": null,
+     "quote": "Training-only Roll-JEPA (4x8 BPTT + dual-end action anchor)",
+     "reason": "The abstract names Roll-JEPA as a training module but does not settle whether JEPA is material to the policy.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.47654",
+     "decision": "exclude",
+     "use": null,
+     "quote": "Training-only Roll-JEPA (4x8 BPTT + dual-end action anchor)",
+     "reason": "Roll-JEPA is one training auxiliary in a larger humanoid policy.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.48468": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.48468",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "We introduce S$^2$-JEPA, an end-to-end, reconstruction-free world model",
+     "reason": "The paper introduces a slot-based JEPA world model for latent-space planning.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.48468",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
+     "reason": "The paper introduces a JEPA world model for latent-space planning.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.48619": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.48619",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Interaction contrast (IC) adds one term to an action-conditioned patch JEPA",
+     "reason": "The method modifies an action-conditioned patch JEPA so a robot can detect world changes.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.48619",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Interaction contrast (IC) adds one term to an action-conditioned patch JEPA",
+     "reason": "The method extends an action-conditioned patch JEPA for robot change detection.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.48626": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "2612.48626",
+     "decision": "exclude",
+     "use": null,
+     "quote": "combines explicit instrument masks and scene depth with latent JEPA features",
+     "reason": "Latent JEPA features are one of several inputs to a surgical world-model state representation.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.48626",
+     "decision": "exclude",
+     "use": null,
+     "quote": "combines explicit instrument masks and scene depth with latent JEPA features",
+     "reason": "Latent JEPA features are one ingredient of a hybrid surgical state, not the subject.",
+     "reader": "b"
+    }
+   ]
+  },
+  "2612.48890": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "2612.48890",
+     "decision": "include",
+     "use": "Science and engineering",
+     "quote": "Here we dissect this behaviour on jets and introduce HEP-JEPA2",
+     "reason": "The paper introduces and analyses a JEPA encoder for collider-jet physics.",
+     "reader": "a"
+    },
+    {
+     "id": "2612.48890",
+     "decision": "include",
+     "use": "Science and engineering",
+     "quote": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+     "reason": "The paper introduces and analyses a JEPA encoder for collider jets.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-21203-rs-3-rs-12244278-v1": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-21203-rs-3-rs-12244278-v1",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "A Controlled Audit of Multi-Scale Temporal Prediction and Hyperbolic JEPA on Frozen Video Features",
+     "reason": "The paper audits hyperbolic JEPA and related temporal prediction on frozen video features.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-21203-rs-3-rs-12244278-v1",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "A Controlled Audit of Multi-Scale Temporal Prediction and Hyperbolic JEPA on Frozen Video Features",
+     "reason": "The paper audits hyperbolic JEPA and related video prediction methods.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25774330": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25774330",
+     "decision": "exclude",
+     "use": null,
+     "quote": "LeWM-BB: Model Checkpoints for LeWorldModel on a Real Ball-and-Beam",
+     "reason": "The record is a release of model weights, not a paper.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25774330",
+     "decision": "exclude",
+     "use": null,
+     "quote": "LeWM-BB: Model Checkpoints for LeWorldModel on a Real Ball-and-Beam",
+     "reason": "The record is a release of model weights, not a paper.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25786043": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25786043",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "Noise Robustness of Discrete Modes in JEPA World Models",
+     "reason": "The paper studies noise robustness of discrete modes in JEPA world models.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25786043",
+     "decision": "include",
+     "use": "Theory and training",
+     "quote": "Noise Robustness of Discrete Modes in JEPA World Models",
+     "reason": "The paper studies noise robustness of Gaussian latents in JEPA world models.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25787152": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25787152",
+     "decision": "exclude",
+     "use": null,
+     "quote": "half-precision storage of pooled V-JEPA 2.1 targets",
+     "reason": "V-JEPA 2.1 targets appear only as a storage test for a general coding method.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25787152",
+     "decision": "exclude",
+     "use": null,
+     "quote": "pooled V-JEPA 2.1 targets",
+     "reason": "V-JEPA 2.1 is only a storage test for a general coding scheme.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25788706": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25788706",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Execution Timing and Error Correction across the Levels of a Hierarchical JEPA",
+     "reason": "The paper investigates why hierarchical JEPA planning can fail and how to correct it.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25788706",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Why Does Abstraction Break? Execution Timing and Error Correction across the Levels of a Hierarchical JEPA",
+     "reason": "The paper investigates planning failures in hierarchical JEPA.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25789672": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25789672",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Zero-Shot Hierarchical Control with a Compact JEPA",
+     "reason": "The paper studies zero-shot control with a compact JEPA world model.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25789672",
+     "decision": "include",
+     "use": "Robots and planning",
+     "quote": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+     "reason": "The paper studies hierarchical control with a compact JEPA agent.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-5281-zenodo-25804280": {
+   "decision": "exclude",
+   "readings": [
+    {
+     "id": "doi-10-5281-zenodo-25804280",
+     "decision": "exclude",
+     "use": null,
+     "quote": "We expect them eventually to allow JEPA-like world modeling",
+     "reason": "JEPA appears only as a hoped-for future property of a language-and-action model.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-5281-zenodo-25804280",
+     "decision": "exclude",
+     "use": null,
+     "quote": "We expect them eventually to allow JEPA-like world modeling",
+     "reason": "JEPA appears only as a future comparison for a language-and-action model.",
+     "reader": "b"
+    }
+   ]
+  },
+  "doi-10-64552-642efh97": {
+   "decision": "include",
+   "readings": [
+    {
+     "id": "doi-10-64552-642efh97",
+     "decision": "include",
+     "use": "Medicine and biology",
+     "quote": "prefetches candidate records using a Joint Embedding Predictive Architecture (JEPA)",
+     "reason": "The clinical-search method uses a JEPA to prefetch candidate records.",
+     "reader": "a"
+    },
+    {
+     "id": "doi-10-64552-642efh97",
+     "decision": "include",
+     "use": "Medicine and biology",
+     "quote": "prefetches candidate records using a Joint Embedding Predictive Architecture (JEPA)",
+     "reason": "The clinical search method uses JEPA for predictive record prefetching.",
+     "reader": "b"
+    }
+   ]
   }
  }
 }

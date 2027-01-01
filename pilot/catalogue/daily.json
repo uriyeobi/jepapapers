@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-31T03:46:02Z",
+ "searched": "2026-12-31T22:09:50Z",
  "papers": [
   {
    "id": "2612.47654",
@@ -176,6 +176,107 @@
    "found": "2026-12-31T03:46:02Z",
    "state": "added",
    "added": "2026-12-31T03:49:35Z"
+  },
+  {
+   "id": "2612.48890",
+   "version": 1,
+   "submitted": "2026-12-30",
+   "updated": "2026-12-30",
+   "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
+   "authors": [
+    "Cyrin Neeraj",
+    "Jai Bardhan",
+    "Abhiram Tilak",
+    "Subhadip Mitra"
+   ],
+   "abstract": "Self-supervised pretraining on unlabelled jets promises a single encoder for many collider tasks, trained without simulated labels. Joint-embedding predictive architectures (JEPAs) predict the representations of hidden particles from visible ones; because the targets come from the model itself, the prediction task and targets decide what the encoder learns. Here we dissect this behaviour on jets and introduce HEP-JEPA2. Starting from the HEP-JEPA task applied to single particles, we vary one choice at a time and probe what the encoder and teacher retain. We query hidden particles by momentum rank rather than position, deepen the predictor, and mask Cambridge/Aachen subtrees; for the targets, we combine each particle's input features with teacher embeddings at every depth across hidden and visible particles. Together, these changes raise the JetClass frozen linear probe from 66.3% to 80.2%. The resulting encoders save over an order of magnitude of labels and improve background rejection over training from scratch in quark/gluon tagging and in fast and full-simulation ATLAS top tagging. Fine-tuned with all labels and generator-level masses, the deepest model matches the best published supervised tagger on JetClass. On the LHC Olympics anomaly-detection benchmark, a fine-tuned encoder yields the largest signal enhancement once sufficient signal is present, while frozen features with boosted trees remain effective below that. Probing across depth shows that early blocks keep particle-level detail while deep blocks encode prong roles and jet class, illustrating how task and target design can guide label-free pretraining for collider physics. Project website: https://hep-jepa.github.io/",
+   "category": "hep-ph",
+   "comment": "50 pages, 19 figures, 30 tables. C. Neeraj, J. Bardhan and A. Tilak contributed equally. Code: https://github.com/Jai2500/hep-jepa2, model weights: https://huggingface.co/jaibrdhn/hep-jepa2",
+   "journal": "",
+   "doi": "",
+   "found": "2026-12-31T22:09:50Z",
+   "state": "added",
+   "added": "2026-12-31T22:28:40Z"
+  },
+  {
+   "id": "2612.48626",
+   "version": 1,
+   "submitted": "2026-12-30",
+   "updated": "2026-12-30",
+   "title": "Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling",
+   "authors": [
+    "Junhao Wu",
+    "Huahui Yi",
+    "Rui Wu",
+    "Guo Li",
+    "Haodong Cui",
+    "Runzhe Zhan",
+    "Hao Wu",
+    "Kun Wang",
+    "Qiankun Li",
+    "Linsey Pang",
+    "Ravid Shwartz-Ziv",
+    "Yang Liu",
+    "Yu Cheng"
+   ],
+   "abstract": "Surgical world models learn environmental dynamics to predict the consequences of surgeons' actions. Accurate surgical simulation requires precise prediction of instrument motion and tissue deformation, whereas the same scene state may admit diverse visual appearances. To reconcile these distinct modeling requirements, we propose SurgDuo, a surgical world model that decouples scene dynamics from visual appearance through deterministic state regression and conditional video sampling. A hybrid state representation combines explicit instrument masks and scene depth with latent JEPA features to capture complementary geometric and dynamic information. Through bidirectional coupling, the state and video world models co-evolve to maintain consistency between predicted states and generated observations. On clinical recordings, SurgDuo outperforms three public surgical world models across all nine metrics. Compared with its video-only backbone, it improves instrument consistency by 14% and tissue tracking by 25%, while reducing perceptual error by 13%. Across four external datasets, tissue tracking performance nearly doubles without additional training. The learned state further enables controllable generation and integration with physics engines.",
+   "category": "cs.CV",
+   "comment": "",
+   "journal": "",
+   "doi": "",
+   "found": "2026-12-31T22:09:50Z",
+   "state": "skipped"
+  },
+  {
+   "id": "2612.48619",
+   "version": 1,
+   "submitted": "2026-12-30",
+   "updated": "2026-12-30",
+   "title": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+   "authors": [
+    "Shubh Garg",
+    "Divyansh Pandey",
+    "Kapil Wanaskar",
+    "Aman Chadha",
+    "Vinija Jain",
+    "Gaytri Jena",
+    "Amit Sheth"
+   ],
+   "abstract": "World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, but a moved object and a change of daylight, dust or exposure surprise a world model alike. Prediction error says that something is different, not that the world changed. We show that, even in a linear-Gaussian model, training to predict cannot guarantee telling the two apart. In our tests, a large video world model (V-JEPA 2) finds a lighting change more surprising than a moved object once the camera has turned. What separates them is paired supervision, and a robot collects it for free. Each time it opens a drawer or moves an object, its own before/after views show what changed and where. Interaction contrast (IC) adds one term to an action-conditioned patch JEPA. It pushes apart the patches the robot changed and pulls together those it did not, without manual annotations. In held-out simulated houses, IC raises the AUC for \"did anything change while I was away?\" from 0.54 to 0.77 and beats all seven world-model baselines. On a balanced test where the new view alone carries no answer, only models that combine these pairs with an action-conditioned world model rise above chance (IC 0.64, a supervised loss on the same pairs 0.64). Choosing where to look again by IC's residual makes a robot's memory more accurate, closing 40% of the gap between random choice and an oracle. The gain carries over to an unseen simulator under darkness and dust (+0.28 AUC over DINOv3), to real kitchen videos (+0.17) and to training on 3,753 real robot episodes (+0.09). A world model's surprise is only as meaningful as the pairs it was trained to separate.",
+   "category": "cs.RO",
+   "comment": "28 pages, 5 figures, 16 tables. Submitted to ICWM 2027",
+   "journal": "",
+   "doi": "",
+   "found": "2026-12-31T22:09:50Z",
+   "state": "added",
+   "added": "2026-12-31T22:28:40Z"
+  },
+  {
+   "id": "2612.48468",
+   "version": 1,
+   "submitted": "2026-12-30",
+   "updated": "2026-12-30",
+   "title": "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
+   "authors": [
+    "Zeqiang Zhang",
+    "Zhao Yang",
+    "Julian Zeitler",
+    "Fabian Wurzberger",
+    "Maximilian Otte",
+    "Xinrui Zu",
+    "Jacob Eeuwe Kooi",
+    "Lincen Yang",
+    "Shujian Yu",
+    "Daniel Alexander Braun"
+   ],
+   "abstract": "Joint-embedding predictive architectures (JEPAs) enable effective model-predictive control in latent space without decoders, rewards, or pixel reconstruction. However, standard single-vector embeddings compress visual scenes into monolithic representations, exposing no internal spatial structure or object-level correspondence. Existing structured alternatives address this limitation by relying on pixel decoders, explicit temporal trackers, or heavy pretrained foundation models. In this work, we demonstrate that persistent slot identity can emerge purely from an ordered slot architecture coupled with a non-contrastive predictive objective, where slot index $n$ binds to the same physical entity across independently encoded frames without requiring any auxiliary machinery. We introduce S$^2$-JEPA, an end-to-end, reconstruction-free world model that represents each frame as an ordered set of keypoint slots. Trained strictly from scratch without decoders or pretrained features, S$^2$-JEPA matches its single-vector baseline (LeWM) across standard benchmarks with fewer parameters and faster planning speed. Furthermore, this keypoint formulation resolves single-vector failure modes on multi-object environments and achieves remarkable visual robustness under out-of-distribution goal recoloring, offering an efficient and structurally interpretable path for latent-space planning.",
+   "category": "cs.CV",
+   "comment": "",
+   "journal": "",
+   "doi": "",
+   "found": "2026-12-31T22:09:50Z",
+   "state": "added",
+   "added": "2026-12-31T22:28:40Z"
   }
  ]
 }

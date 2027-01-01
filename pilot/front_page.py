@@ -1,7 +1,7 @@
 """The front page: a viral claim, "I've completely solved JEPA", answered with "Solved what?"
 
-The two posts and the short answers live in claim.json, tied to an independent check.
-The papers behind each problem come from settled measured results. Front papers and short answers need an independent check.
+The two posts live in claim.json, tied to an independent check.
+The papers behind each problem come from settled measured results. The one sentence on each problem lives in questions.json. Front papers and those sentences need an independent check.
 """
 import hashlib
 import json
@@ -17,19 +17,25 @@ from layout import ISSUES, SINCE, shell, when
 from plain_text import clean_quote
 
 CLAIM = ROOT / "claim.json"
+POINT = "Point at a dot to preview its paper. Click to open it."
 # Plain-language help for the open questions.
 TERMS = [
     ("Collapse", "The encoder gives nearly the same embedding to every input, or uses only a few dimensions, so the embedding says little about the input."),
-    ("SIGReg", "A training term that pushes embeddings toward a bell-shaped distribution spread equally in every direction, to prevent collapse."),
+    ("Embedding", "The vector a model produces for an input. A JEPA predicts embeddings rather than the input itself."),
+    ("SIGReg", "A loss term that spreads embeddings toward an even, bell-shaped distribution, used to prevent collapse."),
     ("EMA teacher", "A second encoder that supplies the prediction targets. Its weights are a slowly moving average of the main encoder’s weights."),
-    ("Stop-gradient", "Training does not update the model through the target side of the loss."),
-    ("Probe", "A small model trained on frozen embeddings to test what information can be read from them. A linear probe is the simplest kind."),
+    ("Stop-gradient", "Gradients from the loss do not flow back through the target. The target encoder may still be updated as a moving average."),
+    ("Probe", "A small model trained on frozen embeddings to test what can be read from them. A linear probe is the simplest kind."),
     ("Rollout", "Predicting several steps ahead by feeding each prediction back in as the next input."),
     ("Closed-loop success", "How often an agent finishes the task when it acts, observes the result and continues."),
-    ("LeWM", "LeWorldModel, a small JEPA world model trained from pixels and used as the baseline in many planning papers."),
+    ("LeWM", "LeWorldModel, a small JEPA world model trained from pixels and used as a baseline in many planning papers."),
     ("Push-T, OGBench-Cube, TwoRoom, Reacher", "Simulated control tasks: pushing a T-shaped block, moving cubes with a robot arm, navigating between two rooms, and reaching a target with a two-joint arm."),
-    ("IntPhys and IntPhys 2", "Tests that compare physically possible and impossible videos. Guessing gives 50% when videos are compared in pairs."),
-    ("Spearman correlation", "How well two rankings agree, from −1 (opposite) through 0 (no monotonic relation) to 1 (same order)."),
+    ("Spearman correlation", "How closely two rankings agree, from −1 for the reverse order, through 0 for no consistent order, to 1 for the same order."),
+    ("Gains shrink", "The last gain is less than half the average earlier gain. When every level is a number, gains are compared per doubling."),
+    ("Add-on", "Printed before some findings. In the reading rules it means a JEPA loss or module added to another model, compared with that model without it. Some printed labels do not match that rule."),
+    ("LLM", "A large language model, trained to predict text."),
+    ("VLM", "A vision-language model, which takes images and text."),
+    ("VLA", "A vision-language-action model, which takes images and language and produces actions."),
 ]
 
 
@@ -87,61 +93,42 @@ def source_link(pid, item, papers_by_id):
     return href, paper.get("place") or "Source"
 
 
-def problem(item, q, papers_by_id):
-    """One problem: its question, a plain answer, and the front papers on each side."""
-    lanes = ""
-    for side in q["sides"]:
-        got = [e for e in q["evidence"] if e["side"] == side["id"] and e.get("front")]
-        if not got:
-            got = [e for e in q["evidence"] if e["side"] == side["id"]][:3]
-        dots = "".join(
-            f'<li><a class="fall" href="#ev-{q["id"]}-{e["paper"]}" data-title="{h(papers_by_id[e["paper"]]["title"])}" '
-            f'data-finding="{h(e["finding"])}" aria-label="{h(papers_by_id[e["paper"]]["title"])}"></a></li>' for e in got)
-        lanes += f'<div class="side-of"><ol>{dots}</ol><p>{h(side["label"])}</p></div>'
-    n = len(q["evidence"])
-    return f"""<article class="picked" id="pick-{q['id']}" aria-labelledby="ask-{q['id']}">
-<h3 id="ask-{q['id']}">{h(item['ask'])}</h3>
-<p class="answer"><b>Still open.</b> {h(item['answer'])}</p>
-<div class="sides">{lanes}</div>
-<p class="paper-note" aria-live="polite">Each dot is a paper. More dots is not a vote.</p>
-<p><a class="deeper btn main" href="#{q['id']}">Read all {n} findings →</a></p></article>"""
-
-
 def evidence(item, papers_by_id, clean):
     pid = item["paper"]
     href, label = source_link(pid, item, papers_by_id)
     return f"""<li id="ev-{{qid}}-{pid}"><details class="ev"><summary><b>{h(papers_by_id[pid]["title"])}</b><span>{h(item["finding"])}</span></summary>
 <p><b>Setting:</b> {h(item["setting"])}</p>
-<blockquote>{h(clean(item["quote"]))}</blockquote>
+<blockquote>{h(item.get("shown") or clean(item["quote"]))}</blockquote>
 <p class="fine"><a href="{h(href)}">{h(label)} ↗</a> {h(item["section"])} · <a href="papers.html?paper={pid}">In Papers</a></p></details></li>"""
 
 
-def debate(q, papers_by_id, clean, issues):
+def debate(q, papers_by_id, clean):
+    """One problem in full: the rule sentence, then every paper on each side."""
     lanes = ""
     for side in q["sides"]:
         items = [i for i in q["evidence"] if i["side"] == side["id"]]
-        lane = f'{q["id"]}-{side["id"]}'
+        lane = f'lane-{q["id"]}-{side["id"]}'
         dots = "".join(
             f'<li><button type="button" class="dot" data-show="ev-{q["id"]}-{i["paper"]}" '
+            f'data-title="{h(papers_by_id[i["paper"]]["title"])}" data-finding="{h(i["finding"])}" '
             f'aria-label="{h(papers_by_id[i["paper"]]["title"])}"></button></li>' for i in items)
         rows = "".join(evidence(i, papers_by_id, clean).replace("{qid}", q["id"]) for i in items)
-        body = f'<ul class="lane-papers" id="lane-{lane}">{rows}</ul>' if rows else '<p class="fine">Nothing on this side has cleared review yet.</p>'
-        lanes += f"""<section class="lane" data-side="{h(side["id"])}">
-<ol class="dots enhanced">{dots}</ol>
-<h3><button type="button" class="lane-name" aria-expanded="true" aria-controls="lane-{lane}">{h(side["label"])}</button></h3>
-{body}</section>"""
-    issue = issues + "?" + urlencode({
-        "title": f'Open question: {q["short"]}',
-        "body": f'Question: {q["question"]}\n\nPaper (arXiv ID):\n\nWhat it shows, with the relevant passage:\n',
-    }, quote_via=quote)
+        n = len(items)
+        # One paper is already the whole side, so only a longer side needs a full-list button.
+        button = (f'<p class="lane-tools enhanced"><button type="button" class="btn show-all" aria-expanded="false" '
+                  f'aria-controls="{lane}" data-all="Show all {n} papers">Show all {n} papers</button></p>') if n > 1 else ""
+        papers = (f'{button}<ol class="dots enhanced">{dots}</ol><ul class="lane-papers" id="{lane}">{rows}</ul>' if n
+                  else '<p class="fine">Nothing on this side has cleared review yet.</p>')
+        # A long side beside two others gets more width, so its dots and the preview fit on one screen.
+        lanes += f"""<section class="lane{" long" if n > 60 and len(q["sides"]) > 2 else ""}" data-side="{h(side["id"])}">
+<h4 class="lane-name">{h(side["label"])}</h4>
+{papers}</section>"""
+    answer = f'<p class="answer">{h(q["answer"])}</p>' if q.get("answer") else ""
     return f"""<article class="debate" id="{q['id']}" tabindex="-1" aria-labelledby="{q['id']}-title">
-<p class="enhanced"><a class="back btn" href="#problems">← All problems</a></p>
-<h2 id="{q['id']}-title">{h(q['question'])}</h2>
-<p class="fine">Each dot is a paper. More dots is not a vote.</p>
+<h3 id="{q['id']}-title">{h(q['question'])}</h3>
+{answer}
 <div class="lanes">{lanes}</div>
-<details class="more"><summary>Where this stands, and what would settle it</summary>
-<p>{h(q['why'])}</p><p>{h(q['standing'])}</p><p><b>What would settle it:</b> {h(q['settle'])}</p>
-<p class="fine"><a href="{h(issue)}">Something missing? ↗</a></p></details>
+<div class="finding enhanced"><p class="peek">{POINT}</p><div class="opened" tabindex="-1" hidden></div></div>
 </article>"""
 
 
@@ -160,19 +147,16 @@ def guess_game(deck, papers_by_id):
     links = "".join(f'<a href="index.html?card={h(c["id"])}">{h(c["id"])}</a>' for c in deck)
     return f"""<section id="guess" class="enhanced" tabindex="-1" aria-labelledby="guess-title"><div class="wide">
 <h2 id="guess-title">Guess, then see the paper</h2>
-<p class="fine">One real experiment. Guess the result, then see the number, the quote and the paper. The draw is random. The facts are not.</p>
+<p class="fine">One real experiment. Guess the result.</p>
 <article id="guess-card" hidden>
 <p class="fine" id="guess-problem"></p>
-<p id="guess-setup"></p>
-<p id="guess-ask"><b></b></p>
+<p id="guess-setup"><span id="guess-setup-text"></span> <b id="guess-ask"></b></p>
 <div id="guess-choices" role="group" aria-labelledby="guess-ask"></div>
 <div id="guess-reveal" hidden>
-<p id="guess-verdict" role="status"></p>
-<p id="guess-result"></p>
+<p id="guess-answer" role="status"><b id="guess-verdict"></b> <span id="guess-result"></span></p>
 <p class="fine" id="guess-caveat"></p>
-<blockquote id="guess-quote"></blockquote>
-<p class="fine" id="guess-source"></p>
-<p><button type="button" class="btn main" id="guess-next">Try another</button> <a id="guess-share" href="index.html">Link to this card</a></p>
+<details id="guess-quote"><summary>Quote from the paper</summary><blockquote></blockquote></details>
+<p id="guess-actions"><span class="fine" id="guess-source"></span> <button type="button" class="btn main" id="guess-next">Try another</button> <a id="guess-share" href="index.html">Link to this card</a></p>
 </div></article>
 <p class="fine guess-links">{links}</p>
 <script type="application/json" id="guess-data">{data}</script>
@@ -181,20 +165,26 @@ def guess_game(deck, papers_by_id):
 
 def body(claim, questions, papers_by_id, clean, issues, terms, news=(), deck=(), views=None, visit=""):
     by_id = {q["id"]: q for q in questions}
-    shown = [(p, by_id[p["id"]]) for p in claim["problems"] if p["id"] in by_id]
-    more = [q for q in questions if q["id"] not in {p["id"] for p in claim["problems"]}]
-    words = "".join(f'<button type="button" class="word" data-pick="{p["id"]}" aria-pressed="{str(not i).lower()}" '
-                    f'aria-controls="pick-{p["id"]}">{h(p["word"])}?</button>' for i, (p, _) in enumerate(shown))
-    answers = "".join(problem(p, q, papers_by_id) for p, q in shown)
-    more = '<p class="also">Also disputed: ' + "".join(f'<a href="#{q["id"]}">{h(q["short"])}</a>' for q in more) + "</p>" if more else ""
+    said = {p["id"]: p for p in claim["problems"]}
+    # Problems named on this page come first; any newer question joins the end of the list.
+    # The list itself is ordered by how many papers each problem shows. A tie keeps that earlier order.
+    shown = [by_id[pid] for pid in said if pid in by_id] + [q for q in questions if q["id"] not in said]
+    shown.sort(key=lambda q: -len(q["evidence"]))
+    words = "".join(f'<button type="button" class="word" data-pick="{q["id"]}" aria-pressed="{str(not i).lower()}" '
+                    f'aria-controls="{q["id"]}">{h(said.get(q["id"], {}).get("word", q["short"]))}</button>'
+                    for i, q in enumerate(shown))
+    answers = "".join(debate(q, papers_by_id, clean) for q in shown)
+    glossary = "".join(f"<div><dt>{h(name)}</dt><dd>{h(text)}</dd></div>" for name, text in terms)
+    issue = issues + "?" + urlencode({
+        "title": "Open question: a missing paper",
+        "body": "Question:\n\nPaper (arXiv ID):\n\nWhat it shows, with the relevant passage:\n",
+    }, quote_via=quote)
     problems = f"""<section id="problems" tabindex="-1" aria-labelledby="problems-title"><div class="wide">
 <h2 id="problems-title">Pick a problem</h2>
 <div class="pick"><div class="words enhanced" role="group" aria-labelledby="problems-title">{words}</div>
-<div class="views">{answers}</div></div>{more}</div></section>""" if shown else ""
-    debates = "".join(debate(q, papers_by_id, clean, issues) for q in questions)
-    glossary = "".join(f"<div><dt>{h(name)}</dt><dd>{h(text)}</dd></div>" for name, text in terms)
-    debates = f"""<section id="debates" aria-label="Where papers disagree"><div class="wide">{debates}
-<details class="more" id="terms"><summary>Words used here</summary><dl class="facts">{glossary}</dl></details></div></section>""" if debates else ""
+<div class="views">{answers}
+<details class="more" id="terms"><summary>Words used here</summary><dl class="facts">{glossary}</dl></details>
+<p class="fine missing"><a href="{h(issue)}">Something missing? ↗</a></p></div></div></div></section>""" if shown else ""
     return f"""<div id="front">
 <section id="claim" aria-labelledby="claim-title"><div class="wide">
 {SINCE + visit if visit else ""}<div class="posts">{post("post", claim["post"], claim["post"]["lines"], views)}
@@ -208,8 +198,7 @@ def body(claim, questions, papers_by_id, clean, issues, terms, news=(), deck=(),
 <a class="go" href="papers.html"><b>Search {len(papers_by_id):,} papers</b><span>Everything we found on JEPA</span></a>
 <a class="go" href="news.html"><b>Latest</b><span>What people are saying about JEPA</span></a>
 </div></section>
-</div>
-{debates}"""
+</div>"""
 
 
 def page(claim, questions, papers_by_id, news=(), deck=None, views=None, visit=""):

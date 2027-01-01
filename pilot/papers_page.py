@@ -23,7 +23,8 @@ def author(name):
 
 def links(p):
     pdf = f'<a href="{h(p["pdf"])}">PDF ↗</a>' if p["pdf"] else ""
-    return f'<a href="{h(p["source"])}">{h(p["place"])} ↗</a>{pdf}'
+    code = f'<a href="{h(p["code"])}">Code ↗</a>' if p.get("code") else ""
+    return f'<a href="{h(p["source"])}">{h(p["place"])} ↗</a>{pdf}{code}'
 
 
 def modality_label_order(papers):
@@ -139,7 +140,7 @@ def payload(papers, guide, data):
                      "question": p.get("question", ""), "bullets": p.get("bullets") or [],
                      "abstract": p["abstract"], "tags": tags(p, modality_rank),
                      "added": p.get("added", ""), **({"recent": True} if p.get("recent") else {}),
-                     "note": note, "links": links(p), "card": bool(p.get("question"))})
+                     "note": note, "links": links(p), "code": p.get("code", ""), "card": bool(p.get("question"))})
     return {"week": week_start(data), "colors": COLORS, "diamond": NO_DATA, "papers": rows}
 
 
@@ -187,7 +188,8 @@ def home_questions(questions):
     else:
         rows = "".join(
             f'<li><a href="index.html#{q["id"]}">{h(q["question"])}</a>'
-            f'<span class="fine">{paper_count(q)}</span></li>' for q in questions)
+            f'<span class="fine">{paper_count(q)}</span></li>'
+            for q in sorted(questions, key=lambda q: -len(q["evidence"])))
         body = f'<ul class="qstrip">{rows}</ul>'
     return f"""<section id="open-questions" aria-labelledby="open-questions-title">
 <div class="section-head"><h2 id="open-questions-title">Where papers disagree</h2></div>
@@ -200,18 +202,10 @@ def papers_page(every, data, questions=()):
         return shell("Papers", "<h1>JEPA papers</h1><p>No papers have cleared screening yet.</p>", page="papers")
     papers = list(every)
     latest = max(p["submitted"] for p in papers)
-    year = latest[:4]
-    recent = sum(p["submitted"].startswith(year) for p in papers)
     values = lambda key: chart_group_order(papers, key)
     # Same multi-label set and size order as the main-plot legend.
     modalities = [m for m in modality_label_order(every) if m in COLORS["modality"] and m != "Action"]
     tabs = "".join(f'<button type="button" class="btn" data-group="{k}" aria-pressed="false">{label}</button>' for k, label in GROUPS)
-    months = Counter(p["submitted"][:7] for p in papers)
-    week = week_start(data)
-    fresh = sum(bool(p.get("recent")) and p["added"][:10] >= week for p in papers) if week else 0
-    fresh = (f'<p id="this-week"><a href="papers.html?added={week}">{fresh} {"paper" if fresh == 1 else "papers"} added this week</a></p>'
-             if fresh else "")
-    rows = "".join(f'<tr><th scope="row">{m}</th><td>{n}</td></tr>' for m, n in sorted(months.items(), reverse=True))
     plain = "".join(
         f'<li id="p-{p["id"]}"><a href="?paper={p["id"]}">{h(p["title"])}</a>'
         + (f'<p>{h(p["question"])}</p>' if p.get("question") else "")
@@ -220,15 +214,13 @@ def papers_page(every, data, questions=()):
 <div class="tools enhanced"><div class="tabs" role="group" aria-label="Group papers by"><span>Group by</span><div class="switches">{tabs}</div></div>
 <button type="button" class="btn" id="replay">Replay ↻</button></div>
 <div class="stage"><div class="headline"><div class="title-row"><h1 id="headline"><span id="total">{len(papers)}</span> JEPA papers</h1>{follow("papers.xml")}</div>
-<p id="story">{recent} of them, {recent / len(papers):.0%}, appeared in {year}.</p>{fresh}</div>
-<div id="plot" class="enhanced"><canvas id="dots" role="img" aria-label="Papers per month, one dot per paper. The table below has the same numbers."></canvas><div id="tip" hidden></div></div>
+<p id="story" hidden></p><p id="month-back" hidden><button type="button" class="btn" id="all-months">All months</button></p></div>
+<div id="plot" class="enhanced"><canvas id="dots" role="img" aria-label="Papers per month, one dot per paper."></canvas><div id="tip" hidden></div></div>
 <div id="months" class="enhanced" role="toolbar" aria-label="Filter by month. Use the arrow keys to move."></div>
 <div id="years" class="enhanced" aria-hidden="true"></div></div>
 <div id="legend" class="enhanced" role="group" aria-label="Filter by group"></div>
 <div class="minis" hidden>{minis(papers)}</div>
-<p class="fine caption">Each dot is one paper, placed by the month it first appeared. {found_line(data)}, so {date.fromisoformat(latest).strftime("%B")} is incomplete. <a href="methods.html">How papers are counted</a></p>
-<details id="numbers"><summary>Show the numbers as a table</summary><div class="table" tabindex="0" role="region" aria-label="Papers per month"><table>
-<thead><tr><th scope="col">Month</th><th scope="col">Papers</th></tr></thead><tbody>{rows}</tbody></table></div></details></section>
+<p class="fine caption">Each dot is one paper, placed by the month it first appeared. {found_line(data)}, so {date.fromisoformat(latest).strftime("%B")} is incomplete. <a href="methods.html">How papers are counted</a></p></section>
 <section id="papers" tabindex="-1" aria-labelledby="catalogue">
 <div class="discovery enhanced" id="discovery">
 <label class="search"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>

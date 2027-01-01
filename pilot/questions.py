@@ -16,12 +16,13 @@ import sys
 from pathlib import Path
 
 from evidence import FULLTEXT, ROOT, read, require, squash
+from plain_text import only_drops_repeats
 
 RUBRIC = "jepa-questions/1"
 PRODUCER = "open-questions drafting agents"
 MIN_PAPERS, MIN_SIDES = 6, 2
 SUMMARY_FIELDS = ("question", "short", "why", "standing", "settle")
-WORDS = {"why": 45, "standing": 85, "settle": 80, "finding": 40, "setting": 25}
+WORDS = {"answer": 25, "why": 45, "standing": 85, "settle": 80, "finding": 40, "setting": 25}
 ITEM_FIELDS = ("paper", "side", "finding", "setting", "quote", "section")
 REFERENCES = re.compile(r"^\s*(?:\d+\.?\s*)?(?:references|bibliography)\s*$", re.I | re.M)
 PAGE = re.compile(r"\[\[page \d+\]\]")
@@ -75,6 +76,7 @@ def check_item(item, papers, where, texts=text_of):
     check_length(item, ("finding", "setting"), f"{where}/{pid}")
     require(pid in papers, f"{where}: {pid} is not an included paper")
     require(20 <= len(item["quote"]) <= 420, f"{where}: {pid} quote must be 20 to 420 characters")
+    require("shown" not in item or only_drops_repeats(item["shown"], item["quote"]), f"{where}: {pid} shown quote changes the words")
     quote = squash(item["quote"])
     if quote in squash(papers[pid]["abstract"]):
         return True
@@ -91,7 +93,7 @@ def check_question(q, papers, texts=text_of):
     require(re.fullmatch(r"[a-z][a-z-]{2,30}", qid), f"{qid}: bad ID")
     for field in SUMMARY_FIELDS:
         require(q.get(field, "").strip(), f"{qid}: missing {field}")
-    check_length(q, ("why", "standing", "settle"), qid)
+    check_length(q, ("why", "standing", "settle", *(["answer"] if "answer" in q else [])), qid)
     require(len(q["question"]) <= 90 and len(q["short"]) <= 40, f"{qid}: question or short label too long")
     sides = {s["id"]: s["label"] for s in q["sides"]}
     require(2 <= len(sides) == len(q["sides"]) <= 4, f"{qid}: needs two to four distinct sides")
@@ -119,7 +121,7 @@ def item_digest(q, item, papers):
 
 def summary_digest(q, cleared, papers):
     """The summary review also covers which evidence was cleared, so losing a paper reopens it."""
-    return _hash([RUBRIC, PRODUCER, {f: q[f] for f in SUMMARY_FIELDS}, q["sides"],
+    return _hash([RUBRIC, PRODUCER, {f: q[f] for f in (*SUMMARY_FIELDS, "answer") if f in q}, q["sides"],
                   sorted(item_digest(q, i, papers) for i in cleared)])
 
 

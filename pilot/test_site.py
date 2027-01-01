@@ -24,7 +24,7 @@ from build_site import build
 from evidence import ROOT, CARD_VERSIONS, approved, approved_cards, read
 from layout import ADDRESS, NAV_PAGES
 from papers_page import COLORS, chart_group_order, modality_label_order, papers_page
-from plain_text import clean_quote, detex
+from plain_text import clean_quote, detex, only_drops_repeats
 from questions import approved_questions
 
 
@@ -71,10 +71,10 @@ class SiteTests(unittest.TestCase):
         shown = self.papers
         self.assertIsNone(self.papers_page.select_one("#self"))
         self.assertNotIn("Self-posted", self.papers_page.get_text())
-        months = Counter(p["date"][:7] for p in shown)
-        table = {r.th.text: int(r.td.text) for r in self.papers_page.select("#numbers tbody tr")}
-        self.assertEqual(table, months)
+        self.assertIsNone(self.papers_page.select_one("#numbers"))
+        self.assertNotIn("Show the numbers as a table", self.papers_page.get_text())
         self.assertEqual(int(self.papers_page.select_one("#total").text), len(shown))
+        self.assertEqual(sum(Counter(p["date"][:7] for p in shown).values()), len(shown))
         for key, colors in COLORS.items():
             self.assertTrue({p["g"][key] for p in self.papers} <= set(colors), key)
         self.assertNotIn("Mixed", COLORS["modality"])
@@ -245,6 +245,30 @@ class SiteTests(unittest.TestCase):
         self.assertIsNotNone(self.papers_page.select_one("#discovery"))
         self.assertEqual([b["data-group"] for b in self.papers_page.select("[data-group]")], ["use", "modality", "published"])
 
+    def test_code_links_are_repository_addresses(self):
+        import code_links
+        saved = code_links.load()
+        hosts = set(code_links.HOSTS)
+        shown = 0
+        for paper in self.papers:
+            link = BeautifulSoup(paper["links"], "html.parser")
+            code = [a["href"] for a in link.select("a") if a.get_text() == "Code ↗"]
+            if not paper.get("code"):
+                self.assertEqual(code, [], paper["id"])
+                continue
+            shown += 1
+            self.assertEqual(code, [paper["code"]], paper["id"])
+            tidy = code_links.tidy(paper["code"])
+            self.assertEqual(tidy, paper["code"], paper["id"])
+            self.assertIn(paper["code"].split("/")[2], hosts)
+            self.assertNotIn(paper["id"], saved.get("block", []))
+        self.assertGreater(shown, 100)
+        self.assertEqual(code_links.tidy("https://github.com/RoboOpus/ACG-WAM.Website"),
+                         "https://github.com/RoboOpus/ACG-WAM")
+        self.assertEqual(code_links.from_record({"abstract": "Code: https://github.com/a/one and https://github.com/b/two"}), "")
+        self.assertIn("https://github.com/vladisai/JEPA_SSL_NeurIPS_2022",
+                      next(p["links"] for p in self.papers if p["id"] == "2211.10831"))
+
     def test_links_between_pages(self):
         ids = {p["id"] for p in self.papers}
         for path in self.out.rglob("*.html"):
@@ -307,7 +331,7 @@ class SiteTests(unittest.TestCase):
                          ["boom", "papers", "open-questions"])
         self.assertIsNotNone(self.papers_page.select_one("#papers > #discovery #q"))
         self.assertEqual([s["id"] for s in self.front.select("main section[id]:not(.lane)")],
-                         ["claim", "problems", "guess", *(["week"] if self.front.select_one("#week") else []), "next", "debates"])
+                         ["claim", "problems", "guess", *(["week"] if self.front.select_one("#week") else []), "next"])
         # Search still uses the reviewed guide aliases.
         self.assertTrue(any(p["extra"] for p in self.papers))
         # Old homepage links to a paper are sent on, before the page draws.
@@ -323,52 +347,77 @@ class SiteTests(unittest.TestCase):
 
     def test_disagreements_show_only_cleared_questions_and_evidence(self):
         views = {v["id"]: v for v in self.front.select("article.debate")}
-        self.assertEqual(list(views), [q["id"] for q in self.cleared])
+        self.assertEqual(sorted(views), sorted(q["id"] for q in self.cleared))
         self.assertTrue(views)
         for q in read(ROOT / "questions.json"):
             if q["id"] not in views:
                 self.assertNotIn(q["question"], self.front.get_text())
         # Every view is reachable from the front page.
-        links = self.front.select("#problems .deeper, #problems .also a")
-        self.assertEqual(sorted(a["href"].split("#")[1] for a in links), sorted(views))
+        self.assertEqual([w["data-pick"] for w in self.front.select("#problems .word")], list(views))
         for q in self.cleared:
             view = views[q["id"]]
             with self.subTest(question=q["id"]):
-                for field in ("question", "why", "standing", "settle"):
-                    self.assertIn(q[field], view.get_text())
-                self.assertIn("not a vote", view.get_text())
+                self.assertEqual(view.select_one(".answer").get_text(), q["answer"])
+                self.assertNotIn("Still open.", view.get_text())
+                self.assertIn(q["question"], view.get_text())
+                for field in ("why", "standing", "settle"):
+                    self.assertNotIn(q[field], view.get_text())
+                self.assertNotIn("not a vote", view.get_text())
+                self.assertIsNone(view.select_one("details.more"))
+                self.assertNotIn("Each dot is a paper", view.get_text())
                 self.assertEqual([l["data-side"] for l in view.select(".lane")], [s["id"] for s in q["sides"]])
                 self.assertEqual(len(view.select(".ev")), len(q["evidence"]))
                 self.assertEqual(len(view.select(".dot")), len(q["evidence"]))
+                self.assertTrue(view.select_one(".finding.enhanced .opened").has_attr("hidden"))
+                for side, lane in zip(q["sides"], view.select(".lane")):
+                    n = sum(i["side"] == side["id"] for i in q["evidence"])
+                    button = lane.select_one(".show-all")
+                    if n > 1:
+                        self.assertEqual(button.get_text(), f"Show all {n} papers")
+                        self.assertEqual(button["data-all"], f"Show all {n} papers")
+                        self.assertIn("enhanced", button.find_parent(class_="lane-tools")["class"])
+                    else:
+                        self.assertIsNone(button)
+                    self.assertEqual(len(lane.select(".dot")), n)
+                    if not n:
+                        self.assertIn("Nothing on this side has cleared review yet.", lane.get_text())
                 for i in q["evidence"]:
                     row = view.select_one(f'[id="ev-{q["id"]}-{i["paper"]}"]')
                     self.assertEqual(row.find_parent(class_="lane")["data-side"], i["side"])
-                    self.assertIsNotNone(view.select_one(f'.dot[data-show="{row["id"]}"]'))
+                    dot = view.select_one(f'.dot[data-show="{row["id"]}"]')
+                    self.assertIsNotNone(dot)
+                    self.assertEqual(dot["data-finding"], i["finding"])
                     self.assertIsNotNone(row.find("a", href=f"papers.html?paper={i['paper']}"))
                     href, _ = front_page.source_link(i["paper"], i, {p["id"]: p for p in self.papers})
                     self.assertIsNotNone(row.find("a", href=href))
-                    self.assertEqual(row.blockquote.text, clean_quote(i["quote"]))
+                    self.assertEqual(row.blockquote.text, i.get("shown") or clean_quote(i["quote"]))
                     for field in ("finding", "setting", "section"):
                         self.assertIn(i[field], row.get_text())
-                missing = urlsplit(view.select_one('a[href*="issues/new"]')["href"])
-                self.assertEqual(missing.path, "/uriyeobi/jepaandbeyond/issues/new")
-                query = parse_qs(missing.query)
-                self.assertIn(q["short"], query["title"][0])
-                self.assertIn(q["question"], query["body"][0])
+                self.assertIsNone(view.select_one('a[href*="issues/new"]'))
+        missing = self.front.select('#problems a[href*="issues/new"]')
+        self.assertEqual(len(missing), 1)
+        link = urlsplit(missing[0]["href"])
+        self.assertEqual(link.path, "/uriyeobi/jepaandbeyond/issues/new")
+        self.assertIn("missing paper", parse_qs(link.query)["title"][0])
+        terms = self.front.select_one("#terms")
+        self.assertEqual(terms.find_next_sibling("p").select_one("a")["href"], missing[0]["href"])
+        for word in ("Embedding", "Gains shrink", "Add-on", "LLM", "VLM", "VLA"):
+            self.assertIn(word, terms.get_text())
 
     def test_new_questions_join_the_row_and_none_leaves_no_gap(self):
         by_id = {p["id"]: p for p in self.reviewed + self.papers}
         added = dict(self.cleared[0], id="made-up", short="Made-up question")
         page = BeautifulSoup(front_page.page(self.claim, [*self.cleared, added], by_id), "html.parser")
-        self.assertEqual(page.select(".also a")[-1]["href"], "#made-up")
+        self.assertIn("made-up", [w["data-pick"] for w in page.select(".word")])
+        self.assertIsNotNone(page.select_one("article#made-up"))
         empty = BeautifulSoup(front_page.page(self.claim, [], {}), "html.parser")
-        self.assertFalse(empty.select("#problems, #debates"))
+        self.assertFalse(empty.select("#problems, .debate"))
         self.assertIsNotNone(empty.select_one("#claim"))
 
     def test_guess_cards_have_a_source_and_one_correct_answer(self):
         import guesses
         deck = guesses.check()
-        self.assertEqual(len(deck), 12)
+        self.assertEqual(len(deck), 10)
         self.assertEqual({c["problem"] for c in deck}, set(guesses.PROBLEMS))
         data = json.loads(self.front.select_one("#guess-data").string)
         self.assertEqual([c["id"] for c in data], [c["id"] for c in deck])
@@ -419,8 +468,12 @@ class SiteTests(unittest.TestCase):
         # The page is about JEPA, not the author of the post, and gives no verdict on him.
         self.assertIsNone(self.front.select_one("#so-far"))
         self.assertIn("have not tested the method behind the claim", self.methods.get_text())
+        # Papers may use these words about their own data; the site may not use them about him.
+        ours = soup(self.out / "index.html").select_one("#front")
+        for papers in ours.select(".lane-papers"):
+            papers.decompose()
         for word in ("fraud", "debunk", "fake", "liar", "false"):
-            self.assertNotIn(word, text(self.front.select_one("#front")).lower())
+            self.assertNotIn(word, text(ours).lower())
 
     def test_counts_are_cut_the_way_x_cuts_them(self):
         for n, short in ((999, "999"), (1_000, "1K"), (36_364, "36.3K"), (788_340, "788K"), (999_999, "999K"), (12_925_135, "12.9M")):
@@ -428,18 +481,25 @@ class SiteTests(unittest.TestCase):
 
     def test_front_page_problems_show_every_reviewed_paper(self):
         cleared = {q["id"]: q for q in self.cleared}
-        self.assertEqual([w["data-pick"] for w in self.front.select(".word")], [p["id"] for p in self.claim["problems"]])
-        for p in self.claim["problems"]:
-            view, q = self.front.select_one(f"#pick-{p['id']}"), cleared[p["id"]]
-            self.assertIn(p["answer"], view.get_text())
-            for side, got in zip(q["sides"], view.select(".side-of")):
-                self.assertEqual(got.p.text, side["label"])
-                front = [e for e in q["evidence"] if e["side"] == side["id"] and e.get("front")]
-                if not front:
-                    front = [e for e in q["evidence"] if e["side"] == side["id"]][:3]
-                self.assertEqual([a["href"] for a in got.select(".fall")],
-                                 [f"#ev-{q['id']}-{e['paper']}" for e in front])
-            self.assertEqual(view.select_one(".deeper")["href"], f"#{q['id']}")
+        said = {p["id"]: p for p in self.claim["problems"]}
+        # A problem the claim names but no question covers, such as the old Physics one, gets no button.
+        order = [pid for pid in said if pid in cleared] + [q for q in cleared if q not in said]
+        order.sort(key=lambda pid: -len(cleared[pid]["evidence"]))
+        self.assertEqual([w["data-pick"] for w in self.front.select(".word")], order)
+        self.assertEqual([w.text for w in self.front.select(".word")],
+                         [said.get(pid, cleared[pid]).get("word", cleared[pid]["short"]) for pid in order])
+        self.assertFalse(any(w.text.endswith("?") for w in self.front.select(".word")))
+        for page in (self.front, self.papers_page, self.methods):
+            self.assertFalse(page.select('#physics, [data-pick="physics"], a[href$="#physics"]'))
+        for p in self.papers:
+            self.assertNotIn("#physics", p["note"])
+        for pid in order:
+            view, q = self.front.select_one(f"#problems article[id='{pid}']"), cleared[pid]
+            self.assertEqual(view.select_one(".answer").get_text(), q["answer"])
+            for side, got in zip(q["sides"], view.select(".lane")):
+                self.assertEqual(got.h4.text, side["label"])
+                self.assertEqual([d["data-show"] for d in got.select(".dot")],
+                                 [f"ev-{q['id']}-{e['paper']}" for e in q["evidence"] if e["side"] == side["id"]])
 
     def test_changed_front_page_wording_needs_a_new_check(self):
         c = self.claim
@@ -450,13 +510,14 @@ class SiteTests(unittest.TestCase):
         self.assertNotEqual(front_page.revision(edited), front_page.revision(c))
 
     def test_disagreements_read_as_a_list_without_javascript(self):
-        self.assertFalse(self.front.select("article.debate[hidden], .lane-papers[hidden], .picked[hidden]"))
+        self.assertFalse(self.front.select("article.debate[hidden], .lane-papers[hidden]"))
 
     def test_papers_previews_all_questions_as_one_line_links(self):
         section = self.papers_page.select_one("#open-questions")
+        ordered = sorted(self.cleared, key=lambda q: -len(q["evidence"]))
         self.assertEqual([a["href"] for a in section.select(".qstrip a")],
-                         [f"index.html#{q['id']}" for q in self.cleared])
-        for q, item in zip(self.cleared, section.select(".qstrip li")):
+                         [f"index.html#{q['id']}" for q in ordered])
+        for q, item in zip(ordered, section.select(".qstrip li")):
             self.assertNotIn(q["why"], item.text)
             self.assertIn(f"{len(q['evidence'])} papers", item.text)
         since = self.papers_page.select_one("#papers > #since")
@@ -484,8 +545,53 @@ class SiteTests(unittest.TestCase):
             r"(p<0.01p<0.01)": "(p<0.01)", r"r=−0.010r=-0.010.": "r=-0.010.", r"R2=0.00R^{2}=0.00": "R²=0.00",
             r"by 30×30\times,": "by 30×,", r"32%32\% and 4.44.4 pp": "32% and 4.4 pp", r"wcotw_{\text{cot}}": "w_cot",
             "22 million (VM22M) in 2020": "22 million (VM22M) in 2020",
+            r"from 17.217.2–18.718.7 to 1.5×1.5\times fewer": "from 17.2–18.7 to 1.5× fewer",
+            r"(57.5→77.557.5\rightarrow 77.5)": "(57.5→77.5)", r"0.0025±0.00030.0025\pm 0.0003": "0.0025±0.0003",
+            r"p=1.3×10−13p=1.3\times 10^{-13}.": "p=1.3×10⁻¹³.", r"Day→\toNight": "Day→Night",
         }.items():
             self.assertEqual(clean_quote(raw), shown)
+        # Whole numbers need a hand-checked version, which may only drop repeats.
+        self.assertTrue(only_drops_repeats("43 seconds with JEPA", "4343 seconds with JEPA"))
+        for changed in ("44 seconds with JEPA", "43 seconds with MAE", "43 seconds"):
+            self.assertFalse(only_drops_repeats(changed, "4343 seconds with JEPA"))
+        quotes = {}
+        for q in read(ROOT / "questions.json"):
+            for i in q["evidence"]:
+                quotes.setdefault((q["id"], i["paper"]), []).append(i)
+        for key, text in {
+            ("collapse", "2608.12939"): "33.3%",
+            ("collapse", "2607.03558"): "34.2%",
+            ("collapse", "2607.00514"): "λ=0)",
+            ("collapse", "2606.01372"): "similarity 1;",
+            ("collapse", "2606.01443"): "across 5",
+            ("collapse", "2608.07409"): "rank 3,",
+            ("collapse", "2610.06805"): "between 1 and 14 out of 384",
+            ("collapse", "2608.18746"): "−30× to",
+            ("reconstruction", "2607.11064"): "47.6%→59.3%",
+            ("reconstruction", "2608.27395"): "43.6%",
+            ("reconstruction", "2607.22351"): "1K/5K/10K/63K",
+            ("reconstruction", "2612.14476"): "−13.45\xa0dB",
+            ("scale", "2606.30068"): "from 16 to 1024",
+            ("scale", "2607.27017"): "from 4M to 56M",
+            ("scale", "2612.22573"): "85\u200bk panoramas",
+            ("language", "2606.20627"): "+44.4%",
+            ("language", "2611.30516"): "Pretrained on 15 tasks",
+            ("language", "2610.09940"): "72.7%",
+            ("language", "2612.04116"): "59.75%",
+            ("language", "2612.01242"): "1,059–2,314×",
+            ("language", "2612.28897"): "29 evaluations",
+            ("language", "2612.14476"): "−13.45\xa0dB",
+            ("compute", "2506.16216"): "saves 3 dB",
+            ("compute", "2609.13845"): "factor of 2250.",
+            ("compute", "2610.26780"): "100 real-video",
+            ("compute", "2612.20446"): "1210 parameters",
+            ("compute", "2608.28216"): "20 queries",
+        }.items():
+            item = next(i for i in quotes[key] if text in i.get("shown", ""))
+            self.assertIn(text, item["shown"], key)
+            self.assertTrue(only_drops_repeats(item["shown"], item["quote"]), key)
+            self.assertNotIn("1515", item["shown"])
+            self.assertNotIn("33.3%33.3", item["shown"])
 
     def test_methods_and_noscript(self):
         self.assertIn("How this was made", self.methods.select_one("h1").get_text())
@@ -520,7 +626,7 @@ class SiteTests(unittest.TestCase):
         waiting += sum(not ok(full.get(i, {})) and not ok(settled.get(i, {})) for i in daily_ids())
         self.assertIn(f"The other {waiting} have not been labelled yet, so they are counted under Other", self.methods.get_text())
         self.assertNotIn("Not labeled yet", (self.out / "papers.html").read_text(encoding="utf-8"))
-        self.assertEqual(len(added), 272)
+        self.assertEqual(len(added), 274)
         self.assertFalse(any(p["where"] == "Self-posted" for p in added))
         self.assertNotIn("Other uses", {p["g"]["use"] for p in self.papers})
         self.assertNotIn("Readers disagreed", {p["g"]["use"] for p in self.papers})

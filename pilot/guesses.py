@@ -10,7 +10,7 @@ from evidence import ROOT, read, require, squash
 from questions import records, text_of
 
 GUESSES = ROOT / "guesses.json"
-PROBLEMS = ("collapse", "physics", "prediction-error", "reconstruction", "scale", "language")
+PROBLEMS = ("collapse", "prediction-error", "reconstruction", "scale", "language")
 SEEN_KEY = "jepa-guess-seen"
 
 
@@ -26,7 +26,7 @@ def check(deck=None, papers=None, texts=text_of):
     """Every card has a source, one correct answer, and a quote that is in the paper."""
     deck = cards() if deck is None else deck
     papers = records() if papers is None else papers
-    require(len(deck) == 12, f"need 12 cards, got {len(deck)}")
+    require(len(deck) == 2 * len(PROBLEMS), f"need {2 * len(PROBLEMS)} cards, got {len(deck)}")
     ids, by_problem = [], {p: 0 for p in PROBLEMS}
     answers = []
     for card in deck:

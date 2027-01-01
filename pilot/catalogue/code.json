@@ -1,0 +1,625 @@
+{
+  "found": {
+    "2404.08471": {
+      "url": "https://github.com/facebookresearch/jepa",
+      "quote": "Code: https://github.com/facebookresearch/jepa"
+    },
+    "2404.16432": {
+      "url": "https://github.com/Ayumu-J-S/Point-JEPA",
+      "quote": "The code is available at https://github.com/Ayumu-J-S/Point-JEPA"
+    },
+    "2405.08679": {
+      "url": "https://github.com/SonyCSLParis/audio-representations",
+      "quote": "further research in general-purpose audio representation learning https://github.com/SonyCSLParis/audio-representations"
+    },
+    "2405.10093": {
+      "url": "https://github.com/StijnVerdenius/Lat-PFN",
+      "quote": "We provide the code for this work at https://github.com/StijnVerdenius/Lat-PFN."
+    },
+    "2408.02514": {
+      "url": "https://github.com/SonyCSLParis/Stem-JEPA",
+      "quote": "we make our code available. https://github.com/SonyCSLParis/Stem-JEPA"
+    },
+    "2408.07514": {
+      "url": "https://github.com/kaland313/CNN-JEPA",
+      "quote": "The source code supporting the findings of this study is available at https://github.com/kaland313/CNN-JEPA."
+    },
+    "2409.05929": {
+      "url": "https://github.com/HongyangLL/M3-JEPA",
+      "quote": "the project code can be found at https://github.com/HongyangLL/M3-JEPA."
+    },
+    "2409.19407": {
+      "url": "https://github.com/Eric-LRL/Brain-JEPA",
+      "quote": "Code is available at: https://github.com/Eric-LRL/Brain-JEPA."
+    },
+    "2410.05016": {
+      "url": "https://github.com/jose-melo/t-jepa",
+      "quote": "Each experiments detailed in the present work can be reproduced using the following code: https://github.com/jose-melo/t-jepa"
+    },
+    "2410.05203": {
+      "url": "https://github.com/oooolga/JEDi",
+      "quote": "Code: https://github.com/oooolga/JEDi."
+    },
+    "2410.13867": {
+      "url": "https://github.com/kweimann/ECG-JEPA",
+      "quote": "The code for our implementation is publicly available at https://github.com/kweimann/ECG-JEPA."
+    },
+    "2411.19806": {
+      "url": "https://github.com/SonyCSLParis/Stem-JEPA",
+      "quote": "We make our code publicly available. https://github.com/SonyCSLParis/Stem-JEPA"
+    },
+    "2412.05333": {
+      "url": "https://github.com/ucsd-hep-ex/J-JEPA",
+      "quote": "ucsd-hep-ex/j-jepa: v0.1.0, https://github.com/ucsd-hep-ex/J-JEPA."
+    },
+    "2502.14819": {
+      "url": "https://github.com/vladisai/PLDM",
+      "quote": "Code is available at https://github.com/vladisai/PLDM"
+    },
+    "2504.01928": {
+      "url": "https://github.com/OSU-NLP-Group/reversal-curse-binding",
+      "quote": "Code and data: https://github.com/OSU-NLP-Group/reversal-curse-binding."
+    },
+    "2504.12721": {
+      "url": "https://github.com/Luoauoa/TimeCapsule",
+      "quote": "The code is available at: https://github.com/Luoauoa/TimeCapsule.git."
+    },
+    "2506.09985": {
+      "url": "https://github.com/facebookresearch/vjepa2",
+      "quote": "Code:https://github.com/facebookresearch/vjepa2"
+    },
+    "2506.18194": {
+      "url": "https://github.com/Intelligent-molecular-systems/Polymer-JEPA",
+      "quote": "The used data and code are provided in the Github repository https://github.com/Intelligent-molecular-systems/Polymer-JEPA."
+    },
+    "2507.02915": {
+      "url": "https://github.com/LudovicTuncay/Audio-JEPA",
+      "quote": "All code and pretrained checkpoints are available on GitHub https://github.com/LudovicTuncay/Audio-JEPA"
+    },
+    "2509.12249": {
+      "url": "https://github.com/jasonyu48/concept_discovery",
+      "quote": "Our implementation is based on the code of TD-MPC2 and is available at https://github.com/jasonyu48/concept_discovery."
+    },
+    "2509.13349": {
+      "url": "https://github.com/jedguz/PointJEPA-grasping",
+      "quote": "code & figures (https://github.com/jedguz/PointJEPA-grasping)."
+    },
+    "2509.25449": {
+      "url": "https://github.com/Sennadir/TS_JEPA",
+      "quote": "The experimental implementation of TS-JEPA is available on github https://github.com/Sennadir/TS_JEPA."
+    },
+    "2511.10894": {
+      "url": "https://github.com/FalsoMoralista/Weather-4-Cast",
+      "quote": "Code and parameters for the DINO-VJEPA models are available at https://github.com/FalsoMoralista/Weather-4-Cast."
+    },
+    "2512.06232": {
+      "url": "https://github.com/eysu35/vjepa",
+      "quote": "Our training code is available at https://github.com/eysu35/vjepa"
+    },
+    "2512.07168": {
+      "url": "https://github.com/gioannides/Density-Adaptive-JEPA",
+      "quote": "The complete implementation of the JEPA+DAAM framework is available at: https://github.com/gioannides/Density-Adaptive-JEPA"
+    },
+    "2601.14354": {
+      "url": "https://github.com/YongchaoHuang/VJEPA",
+      "quote": "The complete source code and data generation procedures used for the experiments in this paper are available at: https://github.com/YongchaoHuang/VJEPA."
+    },
+    "2601.22032": {
+      "url": "https://github.com/linhanwang/Drive-JEPA",
+      "quote": "Code is available at https://github.com/linhanwang/Drive-JEPA."
+    },
+    "2602.04643": {
+      "url": "https://github.com/Echoo113/SC-JEPA",
+      "quote": "The source code is publicly available at https://github.com/Echoo113/SC-JEPA."
+    },
+    "2602.07000": {
+      "url": "https://github.com/abanoubpipaoy/Hierarchical-JEPA-Meets-Predictive-Remote-Control-in-Beyond-5G-Networks",
+      "quote": "All simulation hyperparameters and implementation details are available at https://github.com/abanoubpipaoy/Hierarchical-JEPA-Meets-Predictive-Remote-Control-in-Beyond-5G-Networks"
+    },
+    "2602.09985": {
+      "url": "https://github.com/MB-Team-THI/jepa_online_monitoring_framework",
+      "quote": "The GitHub repository is publicly available: https://github.com/MB-Team-THI/jepa_online_monitoring_framework"
+    },
+    "2602.10098": {
+      "url": "https://github.com/ginwind/VLA-JEPA",
+      "quote": "code https://github.com/ginwind/VLA-JEPA/"
+    },
+    "2602.17162": {
+      "url": "https://github.com/NVIDIA-Digital-Bio/JEPA-DNA",
+      "quote": "Our code is publicly available at https://github.com/NVIDIA-Digital-Bio/JEPA-DNA."
+    },
+    "2602.18639": {
+      "url": "https://github.com/jd-anderson/dino_bsmpc",
+      "quote": "Code to reproduce the results can be found at https://github.com/jd-anderson/dino_bsmpc."
+    },
+    "2603.00049": {
+      "url": "https://github.com/YongchaoHuang/BiJEPA",
+      "quote": "The complete source code and data generation procedures used for the experiments in this paper are available at: https://github.com/YongchaoHuang/BiJEPA."
+    },
+    "2603.02650": {
+      "url": "https://github.com/edluyuan/sage",
+      "quote": "We provide supplementary code for reproduce the main results at: https://github.com/edluyuan/sage"
+    },
+    "2603.07083": {
+      "url": "https://github.com/fmi-basel/Dreamer-CDP",
+      "quote": "Code is available at: https://github.com/fmi-basel/Dreamer-CDP"
+    },
+    "2603.14131": {
+      "url": "https://github.com/Necr0x0Der/tv_noise_testbed",
+      "quote": "Code is available at https://github.com/Necr0x0Der/tv_noise_testbed"
+    },
+    "2603.14482": {
+      "url": "https://github.com/facebookresearch/vjepa2",
+      "quote": "Code: https://github.com/facebookresearch/vjepa2"
+    },
+    "2603.22281": {
+      "url": "https://github.com/Hai-chao-Zhang/ThinkJEPA",
+      "quote": "Code: https://github.com/Hai-chao-Zhang/ThinkJEPA"
+    },
+    "2603.24327": {
+      "url": "https://github.com/ciemcornelissen/le-mumo-jepa",
+      "quote": "Code is available at https://github.com/ciemcornelissen/le-mumo-jepa."
+    },
+    "2603.25981": {
+      "url": "https://github.com/AmirhoseinCh/PiJEPA",
+      "quote": "Code is available at: https://github.com/AmirhoseinCh/PiJEPA."
+    },
+    "2604.08065": {
+      "url": "https://github.com/Ashutosh-Adhikari/pearl",
+      "quote": "We will release the code at https://github.com/Ashutosh-Adhikari/pearl."
+    },
+    "2604.16086": {
+      "url": "https://github.com/Hamedkiri/RT-STORM-V2",
+      "quote": "The source code of the ST-STORM model is available here: https://github.com/Hamedkiri/RT-STORM-V2"
+    },
+    "2604.21046": {
+      "url": "https://github.com/aah94/JEPAMatch",
+      "quote": "The code for implementing JEPAMatch is available at https://github.com/aah94/JEPAMatch."
+    },
+    "2605.05586": {
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "quote": "Code is available at https://github.com/NVIDIA/physicsnemo/tree/main."
+    },
+    "2605.14759": {
+      "url": "https://github.com/liun-online/Crys_JEPA",
+      "quote": "Our code is available at https://github.com/liun-online/Crys_JEPA."
+    },
+    "2605.15466": {
+      "url": "https://github.com/santoshpaidi/IA-JEPA",
+      "quote": "Code is available at https://github.com/santoshpaidi/IA-JEPA.git."
+    },
+    "2605.17165": {
+      "url": "https://github.com/santoshpremi/Factorized-Latent-Dynamics-for-Video-JEPA-An-Empirical-Study-of-Auxiliary-Objectives",
+      "quote": "Code: https://github.com/santoshpremi/Factorized-Latent-Dynamics-for-Video-JEPA-An-Empirical-Study-of-Auxiliary-Objectives"
+    },
+    "2605.17671": {
+      "url": "https://github.com/Basile-Terv/PEIRA",
+      "quote": "Code: https://github.com/MichaelArbel/peira-loss (loss implementation), https://github.com/Basile-Terv/PEIRA (experiment reproduction)."
+    },
+    "2605.20107": {
+      "url": "https://github.com/R02AJ/HamJEPA-HamSIGReg",
+      "quote": "the public repository's license and attribution notice at https://github.com/R02AJ/HamJEPA-HamSIGReg/blob/main/LICENSE"
+    },
+    "2605.27734": {
+      "url": "https://github.com/pcsl-epfl/learn-from-latents-not-tokens",
+      "quote": "Code and data are available at github.com/pcsl-epfl/learn-from-latents-not-tokens."
+    },
+    "2605.31111": {
+      "url": "https://github.com/LucasStill/SD-JEPA",
+      "quote": "Code is available at https://github.com/LucasStill/SD-JEPA."
+    },
+    "2606.01443": {
+      "url": "https://github.com/SPATIOLYX/UR-JEPA",
+      "quote": "Code to reproduce the experiments in this paper will be made available at https://github.com/SPATIOLYX/UR-JEPA."
+    },
+    "2606.07031": {
+      "url": "https://github.com/WDSLab/CF-JEPA",
+      "quote": "The source code and pretrained models for CF-JEPA will be made publicly available at https://github.com/WDSLab/CF-JEPA."
+    },
+    "2606.07770": {
+      "url": "https://github.com/paarthgulati/contrast-encodes-inductive-bias",
+      "quote": "Code for the experiments is publicly available at https://github.com/paarthgulati/contrast-encodes-inductive-bias."
+    },
+    "2606.09646": {
+      "url": "https://github.com/Probe4Physics/Probe4Physics",
+      "quote": "Code, experiment configurations, and saved results are available at https://github.com/Probe4Physics/Probe4Physics."
+    },
+    "2606.11860": {
+      "url": "https://github.com/Artificial-Chrisi/RePAIR",
+      "quote": "All our code and the learned embeddings can be accessed at https://github.com/Artificial-Chrisi/RePAIR."
+    },
+    "2606.12471": {
+      "url": "https://github.com/ARYA-Labs-Public/pgsa-world-model-proofs",
+      "quote": "The Lean 4 proof file and the Mathlib4 project configuration are available at https://github.com/ARYA-Labs-Public/pgsa-world-model-proofs."
+    },
+    "2606.13315": {
+      "url": "https://github.com/ituvisionlab/mjepa",
+      "quote": "We publicly release the code and subject-level data splits at https://github.com/ituvisionlab/mjepa."
+    },
+    "2606.14380": {
+      "url": "https://github.com/LoreCase073/FLaRA",
+      "quote": "The code is publicly available at: https://github.com/LoreCase073/FLaRA."
+    },
+    "2606.14957": {
+      "url": "https://github.com/NYUMedML/Neuro-JEPA",
+      "quote": "All code required for model pre-training, downstream fine-tuning, and evaluation is publicly available at https://github.com/NYUMedML/Neuro-JEPA."
+    },
+    "2606.26217": {
+      "url": "https://github.com/Yuntian-Gao/Fast-LeWorldModel",
+      "quote": "Code: https://github.com/Yuntian-Gao/Fast-LeWorldModel"
+    },
+    "2606.28446": {
+      "url": "https://github.com/ruiyicheng/domain-informed-lightcurve-jepa",
+      "quote": "Code of this project is available at https://github.com/ruiyicheng/domain-informed-lightcurve-jepa."
+    },
+    "2607.04978": {
+      "url": "https://github.com/corl-team/qantara",
+      "quote": "The training and evaluation code, every configuration file behind the reported runs, and the pinned environment lockfile are available at https://github.com/corl-team/qantara."
+    },
+    "2607.13612": {
+      "url": "https://github.com/FabioArnez/sigreg-vfe-correspondence-lean",
+      "quote": "The development is publicly available at https://github.com/FabioArnez/sigreg-vfe-correspondence-lean."
+    },
+    "2607.13651": {
+      "url": "https://github.com/AlbughdadiM/lewm-eo-cloud-monitoring",
+      "quote": "Model's code, weights, and experiments are available on this repository https://github.com/AlbughdadiM/lewm-eo-cloud-monitoring."
+    },
+    "2607.14537": {
+      "url": "https://github.com/drscotthawley/midi-rae",
+      "quote": "Code is available on GitHub. https://github.com/drscotthawley/midi-rae"
+    },
+    "2607.16350": {
+      "url": "https://github.com/mohalim/JEPA_HAR",
+      "quote": "Source code is available at https://github.com/mohalim/JEPA_HAR/"
+    },
+    "2607.26600": {
+      "url": "https://github.com/ionut-grigore99/JEPADepth",
+      "quote": "https://github.com/ionut-grigore99/JEPADepth"
+    },
+    "2607.29031": {
+      "url": "https://github.com/NoctYang/Auto-JEPA",
+      "quote": "Code & Models: https://github.com/NoctYang/Auto-JEPA."
+    },
+    "2608.00114": {
+      "url": "https://github.com/SWF-hao/EEG-JEPA-official",
+      "quote": "Code is available at https://github.com/SWF-hao/EEG-JEPA-official."
+    },
+    "2608.01336": {
+      "url": "https://github.com/shamikkarkhanis/AV-SSL-Optimization-JEPA",
+      "quote": "The code for the experiments, figures, and tables is available at https://github.com/shamikkarkhanis/AV-SSL-Optimization-JEPA."
+    },
+    "2608.02208": {
+      "url": "https://github.com/GilSasson1/LeDXA",
+      "quote": "Code availability https://github.com/GilSasson1/LeDXA"
+    },
+    "2608.10222": {
+      "url": "https://github.com/yuzhiyang123/FWM_JSAC",
+      "quote": "All dataset and codes of this paper can be found at https://github.com/yuzhiyang123/FWM_JSAC"
+    },
+    "2608.12748": {
+      "url": "https://github.com/inlmouse/MACH",
+      "quote": "Code - https://github.com/inlmouse/MACH"
+    },
+    "2608.19085": {
+      "url": "https://github.com/LeapWM/da-wam",
+      "quote": "Project code is available at https://github.com/LeapWM/da-wam."
+    },
+    "2608.20516": {
+      "url": "https://github.com/corei5/SCI-JEPA",
+      "quote": "Code: https://github.com/corei5/SCI-JEPA/tree/main"
+    },
+    "2608.22642": {
+      "url": "https://github.com/Boehringer-Ingelheim/mol-jepa",
+      "quote": "Our experiments, model checkpoints, and Hugging Face integration are publicly available at github.com/Boehringer-Ingelheim/mol-jepa."
+    },
+    "2608.22764": {
+      "url": "https://github.com/YilunKuang/lpworldmodel",
+      "quote": "Code:https://github.com/YilunKuang/lpworldmodel."
+    },
+    "2608.24093": {
+      "url": "https://github.com/Leoxu3/PointTube-JEPA",
+      "quote": "Code: https://github.com/Leoxu3/PointTube-JEPA"
+    },
+    "2608.26354": {
+      "url": "https://github.com/ypietschke/skatr-transfer",
+      "quote": "The code related to the transfer extension is publicly available at github.com/ypietschke/skatr-transfer."
+    },
+    "2608.27367": {
+      "url": "https://github.com/121-labs/ViT-Expansion-in-JEPA-WM",
+      "quote": "Code available at https://github.com/121-labs/ViT-Expansion-in-JEPA-WM"
+    },
+    "2608.29029": {
+      "url": "https://github.com/HuoYanchen/Flow-JEPA",
+      "quote": "Code is available at https://github.com/HuoYanchen/Flow-JEPA."
+    },
+    "2609.03565": {
+      "url": "https://github.com/zsibot/gawm",
+      "quote": "We release our code at https://github.com/zsibot/gawm."
+    },
+    "2609.04851": {
+      "url": "https://github.com/ICONgroupCWC/DreamerV2-Meets-Gazebo",
+      "quote": "The source code of the proposed communication-aware remote robotic control framework is publicly available at https://github.com/ICONgroupCWC/DreamerV2-Meets-Gazebo."
+    },
+    "2609.07915": {
+      "url": "https://github.com/Kishor-Bhaumik/JEDI",
+      "quote": "Our code is available at https://github.com/Kishor-Bhaumik/JEDI."
+    },
+    "2609.11445": {
+      "url": "https://github.com/HaoranPei-casia/FARM",
+      "quote": "Code: https://github.com/HaoranPei-casia/FARM"
+    },
+    "2609.18462": {
+      "url": "https://github.com/midea-ai/CSWAM",
+      "quote": "Code: github.com/midea-ai/CSWAM"
+    },
+    "2609.18562": {
+      "url": "https://github.com/ThuongBuiRVC/Traffic-JEPA",
+      "quote": "Code: https://github.com/ThuongBuiRVC/Traffic-JEPA"
+    },
+    "2609.21379": {
+      "url": "https://github.com/AlterraFa/JEPA-Guided-Diffusion",
+      "quote": "Our code is available at https://github.com/AlterraFa/JEPA-Guided-Diffusion."
+    },
+    "2609.31868": {
+      "url": "https://github.com/SamsungLabs/metro-wm",
+      "quote": "We also open-source our code at https://github.com/SamsungLabs/metro-wm."
+    },
+    "2609.32592": {
+      "url": "https://github.com/GilliaN-HJ/SPACE",
+      "quote": "Code: https://github.com/GilliaN-HJ/SPACE"
+    },
+    "2609.37250": {
+      "url": "https://github.com/breez3young/VJEPA-Policy",
+      "quote": "Code: https://github.com/breez3young/VJEPA-Policy"
+    },
+    "2609.38927": {
+      "url": "https://github.com/Scarlett-Yyq/World-as-Graph",
+      "quote": "Our code is available at https://github.com/Scarlett-Yyq/World-as-Graph."
+    },
+    "2610.00003": {
+      "url": "https://github.com/Animesh-Varma/STATERA",
+      "quote": "are available via our public repository: https://github.com/Animesh-Varma/STATERA."
+    },
+    "2610.01373": {
+      "url": "https://github.com/fmi-basel/commute-time-preserving-world-models",
+      "quote": "The code and access to datasets that we used in this paper can be found here: https://github.com/fmi-basel/commute-time-preserving-world-models."
+    },
+    "2610.04585": {
+      "url": "https://github.com/OliverZ-dot/TI-JEPA",
+      "quote": "Code, trained checkpoints, and the project page are released at https://github.com/OliverZ-dot/TI-JEPA"
+    },
+    "2610.10515": {
+      "url": "https://github.com/facebookresearch/robo_jepa",
+      "quote": "Code: https://github.com/facebookresearch/robo_jepa"
+    },
+    "2610.10571": {
+      "url": "https://github.com/sees4321/SPERA_EEG",
+      "quote": "Code: https://github.com/sees4321/SPERA_EEG"
+    },
+    "2610.14871": {
+      "url": "https://github.com/Cyril-gyd/MORE",
+      "quote": "Code: https://github.com/Cyril-gyd/MORE"
+    },
+    "2610.15267": {
+      "url": "https://github.com/rominay/LeHami",
+      "quote": "Code for LeHami is available at https://github.com/rominay/LeHami."
+    },
+    "2610.19411": {
+      "url": "https://github.com/Yogesh914/wjepa",
+      "quote": "Code Repository: https://github.com/Yogesh914/wjepa"
+    },
+    "2610.25163": {
+      "url": "https://github.com/Kar488/M-JEPA",
+      "quote": "Code and experiment artifacts are available at https://github.com/Kar488/M-JEPA/ (currently private; available to reviewers)"
+    },
+    "2610.27364": {
+      "url": "https://github.com/Mosh0110/predictive-closure",
+      "quote": "Code: https://github.com/Mosh0110/predictive-closure"
+    },
+    "2610.28074": {
+      "url": "https://github.com/KID-7391/Slot-JEPA",
+      "quote": "Code is available at https://github.com/KID-7391/Slot-JEPA.git."
+    },
+    "2610.31762": {
+      "url": "https://github.com/wang-yinxi/RepresentNav",
+      "quote": "GitHub Repo https://github.com/wang-yinxi/RepresentNav"
+    },
+    "2610.32562": {
+      "url": "https://github.com/nilotpal09/shared-is-not-enough",
+      "quote": "The code, the simulator, run configurations, and the data behind every figure and table (CSV) are on GitHub at https://github.com/nilotpal09/shared-is-not-enough"
+    },
+    "2611.05847": {
+      "url": "https://github.com/yrluestc/T2G-JEPA",
+      "quote": "Code is available at https://github.com/yrluestc/T2G-JEPA."
+    },
+    "2611.09302": {
+      "url": "https://github.com/giakoumoglou/sjepa",
+      "quote": "Code: https://github.com/giakoumoglou/sjepa"
+    },
+    "2611.13572": {
+      "url": "https://github.com/OpenFinMind/MC-JEPA",
+      "quote": "Code is available at https://github.com/OpenFinMind/MC-JEPA."
+    },
+    "2611.14420": {
+      "url": "https://github.com/runjiali-rl/onlyact",
+      "quote": "The code, the trained checkpoints, and the evaluation protocol of every table are released at https://github.com/runjiali-rl/onlyact"
+    },
+    "2611.16534": {
+      "url": "https://github.com/aminuyusufmr/cp_jepa",
+      "quote": "The implementation is available at the https://github.com/aminuyusufmr/cp_jepa repository."
+    },
+    "2611.16639": {
+      "url": "https://github.com/Vixel2006/D-JEPA",
+      "quote": "Code, synthetic data generation, CLEVR preprocessing, and audit scripts are available at https://github.com/Vixel2006/D-JEPA."
+    },
+    "2611.20510": {
+      "url": "https://github.com/xingxing9013605/WTR-Drive",
+      "quote": "Code is available at https://github.com/xingxing9013605/WTR-Drive."
+    },
+    "2611.24778": {
+      "url": "https://github.com/galilai-group/counterfactual-WM",
+      "quote": "github.com/galilai-group/counterfactual-WM"
+    },
+    "2611.27515": {
+      "url": "https://github.com/Rtwotwo/DriveSTA",
+      "quote": "Code: https://github.com/Rtwotwo/DriveSTA"
+    },
+    "2611.28175": {
+      "url": "https://github.com/wujingyipku/Health-World-Model",
+      "quote": "The analysis and figure-generation code reproducing the reported quantitative results is publicly available under the MIT license at https://github.com/wujingyipku/Health-World-Model."
+    },
+    "2611.30955": {
+      "url": "https://github.com/gilk717/lecellmodel_paper",
+      "quote": "The code is available at https://github.com/gilk717/lecellmodel_paper."
+    },
+    "2611.31575": {
+      "url": "https://github.com/shabanpour/latent-channel-completion",
+      "quote": "An implementation of LCC, together with the failure protocol and the scripts that reproduce every table and figure in this paper, is available at https://github.com/shabanpour/latent-channel-completion."
+    },
+    "2611.41120": {
+      "url": "https://github.com/HCPLab-SYSU/ForeSay",
+      "quote": "Code: github.com/HCPLab-SYSU/ForeSay"
+    },
+    "2611.41220": {
+      "url": "https://github.com/mbzuai-oryx/EO-JEPA",
+      "quote": "Code, weights and project page: https://github.com/mbzuai-oryx/EO-JEPA"
+    },
+    "2612.01242": {
+      "url": "https://github.com/flybits/social-jepa",
+      "quote": "We release the code https://github.com/flybits/social-jepa"
+    },
+    "2612.05724": {
+      "url": "https://github.com/danielemolino/GeXCo",
+      "quote": "Code is available at https://github.com/danielemolino/GeXCo."
+    },
+    "2612.06501": {
+      "url": "https://github.com/hwanglab/SpatialCell-JEPA",
+      "quote": "together with the analysis code that produces them, are available at https://github.com/hwanglab/SpatialCell-JEPA."
+    },
+    "2612.11606": {
+      "url": "https://github.com/TalOved1/Short_Hops_WM",
+      "quote": "The hop planner, the graph construction and a script that runs the HamJEPA PushT comparison at 50 and 75 steps are available at https://github.com/TalOved1/Short_Hops_WM."
+    },
+    "2612.14476": {
+      "url": "https://github.com/Yuhangnudt/Wireless-World-Model",
+      "quote": "These resources are available at https://github.com/Yuhangnudt/Wireless-World-Model"
+    },
+    "2612.18609": {
+      "url": "https://github.com/mcrespo-a/DecJEPA",
+      "quote": "Code and checkpoints will be available upon acceptance at https://github.com/mcrespo-a/DecJEPA.git"
+    },
+    "2612.21055": {
+      "url": "https://github.com/baoware/jepo",
+      "quote": "Code - https://github.com/baoware/jepo"
+    },
+    "2612.26477": {
+      "url": "https://github.com/TianchiXu1/injepa",
+      "quote": "Code - https://github.com/TianchiXu1/injepa"
+    },
+    "2612.29447": {
+      "url": "https://github.com/mbzuai-oryx/S2-JEPA",
+      "quote": "Code https://github.com/mbzuai-oryx/S2-JEPA"
+    },
+    "2612.40732": {
+      "url": "https://github.com/danmo497/LS-JEPA",
+      "quote": "Project is available at https://github.com/danmo497/LS-JEPA."
+    },
+    "2612.41268": {
+      "url": "https://github.com/cango91/beyond-full-rank",
+      "quote": "Source code, unit tests, figure scripts, deterministic TSV result files, and Lean 4 formal proofs in lean/ are available at https://github.com/cango91/beyond-full-rank."
+    },
+    "2612.42557": {
+      "url": "https://github.com/YashDagade/jepa_features",
+      "quote": "Project page and code: https://yashdagade.github.io/jepa_features/ and https://github.com/YashDagade/jepa_features."
+    },
+    "2612.42631": {
+      "url": "https://github.com/naamiinepal/cs-jepa",
+      "quote": "Code - https://github.com/naamiinepal/cs-jepa"
+    },
+    "2612.43184": {
+      "url": "https://github.com/marcomarchesi/se3-360jepa",
+      "quote": "Code, datasets, and reproducible benchmarks: https://github.com/marcomarchesi/se3-360jepa."
+    },
+    "2612.44082": {
+      "url": "https://github.com/samfallahian/tab-jepa",
+      "quote": "Code Availability github.com/samfallahian/tab-jepa"
+    },
+    "doi-10-1109-tkde-2026-3731233": {
+      "url": "https://github.com/DIMA-VUB/UTUEL",
+      "quote": "Code and data: https://github.com/DIMA-VUB/UTUEL."
+    },
+    "doi-10-1609-aaai-v40i45-41242": {
+      "url": "https://github.com/lanyangyang/mmJEPA-ECG",
+      "quote": "Codes - https://github.com/lanyangyang/mmJEPA-ECG"
+    },
+    "doi-10-18653-2026-aacl-long-232": {
+      "url": "https://github.com/mohkoh19/x-jepa",
+      "quote": "The code, configuration files, and evaluation scripts are publicly available at https://github.com/mohkoh19/x-jepa."
+    },
+    "doi-10-21203-rs-3-rs-10758423-v1": {
+      "url": "https://github.com/Saoge123/DrugJEPA",
+      "quote": "Computer codes of DrugJEPA are available at: https://github.com/Saoge123/DrugJEPA."
+    },
+    "doi-10-21203-rs-3-rs-10938506-v1": {
+      "url": "https://github.com/ZheChen1999/MucusPlugsDetectionForCOPD",
+      "quote": "Code available at: https://github.com/ZheChen1999/MucusPlugsDetectionForCOPD"
+    },
+    "doi-10-21203-rs-3-rs-10991925-v1": {
+      "url": "https://github.com/ZheChen1999/LeJEPA3D_CT",
+      "quote": "Code is available at https://github.com/ZheChen1999/LeJEPA3D_CT."
+    },
+    "doi-10-21203-rs-3-rs-11130462-v1": {
+      "url": "https://github.com/NYUMedML/Neuro-JEPA",
+      "quote": "All code required for model pre-training, downstream fine-tuning, and evaluation is publicly available at https://github.com/NYUMedML/Neuro-JEPA."
+    },
+    "doi-10-25593-open-fau-3540": {
+      "url": "https://github.com/mo-karbalaee/NEUROSEG",
+      "quote": "Code: https://github.com/mo-karbalaee/NEUROSEG"
+    },
+    "doi-10-64898-2026-03-17-712534": {
+      "url": "https://github.com/genbio-ai/genbio-pathfm",
+      "quote": "https://github.com/genbio-ai/genbio-pathfm"
+    },
+    "doi-10-64898-2026-07-21-739810": {
+      "url": "https://github.com/li-lab-mcgill/SpatialJEPA",
+      "quote": "Code is made available at https://github.com/li-lab-mcgill/SpatialJEPA."
+    },
+    "doi-10-64898-2026-10-02-26362554": {
+      "url": "https://github.com/ok1zjf/RFM",
+      "quote": "source code, pretrained model weights, and the train/validation/test splits used for all public benchmark datasets are available at https://github.com/ok1zjf/RFM."
+    },
+    "doi-10-64898-2026-10-13-758713": {
+      "url": "https://github.com/BGIResearch/DCAF",
+      "quote": "Scripts for this study are publicly available at: https://github.com/BGIResearch/DCAF."
+    },
+    "title-358bb49be605": {
+      "url": "https://github.com/BHI-Research/pico-jepa-v2",
+      "quote": "El código se publica en https://github.com/BHI-Research/pico-jepa-v2."
+    },
+    "title-4dc023804e1b": {
+      "url": "https://github.com/Olba147/JEPA-PPO-trading",
+      "quote": "Code used in this research is publicly available in a GitHub repository: https://github.com/Olba147/JEPA-PPO-trading."
+    },
+    "title-5f4bb8ab7c16": {
+      "url": "https://github.com/BHI-Research/pico-jepa",
+      "quote": "https://github.com/BHI-Research/pico-jepa"
+    },
+    "title-65a4468f9fef": {
+      "url": "https://github.com/benmfox/PhysioJEPA",
+      "quote": "Code is available at https://github.com/benmfox/PhysioJEPA."
+    },
+    "title-8075bda0b76a": {
+      "url": "https://github.com/BHI-Research/nano-jepa",
+      "quote": "https://github.com/BHI-Research/nano-jepa"
+    }
+  },
+  "block": [
+    "2510.00974",
+    "2607.09078",
+    "2611.22981",
+    "2612.26644",
+    "2612.26681",
+    "2612.34388",
+    "2609.33347"
+  ]
+}

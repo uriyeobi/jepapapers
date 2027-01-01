@@ -171,9 +171,10 @@ class DailyTests(unittest.TestCase):
         recent = {p["id"] for p in rows if p.get("recent")}
         self.assertLessEqual({A, B, by_hand["id"]}, recent)
         self.assertEqual(len(recent), 3 + sum("added" in p and p["id"] != by_hand["id"] for p in read(collect.ADDED)["papers"]))
-        self.assertRegex(site.select_one("#this-week").text, r"^\d+ papers added this week$")
+        self.assertIsNone(site.select_one("#this-week"))
         self.assertEqual(int(site.select_one("#total").text), len(rows))
-        self.assertEqual({r.th.text: int(r.td.text) for r in site.select("#numbers tbody tr")}, Counter(p["date"][:7] for p in rows))
+        self.assertIsNone(site.select_one("#numbers"))
+        self.assertEqual(sum(Counter(p["date"][:7] for p in rows).values()), len(rows))
         self.assertEqual({m["data-use"]: int(m.span.text) for m in site.select(".mini")}, Counter(p["g"]["use"] for p in rows))
         self.assertIn(f"{len(rows):,} papers about JEPA", methods)
         self.assertIn("2 papers came from the daily arXiv search", methods)

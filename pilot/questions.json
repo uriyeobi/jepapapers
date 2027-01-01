@@ -1,8 +1,9 @@
 [
   {
     "id": "collapse",
-    "question": "What stops collapse, and is that enough?",
+    "question": "What stops collapse in JEPA, and is that enough?",
     "short": "What stops collapse",
+    "answer": "Listed papers test a safeguard and are fine with it. Papers not fine with it stay off.",
     "why": "A JEPA can cut its loss by giving every input nearly the same embedding. Papers test different safeguards, and a spread-out embedding can still miss what a task needs.",
     "standing": "We read 845 papers with full text. 72 had a settled collapse result: 68 found the tested safeguard mattered, and 4 found it was not needed. More papers on one side is not a vote.",
     "settle": "Train one JEPA with the same data and size, removing one safeguard at a time: EMA, stop-gradient, SIGReg, reconstruction, and action prediction. Measure collapse and task score. If every safeguard can be removed in some setups, preventing collapse is not one fixed recipe.",
@@ -60,7 +61,8 @@
         "setting": "MSR-Action3D dense probe, three seeds, lambda 1 versus 0.",
         "quote": "removing the VICReg variance term (λ=0\\lambda{=}0) leaves the MSR linear probe statistically unchanged (Table 14; overlapping 33-seed error bars) and far above the 0.640.64 global baseline",
         "section": "Appendix A, Table 14",
-        "front": true
+        "front": true,
+        "shown": "removing the VICReg variance term (λ=0) leaves the MSR linear probe statistically unchanged (Table 14; overlapping 33-seed error bars) and far above the 0.64 global baseline"
       },
       {
         "paper": "2605.25313",
@@ -186,7 +188,8 @@
         "setting": "BRo-JEPA MNIST world model, VICReg ablation, Figure 3.",
         "quote": "VICReg mitigates latent collapse: without VICReg, all class prototypes collapse to cosine similarity 11; with VICReg, off-diagonal similarities move closer to 00, indicating better-separated class prototypes.",
         "section": "§2.4, Figure 3",
-        "front": false
+        "front": false,
+        "shown": "VICReg mitigates latent collapse: without VICReg, all class prototypes collapse to cosine similarity 1; with VICReg, off-diagonal similarities move closer to 0, indicating better-separated class prototypes."
       },
       {
         "paper": "2606.01443",
@@ -195,7 +198,8 @@
         "setting": "Beta-number UR-JEPA; bare loss on Inet10, log-trace variant on Galaxy10 SDSS over three seeds.",
         "quote": "The non-collapse result is nonetheless meaningful: bare\nUR–JEPA(ℒβ\\mathcal{L}^{\\beta}) is known to collapse on Inet10 across 55\norders of magnitude of ss, but pairing it with\nthe log-trace penalty restores competitive performance.",
         "section": "§7.3, Table 5; §7.7; §9",
-        "front": false
+        "front": false,
+        "shown": "The non-collapse result is nonetheless meaningful: bare\nUR–JEPA(ℒβL^) is known to collapse on Inet10 across 5\norders of magnitude of s, but pairing it with\nthe log-trace penalty restores competitive performance."
       },
       {
         "paper": "2606.01909",
@@ -258,7 +262,8 @@
         "setting": "PULS ASP on UCF-Crime, 14-way VQA and chunk AUROC.",
         "quote": "While SALT [16] prescribes L1L_{1} latent regression, in our setting L1L_{1} collapsed to a low-magnitude mean vector, dropping 14-way accuracy to 34.2%34.2",
         "section": "§4.3",
-        "front": false
+        "front": false,
+        "shown": "While SALT [16] prescribes L_1 latent regression, in our setting L_1 collapsed to a low-magnitude mean vector, dropping 14-way accuracy to 34.2%"
       },
       {
         "paper": "2607.15295",
@@ -281,11 +286,12 @@
       {
         "paper": "2608.07409",
         "side": "mattered",
-        "finding": "Removing the regularizer collapsed the representation to rank 33, while the balanced model kept full rank d.",
+        "finding": "Removing the regularizer collapsed the representation to rank 3, while the balanced model kept full rank d.",
         "setting": "UniJEPA with and without regularizer, Table 2.",
         "quote": "Setting the regularizer weight to zero collapses the representation to rank 33, empirically validating Theorem 3.1; this collapse also destroys planning, since the latent space is degenerate",
         "section": "§4.4, Table 2",
-        "front": false
+        "front": false,
+        "shown": "Setting the regularizer weight to zero collapses the representation to rank 3, empirically validating Theorem 3.1; this collapse also destroys planning, since the latent space is degenerate"
       },
       {
         "paper": "2608.12939",
@@ -294,7 +300,8 @@
         "setting": "LeWM on TwoRoom; four SIGReg weights; other settings fixed.",
         "quote": "Without\nSIGReg, the representation collapses: the median latent distance shrinks from\n17.217.2–18.718.7 to 0.0060.006, and clean success falls from 96.396.3–99.3%99.3\\% to\n33.3%33.3",
         "section": "§4.3, Table 3",
-        "front": false
+        "front": false,
+        "shown": "Without\nSIGReg, the representation collapses: the median latent distance shrinks from\n17.2–18.7 to 0.006, and clean success falls from 96.3–99.3% to\n33.3%"
       },
       {
         "paper": "2608.13621",
@@ -312,7 +319,8 @@
         "setting": "Matched training and planning budgets; 33 evaluation seeds.",
         "quote": "Removing SIGReg contracts this\nratio from −30×3\\!-\\!30\\times to ≈1.005×\\approx\\!1.005\\times. A ratio near one\nmeans that the planner receives almost the same objective for every plan",
         "section": "§5, Table 1",
-        "front": false
+        "front": false,
+        "shown": "Removing SIGReg contracts this\nratio from −30× to ≈1.005×. A ratio near one\nmeans that the planner receives almost the same objective for every plan"
       },
       {
         "paper": "2608.20516",
@@ -425,11 +433,12 @@
       {
         "paper": "2610.06805",
         "side": "mattered",
-        "finding": "Without SIGReg the visual representation collapsed to effective rank between 11 and 14 of 384; with SIGReg on, every model kept a high rank.",
+        "finding": "Without SIGReg the visual representation collapsed to effective rank between 1 and 14 of 384; with SIGReg on, every model kept a high rank.",
         "setting": "H-JEPA level-1 DROID configuration, SIGReg grid in Appendix K.",
         "quote": "SIGReg is what maintains the visual effective rank [25] of the representation high enough: without it the\nrepresentation collapses at every IDM weight, with or without detachment, to an effective\nrank between 11 and 1414 out of 384384",
         "section": "Appendix K.1, Fig. 17",
-        "front": false
+        "front": false,
+        "shown": "SIGReg is what maintains the visual effective rank [25] of the representation high enough: without it the\nrepresentation collapses at every IDM weight, with or without detachment, to an effective\nrank between 1 and 14 out of 384"
       },
       {
         "paper": "2610.36493",
@@ -668,76 +677,12 @@
     ]
   },
   {
-    "id": "physics",
-    "question": "Does it understand physics?",
-    "short": "Does it understand physics",
-    "why": "Video JEPAs are often scored on possible versus impossible events. A high score can still come from a simple cue, and a near-chance score means the test did not show physics.",
-    "standing": "We read 845 papers with full text. 5 physics results are listed: 4 scored above chance and 1 sat near chance. Other settled results stay off when they are not a possible-versus-impossible test, or when a control matches the model. More papers on one side is not a vote.",
-    "settle": "Score the same frozen JEPA on a repaired possible-versus-impossible test, with chance and a control that cannot use physics. If the control matches the model, the test is not evidence of physics.",
-    "sides": [
-      {
-        "id": "above",
-        "label": "Above chance"
-      },
-      {
-        "id": "near",
-        "label": "Near chance"
-      }
-    ],
-    "evidence": [
-      {
-        "paper": "2612.44217",
-        "side": "above",
-        "finding": "Impossible videos received higher surprise in 0.67 of 180 pairs with ViT-L; chance is 0.5.",
-        "setting": "V-JEPA 2 ViT-L, IntPhys, 180 pairs.",
-        "quote": "On IntPhys (Riochet et al., 2022), V-JEPA 2 assigns higher surprise to the impossible video in\n0.67 [0.61, 0.72] of 180 pairs with ViT-L (our validated AGENT protocol) and 0.90 of 60 pairs with\nViT-H (Appendix A).",
-        "section": "IntPhys results; protocol chance statement",
-        "front": true
-      },
-      {
-        "paper": "2603.19312",
-        "side": "above",
-        "finding": "Teleportation produced a surprise increase that was significant across all environments, with paired t-test p<0.01.",
-        "setting": "LeWM, three control environments, paired t-test on surprise.",
-        "quote": "The increase is significant for teleportation across all environments (paired t-test, p<0.01p<0.01) but weaker and non-significant for color changes, indicating greater sensitivity to physical than visual perturbations.",
-        "section": "§5, Figure 8",
-        "front": true
-      },
-      {
-        "paper": "2610.23982",
-        "side": "above",
-        "finding": "Time-JEPA scored 57.8% pair accuracy on GRASP possible-versus-impossible pairs, above 50% chance.",
-        "setting": "Frozen Time-JEPA encoder, GRASP Level 2, 2,048 matched pairs.",
-        "quote": "Time-JEPA reaches 57.8%57.8\\%, exceeding the matched video-fine-tuned control by\n2.22.2 percentage points. This gain suggests that time-series supervision\nimproves sensitivity to physical anomalies.",
-        "section": "§7.1, Table H1",
-        "front": true
-      },
-      {
-        "paper": "2609.01551",
-        "side": "near",
-        "finding": "V-JEPA 2 Large IntPhys 2 all-task validation ROC-AUC is 49.5, next to the stated chance level of 50.",
-        "setting": "IntPhys 2 stratified split, SVM probe, V-JEPA 2 Large.",
-        "quote": "our results show that IntPhys 2 (Bordes et al., 2025) performance clusters around chance across layers and models, suggesting that these representations do not robustly capture deeper physical reasoning due to the more complex possibility conditions and environment diversity.",
-        "section": "§4.1, Table 2",
-        "front": true
-      },
-      {
-        "paper": "2606.09646",
-        "side": "above",
-        "finding": "V-JEPA reached 95.05 MVP pair consistency at layer 24, and the random-label control fell to 10.11.",
-        "setting": "V-JEPA temporal attentive probe, MVP, seed 42.",
-        "quote": "On MVP, temporal attentive probes substantially outperform linear readouts, with V-JEPA achieving 95.0% pair consistency.",
-        "section": "Abstract, Table 1, and Appendix A.7, Table 7",
-        "front": false
-      }
-    ]
-  },
-  {
     "id": "prediction-error",
-    "question": "Does better prediction mean better planning?",
+    "question": "Does better prediction mean better planning in JEPA?",
     "short": "Prediction and planning",
+    "answer": "A paper is listed only when it reports a prediction measure and planning success, as a correlation or for the models it compares.",
     "why": "Planners often pick actions by predicted cost. If lower prediction error does not go with higher success, a better predictor is not automatically a better planner.",
-    "standing": "We read 845 papers with full text. 20 had a settled planning result. 14 are listed: none found a clean better-prediction and better-plans result, 5 found it did not reliably, and 9 were mixed. Six papers stay off. More papers on one side is not a vote.",
+    "standing": "We read 845 papers with full text. 20 had a settled planning result, and a separate reviewer opened every one. 15 are listed: 6 found better prediction meant better plans, 6 found it did not reliably, and 3 were mixed. Five stay off: the numbers did not fit, the side was unclear, or no passage backed it. In 7 of the 15, each model’s error is in its own embedding space, which is hard to compare. More papers on one side is not a vote.",
     "settle": "On one task, vary only the predictor, keep the encoder and planner fixed, and plot prediction error against closed-loop success across seeds. If the ranking flips, prediction error is not a planning proxy.",
     "sides": [
       {
@@ -755,19 +700,83 @@
     ],
     "evidence": [
       {
+        "paper": "2512.24497",
+        "side": "yes",
+        "finding": "On Push-T, lower embedding prediction error went with higher success, mean Spearman 0.86 after flipping the sign of the error. On Metaworld the same link was weaker, 0.47.",
+        "setting": "JEPA world models over training epochs, Push-T and Metaworld, four evaluation setups.",
+        "quote": "In both environments, the metric most correlated with the success rate is the planning objective, that is, the Vis Emb loss.",
+        "section": "Appendix G.3, Tables 13 and 14",
+        "front": true
+      },
+      {
+        "paper": "2605.15618",
+        "side": "yes",
+        "finding": "Both V-JEPA encoders had lower five-step error and far higher clean success than VideoMAEv2 and VideoPrism. The two V-JEPA encoders were too close to rank on success.",
+        "setting": "Four frozen encoders, same predictor and planner, Meta-World, 60 episodes.",
+        "quote": "What clean success does establish is the split between the two groups: the closest cross-group pair separates at p=1.3×10−13p=1.3\\times 10^{-13}.",
+        "section": "Appendix K.3–K.4, Tables 18 and 19",
+        "front": true
+      },
+      {
+        "paper": "2612.29741",
+        "side": "yes",
+        "finding": "Across 30 runs, more step-5 error went with less success, Spearman -0.71 for drift. Within one arm, correction cut error with little change in success.",
+        "setting": "LeWM PushT, 500 episodes, three quantization seeds, 30 runs.",
+        "quote": "Across the 30 runs, more error at step 5 goes with less success.",
+        "section": "§3.4, Figure 8",
+        "front": true
+      },
+      {
+        "paper": "2611.21596",
+        "side": "yes",
+        "finding": "Across four LeWM settings, lower prediction loss went with higher success: loss 0.017 with 65.0, 0.744 with 32.0, 0.995 with 31.9, and 6.377 with 24.1.",
+        "setting": "LeWM four-task training, epoch 1, ten seeds. Error is in each model’s own embedding space.",
+        "quote": "After one epoch, across all six pairs, SADL adds 20.620.6–36.736.7 points of SR, raises H/ZH/Z effective rank by 3.353.35–3.44×3.44\\times/1.571.57–2.02×2.02\\times, and lowers prediction loss by 4848–155×155\\times (Table 4).",
+        "section": "§4.2, Table 1; Appendix, Table 13",
+        "front": false,
+        "shown": "After one epoch, across all six pairs, SADL adds 20.6–36.7 points of SR, raises H/Z effective rank by 3.35–3.44×/1.57–2.02×, and lowers prediction loss by 48–155× (Table 4)."
+      },
+      {
+        "paper": "2612.07580",
+        "side": "yes",
+        "finding": "Lower one-step error went with higher success across 23 unlike cells, Spearman 0.85. A copy-last baseline that never runs the predictor reached 0.77.",
+        "setting": "LeWM-style pushing model, 23 cells across shifts and adaptation. Error is in each model’s own embedding space.",
+        "quote": "One-step prediction error, the quantity the model is\ntrained on, orders success at 0.85. Within one environment it stops tracking planning after one epoch\nof fine-tuning (Cheung and He, 2026); our cells differ by shift and\nregime.",
+        "section": "§4.5, Fig. 7a",
+        "front": false
+      },
+      {
+        "paper": "2608.16287",
+        "side": "yes",
+        "finding": "On Push-T, lower rollout error went with higher success across all four models. On Cube, Aux had the lowest error but SCALE planned better.",
+        "setting": "Push-T and Cube, iCEM, two training runs. Error is in each model’s own embedding space.",
+        "quote": "Precise pose recovery may favor Aux there: it has stronger position/orientation probes and slightly lower rollout error (Table 3).",
+        "section": "§6.2–6.3, Tables 2 and 3",
+        "front": false
+      },
+      {
         "paper": "2610.19375",
         "side": "no",
         "finding": "Across fifteen post-epoch-1 PushT checkpoints, one-step error and planning success had correlation r=-0.010.",
         "setting": "PushT; epochs 1-5 at three training seeds; frozen-decoder one-step error.",
-        "quote": "the correlation between\none-step error and planning success is r=−0.010",
+        "quote": "Across the fifteen post-epoch-1 checkpoints — epochs 1–5 at three training seeds, spanning a further 15%15\\% range of EpredE_{\\mathrm{pred}} within a single task — the correlation between one-step error and planning success is r=−0.010r=-0.010, and between latent drift and planning success r=−0.175r=-0.175.",
         "section": "Abstract and §6",
+        "front": true
+      },
+      {
+        "paper": "2609.32908",
+        "side": "no",
+        "finding": "JEPA Top-1 was 0.5018 against InfoNCE 0.3155 and untrained 0.0708, but JEPA solved 282.3 theorems against 289.7 for InfoNCE and 303.7 for untrained weights.",
+        "setting": "Fixed ByT5 proposer, three seeds, 987 eligible theorems.",
+        "quote": "JEPA achieves higher Top-1 than matched InfoNCE on a same-theorem ranking diagnostic (50.18% versus 31.55%), but averages 282.3 of 987 solved theorems across three seeds versus 308 for proposer ordering, while requiring more tactic checks.",
+        "section": "§4, Tables 1 and 2",
         "front": true
       },
       {
         "paper": "2609.30264",
         "side": "no",
         "finding": "LeWM has the lowest one-step MSE and the lowest hard-start success; AD-WM has the highest MSE and higher success than LeWM.",
-        "setting": "Cube, five variants, three seeds, CEM planning, hard-start success.",
+        "setting": "Cube, five variants, three seeds, CEM, hard-start success. Error is in each model’s own embedding space.",
         "quote": "LeWM has the lowest factual MSE but also the lowest HS; AD-WM reaches 52.0%52.0\\% HS despite the highest MSE.",
         "section": "§IV-D, Table III",
         "front": true
@@ -776,17 +785,35 @@
         "paper": "2606.09311",
         "side": "no",
         "finding": "Lower open-loop error did not reliably track success: inverse dynamics 0.11 error with 89.0 success, SIGReg 0.13 with 6.8, SpecWM 0.16 with 66.0, DINO-WM 0.54 with 81.5.",
-        "setting": "LIBERO-Goal, FF-JEPA Det., four world-model objectives, 2 seeds.",
-        "quote": "Open-loop error orders them neither by success nor consistently across benchmarks: DINO-WM predicts",
+        "setting": "LIBERO-Goal, FF-JEPA Det., four world-model objectives, 2 seeds. Error is in each model’s own embedding space.",
+        "quote": "Open-loop error orders them neither by success nor consistently across benchmarks: DINO-WM predicts worst everywhere yet is the second-best world model on LIBERO-Goal with the deterministic predictor.",
         "section": "Appendix C, Table 5",
-        "front": true
+        "front": false
+      },
+      {
+        "paper": "2609.10464",
+        "side": "no",
+        "finding": "SSM has the lowest K5 MSE 0.00497 with success 68; GRU has MSE 0.00561 with success 70; Transformer has MSE 0.00590 with success 68.",
+        "setting": "OGBench-Cube, 50 held-out cases, Table 7. Error is in each model’s own embedding space.",
+        "quote": "Table 7: Predictor comparison on conventional control tasks. Success is measured over 50 fixed held-out cases, with episode-bootstrap 95% confidence intervals.",
+        "section": "Appendix, Table 7",
+        "front": false
+      },
+      {
+        "paper": "2609.26299",
+        "side": "no",
+        "finding": "Lower latent L1 does not go with higher PDMS: the best-aligned settings score 87.9 and 88.6, while full joint scores 89.9.",
+        "setting": "NAVSIM, four training paradigms. Error is in each model’s own embedding space.",
+        "quote": "Encoder-updating joint training raises PDMS to 89.6–89.9 despite weaker visual alignment.",
+        "section": "Section 4.3, Table 6",
+        "front": false
       },
       {
         "paper": "2607.29393",
         "side": "mixed",
         "finding": "Supervised dynamics had the lowest velocity MAE but fewer closed-loop successes than AquaJEPA-base, so lower prediction error did not match the planning order.",
         "setting": "Five planners, held-out MAE and 120 closed-loop episodes.",
-        "quote": "Supervised dynamics attains the\nlowest physical prediction errors, showing that short-horizon MAE alone does\nnot determine the closed-loop ordering",
+        "quote": "Supervised dynamics attains the lowest physical prediction errors, showing that short-horizon MAE alone does not determine the closed-loop ordering.",
         "section": "§VI-B and §VI-C, Tables II and IV",
         "front": true
       },
@@ -800,94 +827,68 @@
         "front": true
       },
       {
-        "paper": "2610.13956",
+        "paper": "2612.04158",
         "side": "mixed",
-        "finding": "Lower energy scores did not always give higher planning success: Gaussian energy score 0.3979 with success 1.0000, MDN-VJEPA 0.3049 with 0.9975, deterministic 0.5600 with 0.4409.",
-        "setting": "Experiment 2 stochastic navigation; five seeds; energy score and planning success.",
-        "quote": "MDN-VJEPA without CK further reduces it to 0.0026±0.00060.0026\\pm 0.0006, approximately 8×8\\times smaller than the atomic predictor, while its energy score 0.3049±0.00230.3049\\pm 0.0023 is close to the oracle value 0.3037±0.00160.3037\\pm 0.0016.",
-        "section": "§7.5, Table 4 and Table 24",
+        "finding": "On Push-T, agent-practice Phi had the lowest landing error (54.5) and highest success (36.7%). Demonstrator Phi nearly matched the offline hierarchy's error (80.6 vs 80.7) with lower success.",
+        "setting": "HWM-style LeWM hierarchy, Push-T, goal offset 150, 250 held-out tasks, mean of three seeds.",
+        "quote": "The gain comes from the agent’s data, not from an extra model: Φ\\Phi trained on 100k demonstrator transitions does not help in any setting of Table 2, and on TwoRoom and on the FourRoom tasks with a budget of one planning horizon it lowers success.",
+        "section": "§5.2–5.3, Tables 1 and 2",
         "front": true
       },
       {
-        "paper": "2605.15618",
+        "paper": "2610.13956",
         "side": "mixed",
-        "finding": "Both V-JEPA encoders beat VideoMAEv2 and VideoPrism on five-step error and clean success, but V-JEPA 2 has the lower error and V-JEPA 2.1 the higher clean score.",
-        "setting": "Four frozen encoders, same predictor and planner, Meta-World, 60 episodes.",
-        "quote": "Every representation-level axis\nseparates the latent-prediction encoders from the rest, and so does every closed-loop\nmeasurement: latent prediction supports planning under degraded input and zero-shot transfer,\nand the alternatives largely do not.",
-        "section": "Appendix K.3–K.4, Tables 18 and 19",
+        "finding": "Lower energy scores did not always give higher planning success: Gaussian energy score 0.3979 with success 1.0000, MDN-VJEPA 0.3049 with 0.9975, deterministic 0.5600 with 0.4409.",
+        "setting": "Stochastic navigation, five seeds. Error is in each model’s own embedding space.",
+        "quote": "Table 4: Predictive quality on stochastic robot navigation.",
+        "section": "§7.5, Table 4 and Table 24",
         "front": false
       },
       {
         "paper": "2608.24044",
         "side": "mixed",
         "finding": "JEPA-x has drift 0.104 and success 78.2, against 0.361 and 53.6 for Visual, 0.373 and 53.7 for Regress, and 0.516 and 57.7 for Distill.",
-        "setting": "Meta-World multi-task suite, three training seeds, same planner and candidate budget.",
-        "quote": "Its control success remains at 53.7%53.7\\% and its relative rollout drift at 0.3730.373.",
+        "setting": "Meta-World multi-task suite, three seeds, same planner. Error is in each model’s own embedding space.",
+        "quote": "JEPA-x reduces rollout drift from 0.3610.361 to 0.1040.104 under this evaluation.",
         "section": "§5, Tables 3, 6, 7 and 9",
         "front": false
       },
       {
-        "paper": "2611.21596",
-        "side": "mixed",
-        "finding": "Adding SADL cut prediction loss from 1.8586 to 0.0173 and raised success from 31.92% to 64.97%; exc-only SADL scored 66.67 at loss 0.0174.",
-        "setting": "Paired ten-seed four-task LeWM audit, Flash+SIGReg, epoch 1.",
-        "quote": "prediction loss falls from\n1.85861.8586 to .0173.0173, and official Pure-CEM macro success rises from\n31.92%31.92\\% to 64.97%64.97\\%.",
-        "section": "Appendix, Table 13",
+        "paper": "2611.10806",
+        "side": "yes",
+        "finding": "Online GD reached cost 16.9 and success 42.0, while the K=32 proposer reached cost 73.7 and success 48.0, so lower cost did not mean higher success.",
+        "setting": "Released Push-T L2 checkpoint; 150 closed-loop tasks; Table 3.",
+        "quote": "On Push-T, online gradient descent reaches a substantially lower predicted terminal cost than a behavior-regularized learned proposer, yet does not achieve higher closed-loop success and deviates further from demonstrated actions (terminal cost 16.916.9 vs. 73.773.7, success 42.0%42.0\\% vs. 48.0%48.0\\%, action MSE 4.234.23 vs. 1.251.25; Tab. 3).",
+        "section": "§1, Table 3",
         "front": false
       },
       {
-        "paper": "2612.04158",
-        "side": "mixed",
-        "finding": "On Push-T, agent-practice Phi had the lowest landing error (54.5) and highest success (36.7%). Demonstrator Phi nearly matched the offline hierarchy's error (80.6 vs 80.7) with lower success.",
-        "setting": "HWM-style LeWM hierarchy, Push-T, goal offset 150, 250 held-out tasks, mean of three seeds.",
-        "quote": "We keep the hierarchy, the tasks and the planners’ random streams fixed and change only the high level’s transition model, from fHf_{H} to Φ\\Phi applied after fHf_{H} (Eq. (4)). Planning through Φ\\Phi learned from practice improves success on Push-T, TwoRoom and PointMaze and for the released H-JEPA and HWM checkpoints on FourRoom (Fig. 1, Table 2); on Push-T at the longest horizon it raises success from 24% to 37%.",
-        "section": "§5.2–5.3, Tables 1 and 2",
+        "paper": "2611.30659",
+        "side": "yes",
+        "finding": "Across three world models on LIBERO, lower visual prediction error went with higher task success: 0.0611 with 79.2, 0.1262 with 69.5, and 0.5666 with 61.0.",
+        "setting": "ActField, DINO-WM and LeWorldModel, same policy and VLM scorer, LIBERO-10, 100 trials per task.",
+        "quote": "On LIBERO-10, ActField-guided action selection consistently improves upon the base policy and outperforms alternative world models.",
+        "section": "§5.2, Tables 1 and 2(a)",
         "front": false
       },
       {
-        "paper": "2612.07580",
-        "side": "mixed",
-        "finding": "One-step error ordered success at Spearman 0.85 across 23 unlike cells; a copy-last baseline reached 0.77, and tracking can fail inside one environment.",
-        "setting": "LeWM-style pushing model, 23 cells across shifts and adaptation regimes.",
-        "quote": "One-step prediction error, the quantity the model is\ntrained on, orders success at 0.85. Within one environment it stops tracking planning after one epoch\nof fine-tuning (Cheung and He, 2026); our cells differ by shift and\nregime.",
-        "section": "§4.5, Fig. 7a",
-        "front": false
-      },
-      {
-        "paper": "2612.29741",
-        "side": "mixed",
-        "finding": "Across 30 runs, more step-5 error went with less success, Spearman rho -0.71 for drift and -0.74 for added error; within an arm, correction cut error with little success change.",
-        "setting": "LeWM PushT, 500 episodes, three quantization seeds, 30 runs",
-        "quote": "Across the 30 runs, more error at step 5 goes with less success. Spearman’s\nρ\\rho is −0.71-0.71 for drift and −0.74-0.74 for added error\n(Figure 8",
-        "section": "§3.4, Figure 8",
-        "front": false
-      },
-      {
-        "paper": "2609.10464",
-        "side": "no",
-        "finding": "SSM has the lowest K5 MSE 0.00497 with success 68; GRU has MSE 0.00561 with success 70; Transformer has MSE 0.00590 with success 68.",
-        "setting": "OGBench-Cube, 50 held-out cases, Table 7.",
-        "quote": "The dynamics experiments above favor the GRU predictor over Transformer. We next test whether this choice degrades performance on conventional control tasks.",
-        "section": "Appendix, Table 7",
-        "front": false
-      },
-      {
-        "paper": "2609.26299",
-        "side": "no",
-        "finding": "Lower latent L1 does not go with higher PDMS: the best-aligned settings score 87.9 and 88.6, while full joint scores 89.9.",
-        "setting": "NAVSIM, four training paradigms.",
-        "quote": "Encoder-updating joint training raises PDMS to 89.6–89.9 despite weaker visual alignment.",
-        "section": "Section 4.3, Table 6",
+        "paper": "2612.35332",
+        "side": "yes",
+        "finding": "The full model had the highest successor score, .95, and the highest iGSM planning score, .52, among the five listed policies.",
+        "setting": "LR-JEPA and ablations, iGSM trained lengths and longer FSA.",
+        "quote": "Table 3 shows on iGSM that this planner finds a shortest solution more often than a random policy, than an untrained encoder and than both ablations of the training objective. Within 1.5 times the shortest length, the planner solves about half of the problems, while these other policies solve about a third.",
+        "section": "§5.3, Table 3",
         "front": false
       }
     ]
   },
   {
     "id": "reconstruction",
-    "question": "Does it beat rebuilding the input?",
+    "question": "Does JEPA beat rebuilding the input?",
     "short": "Pixels or embeddings",
+    "answer": "Compared with reconstruction or generation of the input, on the same test. A reported difference in training data, size or compute stays off.",
     "why": "JEPA predicts embeddings instead of rebuilding pixels, tokens, or signals. The useful test is a matched comparison with a method that does rebuild the input.",
-    "standing": "We read 845 papers with full text. 231 had a settled pixels result. 160 are listed: 119 favoured JEPA, 8 favoured reconstruction, and 33 were mixed. 68 unclear results stay off the sides. Three other settled results stay off. More papers on one side is not a vote.",
+    "standing": "We read 845 papers with full text. 231 had a settled pixels result. 159 are listed: 119 favoured JEPA, 8 favoured reconstruction, and 32 were mixed. 68 unclear results stay off the sides. Four other settled results stay off. More papers on one side is not a vote.",
     "settle": "Train JEPA and a reconstruction model with the same data, size, and budget, then score both on the same test. Repeat on a task where the input has a fixed distractor and a task where it does not.",
     "sides": [
       {
@@ -974,7 +975,8 @@
         "setting": "ViT-B, equal total FLOPs, 20% K710 subsample, frozen probes.",
         "quote": "Under equal total compute, LeVJEPA attains the highest ImageNet accuracy by a margin of 7.67.6 points and the highest K400 linear-probing accuracy, while being close in the motion based evaluation, reaching within 3.23.2 points of the strongest baseline on Something-Something-v2 (40.4%40.4\\% against 43.6%43.6",
         "section": "§5.1, Table 3",
-        "front": true
+        "front": true,
+        "shown": "Under equal total compute, LeVJEPA attains the highest ImageNet accuracy by a margin of 7.6 points and the highest K400 linear-probing accuracy, while being close in the motion based evaluation, reaching within 3.2 points of the strongest baseline on Something-Something-v2 (40.4% against 43.6%"
       },
       {
         "paper": "2605.11130",
@@ -1379,7 +1381,8 @@
         "setting": "Matched SSL ablation, 100 pretrain epochs, identical fine-tuning.",
         "quote": "The gap to the\nstrongest competitor, MAE, is 33.2 mm MPJPE (130.3→97.1130.3\\to 97.1) and ++11.7 pp in PCK@20\n(47.6%→59.3%47.6\\%\\to 59.3",
         "section": "§5.4, Table 6",
-        "front": false
+        "front": false,
+        "shown": "The gap to the\nstrongest competitor, MAE, is 33.2 mm MPJPE (130.3→97.1) and +11.7 pp in PCK@20\n(47.6%→59.3%"
       },
       {
         "paper": "2607.18412",
@@ -1397,7 +1400,8 @@
         "setting": "Same Hermitian ViT, swapped SSL objective, four label counts.",
         "quote": "Holding the Hermitian ViT encoder fixed and swapping only the objective, latent prediction (IQ-JEPA) reaches 30.47/19.72/15.60/8.71​m/s30.47/19.72/15.60/8.71\\,\\mathrm{m/s} at 11K/5/5K/10/10K/63/63K labels. A masked-autoencoder pixel-reconstruction objective [46] reaches 37.69/26.59/21.29/10.46​m/s37.69/26.59/21.29/10.46\\,\\mathrm{m/s} at the same label counts.",
         "section": "§III, Figure 10",
-        "front": false
+        "front": false,
+        "shown": "Holding the Hermitian ViT encoder fixed and swapping only the objective, latent prediction (IQ-JEPA) reaches 30.47/19.72/15.60/8.71​m/s at 1K/5K/10K/63K labels. A masked-autoencoder pixel-reconstruction objective [46] reaches 37.69/26.59/21.29/10.46​m/s at the same label counts."
       },
       {
         "paper": "2607.28443",
@@ -1892,7 +1896,8 @@
         "setting": "WWM frozen backbone, zero-shot speed split, held-out 40/80 km/h trajectories.",
         "quote": "0.876/−13.45-13.45 dB in-domain versus 0.814/−8.85-8.85 dB for LLM4CP, and 0.757/−11.55-11.55 dB at unseen speeds versus 0.740/−7.60-7.60 dB for WiFo.",
         "section": "§V-A, Fig. 6",
-        "front": false
+        "front": false,
+        "shown": "0.876/−13.45 dB in-domain versus 0.814/−8.85 dB for LLM4CP, and 0.757/−11.55 dB at unseen speeds versus 0.740/−7.60 dB for WiFo."
       },
       {
         "paper": "2612.22573",
@@ -2348,10 +2353,11 @@
   },
   {
     "id": "scale",
-    "question": "Does it keep improving with scale?",
+    "question": "Does JEPA keep improving with scale?",
     "short": "Does scale keep helping",
+    "answer": "A paper is listed only when it reports at least three levels of the quantity that was scaled.",
     "why": "JEPA papers often grow the model, the data, or the training time. A later gain can shrink, stop, or reverse even when the first steps helped.",
-    "standing": "We read 845 papers with full text. 63 had a settled scale result. 62 are listed: 24 kept helping, 20 had shrinking gains, and 18 stopped or reversed. One stays off. Gains shrink means the last step gained less than half the earlier average. More papers on one side is not a vote.",
+    "standing": "We read 845 papers with full text. 63 had a settled scale result. 62 are listed: 25 kept helping, 19 had shrinking gains, and 18 stopped or reversed. One stays off. Gains shrink means the last step gained less than half the earlier average. More papers on one side is not a vote.",
     "settle": "Scale one JEPA by model size only, then by data only, on the same tests, with at least three levels each. If later gains shrink or the last step no longer beats the best earlier level, scale has stopped helping fully.",
     "sides": [
       {
@@ -2420,7 +2426,8 @@
         "setting": "DINOv3 ViT-S through ViT-7B, 85k panoramas, 2,656 updates, frozen rotated mIoU.",
         "quote": "Applying our fixed continuous cross-frame recipe (85​k85\\mathrm{k} panoramas, 2,6562{,}656 updates, width-384 predictor) across six sizes from 21M to 6.7B parameters yields gains in upright segmentation (41.35→54.9841.35\\to 54.98), rotated segmentation (38.26→54.4938.26\\to 54.49), depth δ1\\delta_{1} (61.71%→82.12%61.71\\%\\to 82.12\\%), and polar retention (25.32→51.6825.32\\to 51.68).",
         "section": "§5.5, Table 12",
-        "front": true
+        "front": true,
+        "shown": "Applying our fixed continuous cross-frame recipe (85​k panoramas, 2,656 updates, width-384 predictor) across six sizes from 21M to 6.7B parameters yields gains in upright segmentation (41.35→54.98), rotated segmentation (38.26→54.49), depth δ1 (61.71%→82.12%), and polar retention (25.32→51.68)."
       },
       {
         "paper": "2410.13867",
@@ -2519,7 +2526,8 @@
         "setting": "QuadrantEnv, JEPA objective, three seeds, latent dimensions 16 to 1024.",
         "quote": "As the latent\ndimension grows from 1616 to 10241024, JEPA’s cell-4 linear-probe accuracy moves only from 0.5100.510 to 0.5580.558 on\nQuadrantEnv and never crosses the 0.750.75 retain threshold (Figure 3,\nTable 4",
         "section": "§4.3, Table 4",
-        "front": false
+        "front": false,
+        "shown": "As the latent\ndimension grows from 16 to 1024, JEPA’s cell-4 linear-probe accuracy moves only from 0.510 to 0.558 on\nQuadrantEnv and never crosses the 0.75 retain threshold (Figure 3,\nTable 4"
       },
       {
         "paper": "2607.00277",
@@ -2546,7 +2554,8 @@
         "setting": "PokeWorld, 4,000 episodes, three-seed means, VFX stiffness R squared.",
         "quote": "Both effects persist from 44M to 5656M parameters and\nacross five environments, where stiffness readout follows the held-out\naccuracy of the touch forecast.",
         "section": "Abstract, Table 3",
-        "front": false
+        "front": false,
+        "shown": "Both effects persist from 4M to 56M parameters and\nacross five environments, where stiffness readout follows the held-out\naccuracy of the touch forecast."
       },
       {
         "paper": "2609.26299",
@@ -2658,8 +2667,8 @@
       },
       {
         "paper": "2409.19407",
-        "side": "shrinks",
-        "finding": "HCP-Aging age correlation rose from 0.659 to 0.768, 0.813, and 0.844 as UKB pretraining data went from 25 to 100 percent. The last gain was less than half the earlier average.",
+        "side": "helps",
+        "finding": "HCP-Aging age correlation rose from 0.659 to 0.768, 0.813, and 0.844 as UKB pretraining data went from 25 to 100 percent.",
         "setting": "Brain-JEPA, HCP-Aging age, UKB pretraining fractions.",
         "quote": "We compared the performance of Brain-JEPA trained with varying portions of the UKB pretraining dataset: 25%, 50%, 75%, and 100%. As shown in Table 10, the performance improves as the dataset size increases, highlighting the scalability of Brain-JEPA in relation to the pretraining dataset size.",
         "section": "Appendix C.2, Table 10",
@@ -2930,8 +2939,9 @@
   },
   {
     "id": "language",
-    "question": "Does it help language models?",
+    "question": "Does JEPA help language models?",
     "short": "JEPA and language models",
+    "answer": "Every listed comparison is against an LLM, VLM or VLA that is not built on JEPA, scored on the same test.",
     "why": "Some papers add a JEPA loss to a language or vision-language model. An add-on gain is not the same as a standalone JEPA beating an LLM, VLM, or VLA.",
     "standing": "We read 845 papers with full text. 159 had a settled language-model result: 119 favoured the JEPA side, 13 favoured the other model, 18 were mixed, and 9 were unclear. Add-on results are marked. More papers on one side is not a vote.",
     "settle": "Compare a standalone JEPA with a matched LLM, VLM, or VLA on the same test, then separately test the same model with and without a JEPA add-on. Report both, and do not call an add-on better than an LLM.",
@@ -3335,7 +3345,8 @@
         "setting": "LAGO versus LIV finetuned, Kingdom difficulty 6 and OGBench Scene.",
         "quote": "LIV-finetuned is stronger due to its direct adaptation to each environment’s expert demonstrations, yet still falls short of LAGO (+44.4+44.4% in Kingdom and +6.6+6.6% in OGBench Scene), indicating that grounding language within the world model’s representation space outperforms delegating this grounding to a separate, dedicated VLM.",
         "section": "§4.3 and Appendix Table 2",
-        "front": false
+        "front": false,
+        "shown": "LIV-finetuned is stronger due to its direct adaptation to each environment’s expert demonstrations, yet still falls short of LAGO (+44.4% in Kingdom and +6.6% in OGBench Scene), indicating that grounding language within the world model’s representation space outperforms delegating this grounding to a separate, dedicated VLM."
       },
       {
         "paper": "2606.23256",
@@ -3587,7 +3598,8 @@
         "setting": "Juno and Qwen3GR00T, SimplerEnv WidowX, four evaluation runs.",
         "quote": "On SimplerEnv, Juno raises average success from\n60.9%60.9\\% to 68.5%68.5\\% over Qwen3GR00T, the strongest baseline, and test-time\nadaptation further reaches 72.7%72.7",
         "section": "Abstract; Table 1",
-        "front": false
+        "front": false,
+        "shown": "On SimplerEnv, Juno raises average success from\n60.9% to 68.5% over Qwen3GR00T, the strongest baseline, and test-time\nadaptation further reaches 72.7%"
       },
       {
         "paper": "2610.13912",
@@ -3812,7 +3824,8 @@
         "setting": "Imitator Game simulation; C15 and C45; seen and P+FT unseen tasks.",
         "quote": "Pretrained on 1515 tasks, JEPA-ICL succeeds on 80.0%80.0\\% of the seen-task episodes, +12.0+12.0 points over Zero-WAM, the next best.",
         "section": "§4.2, Table 1",
-        "front": false
+        "front": false,
+        "shown": "Pretrained on 15 tasks, JEPA-ICL succeeds on 80.0% of the seen-task episodes, +12.0 points over Zero-WAM, the next best."
       },
       {
         "paper": "2611.30955",
@@ -3911,7 +3924,8 @@
         "setting": "Social-JEPA and GenWM GPT-2, LID-Bench ID-test, 5 seeds, Table 2.",
         "quote": "Our representation-predictive model (Social-JEPA, 125M params, 500K trainable) bypasses text entirely, forecasting latent dynamics 2.82.8–3.9×3.9\\times more accurately (R2=0.128R^{2}=0.128 vs. 0.0330.033–0.0450.045) while performing rollouts 1,0591{,}059–2,314×2{,}314\\times faster",
         "section": "Abstract, Table 2",
-        "front": false
+        "front": false,
+        "shown": "Our representation-predictive model (Social-JEPA, 125M params, 500K trainable) bypasses text entirely, forecasting latent dynamics 2.8–3.9× more accurately (R²=0.128 vs. 0.033–0.045) while performing rollouts 1,059–2,314× faster"
       },
       {
         "paper": "2612.04116",
@@ -3920,7 +3934,8 @@
         "setting": "JudgeJEPA and Qwen3-VL, EgoDex, Table 1.",
         "quote": "On EgoDex (Tab. 1), JudgeJEPA reduces ADE from\n0.07190.0719 to 0.05530.0553\\,m relative to V-JEPA 2 + FM, while\njoint accuracy rises from 38.24%38.24\\% to 59.75%59.75",
         "section": "§5, Table 1",
-        "front": false
+        "front": false,
+        "shown": "On EgoDex (Tab. 1), JudgeJEPA reduces ADE from\n0.0719 to 0.0553 m relative to V-JEPA 2 + FM, while\njoint accuracy rises from 38.24% to 59.75%"
       },
       {
         "paper": "2612.04640",
@@ -3956,7 +3971,8 @@
         "setting": "WWM, temporal CSI prediction, in-domain split, Fig. 6.",
         "quote": "Fig. 6 shows the best SGCS/NMSE for WWM in all 4 conditions: 0.876/−13.45-13.45 dB in-domain versus 0.814/−8.85-8.85 dB for LLM4CP, and 0.757/−11.55-11.55 dB at unseen speeds versus 0.740/−7.60-7.60 dB for WiFo",
         "section": "§V-A, Fig. 6",
-        "front": false
+        "front": false,
+        "shown": "Fig. 6 shows the best SGCS/NMSE for WWM in all 4 conditions: 0.876/−13.45 dB in-domain versus 0.814/−8.85 dB for LLM4CP, and 0.757/−11.55 dB at unseen speeds versus 0.740/−7.60 dB for WiFo"
       },
       {
         "paper": "2612.28897",
@@ -3965,7 +3981,8 @@
         "setting": "UX-JEPA 1.15B frozen encoder, 29 web tasks, matched 64×64 tokens",
         "quote": "Across the 2929 evaluations in Table 4, UX-JEPA leads on 2424 tasks against the largest open-source model in each encoder family.",
         "section": "§4.3–4.4, Table 4",
-        "front": false
+        "front": false,
+        "shown": "Across the 29 evaluations in Table 4, UX-JEPA leads on 24 tasks against the largest open-source model in each encoder family."
       },
       {
         "paper": "2612.29869",
@@ -4298,6 +4315,1963 @@
         "setting": "V-JEPA VideoMix2M ViT-H/16 384; OpenCLIP LAION ViT-G/14; frozen probes.",
         "quote": "On tasks requiring motion understanding, V-JEPA outperforms\nimage-pretrained models by over +21 points.",
         "section": "§6.6.1, Table 6.4",
+        "front": false
+      }
+    ]
+  },
+  {
+    "id": "compute",
+    "question": "Does JEPA cost less to train or run?",
+    "short": "Compute",
+    "answer": "Listed papers compare training or running cost on the same test. A cheaper JEPA that scored worse is mixed.",
+    "why": "Predicting embeddings skips rebuilding the input, but JEPA usually adds a second encoder and a predictor. Whether that costs less has to be measured on the same hardware, and a cheaper model that scores lower is not a clear win.",
+    "standing": "We read 845 papers with full text. 107 had a settled cost result, and a separate reviewer opened every one. 55 are listed: JEPA cost less in 22, cost more in 24, and 9 were mixed. 52 stay off, often because hardware or precision differed or was not stated, both sides ran the same JEPA, or the figure was not compute. Training and running costs are listed together. Add-on results are marked. More papers on one side is not a vote.",
+    "settle": "Train JEPA and another method to the same score on one machine at one precision. Report total training energy, including pretraining, and time and memory per prediction. If JEPA needs less of each at equal quality across several tasks, it is cheaper.",
+    "sides": [
+      {
+        "id": "ahead",
+        "label": "JEPA cost less"
+      },
+      {
+        "id": "behind",
+        "label": "JEPA cost more"
+      },
+      {
+        "id": "mixed",
+        "label": "Mixed"
+      }
+    ],
+    "evidence": [
+      {
+        "paper": "2605.13013",
+        "side": "ahead",
+        "finding": "JEDI trains in fewer A100 hours than DIAMOND while remaining competitive on Atari100k aggregates.",
+        "setting": "JEDI and DIAMOND, Atari100k training on A100.",
+        "quote": "The most relevant efficiency comparison is DIAMOND: as shown in table 1, JEDI stays competitive while cutting A100 training time from 98 to 38 hours at the same parameter count.",
+        "section": "§4, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2609.09630",
+        "side": "ahead",
+        "finding": "JEPA Policy averages 13.2 ms, versus 439.5 ms for Diffusion Policy, with higher nine-task success.",
+        "setting": "Table III latency audit, similar parameter count.",
+        "quote": "The trained 100-step Diffusion Policy uses 100 verified calls and takes 439.5439.5 ms (2.32.3 Hz), or 33×33\\times longer, at a similar parameter count.",
+        "section": "§IV, Table III",
+        "front": true
+      },
+      {
+        "paper": "2502.04892",
+        "side": "ahead",
+        "finding": "BDO used fewer pretraining GPU hours than BrainLM and scored higher HCP-A age Pearson correlation.",
+        "setting": "4 NVIDIA RTX 3090 GPUs, 200 epochs.",
+        "quote": "Our results demonstrate that BDO achieves superior efficiency in pre-training, requiring significantly fewer GPU hours compared to other SSL methods while maintaining competitive or superior performance.",
+        "section": "Appendix D.8, Table 16",
+        "front": true
+      },
+      {
+        "paper": "2604.08065",
+        "side": "ahead",
+        "finding": "Running cost: Pearl inference latency was 0.76 s versus 1.32 s for LVR with 4 steps on 2x H200 GPUs, with a higher average LVR-data score.",
+        "setting": "Inference cost table, Pearl direct 4 tokens versus LVR steps=4.",
+        "quote": "At inference, PEARL achieves 1.7–2.5x lower latency than LVR while using comparable FLOPs per sample, because it avoids autoregressive latent token generation entirely.",
+        "section": "Appendix, Table 6",
+        "front": false
+      },
+      {
+        "paper": "2605.05586",
+        "side": "ahead",
+        "finding": "AeroJEPA reconstructs the complete HiLiftAeroML field in less time than GeoTransolver, with competitive full-field errors.",
+        "setting": "AeroJEPA and GeoTransolver, HiLiftAeroML, single NVIDIA H200 GPU.",
+        "quote": "Reconstructing the complete evaluated field requires 57.0057.00 TFLOPs and 4343 seconds with AeroJEPA, compared with 189.44189.44 TFLOPs and 115115 seconds for Transolver and 309.13309.13 TFLOPs and 187187 seconds for GeoTransolver.",
+        "section": "§3.2, Table 1",
+        "front": false,
+        "shown": "Reconstructing the complete evaluated field requires 57.00 TFLOPs and 43 seconds with AeroJEPA, compared with 189.44 TFLOPs and 115 seconds for Transolver and 309.13 TFLOPs and 187 seconds for GeoTransolver."
+      },
+      {
+        "paper": "2605.14759",
+        "side": "ahead",
+        "finding": "At inference, Crys-JEPA screening of 10,000 crystals took 48.87 s versus 843.53 s for eSEN-30M-MP, with higher V.S.U.N after the same refinement.",
+        "setting": "Crys-JEPA and eSEN-30M-MP, batch size 1, 10000 crystals.",
+        "quote": "To ensure a fair runtime comparison and eliminate the effect of batch size, we disable batched inference by setting the batch size to 1. Each model sequentially processes 10,000 crystals, and the total inference time is reported.",
+        "section": "§5, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2605.24631",
+        "side": "ahead",
+        "finding": "JEPA-guided SDv1.5 sampling took 10.44 seconds per sample to run, versus 12.42 for MinorityPrompt, with comparable CLIP, Pick and ImageReward.",
+        "setting": "SDv1.5, MS-COCO prompts, DINOv2-ViT-S/14 guidance, NVIDIA A100 GPUs.",
+        "quote": "While our method requires additional overhead from Jacobian computation and randomized SVD, it remains faster than MinorityPrompt (Um and Ye, 2025) while achieving substantially lower JEPA-SCORE with comparable quality and text-alignment metrics.",
+        "section": "Appendix B.3, Table 6",
+        "front": false
+      },
+      {
+        "paper": "2609.27455",
+        "side": "ahead",
+        "finding": "LeWAM latency is 31.90 milliseconds versus 53.14 for pi0.5, and LeWAM has higher average success on RoboTwin 2.0.",
+        "setting": "One H800, batch size 1, 10 denoising steps, CUDA Graph on.",
+        "quote": "Table 3 shows that LeWAM achieves the lowest latency with CUDA Graph disabled or enabled and the lowest peak memory among the evaluated models.",
+        "section": "Appendix C.4, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2609.36438",
+        "side": "ahead",
+        "finding": "World4Scorer's running forward pass took 106.5 ms versus 110 ms for DrivoR on an A100 in fp32; without re-ranking it scored 91.4 versus 90.7 EPDMS, and the latency excludes inertial re-ranking.",
+        "setting": "World4Scorer and DrivoR, four cameras, ViT-S encoder, one fp32 forward pass, batch one, A100.",
+        "quote": "World4Scorer uses the DrivoR sensor stack. Table 8 compares the parameter counts, computation, and latency of planners that score multiple candidates.",
+        "section": "Appendix A.3, Table 8",
+        "front": false
+      },
+      {
+        "paper": "2609.36471",
+        "side": "ahead",
+        "finding": "Add-on: S-WAM on π0.5 ran at 243.2 actions per second versus 75.7 for vanilla π0.5 at horizon 10, with higher mean LIBERO success.",
+        "setting": "π0.5 S-WAM and vanilla Hexec=10, LIBERO, Table 3.",
+        "quote": "Table 3: Staircase Policy transfers across different backbones. Act/s is executed actions per second; TTFA is time to first action (ms).",
+        "section": "§5.5, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2610.29061",
+        "side": "ahead",
+        "finding": "OccJEPA took 14.6 ms per frame versus 471 ms for Diffusion-VAS, with higher same-frame accuracy.",
+        "setting": "OccJEPA and Diffusion-VAS; one RTX PRO 6000; cost per object and frame.",
+        "quote": "Per frame of a long video, it needs 1.48 against 36.1 TFLOPs (24 ×\\times fewer) and, on the same NVIDIA RTX PRO 6000 Blackwell Max-Q GPU, 14.6 against 471 ms (32 ×\\times faster; Tab. 2; other units in Supp. Tab. S13).",
+        "section": "§4.5, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.19183",
+        "side": "ahead",
+        "finding": "Running cost: WA-JEPA LIBERO-Goal latency was 26.95 ms against 147.16 ms for OpenVLA-OFT on one A40 in BF16, with success 97 against 95.",
+        "setting": "NVIDIA A40, BF16, batch size 1, latency in ms.",
+        "quote": "All methods are measured sequentially on an NVIDIA A40 with batch size one, BF16 weights and autocast, four CPU threads, and TF32 disabled.",
+        "section": "§4, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.19542",
+        "side": "ahead",
+        "finding": "f-JEPA takes 0.44 seconds against PySR 20.2, and clean exact recovery is 0.76 against 0.06.",
+        "setting": "Same machine, 16 CPU cores and the same GPU, seconds per item.",
+        "quote": "Moreover, f-JEPA is the fastest method, with 0.44 seconds per function against 1.6 to 93 seconds (Appendix D).",
+        "section": "Appendix D, Table 30",
+        "front": false
+      },
+      {
+        "paper": "2611.28508",
+        "side": "ahead",
+        "finding": "Spectator's running 60 s forecast took 5.4 ms versus 179.3 ms for NeuroWorld on one A100, with BrainStateBench correlation 0.349 versus 0.239.",
+        "setting": "A100; batch size 1; 40-step forecast.",
+        "quote": "With 30 M parameters, Spectator rolls out 60 s in 5.4 ms, over 20×20\\times faster than Transformer-based NeuroWorld and BrainVista (Sec. A.3).",
+        "section": "§5.2, Table 7",
+        "front": false
+      },
+      {
+        "paper": "2611.29167",
+        "side": "ahead",
+        "finding": "Training cost: Rad-VL-JEPA used approximately 70% lower one-epoch training cost than the matched generative VLM on two B200 GPUs, with higher best@1 attribute scores.",
+        "setting": "Matched visual backbone, training data, and one-epoch schedule.",
+        "quote": "Figure 6 in Appendix B.2 shows higher best@1 attribute scores and comparable best@3 oracle performance, with fewer trainable parameters and approximately 70% lower training cost.",
+        "section": "§4.2, Figure 6",
+        "front": false
+      },
+      {
+        "paper": "2612.01242",
+        "side": "ahead",
+        "finding": "Social-JEPA rolled out in 0.43 ms against 500 ms for GPT-2, with higher k=1 R2.",
+        "setting": "RTX 4090, batch size 1, K=5, Table 4.",
+        "quote": "Table 4: Computational efficiency (RTX 4090, batch size 1). Social-JEPA vs three GenWM variants; rollouts use K=5K{=}5.",
+        "section": "Table 4",
+        "front": false
+      },
+      {
+        "paper": "2612.05724",
+        "side": "ahead",
+        "finding": "At inference, GeXCo took 1.9 s per case versus 312 s for PhyDiCT, with FRD 6.56 versus 21.2.",
+        "setting": "CT-RATE, single NVIDIA A40, peak inference memory 2.7 GB for GeXCo and 4.8 GB for PhyDiCT.",
+        "quote": "R²-Gaussian and PhyDiCT, which require no task-specific training, are not shown: their FRD is 40.3 and 21.2, their peak inference memory 2.8 and 4.8 GB, and their per-case inference time about 480 s and 312 s, against 6.56, 2.7 GB and 1.9 s for GeXCo.",
+        "section": "§V-A, Fig. 3",
+        "front": false
+      },
+      {
+        "paper": "2612.18513",
+        "side": "ahead",
+        "finding": "Running cost: Stroke-JEPA uses 2.6 GMACs per average sketch versus 17.6 for the MAE ViT-B/16, with higher QuickDraw Top-1 accuracy.",
+        "setting": "Stroke-JEPA 28M at 10 strokes, MAE ViT-B/16 86M at 224x224, both pretrained on QuickDraw.",
+        "quote": "Its cost grows with the number of strokes rather than with image resolution: a QuickDraw sketch of average length costs 2.6 GMACs, 6.7× fewer than a standard ViT-B/16 (224×224, 17.6), and even the longest sketch we accept (N=64N{=}64, 16.6 GMACs) costs less.",
+        "section": "§4, Fig. 9 and Table 1; App. I",
+        "front": false
+      },
+      {
+        "paper": "2612.27831",
+        "side": "ahead",
+        "finding": "At inference, JEPA-SIM observation latency was 0.028 s versus 0.280 s for SplatAD on the same PPU in FP32, with lower Plan ADE.",
+        "setting": "nuScenes, same PPU-ZW810E, batch size 1, FP32, median wall-clock over 11,454 calls.",
+        "quote": "Observation generation is 10.0×10.0\\times faster than SplatAD on nuScenes (Table 1).",
+        "section": "§5.4, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2612.28897",
+        "side": "ahead",
+        "finding": "By one FLOP formula, pretraining DINOv3-7B took 63.6 times the compute of UX-JEPA, and UX-JEPA had the higher matched-token mean score, 40.01 versus 35.69.",
+        "setting": "UX-JEPA 105k-step run versus published DINOv3-7B schedule; quality over 29 frozen-backbone web tasks",
+        "quote": "UX-JEPA leads on grounding, extraction, and agentic multistep with 24×24\\times and 64×64\\times less pretraining compute than SigLIP 2-Giant and DINOv3-7B and compute comparable to the video encoders.",
+        "section": "Appendix 9, Table 9; §4.4, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2612.41937",
+        "side": "ahead",
+        "finding": "Single-sample time is 4.27 ms for PV-JEPA and 24.32 ms for ConvLSTM, with lower PV-JEPA RMSE.",
+        "setting": "16-minute task, single-sample timing, Table 4.",
+        "quote": "Preprocessed inputs reside on the GPU, and timing includes the forward pass and conversion to physical units.",
+        "section": "§5, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2612.43888",
+        "side": "ahead",
+        "finding": "At inference, DopplerJEPA latency was 9.5 ms versus 20.7 ms for milliMamba on an RTX 3050, and DopplerJEPA had lower MPJPE.",
+        "setting": "HuPR window, RTX 3050, median of 300 batch-1 passes.",
+        "quote": "These dense matrix products map well to GPU hardware, however: its latency of 9.5 ms is lower than that of milliMamba (20.7 ms) and RETR (24.0 ms) and on par with HRRadarPose (9.2 ms), while it uses roughly 10×10{\\times} fewer parameters than RETR.",
+        "section": "Appendix D, Table S1",
+        "front": false
+      },
+      {
+        "paper": "2603.29966",
+        "side": "behind",
+        "finding": "SurgRec-JEPA pretraining took 15 days; SurgRec-MAE took about 8 days.",
+        "setting": "8 NVIDIA A100 GPUs, surgical video pretraining.",
+        "quote": "Pretraining utilizes 8 NVIDIA A100 GPUs (∼\\scriptstyle\\sim8 days for SurgRec-MAE, 15 days for SurgRec-JEPA), while downstream fine-tuning takes 1–12 hours per dataset on 8 RTX 3090 GPUs.",
+        "section": "§3.1",
+        "front": true
+      },
+      {
+        "paper": "2609.33487",
+        "side": "behind",
+        "finding": "Mean JEPA pre-training costs 14.91 H100-hours versus 12.70 for MAE, and the paper says the two frameworks perform comparably at the optimum.",
+        "setting": "29 JEPA and 29 MAE grid runs, two H100 GPUs, 10 epochs.",
+        "quote": "We report the cost of each run in H100-hours, i.e. its measured wall-clock duration multiplied by the number of GPUs.",
+        "section": "Appendix A.3, Table 3",
+        "front": true
+      },
+      {
+        "paper": "2608.15651",
+        "side": "behind",
+        "finding": "A Gaussian-JEPA step took longer than a Gaussian-MAE step in both FP32 and TF32.",
+        "setting": "One H200; batch of 256 objects with 1K Gaussians; mean of 30 steps.",
+        "quote": "A step of Gaussian-JEPA takes 1.5–1.7 times as long as a step of Gaussian-MAE (Tab. S15), because its teacher encodes all 64 tokens and its predictor is deeper.",
+        "section": "Appendix E.4, Table S15",
+        "front": true
+      },
+      {
+        "paper": "2505.03176",
+        "side": "behind",
+        "finding": "Training seq-JEPA with sequence length 1 used 12.3 A100 GPU hours versus 11.1 for BYOL.",
+        "setting": "Single A100, batch 512, 1000 epochs, 3DIEBench.",
+        "quote": "All experiments are run under the same configuration: a single A100 GPU, 128×\\times128 resolution, batch size 512, for 1000 epochs on 3DIEBench. seq-JEPA with a sequence length of one has similar runtime to other baselines (e.g., BYOL, SimCLR), while seq-JEPA with sequence length of three incurs a moderate increase in wall-clock time (15.1 GPU-hours) due to encoding additional action-view pairs.",
+        "section": "Appendix A.2, Table 5",
+        "front": false
+      },
+      {
+        "paper": "2507.00028",
+        "side": "behind",
+        "finding": "HiT-JEPA training took 0.341 seconds per iteration against 0.166 for BLUE, while Porto trajectory-similarity averages were 0.508 versus 0.377.",
+        "setting": "Trajectory similarity models trained from scratch on Nvidia A5000 GPUs; baselines run from open-source code with default parameters.",
+        "quote": "Although HiT-JEPA is not among the fastest methods, its per-iteration time (0.341 s) stays close to other JEPA-based baselines and avoids the heavy cost of TrjSR, indicating that the hierarchical structure does not impose a substantial efficiency penalty.",
+        "section": "§4.5, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2601.19822",
+        "side": "behind",
+        "finding": "At inference, JEPA took 14.0769 ms per timestep versus 0.2032 ms for LSTM. The paper prints no prediction-error comparison between the two.",
+        "setting": "JEPA versus LSTM, PyTorch eager inference, same workstation.",
+        "quote": "Second, JEPA’s multi-component architecture, comprising separate encoders, a latent predictor, and decoders, incurs higher inference latency and memory demand than the monolithic LSTM.",
+        "section": "§4.2, Table 2 and Table 3",
+        "front": false
+      },
+      {
+        "paper": "2602.17162",
+        "side": "behind",
+        "finding": "Add-on: JEPA-DNA training took more time per step than native training on all three backbones, while linear-probe quality was better overall.",
+        "setting": "JEPA-DNA, three backbones, time per step.",
+        "quote": "Table 4 reports the training cost of JEPA-DNA relative to matched native continual training. The overhead stems from the additional forward passes through the EMA target encoder and the predictor, and ranges from 1.09×1.09\\times to 7.88×7.88\\times in time per step depending on the backbone.",
+        "section": "Appendix A.1, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2603.02650",
+        "side": "behind",
+        "finding": "Add-on: Enabling SAGE added a printed 6.8% inference overhead relative to DV with MCSS.",
+        "setting": "SAGE versus DV MCSS, A100, C=50, H=10.",
+        "quote": "To quatify the computational overhead induced by SAGE gating we measure wall-clock inference latency and find that enabling SAGE adds only a small overhead (6.8%6.8\\%) relative to DV with MCSS; see Appendix D.2 for the per-task breakdown and measurement protocol.",
+        "section": "§4.5, Appendix D.2",
+        "front": false
+      },
+      {
+        "paper": "2603.24327",
+        "side": "behind",
+        "finding": "Le MuMo JEPA training used 55.09 vs 14.07 min, 86.0 vs 21.4 PFLOPs, and 12.11 vs 2.94 GB versus MultiMAE-SS on the same H200 pipeline.",
+        "setting": "H200 plus EPYC 9275F, encoder-side SSL time, FLOPs, and peak reserved VRAM.",
+        "quote": "We report time in minutes, total encoder SSL FLOPs in PFLOPs, and peak reserved VRAM in GB. Time is estimated for the encoder-side workload on an H200 system with an AMD EPYC 9275F 24-Core Processor.",
+        "section": "§4.5, Table 6",
+        "front": false
+      },
+      {
+        "paper": "2603.25981",
+        "side": "behind",
+        "finding": "Add-on: At inference, PiJEPA took about 2.48 s and Octo about 2.13 s for an 8-step trajectory. The extra 0.35 s is planning, and PiJEPA’s trajectories were more accurate.",
+        "setting": "CAST 8-step trajectory inference latency.",
+        "quote": "The Octo policy requires approximately 2.13 s to generate its action proposals via diffusion sampling, while the MPPI planning stage adds only 0.35 s, bringing the total PiJEPA inference time to roughly 2.48 s for an 8-step trajectory.",
+        "section": "§4.3, Planning latency",
+        "front": false
+      },
+      {
+        "paper": "2605.07554",
+        "side": "behind",
+        "finding": "Add-on: MLM plus JEPA uses more compute than MLM-only and still records a positive median task difference against the compute-matched MLM control.",
+        "setting": "ESM2-35M and 150M, 19 tasks, three seeds, continued pretraining.",
+        "quote": "17% more compute than MLM-only, compared with about 37% for a last-layer target.",
+        "section": "§3, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2605.14171",
+        "side": "behind",
+        "finding": "At inference, CSI-JEPA with an MLP head takes 1.297 ms per window, compared with 0.522 ms for the supervised Transformer.",
+        "setting": "Fall Detection, 1,000 labeled samples, batch size 1, NVIDIA RTX A6000.",
+        "quote": "Table 8 reports the computational cost on Fall Detection with 1,000 labeled samples, measured on a network server with an NVIDIA RTX A6000 GPU.",
+        "section": "§6.5, Table 8",
+        "front": false
+      },
+      {
+        "paper": "2606.00091",
+        "side": "behind",
+        "finding": "Add-on: DLLM-JEPA training used 4 forward-pass equivalents per step versus 3 for the diffusion baseline, a 33 percent overhead, while task scores were higher.",
+        "setting": "Per-step FLOP bookkeeping for diffusion baseline and DLLM-JEPA.",
+        "quote": "Table 1: Per-step training cost. FF: one forward pass through the backbone; BB: one backward pass (≈2​F\\approx 2F in FLOPs).",
+        "section": "§3.3, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2606.28446",
+        "side": "behind",
+        "finding": "Running cost: cached JEPA inference took 26.80 ms mean latency versus 5.49 ms for Astromer-2 in FP32 on one V100, with higher StarEmbed classification scores.",
+        "setting": "7,956 StarEmbed test records, FP32, batch size one, one V100.",
+        "quote": "We measured all 7,956 StarEmbed test records using FP32, batch size one, and sequential gg- and rr-band processing on one NVIDIA V100-SXM2-32GB per request.",
+        "section": "Appendix, Table 16",
+        "front": false
+      },
+      {
+        "paper": "2607.00277",
+        "side": "behind",
+        "finding": "ViT-L CUDA latency was 640 ms versus 319 ms for the CNN, while ViT-L had higher test AUC.",
+        "setting": "AOTInductor models, batch of 4 at 2048x1536, RTX 3090.",
+        "quote": "The CNN baseline achieves the lowest latency on all platforms due to its simpler convolutional architecture; ROCm results are unavailable as no export exists for this model.",
+        "section": "Table IX",
+        "front": false
+      },
+      {
+        "paper": "2607.26600",
+        "side": "behind",
+        "finding": "Add-on: JEPADepth training took 8.6 hours versus 7.4 hours for the photometric-only DINOv3 baseline.",
+        "setting": "KITTI, 20 epochs, single NVIDIA RTX 4090 GPU.",
+        "quote": "Training JEPADepth on KITTI for 20 epochs takes approximately 8.6 hours on a single NVIDIA RTX 4090 GPU, compared to 7.4 hours for the photometric-only DINOv3 baseline, representing a ∼\\sim16% increase in wall-clock training time.",
+        "section": "§4.3",
+        "front": false
+      },
+      {
+        "paper": "2608.04381",
+        "side": "behind",
+        "finding": "NodeJEPA training took longer than GraphMAE on all 5 graphs, including 168.3 vs 52.0 s on Computers and 31582.3 vs 2117.7 s on ogbn-arxiv.",
+        "setting": "NodeJEPA vs GraphMAE, shared 3-layer GCN encoder, one NVIDIA A100 80GB, mean over five seeds.",
+        "quote": "Figure 11 and Table 14 plot accuracy against wall-clock time and list mean training times on all five benchmarks, including per-epoch dynamics on ogbn-arxiv.",
+        "section": "§6 and Appendix L, Table 14",
+        "front": false
+      },
+      {
+        "paper": "2609.32908",
+        "side": "behind",
+        "finding": "JEPA branch ordering took 66.61 s of running wall time versus 64.62 s for proposer score, and solved 282.3 versus 308 of 987 theorems.",
+        "setting": "JEPA three-seed means, 987 eligible theorems, fixed search budget.",
+        "quote": "Table 2: Fixed-budget Lean-kernel search. Checkpoint rows report three-seed means and sample standard deviations.",
+        "section": "§4, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2610.05731",
+        "side": "behind",
+        "finding": "Add-on: During pretraining, T-JEPA used 145.16 GFLOPs per sequence against 45.24 for MAE, and T-JEPA scored higher on downstream transfer.",
+        "setting": "HiViT-S/16, single GPU, 2,000 samples, batch of 32 sequences, second epoch.",
+        "quote": "T-JEPA increases the number of trainable pre-training parameters by 30.64% and forward computation by 99.93 GFLOPs per sequence, corresponding to a 220.90% increase over MAE.",
+        "section": "Supplementary Material, Table S2",
+        "front": false
+      },
+      {
+        "paper": "2611.17146",
+        "side": "behind",
+        "finding": "HiVE-VQA running time is 0.206 s against FasterVQA 0.032 s at 1080p on an RTX 4090, while average SROCC is 0.877 against 0.830.",
+        "setting": "RTX 4090, average of 10 runs, 1080p time in seconds.",
+        "quote": "Although FasterVQA, FAST-VQA, and DOVER report lower FLOPs, they employ considerably smaller backbones; HiVE-VQA instead retains a full transformer encoder with superior SROCC and PLCC, and only 5.2M trainable parameters.",
+        "section": "§4.4, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2611.31575",
+        "side": "behind",
+        "finding": "Running cost: LCC latency was 69.4, 8.6 and 9.8 percent higher than ridge imputation on PEMS03, PEMS04 and PEMS08, while forecasting error was lower.",
+        "setting": "LCC versus ridge imputation, three PEMS networks, median test-batch latency.",
+        "quote": "LCC adds 1.21.2–1.31.3M parameters to a 3.753.75M-parameter backbone, and increases latency by 8.6%8.6\\% to 69.4%69.4\\% relative to the ridge imputation pipeline depending on network size.",
+        "section": "§VI-F, Table IX",
+        "front": false
+      },
+      {
+        "paper": "2612.05262",
+        "side": "behind",
+        "finding": "Add-on: HieraJEPA trained at 12.56 images per second against 12.79 without JEPA, using 12.50 GiB against 11.75 GiB.",
+        "setting": "BDD100K Day to Night training-efficiency measurement, configurations C and E.",
+        "quote": "HieraJEPA maintains similar throughput to final-stage JEPA (12.56 vs. 12.75 images/s), with an additional 0.72 GiB of recorded peak GPU memory, while improving mAP from 51.5 to 52.4 on BDD100K Day→\\toNight.",
+        "section": "Supp. Table S2",
+        "front": false
+      },
+      {
+        "paper": "doi-10-1038-s41598-026-76391-2",
+        "side": "behind",
+        "finding": "Speed is 15.0 inferences per second for TransVJ2-MCA and 206 for EVA-02, while TransVJ2-MCA has higher average accuracy.",
+        "setting": "InsPLAD-Fault, Table 2 efficiency columns.",
+        "quote": "Although processing 16-frame pseudo-videos lowers inference speed relative to lightweight models, this trade-off delivers consistent accuracy gains, making the computational overhead fully acceptable for UAV inspections.",
+        "section": "Table 2",
+        "front": false
+      },
+      {
+        "paper": "doi-10-21203-rs-3-rs-12180804-v1",
+        "side": "behind",
+        "finding": "Add-on: A closed-loop trial took 3.4 s with PGA and 1.6 s with the cascaded servo. PGA lowered tracking error mostly at ambient start but had higher mean error overall.",
+        "setting": "Simulated six-joint arm, deterministic closed-loop trials across reference families, payloads and start temperatures, same CPU machine.",
+        "quote": "A closed-loop trial of 6 s takes 1.6 s for the servo and\n3.4 s for PGA on the same machine, of which the extra time is the\nlatent search.",
+        "section": "§5.1, Table 4",
+        "front": false
+      },
+      {
+        "paper": "doi-10-21203-rs-3-rs-11120622-v1",
+        "side": "mixed",
+        "finding": "JEPA+Linear Stage 2 training took 6.39 min versus 15.69 min for DistilBERT, with AUROC just over 1% lower, 0.9394 versus 0.9496.",
+        "setting": "Same three source corpora as the linear-head evaluation.",
+        "quote": "In Stage 2 (downstream classification), freezing the JEPA backbone and training a lightweight linear head achieves a cross-corpus performance (0.9394 AUROC / 0.9157 AUPRC) comparable to full end-to-end DistilBERT fine-tuning (0.9496 AUROC), while reducing the training time by 60% and peak-allocated GPU memory by 43%.",
+        "section": "§4.4, Table 13",
+        "front": false
+      },
+      {
+        "paper": "2611.27516",
+        "side": "mixed",
+        "finding": "PhiJEPA needed 56 versus 263 (×10^18) training FLOPs for iBOT, while scoring lower on all four frozen-probe tasks in the same table.",
+        "setting": "ViT-B/16; ImageNet-1K; 400 epochs; FLOPs counted on one training step of each method.",
+        "quote": "PhiJEPA is within 1.6 VOC mIoU of iBOT with 4.7×\\times fewer training FLOPs. The comparisons use different training schedules and do not establish superiority under matched compute.",
+        "section": "§4.2, Table 2 and Figure 3",
+        "front": true
+      },
+      {
+        "paper": "2610.36877",
+        "side": "mixed",
+        "finding": "Running cost: GUI-JEPA fp32 median latency was 74.3 ms against 206.7 ms for the 7B agent with vLLM, while AC-High accuracy was 60.99 against 70.87.",
+        "setting": "One H20, batch 1, 100 shared AC-High steps.",
+        "quote": "The final GUI-JEPA pipeline (base policy, span ranker and click reranker) needs a median 74 ms per step in fp32 and 51.5 ms with bf16 autocast, against 207 ms for the 7B agent with vLLM and 507 ms with HF transformers (merged LoRA; Table 3).",
+        "section": "§4.5, Table 3",
+        "front": true
+      },
+      {
+        "paper": "2611.17831",
+        "side": "mixed",
+        "finding": "Running cost: V-JEPA-LM 4B first-token time was 167 ms versus 93 ms at 480p and 168 ms versus 474 ms at 720p against Qwen3-VL-4B, with a higher average score.",
+        "setting": "One H100, batch 1, bf16, median of 10 runs, video decoding excluded; 4B size class.",
+        "quote": "Table 21: Inference cost per 32-frame clip on one H100 (batch 1, bf16, video decoding excluded; times: median of 10 runs after 3 warm-ups; 480p MVBench clip unless noted).",
+        "section": "Appendix C, Table 21",
+        "front": true
+      },
+      {
+        "paper": "2605.17671",
+        "side": "mixed",
+        "finding": "Training cost: PEIRA k=256 takes 626 seconds per epoch versus 822 for VICReg on eight H200 GPUs, with lower ImageNet-1K linear-probe accuracy.",
+        "setting": "ResNet-50, batch 2048, one node of eight H200 GPUs, 100 epochs; PEIRA k=256, VICReg k=8192.",
+        "quote": "PEIRA is 24%24\\% faster per epoch than VICReg and 23%23\\% faster than SIGReg.",
+        "section": "Appendix G.9, Table G.8; Table 1",
+        "front": false
+      },
+      {
+        "paper": "2609.37250",
+        "side": "mixed",
+        "finding": "Against π0.5, V-JEPA Policy used less peak VRAM but had higher mean latency, winning 1 of 2 cost measures with comparable success rates.",
+        "setting": "RTX 4090, batch size 1, matched three-view inputs, 300 timed runs over 3 processes.",
+        "quote": "As shown in Table 6, V-JEPA Policy achieves a substantially smaller memory footprint among the evaluated WAMs, requiring only 4.66 GiB peak VRAM.",
+        "section": "§5.5, Table 6",
+        "front": false
+      },
+      {
+        "paper": "2610.12818",
+        "side": "mixed",
+        "finding": "At inference, LeWAM used 270.2 GFLOPs per action chunk against 270.0 for Diffusion Policy, with lower average success on the robot tasks.",
+        "setting": "Physical robot, three tasks, 30 trials per task; batch-1 GFLOPs for a 36-action chunk including all denoising steps.",
+        "quote": "GFLOPs count one inference for a full action chunk, including all denoising steps.",
+        "section": "§4.4, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.06093",
+        "side": "mixed",
+        "finding": "The method's training used 3.00 GB versus 14.07 GB for DUCT, while DomainNet average accuracy was 61.8 versus 66.4.",
+        "setting": "DomainNet training memory; Table 2; accuracy from Table 1.",
+        "quote": "Our method uses only 3.03.0 GB, 4.7×4.7\\times and 10.7×10.7\\times less than its strongest accuracy competitors DUCT (14.0714.07 GB) and MoE (32.0032.00 GB).",
+        "section": "§4.2, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.40377",
+        "side": "mixed",
+        "finding": "At inference, StepJEPA ran at 67.7 ms per problem against 195.2 for Explicit CoT, with accuracy 45.4 against 48.5.",
+        "setting": "124M GPT-2, GSM8k, A100-40GB fp32, Table 3.",
+        "quote": "Measured inference efficiency on one NVIDIA A100-40GB GPU (fp32, merged LoRA): sequential forward passes (NFE), emitted tokens, and per-problem latency at batch sizes B=1B{=}1 and B=64B{=}64 (†timed on external-repository seed-0 reference checkpoints, Appendix E).",
+        "section": "Table 3",
+        "front": false
+      },
+      {
+        "paper": "2501.04969",
+        "side": "ahead",
+        "finding": "AD-L-JEPA used fewer pretraining GPU hours than Occupancy-MAE on all three jobs.",
+        "setting": "A100 pretraining, 4 GPUs on Waymo and 8 on ONCE.",
+        "quote": "AD-L-JEPA reduces pre-training GPU hours by 2.7×2.7\\times on the 20% and 100% Waymo splits and by 1.9×1.9\\times on the ONCE 100k split.",
+        "section": "Appendix, Table 10",
+        "front": false
+      },
+      {
+        "paper": "2404.16432",
+        "side": "ahead",
+        "finding": "Point-JEPA pretrained in 7.5 hours, about 60 percent of Point2Vec time and under half of Point-M2AE.",
+        "setting": "Point-JEPA ShapeNet pretraining, NVIDIA RTX A5500, 7.5 hours.",
+        "quote": "We note that our method only takes 7.5 hours on RTX A5500 for pretraining (see Fig. 1) which is less than half of that of PointM2AE [39] and about 60% of Point2Vec [38] time requirement for pretraining.",
+        "section": "§4.1",
+        "front": false
+      },
+      {
+        "paper": "2506.16216",
+        "side": "ahead",
+        "finding": "The paper reports 50 percent less transmit power than power-agnostic control, with similar control performance at short horizons.",
+        "setting": "Synthetic multimodal simulation; coupled JEPA controller; short prediction horizons.",
+        "quote": "Compared to the unimodal power agnostic control, our approach saves 33 dB of transmit power (50%50\\% less) for short horizons and 2.22.2 dB of transmit power (40%40\\% less) for longer horizons, while showcasing a similar control performance up to 1010 prediction steps with κ=3\\kappa=3, and consistently outperforms it with the same number of consecutive samples κ=4\\kappa=4.",
+        "section": "§IV, Fig. 6",
+        "front": false,
+        "shown": "Compared to the unimodal power agnostic control, our approach saves 3 dB of transmit power (50% less) for short horizons and 2.2 dB of transmit power (40% less) for longer horizons, while showcasing a similar control performance up to 10 prediction steps with κ=3, and consistently outperforms it with the same number of consecutive samples κ=4."
+      },
+      {
+        "paper": "2512.21881",
+        "side": "ahead",
+        "finding": "Hiera-JEPA used 2.3 GB versus 8.0 GB for Swin-SimMIM, with higher NKI accuracy 72.05 versus 57.63.",
+        "setting": "Hiera-JEPA versus Swin-SimMIM, 200-frame recordings, Table 2.",
+        "quote": "Hiera-JEPA uses 2.3 GB per 200-frame source recording, compared with 8.0 GB for Swin-SimMIM and 4.0 GB for Swin-JEPA.",
+        "section": "§4.3, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2603.14482",
+        "side": "ahead",
+        "finding": "V-JEPA 2.1 ViT-G planning took 10.6 seconds versus 103.2 seconds for NWM, with average ATE 2.990 versus 3.032.",
+        "setting": "V-JEPA 2.1 ViT-G versus NWM, four navigation datasets, CEM planning.",
+        "quote": "V-JEPA 2.1 representation enables 10×10\\times speed-up without sacrificing performance.",
+        "section": "§3.4, Table 7",
+        "front": false
+      },
+      {
+        "paper": "2604.21046",
+        "side": "ahead",
+        "finding": "Add-on: JEPAMatch trained for 2^17 iterations; the compared methods used 2^20.",
+        "setting": "CIFAR-100 and STL-10 semi-supervised training iterations.",
+        "quote": "The results highlight that JEPAMatch consistently outperforms or remains competitive with existing methods while requiring 8 times fewer iterations (2172^{17} vs. 2202^{20}) for CIFAR-100 and STL-10, demonstrating its computational efficiency.",
+        "section": "§6.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2606.31736",
+        "side": "ahead",
+        "finding": "RhythmJEPA latency was 49.15 ms, below PhysFormer at 84.50 ms, and its heart-rate errors were lower.",
+        "setting": "Same benchmarking setting, latency in milliseconds.",
+        "quote": "RhythmJEPA uses only 3.20M parameters and 33.50G MACs, making it substantially lighter than recent Transformer-based methods such as PhysFormer [29], LSTS [10], and Reperio-rPPG [17].",
+        "section": "Table 5",
+        "front": false
+      },
+      {
+        "paper": "2607.04139",
+        "side": "ahead",
+        "finding": "MGCRL used 0.041G FLOPs versus 0.563G for LaBraM, with higher recognition accuracy on the SEED transfers.",
+        "setting": "parameter and FLOP table for the compared EEG models.",
+        "quote": "In addition, compared with large-scale models such as BIOT, LaBraM, and CBraMod, MGCRL requires substantially fewer computational resources while still maintaining competitive performance.",
+        "section": "§IV-G, Table V",
+        "front": false
+      },
+      {
+        "paper": "2608.10780",
+        "side": "ahead",
+        "finding": "Add-on: Successful StageWAM rollouts used fewer mean steps than Motus, 74.82 versus 79.57.",
+        "setting": "RoboTwin 2.0 closed-loop evaluation; successful rollouts only.",
+        "quote": "StageWAM reduces the mean length from 79.57 to 74.82 steps, corresponding to a 5.97% reduction while preserving task completion.",
+        "section": "§Execution Efficiency, Figure 4",
+        "front": false
+      },
+      {
+        "paper": "2608.24855",
+        "side": "ahead",
+        "finding": "LeFlow eval time was lower than CEM on all four tasks; on TwoRoom it was 15.58 s versus 224.78 s.",
+        "setting": "Frozen LeWM, four benchmarks, five-run mean eval time.",
+        "quote": "LeFlow exceeds CEM success on every benchmark while reducing end-to-end planning time by roughly an order of magnitude.",
+        "section": "§3, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2609.04851",
+        "side": "ahead",
+        "finding": "The proposed JEPA framework uses 4.74 J uplink energy, versus 9.21 J for DQN and 11.19 J for PID.",
+        "setting": "E1 navigation, Table II, completion time also reported.",
+        "quote": "This communication efficiency is achieved through predictive and selective uplink transmissions, which also result in the lowest cumulative uplink transmission energy of 4.744.74 J, compared with 9.219.21 J for DQN and 11.1911.19 J for PID.",
+        "section": "§IV-C, Table II",
+        "front": false
+      },
+      {
+        "paper": "2609.13845",
+        "side": "ahead",
+        "finding": "LePlanner uses 20 predictor transitions per plan versus about 45,000 for CEM, with PushT success 94 versus 34 at rh=1.",
+        "setting": "PushT, 50 held-out episodes, Table 8.",
+        "quote": "K+1)⋅H=4×5=20(K{+}1)\\cdot H=4\\times 5=20 latent transitions per plan, where CEM issues 300×30×5=45,000300\\times 30\\times 5=45{,}000, a factor of 22502250.",
+        "section": "§4.2, Table 8",
+        "front": false,
+        "shown": "K+1)⋅H=4×5=20(K+1)· H=4×5=20 latent transitions per plan, where CEM issues 300×30×5=45,000, a factor of 2250."
+      },
+      {
+        "paper": "2609.31024",
+        "side": "ahead",
+        "finding": "Synth-JEPA uses 0 renders per target while renderer-in-the-loop search uses 2048, and in-domain MSS is lower for Synth-JEPA.",
+        "setting": "Table 1 search budget, Surge XT in-domain MSS.",
+        "quote": "Table 1 shows sound matching results for all methods, with a budget of 2048 objective evaluations for search-based methods, and 20 ODE steps for flow matching.",
+        "section": "§4.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2609.33148",
+        "side": "ahead",
+        "finding": "DroneWAM inference takes 483.29 ms versus 712.33 ms for FastWAM, with lower ATE.",
+        "setting": "DroneWAM and FastWAM, DroneNav-6D open-loop, synchronized latency.",
+        "quote": "Compared with FastWAM, DroneWAM reduces ATE from 1.8366 to 1.1062 and Rel.ATE from 0.1919 to 0.0578, while reducing inference time from 712.33 ms to 483.29 ms.",
+        "section": "§4.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2610.20904",
+        "side": "ahead",
+        "finding": "EgoJEPA used 392.7 hours versus 743.2 for retargeting, with higher out-of-domain success.",
+        "setting": "Five real-world tasks, three embodiments; wall-clock including retargeting CPU calibration.",
+        "quote": "Across all five tasks, EgoJEPA reduces cumulative wall-clock training time from 743.2 hours to 392.7 hours, achieving a 47.2% overall cost reduction.",
+        "section": "§4.3, Figure 7",
+        "front": false
+      },
+      {
+        "paper": "2610.26780",
+        "side": "ahead",
+        "finding": "V-JEPA Hand had higher forward throughput than WildHands on both GPU types.",
+        "setting": "100 real-video clips; RTX A6000 and A100; batch size one; detection and postprocessing excluded.",
+        "quote": "Table 7 compares single-GPU forward throughput on the same 100100 real-video clips at batch size one, excluding detection and postprocessing. Ours uses BF16; baselines use their released FP32 implementations.",
+        "section": "§4.4, Table 7",
+        "front": false,
+        "shown": "Table 7 compares single-GPU forward throughput on the same 100 real-video clips at batch size one, excluding detection and postprocessing. Ours uses BF16; baselines use their released FP32 implementations."
+      },
+      {
+        "paper": "2611.08156",
+        "side": "ahead",
+        "finding": "La-JEPA B took 25.16 ms versus 88.09 ms for Fast-WAM, and the paper reports S and B running two to five times faster.",
+        "setting": "Batch size one; median of 100 calls; Tables 5 and 16.",
+        "quote": "Every policy is timed with the same degree of optimization, compiled builds on the same GPU (π0.5\\pi_{0.5}: official JAX JIT); with these builds, S and B run two to five times faster than Fast-WAM and Faster-WAM, and S with original-kernel CUDA graphs, which reproduce uncompiled actions bit-for-bit, remains 2.6×\\times faster than optimized Fast-WAM.",
+        "section": "§5.4, Tables 5 and 16",
+        "front": false
+      },
+      {
+        "paper": "2611.10806",
+        "side": "ahead",
+        "finding": "WARP-JEPA was faster on all ten settings, with long-horizon speed-ups of 9.6 to 18.8 times and Cube speed-ups of 2.9 to 3.0 times.",
+        "setting": "Frozen H-JEPA; H200 GPU; seed 42; 10 tasks; Table 1.",
+        "quote": "Across the nine long-horizon settings in Tab. 1, WARP-JEPA is 9.69.6–18.8×18.8\\times faster than Online GD, cutting episode runtime from 18.818.8–92.592.5 s to 1.31.3–7.37.3 s (Tabs. 1 and 3a).",
+        "section": "§5.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.14496",
+        "side": "ahead",
+        "finding": "RS-JEPA used 2.23 GFLOPs versus 106.18 for SatMAE++, with higher mean F1@5 on all three benchmarks.",
+        "setting": "One S1-S2 pair at 120x120; Table 1.",
+        "quote": "Embedding one S1–S2 pair requires 2.23 GFLOPs, against 230.47M parameters and 32.98 GFLOPs for X-JEPA (Fig. 5), corresponding to roughly 16×\\times fewer parameters and 15×\\times fewer operations.",
+        "section": "Computational Efficiency Analysis, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.22483",
+        "side": "ahead",
+        "finding": "Candelta used 3.23 W against 4.15 W for the dense ASIC, with planning success described as comparable.",
+        "setting": "LeWM Cube, one planning event, Table 1",
+        "quote": "Table 1: Comparison between the ASICs. Power: average over one LeWM Cube planning event.",
+        "section": "§6.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.27515",
+        "side": "ahead",
+        "finding": "DriveSTA S2 took 349.30 ms versus 1294.68 ms for ChainFlow-VLA, with higher matched PDMS.",
+        "setting": "12,146 Navtest scenes; H20; batch 1; 232.7k DriveSTA checkpoints.",
+        "quote": "Mean forward-pass time falls from 1,295 to 349 ms, a 73% reduction.",
+        "section": "§4.2, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2611.36561",
+        "side": "ahead",
+        "finding": "Add-on: Mirror-JEPA used 6.2 KB downlink against 45.7 KB for the every-frame stream, with higher scores on three of four metrics.",
+        "setting": "Mirror-JEPA versus native every-frame stream, test set, downlink KB and AP.",
+        "quote": "Using about 4.5 times fewer bytes (13.5 compared with 60.3 KB per link-frame in both directions), Mirror-JEPA scores higher under BEV AP@0.5 (+2.01), BEV AP@0.7 (+0.70) and 3D AP@0.5 (+3.00), and lower under 3D AP@0.7 (−0.65-0.65); all four CIs exclude zero (Tab. 3).",
+        "section": "§5.4, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2611.39342",
+        "side": "ahead",
+        "finding": "RS-JEPA used 1.43 thousand model evaluations per decision, against 3.07 for Metro-WM, with success 50.7 against 37.2.",
+        "setting": "RS-JEPA and Metro-WM, LIBERO-Long, Table 2, success over 3 seeds.",
+        "quote": "In Tab. 2, RS-JEPA reaches the longest radius with fewer evaluations per decision than every method except RP1, and self-improvement takes about 200 GPU-hours per suite.",
+        "section": "§5, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.39434",
+        "side": "ahead",
+        "finding": "SE-JEPA used 12.99 mean replans on PushObj, against 17.59 for DDP-WM, with All-7 success 80.4 against 57.7.",
+        "setting": "SE-JEPA and DDP-WM, PushObj CEM, Table 1.",
+        "quote": "Replans denotes the mean number of MPC replans, with five actions per replan and failed episodes assigned the maximum of 30 replans.",
+        "section": "§4, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.39990",
+        "side": "ahead",
+        "finding": "S-JEPA energy planned in 4.5 seconds per trajectory against 188 for the official planner, with ATE 1.12 against 1.107.",
+        "setting": "Released NWM, 100 trajectories, one RTX 3090, Table 2.",
+        "quote": "Read from the released navigation world model without training, the energy reaches the official rollout planner’s error in a fortieth of its time, and on PointMaze it matches the DINO-WM planner in a sixteenth.",
+        "section": "Abstract, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2612.04640",
+        "side": "ahead",
+        "finding": "Add-on: MTR used 211.6 minutes across all models, against 258.3 minutes for WMReward.",
+        "setting": "PhysicsIQ N=16 pools, two A100 40 GB GPUs, decoding included, model loading excluded.",
+        "quote": "All models 222.3 258.3 211.6",
+        "section": "App. A.4, Table 8",
+        "front": false
+      },
+      {
+        "paper": "2612.10944",
+        "side": "ahead",
+        "finding": "JAM latency was 25.7 ms versus 259.1 ms for π0.5, with average success 98.4 versus 96.9.",
+        "setting": "Local A100 measurements, LIBERO four suites, single forward pass per action chunk for JAM.",
+        "quote": "With a single forward pass per chunk, it runs 10.1×10.1\\times and 20.1×20.1\\times faster than π0.5\\pi_{0.5} and Fast-WAM, while achieving 98.4% average success on LIBERO.",
+        "section": "§4.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2612.16079",
+        "side": "ahead",
+        "finding": "ExFlow uses less online time than DINO-WM+CEM on all three tasks, with equal or higher success.",
+        "setting": "ExFlow with frozen DINO-WM, 50 timed cases, RTX 5090.",
+        "quote": "Its T¯online\\bar{T}_{\\mathrm{online}} ranges from 0.045 to 0.375 s/case, yielding 19.6719.67–241.90×241.90\\times speedups over DINO-WM+CEM.",
+        "section": "§4, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2612.20446",
+        "side": "ahead",
+        "finding": "The proposed transmit module uses 46.9 MFLOPs, fewer than MU-DeepSC at 2304.2, with higher mIoU.",
+        "setting": "Proposed scheme and MU-DeepSC, V2X-Sim, CMX-B0 encoder, Table II.",
+        "quote": "With 12101210 parameters, the transmit module of our scheme is the smallest among all schemes, and the computation of the module is below 1/3501/350 of that of the CMX-B0 encoder.",
+        "section": "§V-D, Table II",
+        "front": false,
+        "shown": "With 1210 parameters, the transmit module of our scheme is the smallest among all schemes, and the computation of the module is below 1/350 of that of the CMX-B0 encoder."
+      },
+      {
+        "paper": "2612.22806",
+        "side": "ahead",
+        "finding": "rOLM took about 2 minutes, while Astra 6.2 and Fable 5.2 took 49 to 95 minutes, with errors 9.6%, 9.0%, and 11.4%.",
+        "setting": "Cylinder wake at Re=100, 6.25% of PIV vectors given, held-out vector error and time per query.",
+        "quote": "Both agents also reconstruct the wake, but they take 49 to 95 minutes and 4 to 26 million tokens, whereas OLM requires no tokens and about 2 minutes with the refinement.",
+        "section": "Experimental measurements, Figure 8",
+        "front": false
+      },
+      {
+        "paper": "2612.24160",
+        "side": "ahead",
+        "finding": "PPO with the frozen DINOv3-initialized JEPA took about 6 h against about 24 h for DreamerV3, excluding pretraining, with comparable mean reward.",
+        "setting": "JEPA-DINO frozen encoder, Pokemon Red, 5M environment steps, one RTX 5090, three seeds.",
+        "quote": "PPO downstream takes ∼6 h on a single RTX 5090 (5M env steps); DreamerV3 takes ∼24 h on the same single GPU for the same budget.",
+        "section": "Appendix I, Appendix H",
+        "front": false
+      },
+      {
+        "paper": "2612.26477",
+        "side": "ahead",
+        "finding": "In-JEPA trained in 0.11 GPU-hours against 6.59 for OCVP-Seq, with higher overall CLEVRER accuracy.",
+        "setting": "VideoSAUR slots, 30 epochs, excluding slot extraction and ALOE training; In-JEPA accuracy over three seeds.",
+        "quote": "With VideoSAUR, In-JEPA on the 2% interaction-aware subset reaches 90.14% overall and 71.11% counterfactual accuracy in 0.11 GPU-h, close to its full-data scores of 89.77% and 69.79%.",
+        "section": "CLEVRER Reasoning, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2612.27688",
+        "side": "ahead",
+        "finding": "StruJEPA's cheapest operating point took 0.332 ms against 0.597 ms for MatFormer's, with lower channel-estimation error.",
+        "setting": "Adapted A-MMSE backbone, simulated OFDM channels; MatFormer varies width only.",
+        "quote": "MatFormer has no operating point in this latency region; its Pareto front begins at 0.5970.597 ms with an MSE of −29.86-29.86 dB. StruJEPA therefore achieves 1.141.14 dB lower MSE while reducing latency by at least 44%44\\% relative to MatFormer.",
+        "section": "§V-B1, Figure 4",
+        "front": false
+      },
+      {
+        "paper": "2612.28519",
+        "side": "ahead",
+        "finding": "On an RTX 4090, CoWM-Selection latency was 5.67 ms versus 16.26 ms for LeFlow and 398.01 ms for LeWM, with higher standard-task mean success than LeFlow.",
+        "setting": "Four standard tasks, 250 timed calls, RTX 4090 through Raspberry Pi 5",
+        "quote": "Across these four platforms, CoWM-Prediction achieves 91.93–346.38×91.93\\text{--}346.38\\times speedups over LeWM and 3.49–20.20×3.49\\text{--}20.20\\times over LeFlow, while CoWM-Selection achieves 70.25–170.65×70.25\\text{--}170.65\\times over LeWM and 2.87–9.23×2.87\\text{--}9.23\\times over LeFlow.",
+        "section": "§4.3, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2612.29746",
+        "side": "ahead",
+        "finding": "JEPath needed 10.59 seconds per plan versus 130.93 for NWM, even though NWM used fewer candidates, and JEPath had higher navigation success.",
+        "setting": "One H100, CEM planner, 10 Hard seen PADoom pairs; NWM limited to 128 candidates by memory",
+        "quote": "Planning time follows the predictor size: JEPath plans as fast as JEPA-WMprop\\text{JEPA-WM}_{\\text{prop}}, JEPathsmall{}_{\\text{small}} (Sec. G.1) as fast as DINO-WMprop\\text{DINO-WM}_{\\text{prop}}, and the diffusion models take 12 times longer than JEPath with fewer candidates.",
+        "section": "Appendix G.5, Table 14",
+        "front": false
+      },
+      {
+        "paper": "doi-10-3390-s26154894",
+        "side": "ahead",
+        "finding": "LM-JEPA latency was 41.5 ms on both datasets, lower than Multi-Modal Transformer at 43.8 ms, with higher accuracy.",
+        "setting": "LM-JEPA vs Multi-Modal Transformer, Table 4 latency, batch size 1.",
+        "quote": "Table 4 demonstrates that LM-JEPA achieves higher accuracy with lower latency and fewer parameters compared to baseline models.",
+        "section": "§4.4, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2611.20593",
+        "side": "behind",
+        "finding": "Add-on: JEPA–MPC–PID with safety had running latency 245.63, 218.70 and 238.54 ms versus 206.27, 190.53 and 195.32 ms without JEPA.",
+        "setting": "Crossing, mini gym and extended gym; ten runs per scenario; latency over all runs.",
+        "quote": "In addition to navigation success, efficiency is evaluated based on completion time, path length, and decision-making latency.",
+        "section": "§V-B, Table I",
+        "front": false
+      },
+      {
+        "paper": "2611.16579",
+        "side": "behind",
+        "finding": "ActWorld-JEPA runs at 21.33 FPS versus 75.56 FPS for TransFuser, with PDMS 94.1 versus 84.0.",
+        "setting": "RTX 4090, batch 1, 64 shared navtrain inputs, NAVSIM v1 PDMS.",
+        "quote": "TransFuser and DiffusionDrive remain faster but achieve lower PDMS.",
+        "section": "§4.4, Table 8",
+        "front": false
+      },
+      {
+        "paper": "2502.14819",
+        "side": "behind",
+        "finding": "PLDM took longer per episode than GCIQL when replanning every step.",
+        "setting": "Two-Rooms, 25 episodes, 200 steps.",
+        "quote": "When replanning every step, PLDM is slower than the policies. However, PLDM can match the latencies of policies by replanning less frequently with negligible performance drop.",
+        "section": "Appendix F, Table 5",
+        "front": false
+      },
+      {
+        "paper": "2509.23238",
+        "side": "behind",
+        "finding": "WavJEPA pre-training cost 31.1 × 10^18 FLOPs against 16.5 for Data2Vec 2.0 with its released recipe, and WavJEPA scored higher on HEAR and ARCH.",
+        "setting": "AudioSet pre-training, 100 Hz waveform front end, ViT-Base backbone, 512 views per step, one pre-training run per arm.",
+        "quote": "Training compute: Table IV shows that the two Data2Vec 2.0 arms are the cheapest, at 1.7×10191.7\\times 10^{19} FLOPs for the full schedule with WavJEPA’s masking and predictor and 1.65×10191.65\\times 10^{19} with its released masking and decoder.",
+        "section": "§V-B, Table IV",
+        "front": false
+      },
+      {
+        "paper": "2608.09381",
+        "side": "behind",
+        "finding": "Add-on: π0.5 with the JEPA objective had a median latency of 55.12 ms, compared with 54.05 ms for π0.5 alone.",
+        "setting": "π0.5 with and without JEPA objective, same RoboTwin inference setting.",
+        "quote": "54.05 18.50 π0.5\\pi_{0.5} + JEPA Obj. 55.12 18.14",
+        "section": "Appendix C.3, Table 12",
+        "front": false
+      },
+      {
+        "paper": "2608.28216",
+        "side": "behind",
+        "finding": "The V-JEPA 2.1 head needs 233 ms per query against 72 ms for the DINOv3 head, and has lower localization success.",
+        "setting": "One RTX 6000 Ada GPU; scene encoding amortized over 20 queries per scene.",
+        "quote": "With scene encoding shared by a scene’s 2020 queries, the DINOv3 head needs 7272 ms per query.",
+        "section": "§5.4, Table 4",
+        "front": false,
+        "shown": "With scene encoding shared by a scene’s 20 queries, the DINOv3 head needs 72 ms per query."
+      },
+      {
+        "paper": "2609.00956",
+        "side": "behind",
+        "finding": "Add-on: Full PredErase takes about 5.3 to 6.3 seconds per image, versus about 3.0 seconds for native FLUX.2.",
+        "setting": "Single NVIDIA A100 40 GB, same timing protocol as the reported tables.",
+        "quote": "On a single NVIDIA A100 40 GB GPU, Full PredErase runs in ∼5.3{\\sim}5.3–6.3 s6.3\\,s/image versus ∼3.0 s{\\sim}3.0\\,s for native FLUX.2 under the same timing protocol.",
+        "section": "§4.1 Implementation details",
+        "front": false
+      },
+      {
+        "paper": "2612.14476",
+        "side": "behind",
+        "finding": "The full WWM path uses 75.5 GFLOPs versus 72.6 GFLOPs for LLM4CP, with better in-domain CSI prediction.",
+        "setting": "WWM encoder and predictor, 12 blocks each, versus LLM4CP.",
+        "quote": "The full WWM path requires 75.5 GFLOPs, close to LLM4CP at 72.6 GFLOPs; after the WWM predictive state is materialized, the cached readout activates 10.7 M parameters and 1.82 GFLOPs.",
+        "section": "§V-F",
+        "front": false
+      },
+      {
+        "paper": "2612.19092",
+        "side": "behind",
+        "finding": "Quasi_sig uses 104.47 kJ, more than E-WISH at 102.00 kJ, with higher QoE.",
+        "setting": "ABR-JEPA Quasi_sig and E-WISH, unseen content and network traces, Table V.",
+        "quote": "Against E-WISH, it improves QoE and Video Multi-Method Assessment Fusion (VMAF) by 15.74% and 22.78%, respectively, for a 2.38% increase in energy but yielding a 12.19% higher QoE per kilowatt.",
+        "section": "Abstract, Table V",
+        "front": false
+      },
+      {
+        "paper": "2612.27869",
+        "side": "behind",
+        "finding": "Pose-JEPA took 36.5 s per pair against 0.21 s for MASt3R, with higher AUC@30.",
+        "setting": "RTX 6000 Ada; Pose-JEPA CEM with 400 samples over 30 steps; 200 test pairs.",
+        "quote": "The two-view models were the slowest of the baselines, taking 0.21 s for MASt3R [27] and 0.14 s for DUSt3R [52], as the relative pose is recovered by aligning densely regressed point maps.",
+        "section": "Appendix B.5, Table S5",
+        "front": false
+      },
+      {
+        "paper": "doi-10-83249-6z4m-2240",
+        "side": "behind",
+        "finding": "Add-on: The JEPA run took 3,455 seconds against 2,412 seconds for the baseline, a printed ratio of 1.43 times.",
+        "setting": "Fish-135M; 2,000 steps; one H100 GPU shared with other runs.",
+        "quote": "The JEPA run takes about 1.4 to 1.6 times as long. Three for‐ ward passes per step account for part of this; the rest is noise from sharing the GPU between runs.",
+        "section": "§4, Table III",
+        "front": false
+      },
+      {
+        "paper": "2408.07514",
+        "side": "mixed",
+        "finding": "CNN-JEPA used 17 percent fewer pretraining hours than SimCLR, while its ImageNet-100 linear top-1 accuracy was lower than SimCLR.",
+        "setting": "ResNet-50, ImageNet-100, 200 pretraining epochs, 4 A100 GPUs.",
+        "quote": "Moreover, our method is computationally more efficient than other CNN-based methods due to the simpler, projector-free architecture and the use of only basic augmentations, requiring 17 to 35% less pretraining hours compared to SimCLR and BYOL respectively.",
+        "section": "§V Results",
+        "front": false
+      },
+      {
+        "paper": "2604.23336",
+        "side": "mixed",
+        "finding": "Rabtriever response time was 95 ms; the teacher took 980 ms.",
+        "setting": "Average RT in milliseconds on rationale-based retrieval.",
+        "quote": "Rabtriever has a similar RT to LlaMA2Vec, while is much faster than teacher, which validates its retrieval efficiency.",
+        "section": "§4, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.29096",
+        "side": "mixed",
+        "finding": "Add-on: JEPA-Tuner and standard fine-tuning took about the same time per chunk on both backbones, with gaps inside the stated standard deviations, while JEPA-Tuner had higher average success.",
+        "setting": "SmolVLA and pi0.5 on LIBERO; synchronous inference with the predictor disabled; mean and SD.",
+        "quote": "The corresponding policies take only 0.3%0.3\\% and 0.5%0.5\\% longer per chunk than Standard FT, respectively, while achieving higher average success on LIBERO and Meta-World MT50.",
+        "section": "§5.2, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2612.24257",
+        "side": "mixed",
+        "finding": "FORESIGHT-JEPA ran at 54.44 ms against 61.13 ms for the RGB-L2 oracle, with lower terminal success over the full evaluation.",
+        "setting": "Single uncontended GPU, 50 iterations, RoboMemArena terminal success over 2,400 cases.",
+        "quote": "Against RGB-L2, Foresight-JEPA retains 93.9% of terminal success (-2.54 pp overall; -2.15 pp same-device), runs 10.9% faster, and eliminates the 73.57 ms stage-change spike.",
+        "section": "§IV-C, Table I",
+        "front": false
+      },
+      {
+        "paper": "doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d",
+        "side": "mixed",
+        "finding": "VICReg took 11 hours per 100 epochs against 13 hours for SwAV with multi-crop, with slightly worse linear accuracy.",
+        "setting": "ResNet-50 on ImageNet, 32 Tesla V100 GPUs, time measured over 100 epochs.",
+        "quote": "Finally, Bar- low Twins and VICReg offer an interesting trade-off, consuming less memory than BYOL and SwAV with multi-crop, and running faster than SwAV with multi-crop, but with a slightly worse performance.",
+        "section": "§3.6.8, Table 3.14",
+        "front": false
+      }
+    ]
+  },
+  {
+    "id": "supervised",
+    "question": "Does JEPA beat supervised training on the same data?",
+    "short": "Supervised",
+    "answer": "Every listed comparison is against supervised training on the same test.",
+    "why": "JEPA learns without labels, so extra unlabeled data can make it look better than it is. The useful test gives both sides the same data and a similar model.",
+    "standing": "We read 845 papers with full text. 53 had a settled supervised result, and a separate reviewer opened every one. 34 are listed: JEPA was ahead in 16, supervised training in 4, and 14 were mixed. 19 stay off, mostly because one side had extra data, pretraining or model size. Tests with few labels are under Less data. 32 of the 34 test the authors’ own method. Add-on results are marked. More papers on one side is not a vote.",
+    "settle": "Train one architecture twice on the same data and budget, once with labels only and once with JEPA pretraining then labels. Repeat at full labels on several tasks and seeds. If JEPA wins only when it sees extra data, the data explains the gain.",
+    "sides": [
+      {
+        "id": "ahead",
+        "label": "JEPA ahead"
+      },
+      {
+        "id": "behind",
+        "label": "Supervised ahead"
+      },
+      {
+        "id": "mixed",
+        "label": "Mixed"
+      }
+    ],
+    "evidence": [
+      {
+        "paper": "2607.22351",
+        "side": "ahead",
+        "finding": "At 63,435 labels, IQ-JEPA sound-speed MAE was 8.71 versus 11.51 for matched supervised training.",
+        "setting": "Fullwave plane-wave test, 63K labels, three-seed means.",
+        "quote": "Self-supervised pretraining followed by fine-tuning (the IQ-JEPA family) lies below supervised training at every label count, and the Hermitian ViT is lowest throughout.",
+        "section": "§III-A, Table I",
+        "front": true
+      },
+      {
+        "paper": "2501.04969",
+        "side": "ahead",
+        "finding": "AD-L-JEPA scored higher KITTI overall AP than training SECOND from scratch.",
+        "setting": "KITTI3D validation, SECOND R40.",
+        "quote": "As shown quantitatively in Table 1, our self-supervised pre-training approach significantly outperforms the baseline that corresponds to training from scratch and also surpasses other competitor algorithms.",
+        "section": "§4, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2610.05409",
+        "side": "ahead",
+        "finding": "FR-GR beat TFT on Greenhouse, VitalDB, and PreDist nMAE and lost on Wastewater.",
+        "setting": "FR-GR vs TFT, four systems, three seeds.",
+        "quote": "FR-GR attains lower nMAE and nRMSE on Greenhouse, VitalDB, and PreDist; TFT attains slightly lower nMAE on Wastewater, with nRMSE essentially tied.",
+        "section": "§5.1, Table 2",
+        "front": true
+      },
+      {
+        "paper": "2609.09630",
+        "side": "ahead",
+        "finding": "Add-on: JEPA Policy nine-task mean success is 83.0, versus 77.4 for MIP, and it leads on all nine tasks.",
+        "setting": "Nine LIBERO/robomimic/MimicGen tasks, seeds 41/42/43, best checkpoint.",
+        "quote": "JEPA Policy improves over the MIP (action-only) arm on all nine tasks. The largest gains occur on Coffee Preparation (57.5→77.557.5\\rightarrow 77.5) and Tool Hang (65.8→75.065.8\\rightarrow 75.0), and the nine-task mean improves by +5.6+5.6 points (77.4→83.077.4\\rightarrow 83.0).",
+        "section": "§IV-C, Table II",
+        "front": false
+      },
+      {
+        "paper": "2405.17995",
+        "side": "ahead",
+        "finding": "DMT-JEPA scored 49.0, 50.9 and 45.6, above the supervised model at 47.4, 47.9 and 42.9.",
+        "setting": "ViT-B/16, ADE20K and COCO, fine-tuned DMT-JEPA versus supervised pretraining.",
+        "quote": "The mIoU, APbox, and APmask metrics denote the results of ADE20K segmentation, COCO detection, and segmentation, respectively.",
+        "section": "§3, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2501.14622",
+        "side": "ahead",
+        "finding": "Add-on: ACT-JEPA scored higher average success than ACT in all three environments.",
+        "setting": "Simulated manipulation, policies trained from scratch.",
+        "quote": "Compared to the ACT policy, ACT-JEPA improves success rate by +7% in Push-T, +10% in ManiSkill, and +2% in Meta-World.",
+        "section": "§4.4, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2602.14771",
+        "side": "ahead",
+        "finding": "Add-on: Adding JEPA pretraining to the ToMP-L tracker raised tracking success on all 3 datasets compared with the same tracker without it.",
+        "setting": "GOT-JEPA-252 with invariance and covariance losses versus ToMP-L, same DINOv2 ViT-L backbone, three tracking benchmarks.",
+        "quote": "Moreover, the configuration “JEPA-Pretrain” with only the invariance loss (row (3)) already yields a noticeable improvement over the baseline, and the incorporation of the covariance loss (row (4)) further enhances the performance by 1.6%.",
+        "section": "§IV-D, Table V",
+        "front": false
+      },
+      {
+        "paper": "2606.23256",
+        "side": "ahead",
+        "finding": "Add-on: LTContext with TSM plus P-JEPA reaches 42.9 frame accuracy versus 40.2 for LTContext on raw TSM features.",
+        "setting": "Assembly101 view C10119, TSM features, LTContext probe, frame accuracy.",
+        "quote": "LTContext with TSM + P-JEPA features (bottom row) then sets a new state of the art on Assembly101 (in our single view setting), achieving consistent gains over all metrics.",
+        "section": "§4.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2607.16681",
+        "side": "ahead",
+        "finding": "JEPA plus XGBoost reached H0 AUPRC 0.636 versus 0.474 for the supervised TCN plus XGBoost.",
+        "setting": "MIMIC-III, 7 biomarkers, validation set of 618 patients, H0.",
+        "quote": "The JEPA encoder achieves the highest H0 AUPRC (0.636), followed by the fine-tuned VICReg encoder (0.510, +7.6% over the supervised TCN), then the supervised TCN (0.474), and finally the raw features (0.165).",
+        "section": "§V-B, Table II",
+        "front": false
+      },
+      {
+        "paper": "2608.12050",
+        "side": "ahead",
+        "finding": "Add-on: FS-JEPA beat the matched scaffold on Dice for all five datasets and on the printed average Dice.",
+        "setting": "Five benchmarks, random initialization, 300 epochs, three seeds for main comparisons.",
+        "quote": "Compared with the matched scaffold, FS-JEPA improves the average Dice from 82.52%82.52\\% to 83.37%83.37\\%, corresponding to gains of 0.850.85 percentage points, respectively.",
+        "section": "§Experiments, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2608.12748",
+        "side": "ahead",
+        "finding": "Add-on: Adding JEPA raises Top-1 accuracy on all eight RefCOCO/+/g splits relative to mACH alone.",
+        "setting": "ConvNeXt-Tiny mACH, zero-shot generalist, RefCOCO/+/g cleaned splits.",
+        "quote": "Integrating the auxiliary JEPA stream further lifts performance across all splits (reaching 85.3% on RefCOCO val and 82.5% on testB), demonstrating that auxiliary representation learning provides effective regularization for grounding.",
+        "section": "§5.4, Table 3a",
+        "front": false
+      },
+      {
+        "paper": "2610.08192",
+        "side": "ahead",
+        "finding": "Add-on: Adding the content and query JEPA losses raised accuracy over the same supervised encoder without them in all 10 combinations of task and missing rate.",
+        "setting": "Same frozen features, encoder and schedule; Epic-Kitchens-100 and Epic-Sounds validation; epoch-50 checkpoint, one seed.",
+        "quote": "H4: H3 + query JEPA (MacJEPA) 54.0 53.7 52.2 47.3 19.5 58.1 56.0 54.3 52.1 50.0 Table 1 isolates each component’s robustness contribution under dominant-modality removal following the nested per-window temporal missigness defined in Section 4.1, fixing the features, encoder, query interface, and training schedule.",
+        "section": "§4.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2610.36121",
+        "side": "ahead",
+        "finding": "Add-on: SuperJEPA with alpha 1 scored higher background rejection than supervised pretraining on all ten JetClass classes.",
+        "setting": "Model M, 20M jets, attention pooling, three classifier runs.",
+        "quote": "We again observe the best performance across classes from the SuperJEPA (�=1\\alpha=1) model.",
+        "section": "§5.2, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2611.30891",
+        "side": "ahead",
+        "finding": "AeroJEPA grid RMSE was 3.7347 and station RMSE was 15.6055, both below PFGNet at 4.5123 and 16.9445.",
+        "setting": "AeroJEPA versus PFGNet, test set, grid and independent-station RMSE.",
+        "quote": "Its RMSE is 3.7347​μ​g​m−33.7347\\,\\mu\\mathrm{g}\\,\\mathrm{m}^{-3}, reductions of 17.23% and 34.05% relative to PFGNet, the deep learning baseline with the lowest RMSE, and WRF, respectively.",
+        "section": "§5.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2612.39384",
+        "side": "ahead",
+        "finding": "Add-on: JEPA refits completed 84.72% of missions, compared with 83.80% for the matched supervised refits.",
+        "setting": "16 routes, 144 cases over three held-out departures, three training seeds per arm, shared solver policy.",
+        "quote": "In a separate comparison on 16 routes with a shared solver policy, the physical objective achieved the highest completion rate (86.11\\%), followed by joint-embedding (84.72\\%) and supervised models (83.80\\%).",
+        "section": "§4.6, Table 7, Figure 8d",
+        "front": false
+      },
+      {
+        "paper": "2612.41937",
+        "side": "ahead",
+        "finding": "Proposed RMSE was 2.475 versus 2.547 from scratch, and MAE 1.238 versus 1.287.",
+        "setting": "SKIPP'D, MLP point head, frozen encoders and HoCA in the proposed run.",
+        "quote": "Relative to end-to-end training from scratch, the reductions are approximately 2.8%2.8\\% and 3.8%3.8\\%.",
+        "section": "§4.2.2, Table 7",
+        "front": false
+      },
+      {
+        "paper": "2607.29393",
+        "side": "behind",
+        "finding": "AquaJEPA-base reached 219 goals, fewer than the 257 reached by the matched recurrent supervised world model.",
+        "setting": "AquaJEPA-base vs recurrent supervised world model, Stonefish BlueROV2, 360 paired episodes across three training seeds.",
+        "quote": "Second, the three-seed single-checkpoint study supports a sensor-specific comparison rather than universal family or objective superiority; its matched supervised and recurrent controls achieve higher aggregate success.",
+        "section": "§VI-E, Table VI",
+        "front": true
+      },
+      {
+        "paper": "2609.32512",
+        "side": "behind",
+        "finding": "The supervised forecaster has higher R2 than the matched decoded forecasts at both horizons.",
+        "setting": "CarMaker, seed-17 decoded forecasts versus supervised forecaster, six vehicles.",
+        "quote": "The supervised forecaster reaches 0.9920.992 at 0.50.5 s and 0.9850.985 at 11 s and exceeds the matched seed-1717 decoded forecasts (0.9210.921 and 0.8950.895) in 12/1212/12 vehicle and collection cases at both horizons, so the recorded futures are predictable from the model’s inputs and the gap lies in the learned predictive path.",
+        "section": "§5.1",
+        "front": true,
+        "shown": "The supervised forecaster reaches 0.992 at 0.5 s and 0.985 at 1 s and exceeds the matched seed-17 decoded forecasts (0.921 and 0.895) in 12/12 vehicle and collection cases at both horizons, so the recorded futures are predictable from the model’s inputs and the gap lies in the learned predictive path."
+      },
+      {
+        "paper": "2612.07818",
+        "side": "behind",
+        "finding": "OperonGAT scored higher condition-specific correlation than frozen Op-JEPA in all three PGX regimes.",
+        "setting": "Five seeds, 310 strain-stress pairs, pure no-kernel tier.",
+        "quote": "At exact parameter parity, OperonGAT significantly outperformed frozen Op-JEPA on both raw and condition-specific correlation in every regime (p<10−12).",
+        "section": "§2.3, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2612.16795",
+        "side": "behind",
+        "finding": "Aligned-Q4 JEPA trails Numeric(25) on both the primary panel and the transfer panel.",
+        "setting": "Matched six-arm backtest, 3-seed means, Table 2.",
+        "quote": "The numerical model earns the highest primary-panel return among the arms (+22.6%, Sharpe0.88), although equal-weight buy-and-hold of the same stocks earns more (+30.4%, Sharpe0.78). The aligned JEPA earns+3.0%, trails the shuffled control (+10.4%; block-bootstrap 95% interval for the difference[−15.9%,− 0.3%]), and falls at the 15th percentile of random entry on the same number of near-highs.",
+        "section": "Abstract, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2604.22618",
+        "side": "mixed",
+        "finding": "Finetuned dynamics Triage AUROC was 0.742 versus 0.735 supervised; Monitoring was 0.786 versus 0.786.",
+        "setting": "MIMIC-IV-ECG, full dataset, finetuned Macro-AUROC.",
+        "quote": "While both methods achieve parity on the easier Monitoring task, our Dynamics model slightly outperforms the Supervised baseline on the critical Triage task.",
+        "section": "§4, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2610.23615",
+        "side": "mixed",
+        "finding": "HIJP overall success was 86.8 versus GCBC 58.6, winning 10 of 16 task-tier rows, tying 4, and losing on PushT easy and TwoRoom extreme.",
+        "setting": "TwoRoom, Reacher, PushT, OGCube; 50 episodes per task-tier; same offline data.",
+        "quote": "Table 1 shows that HIJP achieves the highest overall success rate of 86.8%, exceeding the strongest baseline by 4.9 percentage points.",
+        "section": "§4.2, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2608.25674",
+        "side": "mixed",
+        "finding": "SSL+FNT had lower error than SPRVO on ID (2.64 vs 2.85) and Heavy OOD (18.96 vs 21.26), and higher error on Slight OOD (7.72 vs 7.28).",
+        "setting": "Circuit #1 training set, five training runs, Table 3 averages of 50th and 95th percentiles.",
+        "quote": "SPRVO slightly outperforms SSL+FNT for the Slight OOD dataset, which we attribute to shadowing features underrepresented in pretraining data.",
+        "section": "§5.1, Table 3",
+        "front": true
+      },
+      {
+        "paper": "2605.11130",
+        "side": "mixed",
+        "finding": "At full labels, against PatchTST on h-AUROC, HEPA leads on 7 of 14 benchmarks, ties 6 within the printed standard deviations, and trails on BATADAL.",
+        "setting": "HEPA and PatchTST, 14 datasets, 100% labels, five seeds.",
+        "quote": "HEPA is below the best baseline on four datasets at 100% labels.",
+        "section": "§5.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2502.03933",
+        "side": "mixed",
+        "finding": "Fine-tuned HEP-JEPA reached 0.929 top-tagging accuracy, below 0.938 for the fine-tuned supervised-pretrained model.",
+        "setting": "TQTR, 100% of samples, both models pretrained on JetClass.",
+        "quote": "However, we see that the fine-tuned supervised model shows better performance than the other benchmarks.",
+        "section": "§5.2.1, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2504.12721",
+        "side": "mixed",
+        "finding": "Add-on: TimeCapsule with JEPA had lower MSE than TimeCapsule without JEPA on most dataset-horizon cells.",
+        "setting": "Ten LTSF datasets, seed 2021, lookback 512 except ILI.",
+        "quote": "However, removing JEPA from backpropagation reveals that its effect is subtle and context-dependent.",
+        "section": "§5.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2607.13651",
+        "side": "mixed",
+        "finding": "Across 28 split-metric cells in Table 5, LeWM beat LightGBM on 14, tied on 1, and trailed on 13.",
+        "setting": "LeWM vs LightGBM, valsplit, IID, OOD, and extreme splits.",
+        "quote": "Against a frozen LightGBM baseline fit on the same training windows, LeWorldModel is better on continuous clear/cloud regression and on exact recovery timing on valsplit, IID, and extreme, while LightGBM is stronger on the simpler binary any-usable-within-six task and is more robust on OOD.",
+        "section": "§8.4–8.5, Table 5",
+        "front": false
+      },
+      {
+        "paper": "2607.18412",
+        "side": "mixed",
+        "finding": "SG-JEPA and SiGNN Macro-F1 scores are nearly identical across nine dataset-ratio tests, with an average gap of 0.085%.",
+        "setting": "Three dynamic-graph datasets, three training ratios, five seeds, Macro-F1.",
+        "quote": "The average performance gap between SG-JEPA and the state-of-the-art supervised spiking baselines, SiGNN, is only 0.085%. It indicates nearly identical performance.",
+        "section": "§5.1, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2609.25541",
+        "side": "mixed",
+        "finding": "Add-on: The JEPA arm wins 32 classification datasets and loses 70, with mean accuracy 0.809 versus 0.815.",
+        "setting": "115 classification datasets, one run per arm.",
+        "quote": "On all 115 classification datasets the finaljepacheckpoint wins 32:70 against the finaldscheckpoint (p .00021), with mean accuracy .809 against .815 (Table 4 in the appendix).",
+        "section": "Section 4.3",
+        "front": false
+      },
+      {
+        "paper": "2609.31680",
+        "side": "mixed",
+        "finding": "Add-on: On Table 1 MAE, JEPA pretraining is better on 14 of 25 backbone-dataset cells, tied on 1, and worse on the rest.",
+        "setting": "Five temporal backbones, five datasets, three seeds, MAE.",
+        "quote": "Crossformer and FEDformer show a positive relative improvement on both metrics for every dataset, with FEDformer reaching a gain of 6.37% in MAE and 7.89% in RMSE on Weather. iTransformer shows the opposite pattern, with a negative relative improvement on both metrics for four of the five datasets, degrading by as much as 2.93% in MAE on ETTh2.",
+        "section": "§4, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.16534",
+        "side": "mixed",
+        "finding": "Add-on: Complete CP-JEPA mean HTER is 3.74 against CE continuation 3.97; CE is lower on O and I, tied on C, and higher on M.",
+        "setting": "CLIP-LoRA PAD, four OCIM protocols, HTER, authors ran both arms.",
+        "quote": "The complete model achieves 3.74% mean HTER and 98.73% AUC, compared with 3.97% and 98.52% for CE continuation. This comparison controls for additional supervised training after the initial CE stage.",
+        "section": "§V-D, Table V",
+        "front": false
+      },
+      {
+        "paper": "2612.16452",
+        "side": "mixed",
+        "finding": "LSTM with attention has lower NMSE at 20 ms; Full is lower at 500 ms, and the 100 ms means 0.1996 versus 0.2011 overlap.",
+        "setting": "HL-3 source device, identical splits, five seeds, Table 3.",
+        "quote": "At the short 2020 ms horizon, direct regression in raw physical coordinates achieves lower immediate errors across all three external models because Full compresses 1717 coil channels into a 6464-dimensional latent bottleneck regularized toward long-horizon stability.",
+        "section": "§3.1, Table 3",
+        "front": false,
+        "shown": "At the short 20 ms horizon, direct regression in raw physical coordinates achieves lower immediate errors across all three external models because Full compresses 17 coil channels into a 64-dimensional latent bottleneck regularized toward long-horizon stability."
+      },
+      {
+        "paper": "doi-10-25593-open-fau-3540",
+        "side": "mixed",
+        "finding": "At full labels the pretrained model scored 0.895 Dice and the from-scratch model 0.878, a gap inside the paper's stated noise band.",
+        "setting": "Neurofinder 00.00, 120 held-out clips, one seed, per-clip Dice.",
+        "quote": "The per-clip Dice difference between the pretrained and from-scratch models is statistically significant at both fractions tested (paired Wilcoxon, n = 120 clips, p <10−19), but it changes sign: the pretrained model is ahead by only 0.017 at 100% labels yet behind by 0 .077 at 10%.",
+        "section": "§3.1, Table 2; §2.2",
+        "front": false
+      },
+      {
+        "paper": "title-59a396dc40eb",
+        "side": "mixed",
+        "finding": "Add-on: Across 30 dataset-classifier tests, adding tau-JEPA features won 12, tied 11 and lost 7 against the original models.",
+        "setting": "tau-JEPA MLP encoder; fraudecom, ccfraud and ieeecis; ten classifiers.",
+        "quote": "Our scheduling improves pretraining, givingτ-JEPA a12–11–7win–tie–loss ratio advantage over original models while retaining a shallow MLP encoder.",
+        "section": "Abstract, Table 2 and Table 3",
+        "front": false
+      },
+      {
+        "paper": "2612.03235",
+        "side": "ahead",
+        "finding": "Mid-JEPA beat Direct+S on PointMaze, Ant and Cube, and the two were level within the reported spread on LIBERO-Goal.",
+        "setting": "Four control environments, common controller, 1,000 actions, three seeds, 250 or 500 cases each.",
+        "quote": "Table 4: Architecture ablation. Success rates with a common goal-conditioned controller",
+        "section": "§4.4, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2605.11304",
+        "side": "ahead",
+        "finding": "Prog-JEPA records higher macro F1 than the supervised baseline on both external progression benchmarks.",
+        "setting": "Prog-JEPA 5-way FT and supervised baseline, MS-CXR-T and Chest ImaGenome.",
+        "quote": "It outperforms the supervised model trained on identical silver data by 0.092 on MS-CXR-T (95% CI: 0.038–0.144) and 0.076 on Chest ImaGenome (0.027–0.127).",
+        "section": "§6.3, Tables 3 and 4",
+        "front": false
+      },
+      {
+        "paper": "2403.18843",
+        "side": "ahead",
+        "finding": "Add-on: Adding JEP-KD lowered character error rate from 19.92 to 14.26 on the CMLR lip-reading test.",
+        "setting": "JEP-KD visual speech model, CMLR, character error rate, 61-hour training set.",
+        "quote": "Table I shows that after incorporating the JEP-KD structure, the character error rate (CER) of the lip-reading model decreased further, from 19.92% to 14.26%.",
+        "section": "§III-D, Table I",
+        "front": false
+      },
+      {
+        "paper": "2502.18056",
+        "side": "ahead",
+        "finding": "Frozen MIM-JEPA SCOTT-12/16 scored higher top-1 accuracy than supervised SCOTT-12/16 from scratch on both datasets.",
+        "setting": "Flowers-102 and Pets-37, 3 seeds, 300-epoch pretraining.",
+        "quote": "Similarly, on the Flowers-102 dataset, supervised training from scratch yields a Top-1 accuracy of 79.1% for SCOTT-12/16, while our method achieves a significantly higher 97.7% with frozen pretrained features —an absolute improvement of 18.6 percentage points.",
+        "section": "§4.3, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2606.20627",
+        "side": "ahead",
+        "finding": "LAGO scored higher than GCBC at every Kingdom difficulty.",
+        "setting": "LAGO versus GCBC, Kingdom, five difficulties, mean success rate.",
+        "quote": "LAGO achieves 84% success compared with 30% for GCBC.",
+        "section": "§4.2 and Appendix Table 1",
+        "front": false
+      },
+      {
+        "paper": "2607.00514",
+        "side": "ahead",
+        "finding": "Full-label fine-tuning reached 0.92 from the dense encoder versus 0.82 from scratch.",
+        "setting": "MSR-Action3D, Point4D, 100 percent labels, three seeds.",
+        "quote": "Unlike pretraining gains that usually fade once labels are plentiful, the advantage persists at full supervision, still adding +0.10+0.10 at 100%100\\% and reaching 0.920.92 against 0.820.82 with non-overlapping error bars, which shows that the dense correspondence encodes structure that label supervision alone does not recover and thereby raises the fully-supervised ceiling.",
+        "section": "§4.3, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2609.07915",
+        "side": "ahead",
+        "finding": "JEDI-B0 reaches 68.0 mIoU versus 52.0 standalone; B1 and B2 also lead their standalone students.",
+        "setting": "CalCROP21, five seeds, MiT-B0/B1/B2.",
+        "quote": "JEDI achieves 68.0±0.468.0\\pm 0.4 mIoU and 80.0±0.380.0\\pm 0.3 F1, improving over the standalone baseline by 16.016.0 mIoU points and 14.014.0 F1 points.",
+        "section": "§IV-C, Table II",
+        "front": false
+      },
+      {
+        "paper": "2609.13595",
+        "side": "ahead",
+        "finding": "Proposed fine-tuned accuracy is 81.8, 94.5 and 93.7, versus DCASE 67.5, 89.5 and 66.9.",
+        "setting": "TJ dataset, same split, Table I.",
+        "quote": "As being the only other work carrying out all three tasks, we also compare ourselves against [5], trained and tested on the TJ dataset (same split). Our model shows an improvement of 21.2%21.2\\% in the Direction task, 40.1%40.1\\% in the Type task, and 5.6%5.6\\% in the Count task.",
+        "section": "§IV-B, Table I",
+        "front": false
+      },
+      {
+        "paper": "2609.36438",
+        "side": "ahead",
+        "finding": "Add-on: Adding the future-target loss raised NAVSIM-v1 PDMS from 93.01 for the outcome-supervised scorer alone to 93.96.",
+        "setting": "World4Scorer, 12,146 NAVSIM test scenes, shared architecture and supervision, last epoch, one seed.",
+        "quote": "Anchoring the executed state to its observed future raises PDMS from 93.01 to 93.96, whereas the same objective with a current-frame target gives 92.70 (Table 2a).",
+        "section": "§4.3, Table 2a",
+        "front": false
+      },
+      {
+        "paper": "2610.00003",
+        "side": "ahead",
+        "finding": "Matched 1K STATERA reached N-CoME 14.77, below ResNet3D-1K at 42.24 on the real-world test.",
+        "setting": "STATERA-1K-Standard-Sigma vs ResNet3D-1K, 63 real sequences.",
+        "quote": "Standard 3D-CNN (ResNet3D-1K [8]) 42.24 ±\\pm 9.37% 0.0394 ±\\pm 0.0055 2.44 ±\\pm 11.85%",
+        "section": "§4.4, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2610.07006",
+        "side": "ahead",
+        "finding": "Stock-JEPA RankIC was 11.22 on CN_ALL against MASTER at 9.84, and 12.96 on US_ALL against FactorVAE at 11.18.",
+        "setting": "Stock-JEPA, CN_ALL and US_ALL, three runs, 21-day horizon.",
+        "quote": "RankIC reaches 11.22% on CN_ALL and 12.96% on US_ALL, exceeding MASTER and FactorVAE by 14.0% and 15.9%, respectively.",
+        "section": "§5.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.05570",
+        "side": "ahead",
+        "finding": "ChangeJEPA beat the Siamese baseline on IoU for all three datasets: 75.12 versus 73.61, 76.05 versus 74.89, and 96.56 versus 95.48.",
+        "setting": "I-JEPA ViT-H/16 initialisation; three change-detection benchmarks; Table 2.",
+        "quote": "On SYSU-CD, LEVIR-CD+, and CDD, ChangeJEPA outperforms its decoder-matched Siamese baseline and achieves the highest IoU, F1-score, and overall accuracy among the evaluated methods.",
+        "section": "Conclusion, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.28485",
+        "side": "ahead",
+        "finding": "Unified VICA scored higher AUROC than V-PVP on all six detection settings, including 93.52 versus 88.34 on open-source AIGVDBench.",
+        "setting": "AIGVDBench, GenVidBench, VideoFeedback, Magic Videos, GVF; frozen V-JEPA 2.1.",
+        "quote": "Joint training further enhances detection performance, with unified VICA achieving the highest AUROC on four of the six evaluation settings and the highest AP on five.",
+        "section": "§4.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2612.06903",
+        "side": "ahead",
+        "finding": "Add-on: PAIRS averaged 69.6 percent shifted success against 54.9 for Best-of-N BC, winning seven of eight tasks.",
+        "setting": "Eight control tasks, three seeds, shifted dynamics, same execution pool.",
+        "quote": "PAIRS achieves 69.6% average success under shifted dynamics and 78.3% under nominal dynamics, outperforming the frozen baseline by 26.1 percentage points.",
+        "section": "§5.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "doi-10-64898-2026-10-12-758273",
+        "side": "behind",
+        "finding": "On unseen structures OPF-4 mean RMSE was 8.46 × 109, lower than the supervised graph at 1.83 × 1031, while both exceeded persistence.",
+        "setting": "OPF-4 vs supervised graph, unseen structures, five seeds, Table 1.",
+        "quote": "On unseen structures, the five-seed means were Monolithic JEPA 1.49 × 1012, OPF-1 329, OPF-4 8.46 × 109, Supervised graph 1.83 × 1031.",
+        "section": "§3.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2607.16350",
+        "side": "mixed",
+        "finding": "HAR-JEPA accuracy was 0.9337 versus 0.9366 supervised on SBHARPT and 0.8702 versus 0.8577 on FORTH-TRACE.",
+        "setting": "Convolutional HAR-JEPA versus same-architecture supervised models, two HAR datasets.",
+        "quote": "For the SBHARPT dataset, the HAR-JEPA convolutional model demonstrates competitive results against its supervised counterpart, achieving near-identical F1-scores above 0.98 for dynamic and static activities.",
+        "section": "§5.5, Table 11 and Table 16",
+        "front": false
+      },
+      {
+        "paper": "2612.11450",
+        "side": "mixed",
+        "finding": "GT-JEPA raised mean ROC-AUC from 0.657 to 0.686 and won on 7 of 10 held-out programs.",
+        "setting": "Frozen backbone, label-only holdout, probe trained on source programs only.",
+        "quote": "As shown in Figure 2, the pretrained representation improves mean ROC-AUC from 0.6570.657 to 0.6860.686, winning on 7/107/10 programs.",
+        "section": "§3, Figure 2",
+        "front": false
+      },
+      {
+        "paper": "2609.29376",
+        "side": "mixed",
+        "finding": "On the primary macro-F1 metric, SSL-Full is higher on CPSC2018 and Chapman and lower on PTB-XL.",
+        "setting": "Full-label macro-F1, three datasets.",
+        "quote": "On PTB-XL, the effect is more metric-dependent. SSL-LoRA gives the highest AUC and SSL-Full gives the highest accuracy, whereas scratch training remains better in macro-F1 and κkappa.",
+        "section": "Section 5.5, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2611.34509",
+        "side": "mixed",
+        "finding": "Comparing mean success over runs, Graph Anchors beat GCBC on 14 of 19 environment and goal-distance settings and tied on 1, trailing mainly on Two-Room.",
+        "setting": "Graph Anchors vs GCBC; PointMaze-Medium, PointMaze-Large, Two-Room, Push-T; 50-pair runs, usually two or three seeds.",
+        "quote": "Offline policies excel on compact environments such as Two-Room, where GCBC reaches 100% and HILP reaches 87% at d=75d{=}75, yet collapse on larger mazes: GCBC falls to 51% on PointMaze-Medium d=200d{=}200 and 18% on PointMaze-Large d=400d{=}400.",
+        "section": "Appendix E, Table A18",
+        "front": false
+      }
+    ]
+  },
+  {
+    "id": "less-data",
+    "question": "Does JEPA need less data?",
+    "short": "Less data",
+    "answer": "Listed papers report a low-data comparison on the same test. A paper stays off if it reports different training data, model size or compute.",
+    "why": "Labels and demonstrations are expensive. If JEPA learns useful embeddings from unlabeled data, it should need fewer of them than other methods to reach the same score.",
+    "standing": "We read 845 papers with full text. 48 had a settled low-data result, and a separate reviewer opened every one. 34 are listed: JEPA was ahead in 24, 9 were mixed, and only one favoured the other method. 14 stay off, mostly because pretraining differed or the test was not a low-data one. 33 of the 34 test the authors’ own method. More papers on one side is not a vote.",
+    "settle": "Give JEPA and its rivals the same unlabeled data, then the same small label sets, from 1% up to 100%, over several random draws. If JEPA reaches a given score with fewer labels every time, it needs less data.",
+    "sides": [
+      {
+        "id": "ahead",
+        "label": "JEPA ahead"
+      },
+      {
+        "id": "behind",
+        "label": "Other method ahead"
+      },
+      {
+        "id": "mixed",
+        "label": "Mixed"
+      }
+    ],
+    "evidence": [
+      {
+        "paper": "2603.13227",
+        "side": "ahead",
+        "finding": "At 10% fine-tuning data JEPA MSE was 0.57 and VideoMAE was 0.98; JEPA stayed lower at 50% and 100% as well.",
+        "setting": "JEPA versus VideoMAE, shear flow, fine-tuning fractions 10%, 50%, 100%.",
+        "quote": "Moreover, even with 10% of the fine-tuning data, JEPA outperforms VideoMAE’s best performance with 100% of the data (0.57 compared to 0.67).",
+        "section": "§4, Table 2",
+        "front": true
+      },
+      {
+        "paper": "2609.32928",
+        "side": "ahead",
+        "finding": "C1 JEPA macro-F1 is higher than matched supervision at 1.11, 4.44, 10, and 50 percent labels.",
+        "setting": "OMuSense-23 fold-V, ten participants, three seeds, C1.",
+        "quote": "Under C1, pretraining is ahead of supervision in all five budgets, and the difference is largest in the lowest budgets, 7.6 points at 1.11% and 6.1 points at 4.44%, before narrowing to 1.4 points with full labels.",
+        "section": "§5.1, Table 3",
+        "front": true
+      },
+      {
+        "paper": "2601.20190",
+        "side": "ahead",
+        "finding": "WirelessJEPA scored 74.8 versus 65.9 on RML16, 76.3 versus 67.9 on 5G, 90.5 versus 83.4 on RF fingerprinting, and 63.1 versus 64.7 on GNSS jamming.",
+        "setting": "Time-masked WirelessJEPA versus IQFM, 500-shot linear probe, four printed OOD tasks.",
+        "quote": "The JEPA masked latent prediction approach yields substantial gains, achieving absolute improvements of 8.9% on RML16 (74.8% vs. 65.9%) and 8.4% on 5G Interference (76.3% vs. 67.9%), while also surpassing IQFM on RF Fingerprinting (90.5% vs. 83.4%).",
+        "section": "§IV-B",
+        "front": true
+      },
+      {
+        "paper": "2311.15153",
+        "side": "ahead",
+        "finding": "SAR-JEPA scored higher than MAE on all 18 few-shot fine-tuning and linear-probing cells.",
+        "setting": "MSTAR, FUSAR-Ship, SAR-ACD; 10/20/40-shot; 10 random experiments.",
+        "quote": "Numerous experimental results demonstrate that SAR-JEPA achieves improved performance than other SSL methods.",
+        "section": "§4.3, Table 6",
+        "front": false
+      },
+      {
+        "paper": "2410.08559",
+        "side": "ahead",
+        "finding": "On PTB-XL low-shot linear evaluation, ECG-JEPA multi-block beat ST-MEM at both 1 percent and 10 percent labels.",
+        "setting": "PTB-XL multi-label, 1 and 10 percent labels, three samplings.",
+        "quote": "As shown in the table, ECG-JEPA demonstrates a clear advantage over other SSL methods, with its effectiveness becoming particularly evident in low-shot learning tasks.",
+        "section": "§5.3, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2501.04969",
+        "side": "ahead",
+        "finding": "AD-L-JEPA scored higher overall AP than Occupancy-MAE at both reduced label fractions.",
+        "setting": "KITTI3D validation, SECOND R40, 20% and 50% labels.",
+        "quote": "Table 4 shows that AD‑L‑JEPA consistently outperforms baselines across different label efficiencies.",
+        "section": "§4, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2502.03933",
+        "side": "ahead",
+        "finding": "Fine-tuned HEP-JEPA scored higher than training from scratch at 0.05%, 0.5%, 2% and 10% of labels, including 0.564 versus 0.505 at 0.05%.",
+        "setting": "JetClass, peak validation accuracy.",
+        "quote": "The fine-tuned HEP-JEPA model consistently outperforms the model trained from scratch.",
+        "section": "§5.1.1, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2507.18424",
+        "side": "ahead",
+        "finding": "With 10 percent of samples, V-JEPA 16-block local-loss DSC was 0.751 and VideoMAE DSC was 0.590.",
+        "setting": "CAMUS test set; ViT-L/16; 10 percent training samples; DSC.",
+        "quote": "Our results in Table 2 show V-JEPA pre-training improves downstream segmentation performance in the CAMUS dataset with all V-JEPA variants outperforming both VideoMAE and the supervised only ViT-L baselines.",
+        "section": "§4.2, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2604.16086",
+        "side": "ahead",
+        "finding": "ST-S scored 0.9082 at 1% and 0.9713 at 10%; MoCo-v3 scored 0.8778 and 0.9153.",
+        "setting": "Weather-MultiTask-Datasets, 25,000 test images, SSL then fine-tune.",
+        "quote": "The results show that the Style branch effectively isolates complex appearance phenomena (F1=97% on Multi-Weather and F1=94% on ISIC 2024 with 10% labeled data), without degrading the semantic performance (F1=80% on ImageNet-1K) of the Content branch, and improves the preservation of critical appearance information compared with MoCo-v3 and I-JEPA.",
+        "section": "Abstract; Table III",
+        "front": false
+      },
+      {
+        "paper": "2604.22618",
+        "side": "ahead",
+        "finding": "At 10% data the dynamics model scored 0.69 AUROC and the supervised model scored 0.64.",
+        "setting": "MIMIC-IV-ECG 10% regime, Triage Macro-AUROC.",
+        "quote": "As illustrated in Figure 4, the Supervised model suffers catastrophic degradation in the 10% regime (0.74→0.640.74\\rightarrow 0.64 AUROC), owing to the high parameter-to-sample ratio.",
+        "section": "§4, Figure 4",
+        "front": false
+      },
+      {
+        "paper": "2606.08164",
+        "side": "ahead",
+        "finding": "At P2, JEPA scored higher than MAE on both IDH and MCI 32-shot AUROC.",
+        "setting": "JEPA versus MAE at P2, 32-shot IDH and MCI probes.",
+        "quote": "JEPA P2 is already globally optimal for IDH 32-shot (0.81980.8198 AUROC) and BraTS Dice (0.80330.8033, 0.0%0.0\\% internal gain).",
+        "section": "§5.4 and Table A11",
+        "front": false
+      },
+      {
+        "paper": "2606.23256",
+        "side": "ahead",
+        "finding": "Add-on: With sparse labels, FACT with P-JEPA features scored higher than FACT with plain I3D features in 17 of 18 comparisons across the segmentation metrics.",
+        "setting": "EgoProceL, FACT, three low-label fractions, six segmentation metrics each.",
+        "quote": "FACT + P-JEPA shows large improvements when labeled data is sparse.",
+        "section": "§4.2, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2607.00514",
+        "side": "ahead",
+        "finding": "Dense initialization beat from-scratch training at 10, 25, and 50 percent labels, including 0.46 versus 0.29 at 10 percent.",
+        "setting": "MSR-Action3D, Point4D, three seeds, four label fractions.",
+        "quote": "The dense initialization wins across all fractions, and the gain is largest when labels are scarce, at +0.17+0.17 with 10%10\\%, where the pretrained part structure serves as a proxy for the missing supervision.",
+        "section": "§4.3, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2607.09798",
+        "side": "ahead",
+        "finding": "At 5 percent labels, BA-Future-JEPA Top-3 accuracy was 47.3, above MAE 31.9, SimCLR 29.3, and supervised scratch 17.8.",
+        "setting": "Combined OOD, 500 labeled trajectories, five-seed mean.",
+        "quote": "Fig. 3 summarizes the label-efficiency results: BA-Future-JEPA consistently improves OOD Top-3 accuracy and normalized gain, especially in the low-label case, and remains robust across the isolated stress tests.",
+        "section": "§VI, Table IV",
+        "front": false
+      },
+      {
+        "paper": "2607.22351",
+        "side": "ahead",
+        "finding": "IQ-JEPA sound-speed MAE was lower than matched supervised training at 1,000, 5,000, and 10,000 labels.",
+        "setting": "Fullwave plane-wave test, three-seed means, Hermitian ViT.",
+        "quote": "Against the matched supervised model, IQ-JEPA at 10,000 labels reaches 15.60m/s\\,\\mathrm{m/s} (three-seed mean, Table I). The same Hermitian ViT trained from scratch reaches 23.46m/s\\,\\mathrm{m/s}, a 7.86m/s\\,\\mathrm{m/s} reduction.",
+        "section": "§III-A, Table I",
+        "front": false,
+        "shown": "Against the matched supervised model, IQ-JEPA at 10,000 labels reaches 15.60m/s (three-seed mean, Table I). The same Hermitian ViT trained from scratch reaches 23.46m/s, a 7.86m/s reduction."
+      },
+      {
+        "paper": "2607.28443",
+        "side": "ahead",
+        "finding": "CS-JEPA accuracy error stayed below Future-Recon at 6, 12, and 24 labeled episodes.",
+        "setting": "Label-efficient ridge probes, 6/12/24 globally labeled episodes.",
+        "quote": "Accuracy improves at the same time, ruling out the uninformative solution in which all robots merely collapse to one prediction: relative to capacity-matched raw-future reconstruction, collective-state error falls by 28.4% in distribution and by 64.4–75.6% under topology and swarm-size shift.",
+        "section": "Abstract, §VI-A",
+        "front": false
+      },
+      {
+        "paper": "2608.05928",
+        "side": "ahead",
+        "finding": "GB-JEPA mean Top-5 macro-F1 was 0.835 versus 0.797 for the decoder-only control.",
+        "setting": "GB-JEPA vs decoder-only, Top-5 few-shot, two datasets.",
+        "quote": "GB-JEPA achieved the highest mean Top-5 macro-F1F_{1} across hPancreas and cortex (0.835), compared with 0.817 for token-IJEPA, 0.812 for random block and 0.797 for decoder-only (Fig. 3b).",
+        "section": "§1.2, Fig. 3b",
+        "front": false
+      },
+      {
+        "paper": "2608.15651",
+        "side": "ahead",
+        "finding": "Gaussian-JEPA beat Gaussian-MAE on both the 1% and 10% linear probes.",
+        "setting": "Frozen encoder linear probes; ModelNet40-GS.",
+        "quote": "With labels, its lead grows as they become scarce: a linear probe gains +0.7+0.7 with all labels (Tab. 4), +2.8+2.8 with 10% and +3.3+3.3 with 1%.",
+        "section": "§4.2, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2610.02864",
+        "side": "ahead",
+        "finding": "NeuroLens reached held-out R2 0.44, above PRISM at 0.27, in the few-shot unsupervised setting.",
+        "setting": "NeuroLens vs PRISM, FALCON M2 FSU, four held-out days.",
+        "quote": "With unlabeled calibration data, NeuroLens improves decoding R2R^{2} to 0.44 through gradient-free adaptation, substantially outperforming the strongest FSU baseline (R2=0.27R^{2}=0.27) and surpassing NDT2 Multi’s supervised performance (R2=0.43R^{2}=0.43).",
+        "section": "§5.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2610.05731",
+        "side": "ahead",
+        "finding": "T-JEPA scored 66.0 mAP against Prithvi at 62.4 on the 1 percent BigEarthNet test, and also won at 10 percent.",
+        "setting": "T-JEPA vs Prithvi, BigEarthNet 1 percent and 10 percent labels.",
+        "quote": "It reaches 66.0 and 72.1 mAP on BigEarthNet, outperforming Prithvi by 3.6 and 2.5 points, respectively, and obtains 46.8 mAP on single-frame PASTIS.",
+        "section": "Downstream Performance, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2611.23492",
+        "side": "ahead",
+        "finding": "At N=200, four-survey JEPA ridge R2 beat four-survey CLIP on Teff, log g and [Fe/H]; [α/Fe] was 0.61 versus 0.60, inside the stated uncertainty.",
+        "setting": "Gaia XP embeddings, ridge probe, N=200",
+        "quote": "CLIP and JEPA both improve upon the single-survey autoencoder, while JEPA is consistently superior to CLIP in the tests presented here, for Gaia XP.",
+        "section": "§III, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2611.35067",
+        "side": "ahead",
+        "finding": "BRepJEPA led same-corruption reconstruction on five of six low-label rows and tied on Fusion 360 at 10 percent.",
+        "setting": "BRepJEPA versus same-corruption reconstruction, Fusion 360 and MFInstSeg, 1-10% labels.",
+        "quote": "Self-supervised pretraining matters most when labels are scarce.",
+        "section": "§4.3, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2612.42200",
+        "side": "ahead",
+        "finding": "With 20% of XJTU-UP, Palm-JEPA has lower adapted EER than MaskFeat on both held-out and enrolled identity tests.",
+        "setting": "XJTU-UP held out, 20% adapter, three seeds, Table 3.",
+        "quote": "Zero-shot uses the frozen encoder; the adapted settings train a linear adapter on it with 20% of XJTU-UP, using either 20% of the identities (tested on the rest) or 20% of each identity’s samples. Bold: best; underline: second best.",
+        "section": "§4, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2612.42631",
+        "side": "ahead",
+        "finding": "At both scarce-label budgets, CS-JEPA has higher fetal-presentation macro F1 than VideoMAE.",
+        "setting": "D1 fetal presentation, 50% and 20% labels, 3 seeds.",
+        "quote": "More important than the ranking at full supervision is how each method holds up as labeled data becomes scarce.",
+        "section": "§Results, Table 1",
+        "front": false
+      },
+      {
+        "paper": "doi-10-25593-open-fau-3540",
+        "side": "behind",
+        "finding": "At 10 percent labels the pretrained model scored 0.626 Dice and the from-scratch model 0.703; from-scratch also led at 50 and 75 percent.",
+        "setting": "Neurofinder mouse held-out test, one seed, one recording.",
+        "quote": "The per-clip Dice difference between the pretrained and from-scratch models is statistically significant at both fractions tested (paired Wilcoxon, n = 120 clips, p <10−19), but it changes sign: the pretrained model is ahead by only 0.017 at 100% labels yet behind by 0 .077 at 10%.",
+        "section": "§3.1, Table 2",
+        "front": true
+      },
+      {
+        "paper": "doi-10-31223-x5f539",
+        "side": "mixed",
+        "finding": "At 1% labels, I-JEPA-302k IoU was 0.451 versus 0.281 for MAE-304k; the paper calls the contrast inconclusive because the interval includes 0.",
+        "setting": "Same pretraining corpus, three decoder seeds, test IoU at the final decoder epoch.",
+        "quote": "The p01 result is inconclusive because of the MAE decoders, not the I-JEPA ones.",
+        "section": "§3.1, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2607.11962",
+        "side": "mixed",
+        "finding": "With few labels, COJEPA and the contrastive-only CO model tied at a Dice score of .52.",
+        "setting": "ViT-B encoders, BraTS 2024, frozen probe, 5% of 1135 training subjects, 729 test subjects.",
+        "quote": "In the frozen probe regime, CO and COJEPA perform similarly across all label fractions, while JEPA lags notably at 5% labels (Dice 0.43 vs. 0.52 for CO/COJEPA).",
+        "section": "§4, Table 1",
+        "front": true
+      },
+      {
+        "paper": "2404.16432",
+        "side": "mixed",
+        "finding": "Point-JEPA means were 97.4, 99.2, 95.0 and 96.4 on the four ModelNet40 few-shot tests, but every gap versus the next method sat inside the reported standard deviations.",
+        "setting": "Point-JEPA, ModelNet40 few-shot, 10 trials, mean overall accuracy.",
+        "quote": "For one setting, we run 10 independent runs under a fixed random seed on 10 different folds of dataset and report mean and standard deviation of overall accuracy.",
+        "section": "§4.2, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2412.05333",
+        "side": "mixed",
+        "finding": "With 10 percent labels, finetuned AE-SjT-T Flatten accuracy sat inside the scratch error band, and background rejection was higher than scratch.",
+        "setting": "AE-SjT-T Flatten, Top Tagging 10 percent, mean of 5 trials.",
+        "quote": "We observe that finetuning a pretrained model outperforms training from scratch, especially for smaller dataset sizes.",
+        "section": "§5, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2602.01456",
+        "side": "mixed",
+        "finding": "Rectified LpJEPA average 1-shot encoder accuracy was 25.39 versus SimCLR 27.23, winning on cifar10, cifar100, and food.",
+        "setting": "ImageNet-100 pretrained ResNet-50, 1-shot linear probe, six transfer datasets.",
+        "quote": "We conduct self-supervised pretraining on ImageNet-100, a 100-class subset derived from ImageNet-1K (da Costa et al., 2022), using a ResNet-50 encoder. Unless otherwise specified, all methods are trained with identical data, architecture, optimizer, and augmentation pipelines to ensure fair comparison.",
+        "section": "Appendix J, Table 6",
+        "front": false
+      },
+      {
+        "paper": "2605.00933",
+        "side": "mixed",
+        "finding": "With the smallest labeled portion, CGM-JEPA scored AUROC 0.697 and PCA 0.693, a tie inside the noisy band the authors report.",
+        "setting": "25% labeled-data portion, frozen embeddings, logistic regression probe.",
+        "quote": "We do not draw rank-level conclusions in this regime.",
+        "section": "§3, Figure 2",
+        "front": false
+      },
+      {
+        "paper": "2608.04381",
+        "side": "mixed",
+        "finding": "Over 15 few-shot settings, NodeJEPA never beat the supervised GCN, was within the reported error band in 4, and trailed in the rest.",
+        "setting": "NodeJEPA vs supervised GCN, five graphs, three label budgets, shared encoder family and splits, mean and std over seeds.",
+        "quote": "To test whether the same representations help when labels are scarce, Figure 3 plots accuracy with 55, 1010, and 2020 labels per class on Amazon-Computers and ogbn-arxiv (full curves for all five datasets are in the appendix).",
+        "section": "§4.3 and Appendix I, Table 10",
+        "front": false,
+        "shown": "To test whether the same representations help when labels are scarce, Figure 3 plots accuracy with 5, 10, and 20 labels per class on Amazon-Computers and ogbn-arxiv (full curves for all five datasets are in the appendix)."
+      },
+      {
+        "paper": "2609.16551",
+        "side": "mixed",
+        "finding": "At the 5 and 10 percent label budgets, V-JEPA ties MoCo v3 within the error band on both POCUS rows and scores lower on both Mendeley-Uganda rows.",
+        "setting": "ViT-S/16 pretrained on COVID-BLUeS, linear probe, mean and standard deviation over five folds.",
+        "quote": "On POCUS, VideoMAE and V-JEPA outperform MoCo at the 50% and 100% label budgets, although their relative ranking depends on the probe. On Mendeley-Uganda, MoCo performs best for every probe and label budget.",
+        "section": "§3, Table 1, Figure 2",
+        "front": false
+      },
+      {
+        "paper": "title-908bfb69d2c7",
+        "side": "mixed",
+        "finding": "On the twelve low-data attentive-probe rows, JHU-VPT(JEPA) scored above VideoMAE on eight and below it on four.",
+        "setting": "Same D-2591 pretraining; attentive probes; 50, 25 and 10 percent splits.",
+        "quote": "Even with only 10% labeled data on Cataract-1k-JHU,\nJHU-VPT (JEPA) achieves 63.81% accuracy versus VideoMAE’s 58.36%.",
+        "section": "§3.2, Table 3",
+        "front": false
+      },
+      {
+        "paper": "2407.10733",
+        "side": "ahead",
+        "finding": "Add-on: On ADE20K low-label splits, Mask-JEPA beat Mask2Former on panoptic quality and mask AP at every split, while mIoU was higher only at 10 percent labels.",
+        "setting": "Mask2Former ResNet-50, ADE20K, k percent labels, k in 1, 2, 5, 10.",
+        "quote": "Table 4 shows that Mask-JEPA mostly outperforms without pretraining methods on low-data regimes. Especially, panoptic and instance segmentation performance is consistently better than baseline.",
+        "section": "§4.3, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2511.18424",
+        "side": "ahead",
+        "finding": "CrossJEPA scored 97.8, 99.0, 95.0 and 96.5, while Point-M2AE scored 96.8, 98.3, 92.3 and 95.0.",
+        "setting": "CrossJEPA and Point-M2AE, ModelNet40 few-shot, Table 4.",
+        "quote": "Our model achieved state-of-the-art performance across all settings, notably outperforming several SOTA methods (Table 4).",
+        "section": "§4, Table 4",
+        "front": false
+      },
+      {
+        "paper": "2603.15553",
+        "side": "ahead",
+        "finding": "With 1% of the labels, Bootleg scored higher than MAE in all 6 combinations of model size and fine-tuning method.",
+        "setting": "Bootleg (600 epochs) versus MAE (800 or 1600 epochs), both pretrained on ImageNet-1k, three ViT sizes.",
+        "quote": "The advantage is most pronounced in the low-data regime: on 1% fine-tuning, Bootleg surpasses the next-best method by +8.6 (ViT-B) and +12.5 (ViT-S) points, demonstrating that hidden-self-distillation produces representations that are especially effective when labelled data is scarce.",
+        "section": "§H.3.3, Table 22",
+        "front": false
+      },
+      {
+        "paper": "2606.28446",
+        "side": "ahead",
+        "finding": "The JEPA model had higher few-shot macro F1 than hand-crafted features at 1, 5, 20, and 100 samples per class.",
+        "setting": "StarEmbed few-shot linear probe, bootstrap repeats, four label counts.",
+        "quote": "It is shown that our model achieves consistent improvement over hand-crafted features. in few-shot classification experiments.",
+        "section": "§4.2, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2609.29376",
+        "side": "ahead",
+        "finding": "SSL-Full has higher macro-F1 than scratch on 11 of 12 reduced-label rows and is lower on PTB-XL at 20 percent.",
+        "setting": "Macro-F1, three datasets, four label fractions.",
+        "quote": "Tables 5–7 report the reduced-label transfer results. In general, SSL initialization provides the largest gains when the amount of labeled data is small.",
+        "section": "Section 5.6, Tables 5-7",
+        "front": false
+      },
+      {
+        "paper": "2611.27516",
+        "side": "ahead",
+        "finding": "With 1% of ImageNet labels, PhiJEPA reached 54.7% top-1 accuracy versus 48.9% for MoCo v3, the strongest non-JEPA encoder.",
+        "setting": "ViT-B/16; ImageNet 1% subset; logistic regression on mean patch tokens; one pre-training run.",
+        "quote": "IN 1%: 13 labelled images per class, logistic regression on the mean patch token (lower than published semi-supervised results, which fine-tune the encoder).",
+        "section": "Appendix H, Table 16",
+        "front": false
+      },
+      {
+        "paper": "2611.40608",
+        "side": "ahead",
+        "finding": "Pooled WAPE was 0.3991 for the full system against 0.4170 for the similar-day baseline.",
+        "setting": "FreshRetailNet-50K, three test masks, Table 3.",
+        "quote": "Across the three test masks, pooled WAPE falls from 0.4170 for the similar-day baseline to 0.3991 for the full system, a 4.28% reduction.",
+        "section": "§3, Table 3",
+        "front": false
+      },
+      {
+        "paper": "doi-10-2139-ssrn-7198799",
+        "side": "ahead",
+        "finding": "On the scarce weather-camera data, JEPA(GAP) reached a higher F1-score than YOLOv11 for both linear and alligator cracks.",
+        "setting": "640 weather-camera images (448 train, 96 test), domain adaptation.",
+        "quote": "F1-score = 70.00 F1-score = 74.23",
+        "section": "§6.4, Tables 3 and 4",
+        "front": false
+      },
+      {
+        "paper": "2605.11130",
+        "side": "mixed",
+        "finding": "At 10% labels HEPA scores higher than MAE alone on seven of 14 benchmarks, ties on two, and trails on five.",
+        "setting": "HEPA and MAE, 14 datasets, 10% labels, five seeds.",
+        "quote": "At 10% labels across all 14 datasets (table 1, gray rows), HEPA wins on 6 out of 14, compared to 10 out of 14 at full labels.",
+        "section": "§5.4, Table 1",
+        "front": false
+      },
+      {
+        "paper": "title-341e0bdff153",
+        "side": "mixed",
+        "finding": "TAP-JEPA had lower mean accuracy than Point-FEMAE in all four few-shot settings, but every gap lay inside the reported standard deviations.",
+        "setting": "TAP-JEPA pretrained on ShapeNet55; ModelNet40 few-shot transfer; mean over 10 independent runs.",
+        "quote": "Table 2.Few-shot transfer performance on ModelNet40.Mean (±stddev) over 10 independent runs under different settings and configurations.",
+        "section": "§4.3, Table 2",
+        "front": false
+      },
+      {
+        "paper": "2604.00383",
+        "side": "mixed",
+        "finding": "Mine-JEPA reached macro-F1 0.820 and SimCLR 0.801; the gap lies inside the reported standard deviation across seeds, so it is counted as a tie.",
+        "setting": "ViT-S/16, IN1K initialization, Real+Syn pretraining, fine-tuned probe, mean over 10 seeds.",
+        "quote": "Under the same IN1K initialization, SimCLR (0.801) and VICReg (0.800) approach DINOv3, whereas BYOL degrades to 0.693. Mine-JEPA achieves the best overall performance in the Real+Syn setting, reaching 0.820.",
+        "section": "§4.2, Table 1",
+        "front": false
+      },
+      {
+        "paper": "2605.15394",
+        "side": "mixed",
+        "finding": "Add-on: With little training data, the T3-Local auxiliary stays level with the no-auxiliary baseline at both fractions, with differences inside seed noise.",
+        "setting": "Llama-3.2-1B-Instruct LoRA, NL-RX-TURK, 400 and 800 training examples, three seeds each.",
+        "quote": "but is absent in the small-data regime (Δ=+0.67\\Delta=+0.67, p=0.13p=0.13 at 5%5\\%; Δ=−0.27\\Delta=-0.27, p=0.79p=0.79 at 10%10\\%).",
+        "section": "§V-F, Table V",
+        "front": false
+      },
+      {
+        "paper": "2610.38445",
+        "side": "mixed",
+        "finding": "DES-PFN beat FIM-PP on retweet, tied within the error band on amazon, and trailed on stackoverflow, taobao and HDFS.",
+        "setting": "Zero-shot DES-PFN and FIM-PP, 128 context and 20 query sequences, five runs.",
+        "quote": "In low cardinality, FIM-PP, which shares DES-PFN’s zero-shot, in-context inference setting has competitive performance beating DES-PFN in three out of five datasest.",
+        "section": "§3, Table 1",
+        "front": false
+      },
+      {
+        "paper": "doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d",
+        "side": "mixed",
+        "finding": "With few ImageNet labels, VICReg scored below Barlow Twins on top-1 accuracy and above it on top-5 accuracy at both label fractions.",
+        "setting": "ResNet-50 pretrained on ImageNet, fine-tuned on the SimCLR 1% and 10% splits.",
+        "quote": "Barlow Twins [Zbontar, 2021] 73.2 91.0 55.0 69.7 79.2 89.3 VICReg (ours) 73.2 91.1 54.8 69.5 79.4 89.5 Larger architectures.",
+        "section": "§3.5.1, Table 3.1",
         "front": false
       }
     ]

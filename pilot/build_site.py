@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from tempfile import TemporaryDirectory
 
 
+import code_links
 import collect
 import daily_papers
 import feeds
@@ -163,6 +164,10 @@ def build(output=OUTPUT):
     layout.CREDIT = "Mostly read and labelled by AI" if extra else "Read and labelled by AI"
     papers.sort(key=lambda p: (p["submitted"], p["id"]), reverse=True)
     label_uses(papers)
+    records = {r["id"]: r for r in read(ROOT / "catalogue" / "arxiv.json")["records"]}
+    for row in [*read(ROOT / "catalogue" / "added.json")["papers"], *daily]:
+        records.setdefault(row["id"], row)
+    code_links.attach(papers, records)
     data["searched"] = read(ROOT / "catalogue" / "added.json")["captured"]
     first_capture = {p["id"] for p in data["papers"]}
     questions = approved_questions()

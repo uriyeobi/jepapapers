@@ -21,9 +21,7 @@ Fonts with no referrer; system fonts work offline. Nothing is loaded from X. Sou
 There are no analytics and no model calls. `.github/workflows/daily.yml` updates Latest and publishes.
 Papers open in the catalogue (`papers.html?paper=ID`); old `paper/ID.html` and
 `index.html?paper=ID` URLs redirect there. `playground.html` opens the front page. The Landscape, Explorer, Questions and
-Guide pages were removed on 28 December 2026 without redirects. Their code is in
-`research/archive/2026-12-28-old-pages/`, and the Playground’s in
-`research/archive/2026-12-29-town-toy/`.
+Guide pages were removed on 28 December 2026 without redirects.
 
 Each page has its own file: `front_page.py`, `papers_page.py`, `news_page.py` and
 `methods_page.py`. `layout.py` holds the shared header and footer, `plain_text.py`
@@ -32,10 +30,11 @@ cleans up LaTeX for display, and `build_site.py` loads the records and puts it t
 ## Front page
 
 “Solved what?” answers Junhan Sun’s post “I’ve completely solved JEPA.” The post comes
-first, then six topics from the settled measured results, then the guess game, then This week.
-Each side of a topic shows a few papers first; the rest are listed under the topic.
+first, then eight problems from the settled measured results, then the guess game, then This week.
+Each side of a problem shows a few papers first; the rest are listed under the problem.
+The one sentence on each problem lives in `questions.json`.
 
-- `claim.json` holds the quotes and short answers. `front_page.py`
+- `claim.json` holds the two posts, not the short answers. `front_page.py`
   writes the page and `assets/front.js` runs the problem picker.
 - **Any change to `claim.json` except the headline needs a new `jepa-auditor` check.**
   The build stops until `review.revision` matches; the error prints the new value.
@@ -168,7 +167,7 @@ Without `fulltext/`, quotes from outside the abstracts are not rechecked.
 
 ## Review and handoff
 
-Use the manual `screen-jepa` skill with the [scope rubric](../research/research-scope.md).
+Use the manual `screen-jepa` skill with the scope rubric.
 Run `python3 -B pilot/evidence.py` for validation and revision identifiers.
 Have a separate read-only `jepa-auditor` context review the primary record
 and the draft. Record its actual verdict, reason, identifier, date and revision.
@@ -177,7 +176,7 @@ abstract excerpts, required fields and fingerprints before replacing the preview
 These checks catch mismatches, not semantic errors; they cannot prove independence,
 validate a reported result or substitute for human judgment.
 
-Run the [reader tasks](../research/objectives.md) with five readers, without
+Run the reader tasks with five readers, without
 demonstrating the UI. Aim for four of five to explain the I-JEPA target in two
 minutes, discover a relevant paper in one minute and return from its source
 with the filters intact, and distinguish backfills from new submissions.

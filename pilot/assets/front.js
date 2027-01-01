@@ -17,8 +17,10 @@
     const choiceBox = $('#guess-choices');
     let current = null;
     const seen = () => {
-      try { return JSON.parse(localStorage.getItem(KEY) || '[]'); }
-      catch { return []; }
+      try {
+        const raw = JSON.parse(localStorage.getItem(KEY) || '[]');
+        return Array.isArray(raw) ? raw : [];
+      } catch { return []; }
     };
     const remember = id => {
       try {
@@ -52,9 +54,10 @@
       cardEl.hidden = false;
       cardEl.dataset.card = card.id;
       $('#guess-problem').textContent = card.problem.replace('-', ' ');
-      $('#guess-setup').textContent = card.setup;
-      $('#guess-ask b').textContent = card.ask;
+      $('#guess-setup-text').textContent = card.setup;
+      $('#guess-ask').textContent = card.ask;
       reveal.hidden = true;
+      $('#guess-quote').open = false;
       choiceBox.replaceChildren(...shuffle(card.choices).map(choice => {
         const button = document.createElement('button');
         button.type = 'button';
@@ -67,7 +70,8 @@
       if (address) {
         const url = new URL(location.href);
         url.searchParams.set('card', card.id);
-        history.replaceState(null, '', url.pathname + url.search + url.hash);
+        // A problem in the address would win over the card on reload, so it goes.
+        history.replaceState(null, '', url.pathname + url.search);
       }
       $('#guess-share').href = `index.html?card=${card.id}`;
     };
@@ -82,7 +86,7 @@
       $('#guess-verdict').textContent = id === current.answer ? 'Correct.' : 'Not quite.';
       $('#guess-result').textContent = current.result;
       $('#guess-caveat').textContent = current.caveat;
-      $('#guess-quote').textContent = current.quote;
+      $('#guess-quote').querySelector('blockquote').textContent = current.quote;
       $('#guess-source').replaceChildren();
       const arxiv = document.createElement('a');
       arxiv.href = current.href;
@@ -100,73 +104,156 @@
     $('#guess-next').addEventListener('click', () => show(draw()));
   }
 
-  // ---- Problems ----------------------------------------------------------
-  const words = all('.word'), views = all('.picked');
+  // ---- Problems: every paper is a dot --------------------------------------
+  const words = all('.word'), debates = all('.debate');
+  const problems = $('#problems');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const address = id => {
+    const url = new URL(location.href);
+    url.searchParams.delete('card');
+    history.replaceState(null, '', url.pathname + url.search + '#' + id);
+  };
+  // When the page scrolls under a resting mouse, a new dot arrives at the pointer. That is not a hover.
+  let mouse = '';
+  const spot = e => `${e.screenX},${e.screenY}`;
+  for (const type of ['mousemove', 'click']) addEventListener(type, e => { mouse = spot(e); });
+  const make = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
+
+  // The box under the dots shows a hint, a preview, or the one open paper. A preview covers the
+  // open paper without removing it, so pointing at dots never changes the height of the page.
+  const setup = debate => {
+    const box = debate.querySelector('.finding'), peek = box.querySelector('.peek'), opened = box.querySelector('.opened');
+    const hint = peek.textContent;
+    const lanes = all('.lane', debate);
+    let chosen = null;
+    const preview = dot => {
+      box.classList.toggle('peeking', !!dot && dot !== chosen);
+      if (dot) peek.replaceChildren(make('b', dot.dataset.title), make('span', dot.dataset.finding));
+      else peek.textContent = hint;
+    };
+    const choose = dot => {
+      if (chosen) { chosen.classList.remove('on'); chosen.removeAttribute('aria-current'); }
+      chosen = dot;
+      if (dot) { dot.classList.add('on'); dot.setAttribute('aria-current', 'true'); }
+      opened.hidden = !dot;
+      opened.replaceChildren();
+      preview(null);
+    };
+    const close = back => {
+      const dot = chosen;
+      if (!dot) return false;
+      choose(null);
+      address(debate.id);
+      if (back) { dot.focus({preventScroll: true}); preview(null); }
+      return true;
+    };
+    const list = (lane, open) => {
+      debate.classList.toggle('listing', open);
+      for (const l of lanes) {
+        const on = open && l === lane, button = l.querySelector('.show-all');
+        l.classList.toggle('listing', on);
+        if (!button) continue;
+        button.setAttribute('aria-expanded', String(on));
+        button.textContent = on ? 'Hide papers' : button.dataset.all;
+      }
+    };
+    const open = (item, focus) => {
+      list(null, false);
+      choose(debate.querySelector(`.dot[data-show="${item.id}"]`));
+      const [summary, ...rest] = item.querySelector('details').children;
+      const button = make('button', 'Close');
+      button.type = 'button';
+      button.className = 'btn';
+      button.addEventListener('click', () => close(true));
+      const head = document.createElement('div');
+      head.className = 'opened-head';
+      head.append(make('h4', summary.querySelector('b').textContent), button);
+      opened.append(head, make('p', summary.querySelector('span').textContent), ...rest.map(el => el.cloneNode(true)));
+      opened.scrollTop = 0;
+      address(item.id);
+      if (focus) opened.focus({preventScroll: true});
+      opened.scrollIntoView({block: 'nearest', behavior: still.matches ? 'auto' : 'smooth'});
+    };
+    for (const lane of lanes) {
+      const button = lane.querySelector('.show-all'), dots = all('.dot', lane);
+      if (button) button.addEventListener('click', () => {
+        const on = !lane.classList.contains('listing'), top = button.getBoundingClientRect().top;
+        close(false);
+        list(lane, on);
+        // The other sides come and go around it, so keep the button where the reader pressed it.
+        scrollBy({top: button.getBoundingClientRect().top - top, behavior: 'instant'});
+      });
+      // Each side is one Tab stop; the arrow keys move between its dots.
+      dots.forEach((dot, i) => {
+        dot.tabIndex = i ? -1 : 0;
+        dot.addEventListener('mouseenter', e => { if (spot(e) !== mouse) preview(dot); });
+        dot.addEventListener('mouseleave', () => preview(null));
+        dot.addEventListener('focus', () => {
+          for (const d of dots) d.tabIndex = d === dot ? 0 : -1;
+          preview(dot);
+        });
+        dot.addEventListener('blur', () => preview(null));
+        // A key press counts no clicks, so only the keyboard moves on to the paper.
+        dot.addEventListener('click', e => open(document.getElementById(dot.dataset.show), !e.detail));
+        dot.addEventListener('keydown', e => {
+          const row = dots.filter(d => d.offsetTop === dots[0].offsetTop).length;
+          const to = {ArrowRight: i + 1, ArrowLeft: i - 1, ArrowDown: i + row, ArrowUp: i - row, Home: 0, End: dots.length - 1}[e.key];
+          if (to === undefined || e.altKey || e.ctrlKey || e.metaKey) return;
+          e.preventDefault();
+          if (dots[to]) dots[to].focus();
+        });
+      });
+    }
+    return {open, close, reset: () => { choose(null); list(null, false); }};
+  };
+  const parts = new Map(debates.map(d => [d, setup(d)]));
   const pick = id => {
     for (const w of words) w.setAttribute('aria-pressed', String(w.dataset.pick === id));
-    for (const v of views) v.hidden = v.id !== `pick-${id}`;
-  };
-  for (const w of words) w.addEventListener('click', () => pick(w.dataset.pick));
-  if (words.length) pick(words[0].dataset.pick);
-  // The dots wait to fall until the reader gets there.
-  const problems = $('#problems');
-  if (problems) new IntersectionObserver((seen, watch) => {
-    if (!seen.some(s => s.isIntersecting)) return;
-    problems.classList.add('seen');
-    watch.disconnect();
-  }, {threshold: .3}).observe(problems);
-
-  for (const view of views) {
-    const note = view.querySelector('.paper-note');
-    for (const dot of all('.fall', view)) dot.addEventListener('click', e => {
-      e.preventDefault();
-      for (const d of all('.fall', view)) d.classList.toggle('on', d === dot);
-      const b = document.createElement('b');
-      b.textContent = dot.dataset.title;
-      note.replaceChildren(b, ` ${dot.dataset.finding}`);
-    });
-  }
-
-  // ---- One question in full -----------------------------------------------
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  const debates = all('.debate');
-  const setLane = (lane, open) => {
-    lane.classList.toggle('is-open', open);
-    lane.querySelector('.lane-name').setAttribute('aria-expanded', String(open));
-    const list = lane.querySelector('.lane-papers');
-    if (list) list.hidden = !open;
-  };
-  const show = item => {
-    setLane(item.closest('.lane'), true);
-    const box = item.querySelector('details');
-    box.open = true;
-    box.querySelector('summary').focus({preventScroll: true});
-    item.scrollIntoView({block: 'nearest', behavior: still.matches ? 'auto' : 'smooth'});
-  };
-  const route = focus => {
-    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    const active = target && target.closest('.debate');
-    debates.forEach(d => { d.hidden = d !== active; });
-    if ($('#debates')) $('#debates').hidden = !active;
-    $('#front').hidden = !!active;
-    if (active) {
-      all('.lane', active).forEach(l => setLane(l, false));
-      all('.ev[open]', active).forEach(e => { e.open = false; });
-      scrollTo(0, 0);
-      if (target.closest('.lane')) show(target);
-      else if (focus) active.focus({preventScroll: true});
-    } else if (target) {
-      target.scrollIntoView();
-      if (focus) target.focus({preventScroll: true});
+    for (const d of debates) {
+      parts.get(d).reset();
+      d.hidden = d.id !== id;
     }
   };
-  for (const lane of all('.lane')) {
-    const name = lane.querySelector('.lane-name');
-    name.addEventListener('click', () => setLane(lane, name.getAttribute('aria-expanded') !== 'true'));
-    for (const dot of all('.dot', lane)) dot.addEventListener('click', () => show(document.getElementById(dot.dataset.show)));
-  }
+  for (const w of words) w.addEventListener('click', () => { pick(w.dataset.pick); address(w.dataset.pick); });
+  if (words.length) pick(words[0].dataset.pick);
+
+  const route = moved => {
+    let id = '';
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
+    const target = id && document.getElementById(id);
+    if (!target) return;
+    const debate = target.closest('.debate');
+    if (debate) {
+      pick(debate.id);
+      debate.scrollIntoView();
+      if (target !== debate && target.matches('.lane-papers > li')) parts.get(debate).open(target, moved);
+      else if (moved) debate.focus({preventScroll: true});
+    } else {
+      target.scrollIntoView();
+      if (moved) target.focus({preventScroll: true});
+    }
+  };
+  const closeOpen = back => debates.some(d => !d.hidden && parts.get(d).close(back));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && closeOpen(true)) e.preventDefault(); });
   addEventListener('hashchange', () => route(true));
   route(false);
+
+  if (problems) {
+    // The dots fall once, when the reader first gets there.
+    new IntersectionObserver((seen, watch) => {
+      if (!seen.some(s => s.isIntersecting)) return;
+      problems.classList.add('seen', 'falling');
+      setTimeout(() => problems.classList.remove('falling'), 700);
+      watch.disconnect();
+    }, {rootMargin: '0px 0px -25% 0px'}).observe(problems);
+    // On a phone the open paper is fixed to the screen, so it closes when the reader leaves the problems.
+    let here = false;
+    new IntersectionObserver(seen => {
+      const now = seen[seen.length - 1].isIntersecting;
+      if (here && !now && matchMedia('(max-width: 760px)').matches) closeOpen(false);
+      here = now;
+    }).observe(problems);
+  }
   // A shared card opens at the game. This runs last, once the page above it has its final height.
   if (sharedCard && !location.hash) $('#guess').scrollIntoView();
 })();

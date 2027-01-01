@@ -1,301 +1,1633 @@
 {
   "reviewer": "jepa-auditor (independent subagent)",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "rubric": "jepa-questions/1",
   "records": [
     {
       "id": "collapse/2603.15553",
       "verdict": "clear",
       "reason": "Removing the EMA teacher collapsed Bootleg; Table 29 Patch is 8.5 without EMA versus 67.8 with it.",
-      "revision": "d619298b82e3a97d07b06568b4b2e71185ace8e3d3738a34a94cfd01b9f20d21"
+      "revision": "2f7553cffbdf2a667e3c4528d6ee4c70bece76e0e43f3b4b915798e310fd6fd9"
     },
     {
       "id": "collapse/2603.16281",
-      "verdict": "clear",
-      "reason": "SIGReg weight below 0.02 collapsed Laya to a constant embedding.",
-      "revision": "0b50191f23a03a50aaae1580ed104b1da15cac7947dbaf1f5da7630cea0e923d"
+      "verdict": "hold",
+      "reason": "The §4.5 quote is verbatim, but the λ<0.02 constant-collapse claim has no table, figure, or listed weights. Limitations say a systematic sweep over λ was not feasible. Support is partial.",
+      "revision": "9cfeff8cc4d436d31586e0f469ef30633f13dd366510022d0aa79c515f8f74d9"
     },
     {
       "id": "collapse/2608.17542",
       "verdict": "clear",
       "reason": "TwoRoom NoReg collapsed to the constant-latent solution; AC-MTM did not.",
-      "revision": "0452ce8e64af699cbcadae80838410c6f3e3426aee66913d297b5b50026cd99e"
+      "revision": "1c02097723b108f98e9d6bbb15e4bca5f5d2e00898bb4d8ddc2f902db7ca9480"
     },
     {
       "id": "collapse/2610.12818",
       "verdict": "clear",
       "reason": "Without SIGReg, LeWAM still kept decodable Push-T state and action information.",
-      "revision": "25607f7c9ffbed2d74c9d1a027dd4d4249c3cce1055ff19c9197a7eb37819d05"
+      "revision": "d674dc4536fd6447ff30b5f2db00dde9d6154ec45a63e130b7cffbc02565a8de"
     },
     {
       "id": "collapse/2607.00514",
       "verdict": "clear",
       "reason": "Removing the variance term left the probe statistically unchanged at 0.821 versus 0.836.",
-      "revision": "60fa004e9b54debcae93799b3d555a06c1f5a2c9f9e56c0015b626f67ae8c288"
+      "revision": "e7c409fb78b0aceeb4cf599017b871a33545eff1ed7bffd89fe9b2238bebf355"
     },
     {
       "id": "collapse/2605.25313",
       "verdict": "clear",
       "reason": "Stop-gradient-only and EMA-plus-VICReg both stayed non-collapsed.",
-      "revision": "fa1d434bd9702c4005d10b9c93b25b6764cdd87efc9cd1f994f2bb1246396323"
+      "revision": "b351cb20517fea9beb85fbc556752b2103fbfc3b740aa5cfc68efff36e02e456"
     },
     {
       "id": "collapse",
-      "verdict": "clear",
-      "reason": "Standing counts match 845 full texts and 72 settled results, 68 mattered and 4 unneeded.",
-      "revision": "35dff245f3afe084e301135c30bb13e3ee0fb56f4be6251dd53272cbdebaf3c5"
+      "verdict": "hold",
+      "reason": "Holding collapse/2603.16281 drops it from the listed set. Remaining listed papers are 71: 67 mattered and 4 unneeded. Standing still says 72 settled, 68 mattered, and 4 unneeded, so it no longer matches the papers that would be listed.",
+      "revision": "43a67ff313954a0f3d38ed82814c61a9ccf59fbf100b0982a6d323bde8fe5221"
     },
     {
-      "id": "physics/2612.44217",
+      "id": "prediction-error/2512.24497",
       "verdict": "clear",
-      "reason": "IntPhys ViT-L surprise is 0.67 of 180 pairs against chance 0.5.",
-      "revision": "bf169a68a82c7ffb2408877a67fe49343789b15fc38b2de0cbfbd08351b264c1"
+      "reason": "Tables 13 and 14 report negative Spearman of Vis Emb L1 H=1 with success: Push-T mean 0.86 and Metaworld 0.47. After turning the sign, 0.86 is above 0.5. G.2 defines Vis Emb as validation error against the true future embedding, not the planner's goal cost.",
+      "revision": "46e804a712700e54a375c574183181892a4c1bff50017f0fb1c891e0ce41b9e8"
     },
     {
-      "id": "physics/2603.19312",
+      "id": "prediction-error/2605.15618",
       "verdict": "clear",
-      "reason": "Teleportation surprise rose across environments, paired t-test p<0.01.",
-      "revision": "74e1c3a503fe334f2831f16d6001dfb5d88862396542e915ce1a443e2f013acd"
+      "reason": "Table 18 five-step decoded error is 19.2, 14.5, 22.3 and 24.1 mm, and Table 19 clean success is 0.983, 0.967, 0.350 and 0.317. The better predictor plans better in 5 of 6 pairs. The printed quote is a clause, not a full sentence.",
+      "revision": "30e74af9645b2f452eb5081f03f30a6261693b906330f4fb1c3b35a5fd965493"
     },
     {
-      "id": "physics/2610.23982",
+      "id": "prediction-error/2612.29741",
       "verdict": "clear",
-      "reason": "GRASP pair accuracy is 57.8% against 50% chance.",
-      "revision": "04f9da852f647ef93298613aec68209863cf9471d8c17a85ad15f801d5aafd99"
+      "reason": "Section 3.4 prints Spearman -0.71 for step-5 drift versus success across 30 runs of the same LeWM checkpoint; turning the sign gives +0.71, above 0.5. The finding already states that within one arm the correction cuts error while success barely moves.",
+      "revision": "6d149b4ee4871aec17e92de4025a8c6c9d157668e78eb332f1caab7bb4fde045"
     },
     {
-      "id": "physics/2609.01551",
+      "id": "prediction-error/2611.21596",
       "verdict": "clear",
-      "reason": "IntPhys 2 validation ROC-AUC is 49.5 against chance 50; quote is an exact slice.",
-      "revision": "61526c7b1e690c5596ad14111110f8a512262b4fd79f3b80b0c0d94a6b14332d"
+      "reason": "Table 1 LeWM epoch-1 rows are loss 0.017 with success 65.0, 0.744 with 32.0, 0.995 with 31.9, and 6.377 with 24.1. Lower loss goes with higher success in all 6 pairs. These rows train separate encoders, including a collapsed Flash run, so the own-embedding caveat is accurate.",
+      "revision": "332c3c3d829a5fb6142761f3b89520d160a550477661c9e03340768a87cefae7"
     },
     {
-      "id": "physics",
+      "id": "prediction-error/2612.07580",
       "verdict": "clear",
-      "reason": "Five listed results: four above chance, one near chance. Off-list settled records stay off for scope or a matching control.",
-      "revision": "2c26d64a4016ed943bf9681ca6be960220982b991e25dd37c4464244186e8a3e"
+      "reason": "Section 4.5 reports that negated one-step error orders success at 0.85 across 23 cells, above 0.5. The paper also says a copy-last baseline reaches 0.77 and that latent scales differ across worlds, so the own-embedding caveat is accurate.",
+      "revision": "1a8350a4cd8ba805615efc3eb8afd2d7b6e547a28210845be8f7e0809e348238"
+    },
+    {
+      "id": "prediction-error/2608.16287",
+      "verdict": "clear",
+      "reason": "On Push-T, Table 3 rollout error and Table 2 success are Aux 0.0269/69.1, SCALE 0.0277/68.3, LeWM 0.0350/63.9 and DINO-WM 0.2819/51.7, so 6 of 6 pairs agree. Table 3 is within-model quality and divides by each model's own latent scale, so the caveat is accurate. On Cube, Aux has error 0.2389 but SCALE plans better, 70.8 versus 68.4.",
+      "revision": "1cac655f6841e3aef6b7434b91cb97a6e3e5fe6f04aa34b8c51b4d4c6523491b"
     },
     {
       "id": "prediction-error/2610.19375",
       "verdict": "clear",
-      "reason": "Post-epoch-1 PushT one-step error versus planning success is r=-0.010.",
-      "revision": "a591f476ef9d867182f06c93938d0533cfe743354158710a7c3c69b485380f4f"
+      "reason": "The frozen decoder reports one-step error in physical units. Across the fifteen post-epoch-1 PushT checkpoints the paper prints r=-0.010; turning the sign gives +0.010, below 0.2.",
+      "revision": "d8ff776686db95576b4f8ba7dddf4762aabe844b35fd6b6f8c61506e110e6562"
+    },
+    {
+      "id": "prediction-error/2609.32908",
+      "verdict": "clear",
+      "reason": "Same-theorem Top-1 is 0.5018, 0.3155 and 0.0708, while solved theorems are 282.3, 289.7 and 303.7. The better ranker solves fewer theorems in all 3 pairs.",
+      "revision": "d7f50aabd8045ec5e7a48ee70eeb5a1e064481d8f5faf81a4aedd1c3a4dcde24"
     },
     {
       "id": "prediction-error/2609.30264",
       "verdict": "clear",
-      "reason": "LeWM has the lowest one-step MSE and the lowest hard-start success.",
-      "revision": "04a725c508af98d0a94a5e4e7f69db2f7a080d5c06bd3805867869dd9e761472"
+      "reason": "Table III one-step MSE is 2.72, 3.61, 3.43, 4.20 and 4.27, with hard-start success 3.7, 34.7, 37.1, 54.7 and 52.0. The better predictor plans better in 2 of 10 pairs. The paper says these errors depend on representation and scale, so the caveat is accurate.",
+      "revision": "afb28c47b29673219a6d1ff266d0a7f42ecb23af694dda401979b4cebba4b362"
     },
     {
       "id": "prediction-error/2606.09311",
       "verdict": "clear",
-      "reason": "LIBERO-Goal open-loop error does not order success.",
-      "revision": "d6afd0847eb1d046de72e5dfb0e36e9e5ca444357fea9ffb595829f540853fba"
+      "reason": "LIBERO-Goal Table 5 open-loop error and deterministic success are 0.11/89.0, 0.13/6.8, 0.16/66.0 and 0.54/81.5. The better predictor plans better in 3 of 6 pairs. Open-loop error is normalised in each world model's own latent, so the caveat is accurate.",
+      "revision": "7e756d441fc964a3b907b18257220e6400cf3fb5d7d6c9fbc0704e3cf877f8a6"
+    },
+    {
+      "id": "prediction-error/2609.10464",
+      "verdict": "clear",
+      "reason": "Table 7 carries the Cube numbers in the finding: SSM 0.00497 with success 68, GRU 0.00561 with 70, Transformer 0.00590 with 68. After the 68-68 tie, 1 of 2 pairs agree, so the side is not reliably. The new quote is that table’s caption and points the reader to Table 7, not elsewhere.",
+      "revision": "b5c4a0d224626e1705a190d0e38b1955564388d23f7deecc444049e871aa0b45"
+    },
+    {
+      "id": "prediction-error/2609.26299",
+      "verdict": "clear",
+      "reason": "Table 6 latent L1 and PDMS are 5.93/87.9, 6.07/88.6, 7.44/89.6 and 7.64/89.9. Lower L1 never goes with higher PDMS, 0 of 6 pairs. The four paradigms update the encoder differently, so the own-embedding caveat is accurate.",
+      "revision": "581374e360f23addbf8a22fdd048b3a6dfafc4c5387b3985d0714890f00ced2a"
     },
     {
       "id": "prediction-error/2607.29393",
       "verdict": "clear",
-      "reason": "Supervised dynamics has the lowest velocity MAE and fewer successes than AquaJEPA-base.",
-      "revision": "dfa359826bda0b5c44de0855beb1a70013e71746c9b486cbed7dea26fddde46b"
+      "reason": "Table II velocity MAE is 0.0029, 0.0030, 0.0023, 0.0024 and 0.0032, and Table IV successes are 76, 91, 87, 87 and 84 of 120. The better predictor plans better in 5 of 9 pairs. MAE is a physical velocity error, so this paper does not need the own-embedding caveat.",
+      "revision": "e1cfb677b8f3b2afd4d7eb202131253f5197eb11e455af3cb025ea456965e33b"
     },
     {
       "id": "prediction-error/2611.27173",
       "verdict": "clear",
-      "reason": "Fast-LeWM has lower RMSE and lower success than LeWM.",
-      "revision": "b0d927f3ef9462957e59d91bd5b931b37ac05eef13dd72f41a4f7960478737fd"
+      "reason": "Figure S5 reports decoded joint-angle RMSE 0.031, 0.095 and 0.098 rad, and Table S1 Reacher success is 92.67, 78.67 and 86.00. The better predictor plans better in 2 of 3 pairs. The error is in radians, so this paper does not need the own-embedding caveat.",
+      "revision": "c73b6f248f8efaca46e9318a02d650bc6b8535623afb755d50e4595de628a7bb"
+    },
+    {
+      "id": "prediction-error/2612.04158",
+      "verdict": "clear",
+      "reason": "On Push-T the three rows share one LeWM latent: landing error 80.7, 80.6 and 54.5 with success 24.1, 21.2 and 36.7 at goal offset 150. The better predictor plans better in 2 of 3 pairs. Shared-latent landing error does not need the own-embedding caveat.",
+      "revision": "f850ae67e7952b8c49993020e043485b9d03ceadbd94f31e00630d4789c7dd4e"
     },
     {
       "id": "prediction-error/2610.13956",
-      "verdict": "clear",
-      "reason": "Lowest energy score is not highest planning success.",
-      "revision": "9bf5de505449a65c722b5552d34a8fa5af628a181b59b4766db89487517c4c93"
+      "verdict": "hold",
+      "reason": "The numbers give mixed (6 of 9 pairs), but prediction and planning success are in separate tables. The paper has no passage a reader could check it against, so it stays off.",
+      "revision": "540fb6da37913399c3ca046b7233e19e78f2984f4e32a4c3386f70c2bdaf53c9"
+    },
+    {
+      "id": "prediction-error/2608.24044",
+      "verdict": "hold",
+      "reason": "The side depends on which variants are counted: Table 3 alone gives better prediction, better plans (18 of 21 pairs), and all ten variants give mixed (33 of 45).",
+      "revision": "9993065d68efb917322ba806e6821c2c678fc67c896d42687799d7d4330241a5"
+    },
+    {
+      "id": "prediction-error/2611.10806",
+      "verdict": "hold",
+      "reason": "Table 3's 16.9 and 73.7 are predicted terminal planning costs C2 that the planner minimises, not a measure of how well the frozen world model predicts; Online GD even drives cost below the expert trajectory cost 215.0. The finding also says lower cost did not mean higher success (42.0 versus 48.0), which does not support the proposed side.",
+      "revision": "09191e8fa8589c787af4283a57d4229fc182f946834634627ac38a80dabc1dbb"
+    },
+    {
+      "id": "prediction-error/2611.30659",
+      "verdict": "hold",
+      "reason": "The LPIPS numbers 0.0611, 0.1262 and 0.5666 are Table 1 H=64 scores on LIBERO, while the success numbers 79.2, 69.5 and 61.0 are Table 2(a) LIBERO-10 averages, so prediction and success are not shown to be the same task. Among those three world-model rows the pairs would agree 3 of 3, but DINO-WM 69.5 and LeWorldModel 61.0 also sit below the base policy 71.7.",
+      "revision": "e8cf795756832667d5fe1eca982f31af3ff2e8e1836b2be9e6be7e85f4f53dcc"
+    },
+    {
+      "id": "prediction-error/2612.35332",
+      "verdict": "hold",
+      "reason": "Table 3 numbers match (.95 and .52 for full LR-JEPA), and 8 of 10 pairs agree if FSA successor scores are paired with iGSM planning scores. Those two columns are different tasks: successor-closest is measured on longer FSA problems, while planning accuracy is iGSM at trained lengths.",
+      "revision": "e73e2071c9a870ac9b934daa57636fc927923dd4da63bdde58bca8bdec48de7d"
     },
     {
       "id": "prediction-error",
       "verdict": "clear",
-      "reason": "Listed evidence is 14 papers: 0 yes, 5 no, 9 mixed. Six settled papers stay off.",
-      "revision": "49be13419fdf96b3eddfdebfd5d64c1b4479a0a09684007e701f11749d232411"
+      "reason": "A listed planning paper reports a prediction measure and planning success, as a correlation or for the models it compares.",
+      "revision": "0864e26e0f3283e7026a0e8ca56a6e3a48c7839a5d6cb2eecad737a6efc82d26"
     },
     {
       "id": "reconstruction/2404.08471",
       "verdict": "clear",
       "reason": "Matched feature prediction beat pixel prediction on all four Table 1 tests.",
-      "revision": "80cbbced9d8ba4bacfee0b736ee6c17809eee5212ef99bc2f4ea5cb314ab83bd"
+      "revision": "997adee7157bdaa301290eb950a932615c65b51cc7f40f2eeddf59d8fcf00813"
     },
     {
       "id": "reconstruction/2603.15553",
       "verdict": "clear",
       "reason": "Spaced concatenated targets beat pixel targets on all six probes.",
-      "revision": "8531aa40e88a7b4bce0e04ea972ef607561175093f73ec6bc3c625064cb59f01"
+      "revision": "77076e97101de5d267994d8b8c9c47f6f5928e022511c45dd7262f58867f34ea"
     },
     {
       "id": "reconstruction/2603.16281",
       "verdict": "clear",
       "reason": "Laya-S beat Laya-MAE-Decoder on BCI and clinical means under identical training.",
-      "revision": "d7153d0eb74969705e9187ca093e8ab4e9fb7d69e626ff9d3eeeaf4b9d4071c0"
+      "revision": "68c7683c76dc003793fe11b5d7abc9b6db8d0a92f152cd1539892987bebd9bfa"
     },
     {
       "id": "reconstruction/2610.29528",
       "verdict": "clear",
       "reason": "Future JEPA trailed MLM on all eight AUROC and AUPRC tests.",
-      "revision": "4713833285d8c9bd4846df4d9adacacd66f07f335c63e3c4d7ac3be9b2019833"
+      "revision": "b1c68be2ef2c78ae574419603a78de15ce63519d4c15054837487c2a73cf5a72"
     },
     {
       "id": "reconstruction/2603.29966",
-      "verdict": "clear",
-      "reason": "SurgRec-JEPA Overall Macro Acc@1 was 35.39; SurgRec-MAE scored 43.55.",
-      "revision": "f196bdd5410469390aac48faa327e110a5220a2303206a0610dc2f81c2dce3fa"
+      "verdict": "hold",
+      "reason": "Table 4 Overall Macro Acc@1 is 35.39 versus 43.55, but the paper reports about 8 days for SurgRec-MAE and 15 days for SurgRec-JEPA on 8 A100s. The finding and setting ignore that compute gap.",
+      "revision": "28531edc21dea86febfbbf4fbe2f4e668b443dbad0e808fbaf1199a9a217aa82"
     },
     {
       "id": "reconstruction/2606.30068",
       "verdict": "clear",
       "reason": "JEPA cell-4 probe accuracy was 0.51; reconstruction reached 1.00.",
-      "revision": "ac96ba8f19ac9369c76656be21a845d982c0dced7be8de5007e0eb268c245129"
+      "revision": "88b006123422267547f1ff5352fd514bd306843e9df6efc4595789f4b5c833c2"
     },
     {
       "id": "reconstruction/2509.25449",
       "verdict": "clear",
       "reason": "TS-JEPA beat MAE on two datasets and trailed on three.",
-      "revision": "d06a2377e5b25355cb96bb5d25c38e92847340f06e8d87d8d86a797d13230558"
+      "revision": "d2fa1d0fba7c4561970526ec6cd15e56acfa9fcce4552312d12fbe0ee94eb5e6"
     },
     {
       "id": "reconstruction/2608.27395",
       "verdict": "clear",
       "reason": "LeVJEPA beat VideoMAEv2 on ImageNet and Kinetics and trailed on SSv2.",
-      "revision": "a9a214e549a367e866b2f4167175d1090f0c49ec7151ae7cdd2bffa0f92ea242"
+      "revision": "80f5088fb28fd72696ce81bd3ee7437c207c6dc8ad5577bd9971b34dd97d1569"
     },
     {
       "id": "reconstruction/2605.11130",
       "verdict": "clear",
       "reason": "HEPA beat MAE on nine datasets, tied on two, and trailed on three.",
-      "revision": "c519060365e31863344ee773a66fc2f9a6e378ca494d9438b23a16aeb2f074a7"
+      "revision": "dec4298cd10ca2d22bc0b2cde0c4713ff527ad5c5cd719d2f5c1c769ee301208"
+    },
+    {
+      "id": "reconstruction/2611.24781",
+      "verdict": "hold",
+      "reason": "On the chosen Table 1 probes, AE beats JEPA on state R2 0.78 versus 0.47 and action R2 0.44 versus 0.23, so JEPA loses 2 of 2 and the compare rule would put reconstruction ahead. The abstract and the finding itself report a trade-off, with JEPA compounding ratio 6.5 versus AE 8.0, so Reconstruction ahead overstates the paper's main result.",
+      "revision": "984cdc5bfee9dd8df590475904e4c4883cc9da65dd0d417c09fdc9eca893ea37"
     },
     {
       "id": "reconstruction",
-      "verdict": "clear",
-      "reason": "Listed evidence is 160 papers: 119 ahead, 8 behind, 33 mixed. Unclear and three other settled results stay off.",
-      "revision": "23197013d6012ec61db6d6904e32e0c95bb8a17f17d610b06300b0b0fedc3b41"
+      "verdict": "hold",
+      "reason": "Standing counts do not match the listed evidence, the answer’s compute rule is contradicted by a listed front paper, and 2603.29966 ignores a reported compute gap.",
+      "revision": "401897a361e2934f514ab9fd0602d09ce6841b2565cdfa6fd4ba73fea105b9d7"
     },
     {
       "id": "scale/2506.09985",
       "verdict": "clear",
       "reason": "Average accuracy rose from 86.0 to 86.4 to 87.5.",
-      "revision": "c4426ac33413374c9303170747ec9e12679ea2d22d55180339edc97b637c90b9"
+      "revision": "cc2b033407463f8a8db5dac647525001fcdff67686186602a216d8a3c03bb820"
     },
     {
       "id": "scale/2610.10571",
       "verdict": "clear",
       "reason": "LP averages rose from 0.584 to 0.684; last gain is not a shrink.",
-      "revision": "9e9f8494a2fd0902384db1a13d0d8a3d59304fcb8d90eec5be00169dc150281a"
+      "revision": "3d3f38e1006b2e9c438534bbbfc55134e4ca25f7eabf0440840125f8e84d8ab1"
     },
     {
       "id": "scale/2610.14324",
       "verdict": "clear",
       "reason": "SSv2 top-1 rose from 56.0 to 63.5; last gain is not a shrink.",
-      "revision": "8e63263573d9613a6cdeee9df003516949b978bbac535ddccffadeb6fa4538a8"
+      "revision": "d9411884f00105ce40407db41da328718c77398cec8430bf6d46119927b23828"
     },
     {
       "id": "scale/2612.06223",
       "verdict": "clear",
       "reason": "ImageNet probe scores keep rising with smaller later gains.",
-      "revision": "27c78900ed3e44dac5ae7e0ae9ee2164800ea0c93bcbb5294bfd60bc6f16bd85"
+      "revision": "2bab94491e98221a9c2c0405e1f5ab79d6f4a988fa5d8b2788a2d2374f065b72"
     },
     {
       "id": "scale/2606.23444",
       "verdict": "clear",
       "reason": "State RMSE drops shrink after 100k.",
-      "revision": "7f67cc5a3ba442a15a381f86c66b0f533b03978225496ceabb9601f6914575ed"
+      "revision": "4441479dfe26911db1ee9888b726e65c1d33015c9c6bb9689c01fd91c4a88602"
     },
     {
       "id": "scale/2612.22573",
       "verdict": "clear",
       "reason": "Rotated mIoU rises at every size; last gain is less than half the earlier average.",
-      "revision": "386a80eac274baf5c1c74c1586f63f7cd6e192f0a24cd0aed3c3291216311c90"
+      "revision": "2bc87a9a0c796a0418b9ae2b8abfaff6bf8af59c3cb237d4c23feb8dc9d7fa76"
     },
     {
       "id": "scale/2410.13867",
       "verdict": "clear",
       "reason": "Largest model AUC is below ViT-S.",
-      "revision": "4d3d8e70f8972d4216c99e16ffe20f4a2e0933a94e35bc20e9f51f3c390fce95"
+      "revision": "3a5dc45131352897c2e9db0e43c3e2ebe996758583c8fdeba599f64c9c007eab"
     },
     {
       "id": "scale/2501.04969",
       "verdict": "clear",
       "reason": "1M-frame AP is below the 500k score.",
-      "revision": "b8739623925ab8d33b728aa972d678c54222f35ae51c5584b8437f7208edc726"
+      "revision": "4d24448f09accf1d83cf243c3bb7392532699837ab78a75cf8c97aaa3f3b512c"
     },
     {
       "id": "scale/2610.05240",
       "verdict": "clear",
       "reason": "Tiny MASE is best; every larger size is worse.",
-      "revision": "7edd0911ae0e0352d2ed9f205337c949e828935c67d90db1fac757d1fb27691d"
+      "revision": "9c4bb0ee9bd70fbac1b41b6f1a199e264ec8cbaf802f1ce70c03de52861bdd46"
+    },
+    {
+      "id": "scale/2409.19407",
+      "verdict": "clear",
+      "reason": "Table 10 HCP-Aging age correlations are 0.659, 0.768, 0.813 and 0.844 at 25, 50, 75 and 100 percent of UKB data. The last level is the best. The last step gains about 0.075 per doubling, more than half the earlier average of about 0.097, so the written per-doubling rule gives keeps helping.",
+      "revision": "75c22368aca4bdcc8f6572617a87ff2e16f731c37d975c8ec814864caad81023"
     },
     {
       "id": "scale",
-      "verdict": "clear",
-      "reason": "63 settled scale results; 62 listed as 24 / 20 / 18; one stays off.",
-      "revision": "cc1284d97b523144a0098bc2ece49acf4f403cb1d955370cfecabef986c1d215"
+      "verdict": "hold",
+      "reason": "Front papers and most summary sentences hold up, but standing still claims 63 settled results and one off-list paper that are not independently confirmed.",
+      "revision": "7733814613e6579f3ca6b9f991048adea20ce5c3b4360cc377dd36af2607ae20"
     },
     {
       "id": "language/2512.10942",
       "verdict": "clear",
       "reason": "VL-JEPA beat the matched VLM on CIDEr and top-5 at 15M samples.",
-      "revision": "90278ed4300e04fdd6bc7de19281549df771ef5a4e40196211312a8db07a5a90"
+      "revision": "27a297b144e97f874f843bbd7a5a89c2f1ec25af02d8e0844e642fde76a179f5"
     },
     {
       "id": "language/2611.17831",
       "verdict": "clear",
       "reason": "Ours-2B-Q averaged 66.02 against 52.45; Qwen won MotionBench, NExT-QA, and TemporalBench.",
-      "revision": "409a25a01c2bd335c46a4fa53b52a820a83e6ab65c6571600c1ea23d9e92df3b"
+      "revision": "2b44d3eab3a6fdd25f7dc7495900b55aae1d90d622f3594ca7c8bb0492c51eb8"
     },
     {
       "id": "language/2409.05929",
       "verdict": "clear",
       "reason": "M3-JEPA beat BLIP-2 ViT-g on 10 of 12 recall scores and tied the other two.",
-      "revision": "84b0f1641ffc7ed0f6f860905cb55a6321f6b6fa33472663574c02bd08088220"
+      "revision": "022b3dbe1c11ee8c4b892bd346163541e92bea88f53354f74173e7045fcd3ee5"
     },
     {
       "id": "language/2612.06840",
       "verdict": "clear",
       "reason": "PAST-WM trailed GPT-6 Astra on the three printed scores.",
-      "revision": "4a2102e453ebb35a38e4c05aef292fc1da8c1367bd595453ab46ea60cc16ae49"
+      "revision": "9a289cf82cf56bf31c10089b46cf35182d87096c5a9dae7c5d547d32be06d8b8"
     },
     {
       "id": "language/2610.36877",
       "verdict": "clear",
       "reason": "Qwen2.5-VL-7B scored above GUI-JEPA on both IDD settings.",
-      "revision": "890b9511d5319a0c301617f11a750eb90504f28334681faf6409a20125fdf124"
+      "revision": "9f9e5b23ec0b36cfb7e7ff5a9264adeba35d5ae7871105bfc67165203b36158b"
     },
     {
       "id": "language/2507.01080",
       "verdict": "clear",
       "reason": "URGENTIAPARSE composite 2.514 beat EMERGINET 0.438.",
-      "revision": "55f63f576b296183ec9f3f7cb1d362a3c590729b0d3d46e3d0cf601eeae7e983"
+      "revision": "038986ba0ac7aa2432616f2ec387a68911d2e715ba015d2d5991dae811f1a449"
     },
     {
       "id": "language/2605.15394",
       "verdict": "clear",
       "reason": "BYOL-LLM add-on gain is inside seed noise.",
-      "revision": "10984fa89f93c4f43455279536cdcdc18e9a474b2fe5dfd72a92d7ac9783fe48"
+      "revision": "f163381d218237f09e00b4af4155ecb1e050bdc7bff711e71da1f0cedfb22fcc"
     },
     {
       "id": "language/2611.23608",
-      "verdict": "clear",
-      "reason": "Swarm-JEPA won CartPole and Swimmer; the LLM won InvertedPendulum and MountainCarContinuous.",
-      "revision": "c5b5b81b4cf45c36f3dc3125eed03e0c8db93c955de9294949c441152c8a60a7"
+      "verdict": "hold",
+      "reason": "Table 7 numbers match the finding, but Section 6 says the LLM comparisons use different implementations and search configurations. Same-test support is only partial.",
+      "revision": "c5dc14e4a85635861d21220b2315cb0f4582abea773c49c6af00a23aaebab3cc"
     },
     {
       "id": "language/2611.37579",
       "verdict": "clear",
       "reason": "Averages are close; Gemini won synthetic size and material and real count, size, and material.",
-      "revision": "e89bc1698a3d26c8149be4ee14ee45b4aaf2ccd75e67f1546ed785f664f77927"
+      "revision": "e555b9394c8b1f8e31cd4c070ed9d48c96dda47c4c640900a96006930a29d572"
     },
     {
       "id": "language",
+      "verdict": "hold",
+      "reason": "The answer overstates the listed comparators, standing includes unverified off-page counts and at least one unmarked add-on, and the Swarm-JEPA front item is on hold.",
+      "revision": "ec249deb31c90c8405433890b74896d1b8b028b1b68c186256e98dcc026ce1bd"
+    },
+    {
+      "id": "compute/2605.13013",
       "verdict": "clear",
-      "reason": "159 settled language results: 119 / 13 / 18, plus 9 unclear. Add-on findings are marked.",
-      "revision": "d4d7a9560686a36d238252118fc1ae0518d773c8d6628f3d44e78568e99c7899"
+      "reason": "Table 1 reports 38 versus 98 A100 training hours for JEDI and DIAMOND at 13.5M parameters, and mean HNS is 1.450 versus 1.459, within 1 percent.",
+      "revision": "fc104ea4ee267a256db6b39f1ff58232929f9f937c762cfdd6b5798c5679ff27"
+    },
+    {
+      "id": "compute/2609.09630",
+      "verdict": "clear",
+      "reason": "Table III times one decision at 13.2 ms for JEPA Policy and 439.5 ms for 100-step Diffusion Policy on the same accelerator, with nine-task success 83.0 versus 75.1.",
+      "revision": "6318ab6401091c4a8afb0e978fd8753907a9bea0b8d3bc18e4dcf9082987ee7d"
+    },
+    {
+      "id": "compute/2502.04892",
+      "verdict": "clear",
+      "reason": "Table 16 reports 15 GPU hours for BDO and 496 for BrainLM on 4 RTX 3090 GPUs over 200 epochs, with HCP-A age Pearson 0.768 versus 0.636.",
+      "revision": "4241a5244a7a48a91038699d7556500c16899d2c1bf99c0f7564cc8946ac587b"
+    },
+    {
+      "id": "compute/2604.08065",
+      "verdict": "clear",
+      "reason": "Table 6 reports Pearl inference latency 0.76 s versus 1.32 s for LVR with 4 steps on 2x H200 GPUs, and Table 4 averages 64.07 versus 63.12.",
+      "revision": "87b499573bf2561c2de5fbbd6df5700fb8954b82d0e8daecd156a7498a3d4f65"
+    },
+    {
+      "id": "compute/2605.05586",
+      "verdict": "clear",
+      "reason": "On one H200, full-field HiLiftAeroML inference took 43 s for AeroJEPA and 187 s for GeoTransolver; pressure error is 0.0048 on both sides, with mixed velocity errors the paper calls competitive.",
+      "revision": "8a7cdd567971e887c325fbfe590a7f97f247cb793a33d735616f519c2ed736a2"
+    },
+    {
+      "id": "compute/2605.14759",
+      "verdict": "clear",
+      "reason": "At batch size 1 on an L40S, screening 10,000 crystals took 48.87 s for Crys-JEPA and 843.53 s for eSEN-30M-MP, with V.S.U.N 44.9 versus 41.0 after the same refinement.",
+      "revision": "39f97d72fee063b3771fe1d2f733ffe055ba9d3994948124feaf5ce438f04cc0"
+    },
+    {
+      "id": "compute/2605.24631",
+      "verdict": "clear",
+      "reason": "Table 6 on SDv1.5 and A100 GPUs reports 10.44 s per sample for the JEPA-guided method versus 12.42 s for MinorityPrompt, with comparable CLIP, Pick and ImageReward.",
+      "revision": "76e86cd8cf73f3173f0384fdb1c37f81d574502906f5869c99f4a12acbf5cad3"
+    },
+    {
+      "id": "compute/2609.27455",
+      "verdict": "clear",
+      "reason": "Table 3 on one H800 with CUDA Graph on lists 31.90 ms for LeWAM and 53.14 ms for pi0.5; Table 2 average RoboTwin success is 92.28 versus 79.75.",
+      "revision": "c7f2411a0a0d73b2bb0d1306b73cb1ea5290cb8e428a0212c7b49982532c6536"
+    },
+    {
+      "id": "compute/2609.36438",
+      "verdict": "clear",
+      "reason": "Table 8 reports 106.5 ms versus 110 ms for World4Scorer and DrivoR on one A100 in fp32, and without re-ranking World4Scorer scores 91.4 versus 90.7 EPDMS.",
+      "revision": "9bb8c15bcd52bc550fddec5169d7b6766baf0bffcb170b7f65aed3f69f16097d"
+    },
+    {
+      "id": "compute/2609.36471",
+      "verdict": "clear",
+      "reason": "On the same device, S-WAM on π0.5 ran at 243.2 actions per second versus 75.7 for vanilla π0.5 at horizon 10, with mean LIBERO success 96.50 versus 93.15.",
+      "revision": "2121449dc5163ba8fea291a4b4eca40ff4bb35bf13b8306366f58350c2121fc4"
+    },
+    {
+      "id": "compute/2610.29061",
+      "verdict": "clear",
+      "reason": "On the same RTX PRO 6000, Table 2 reports 14.6 ms per frame for OccJEPA and 471 ms for Diffusion-VAS, with same-frame SAIL-VOS mIoU 43.68 versus 39.98.",
+      "revision": "e5dd72af53393ef812dbe6dec86519b6153c9e909dab9a7142bdd6b94b96814d"
+    },
+    {
+      "id": "compute/2611.19183",
+      "verdict": "clear",
+      "reason": "Table 2 reports WA-JEPA LIBERO-Goal latency 26.95 ms versus 147.16 ms for OpenVLA-OFT on one A40 in BF16, with success 97 versus 95.",
+      "revision": "d659a20fc9ffcf5c5552ea55a6bc381ecc1a45cd2fc88833fb08e08639152ee4"
+    },
+    {
+      "id": "compute/2611.19542",
+      "verdict": "clear",
+      "reason": "Table 30 times symbolic regression at 0.44 s per item for f-JEPA and 20.2 s for PySR on the same machine; Table 5 clean exact recovery is 0.76 versus 0.06.",
+      "revision": "490109941be52e6e13962477344d0a0a4a30ecd54ec4312ace1e5bdee06febe9"
+    },
+    {
+      "id": "compute/2611.28508",
+      "verdict": "clear",
+      "reason": "Table 7 reports a 60 s forecast in 5.4 ms for Spectator versus 179.3 ms for NeuroWorld on one A100, with correlation 0.349 versus 0.239.",
+      "revision": "f3f9711b938961e92f89844fa047ef47f55a3a69bb684c1e5e9535929128d494"
+    },
+    {
+      "id": "compute/2611.29167",
+      "verdict": "clear",
+      "reason": "Under a matched one-epoch schedule on two B200 GPUs, Rad-VL-JEPA used about 70 percent lower training cost than the generative VLM and had higher best@1 attribute scores.",
+      "revision": "fc5d48882bec28c15bb1d74f3512e35f1a6a79de88ceac4d38bdabfb36b6facf"
+    },
+    {
+      "id": "compute/2612.01242",
+      "verdict": "clear",
+      "reason": "Table 4 on an RTX 4090 reports Social-JEPA rollout 0.43 ms versus 500 ms for GPT-2, with k=1 R2 0.128 versus 0.033. The stored quote stays hard to read after cleanup because several doubled figures remain.",
+      "revision": "118f123005a42a34688794ba8a704450ece122d0645c79b885f63c54c353e78e"
+    },
+    {
+      "id": "compute/2612.05724",
+      "verdict": "clear",
+      "reason": "On one A40, GeXCo took 1.9 s per case versus 312 s for PhyDiCT, with FRD 6.56 versus 21.2. The stored quote still shows 480480 and 312312 after cleanup, so a reader can misread the times.",
+      "revision": "ef0c798633179b99c0040e820a43f3606226985f87eddadd0e35ccfc8645e52c"
+    },
+    {
+      "id": "compute/2612.18513",
+      "verdict": "clear",
+      "reason": "Appendix I counts 2.6 GMACs for an average Stroke-JEPA sketch versus 17.6 for the MAE ViT-B/16, and QuickDraw Top-1 is 68.35 versus 34.27.",
+      "revision": "a34191acbf4f2991f568f9dff39de536aaa641d3a0d110589a00b925361152f7"
+    },
+    {
+      "id": "compute/2612.27831",
+      "verdict": "clear",
+      "reason": "Table 1 reports JEPA-SIM observation latency 0.028 s versus 0.280 s for SplatAD on the same PPU in FP32, with Plan ADE 0.165 versus 0.310.",
+      "revision": "d2b3f34b91252489955d9e1790400d0975f289b7339406c5258ec6a704bdf846"
+    },
+    {
+      "id": "compute/2612.28897",
+      "verdict": "clear",
+      "reason": "Table 9 counts DINOv3-7B pretraining at 63.6 times the FLOPs of UX-JEPA under one vision-trunk formula, and Table 4 matched-token means are 40.01 versus 35.69.",
+      "revision": "8de1c7309bf0245150c2dbbc47e07e552fb8e613b2967db6de8d666242908803"
+    },
+    {
+      "id": "compute/2612.41937",
+      "verdict": "clear",
+      "reason": "Table 4 on an RTX A6000 reports 4.27 ms for PV-JEPA versus 24.32 ms for ConvLSTM, with 16-minute RMSE 2.9782 versus 4.4214. The stored quote is about image synthesis and stays garbled after cleanup.",
+      "revision": "d66ddd13f8339e24941e3e8e248c270e6905ac0100021e7d9135e275fdf77b7c"
+    },
+    {
+      "id": "compute/2612.43888",
+      "verdict": "clear",
+      "reason": "Table S1 reports DopplerJEPA latency 9.5 ms versus 20.7 ms for milliMamba on an RTX 3050, and HuPR MPJPE is 41.0 versus 44.3.",
+      "revision": "5f4c77c1dbd0922564e919d792ee723aaf928daa866118980357e0043fd09db5"
+    },
+    {
+      "id": "compute/2603.29966",
+      "verdict": "clear",
+      "reason": "On 8 A100 GPUs, SurgRec-JEPA pretraining took 15 days and SurgRec-MAE about 8 days, with overall macro Acc@1 35.39 versus 43.55.",
+      "revision": "433fc26a7722dfd9c3fb5ae7eb38c4497ba5d2cd510ead42adcdf6f026260bad"
+    },
+    {
+      "id": "compute/2609.33487",
+      "verdict": "clear",
+      "reason": "Table 3 means are 14.91 H100-hours for 29 JEPA runs and 12.70 for 29 MAE runs on two H100 GPUs, a gap of about 2.2 hours. The quote's 'about 22 H100-hours' is a doubled 2 that the site does not clean, so a reader will be misled.",
+      "revision": "d82f47874fe263220f7a79454c23f03886a44408214f76e5b2fc9d2b388fbcb3"
+    },
+    {
+      "id": "compute/2608.15651",
+      "verdict": "clear",
+      "reason": "Table S15 on one H200 reports a Gaussian-JEPA step at 244.3 ms FP32 and 130.4 ms TF32 versus 160.1 ms and 75.4 ms for Gaussian-MAE.",
+      "revision": "e41e68e84cf558ddcd83e21f83de518d18ffe1990a01f6293e4dcf03289ab115"
+    },
+    {
+      "id": "compute/2505.03176",
+      "verdict": "clear",
+      "reason": "Table 5 reports 12.3 A100 GPU hours for seq-JEPA with sequence length 1 versus 11.1 for BYOL, a gap larger than 1 percent.",
+      "revision": "a9479b47ab2d55ef1c077aaf3b217c59a397683c4d0abd40e2c14226d8787b45"
+    },
+    {
+      "id": "compute/2507.00028",
+      "verdict": "clear",
+      "reason": "Table 4 reports 0.341 s per training iteration for HiT-JEPA versus 0.166 s for BLUE on A5000 GPUs, and Porto averages are 0.508 versus 0.377.",
+      "revision": "60260efaa6b7cb5cb5b14aa884affaa6a47f09ca48b6828401fb31ce0d3ca8d1"
+    },
+    {
+      "id": "compute/2601.19822",
+      "verdict": "clear",
+      "reason": "Tables 2 and 3 report 14.0769 ms per timestep for JEPA versus 0.2032 ms for LSTM on the same workstation in eager PyTorch, and they print no error scores for the two models.",
+      "revision": "b4dc91618d68c5863866c271ca1e8a23054f93b00166071f800f604c307c4d70"
+    },
+    {
+      "id": "compute/2602.17162",
+      "verdict": "clear",
+      "reason": "Table 4 reports JEPA-DNA time per step 2.661, 5.055 and 4.966 s versus 0.955, 4.654 and 0.631 s for native training on the three backbones.",
+      "revision": "9a298b01a8f5c1d5e446bc61293866243f4c96f6febdcb9442331533aede1a20"
+    },
+    {
+      "id": "compute/2603.02650",
+      "verdict": "clear",
+      "reason": "Add-on: enabling SAGE adds a printed 6.8% inference overhead versus DV with MCSS on A100 GPUs at C=50 and H=10, and SAGE raises the locomotion average from 82.9 to 84.4.",
+      "revision": "9930dc85957801627841924ea95724c2c057a30072f72a4fdcc0dd717725504b"
+    },
+    {
+      "id": "compute/2603.24327",
+      "verdict": "clear",
+      "reason": "Table 6 on the same H200 pipeline reports Le MuMo JEPA at 55.09 min, 86.0 PFLOPs and 12.11 GB versus MultiMAE-SS at 14.07 min, 21.4 PFLOPs and 2.94 GB.",
+      "revision": "bd3f817636f2795b05a66420fa4b09e9355121e6a0335e7ce0c6169f9b5dadf3"
+    },
+    {
+      "id": "compute/2603.25981",
+      "verdict": "clear",
+      "reason": "On four H200 GPUs, PiJEPA took about 2.48 s and Octo about 2.13 s for an 8-step trajectory, with ATE XY 1.65 versus 1.72 m.",
+      "revision": "4efcf3ec95d80c0c4c42c5728b81af5567421d562f37af3f7482d44caae3307b"
+    },
+    {
+      "id": "compute/2605.07554",
+      "verdict": "clear",
+      "reason": "Add-on: MLM+JEPA uses 17% more wall-clock compute than MLM-only on the same hardware, and Table 2 median delta versus the compute-matched MLM control is +0.0049 with 78 wins, 14 losses and 22 ties.",
+      "revision": "83e2c2347e9316c468eaabea0da9ead39fcbe1a75d502c20d572cf39991d7e6c"
+    },
+    {
+      "id": "compute/2605.14171",
+      "verdict": "clear",
+      "reason": "Table 8 on an RTX A6000 reports CSI-JEPA MLP latency 1.297 ms per window versus 0.522 ms for the supervised Transformer.",
+      "revision": "b32fb0243f500f3f9503d9c90d8d4664f5c6dac2bfc21aa9519efe66ea318af5"
+    },
+    {
+      "id": "compute/2606.00091",
+      "verdict": "clear",
+      "reason": "Table 1 counts 4 forward-pass equivalents per DLLM-JEPA training step versus 3 for the diffusion baseline, a 33 percent overhead, while task scores were higher.",
+      "revision": "38aa136eff00215bc24e0b203350ed9c4aa2ef6c7007a90e984f5e05ed057906"
+    },
+    {
+      "id": "compute/2606.28446",
+      "verdict": "clear",
+      "reason": "Cached JEPA inference took 26.80 ms versus 5.49 ms for Astromer-2 in FP32 on one V100, while StarEmbed classification scores were higher, for example 86.5 versus 75.4.",
+      "revision": "43003e059d4d75dfcf2488acb3c80aa0083860a91fd26a816b741844a6806dc1"
+    },
+    {
+      "id": "compute/2607.00277",
+      "verdict": "clear",
+      "reason": "Table IX CUDA latency on an RTX 3090 is 640 ms for ViT-L and 319 ms for the CNN; test Triage AUC is 0.945 versus 0.925.",
+      "revision": "9f53e388aae44e36d3d14e8d969a00f4870027a6c0879dd84a8d4bae7ee2cc3e"
+    },
+    {
+      "id": "compute/2607.26600",
+      "verdict": "clear",
+      "reason": "On one RTX 4090, JEPADepth training took 8.6 hours versus 7.4 hours for the photometric-only DINOv3 baseline, and AbsRel was 0.101 versus 0.105.",
+      "revision": "773f78b12575d66864143ba783ae0435913d2f2929632fea1af9d14203c68e2c"
+    },
+    {
+      "id": "compute/2608.04381",
+      "verdict": "clear",
+      "reason": "Table 14 on one A100 reports NodeJEPA slower than GraphMAE on all five graphs, including 168.3 versus 52.0 s and 31582.3 versus 2117.7 s. The stored quote still shows 2424-4141 and 31,58231,582s after cleanup.",
+      "revision": "a4c4af879f1cbb1dac039b725bb1c35d192d4561cd2eee926ba19bb5e9226394"
+    },
+    {
+      "id": "compute/2609.32908",
+      "verdict": "clear",
+      "reason": "Table 2 reports JEPA wall time 66.61 s versus 64.62 s for proposer score, and 282.3 versus 308 of 987 theorems solved. The stored quote stays garbled after cleanup as 282.3±1.5282.31.5.",
+      "revision": "10feeb608f1eb2d02da64c24e383a65ac6b3789de30a7a0d216ade080aa6500e"
+    },
+    {
+      "id": "compute/2610.05731",
+      "verdict": "clear",
+      "reason": "Table S2 reports 145.16 versus 45.24 GFLOPs per sequence for T-JEPA and MAE on one GPU, and T-JEPA transfer is higher, including 66.0 versus 58.3 mAP.",
+      "revision": "7b8c8ff41cbcbd714433ef73c254b962bbddb51e23fd228139a377b13fc2b44f"
+    },
+    {
+      "id": "compute/2611.17146",
+      "verdict": "clear",
+      "reason": "Table 4 on an RTX 4090 reports 0.206 s for HiVE-VQA versus 0.032 s for FasterVQA at 1080p, with average SROCC 0.877 versus 0.830.",
+      "revision": "58149e3a917c9ad24a88a5ca1153066bd6ec7a11408cfccaa4b69e6eae97aff0"
+    },
+    {
+      "id": "compute/2611.31575",
+      "verdict": "clear",
+      "reason": "Table IX reports LCC latency 69.4, 8.6 and 9.8 percent higher than ridge imputation on PEMS03, PEMS04 and PEMS08, while forecasting error was lower.",
+      "revision": "072e5c768f8365d889f7936fee6c3157200530c427cb8d5c06df354d7371ca02"
+    },
+    {
+      "id": "compute/2612.05262",
+      "verdict": "clear",
+      "reason": "Add-on: on eight H100 GPUs, Table S2 lists 12.56 images/s and 12.50 GiB for HieraJEPA versus 12.79 images/s and 11.75 GiB without JEPA; the 1.8% throughput gap is outside the 1% tie band.",
+      "revision": "11d6b2bee403e9851e8f527f80d8dce15ef10eb2d82f370faafa07d43969b2e1"
+    },
+    {
+      "id": "compute/doi-10-1038-s41598-026-76391-2",
+      "verdict": "clear",
+      "reason": "Table 2 on an RTX 5090 reports 15.0 inferences per second for TransVJ2-MCA versus 206 for EVA-02, with average accuracy 0.982 versus 0.970.",
+      "revision": "4ed5a977ad2ad1d72e75dc52e92e0c5c73b4e0f99706be9c93f32a48c9e35ad3"
+    },
+    {
+      "id": "compute/doi-10-21203-rs-3-rs-12180804-v1",
+      "verdict": "clear",
+      "reason": "A closed-loop trial took 3.4 s with PGA and 1.6 s with the cascaded servo on the same machine, and mean RMSE was 26.1 versus 24.2 mrad.",
+      "revision": "1c2b31dbd54d401c51415e394b9b07d157a4d3c8ff03b11684cf6334b6af053c"
+    },
+    {
+      "id": "compute/doi-10-21203-rs-3-rs-11120622-v1",
+      "verdict": "clear",
+      "reason": "Table 13 reports Stage 2 training of 6.39 min versus 15.69 min on an RTX 3090, and AUROC 0.9394 versus 0.9496 is just over 1% lower, so cheaper but worse is Mixed.",
+      "revision": "7c05f261f2d8e3f8dafd0db14fec0b315d88eb7639d2a8a1e3d535d11aadd37c"
+    },
+    {
+      "id": "compute/2611.27516",
+      "verdict": "clear",
+      "reason": "PhiJEPA used 56 versus 263 (x10^18) training FLOPs for iBOT, but scored lower on all four probes, 72.0/75.6/69.3/30.7 versus 74.2/79.9/70.9/35.6, so cheaper but worse is Mixed.",
+      "revision": "afe92147de45442d64fa064087d322c79bbd6284e3d0f745042098239f54153a"
+    },
+    {
+      "id": "compute/2610.36877",
+      "verdict": "clear",
+      "reason": "On one H20, GUI-JEPA fp32 median latency is 74.3 ms versus 206.7 ms for the 7B vLLM agent, while AC-High accuracy is 60.99 versus 70.87. The finding omits that cheaper run was worse, which is why the side is Mixed.",
+      "revision": "c1736ffcc94de8e4d8284b09e400eea2a4ea9c7f54014b85b483cda4a6ca7551"
+    },
+    {
+      "id": "compute/2611.17831",
+      "verdict": "clear",
+      "reason": "On one H100, Ours-4B-Q first-token time was 167 versus 93 ms at 480p and 168 versus 474 ms at 720p against Qwen3-VL-4B, with averages 72.14 versus 58.39.",
+      "revision": "db537576e87e0d5e0ddbc5685b72463cd74c586019e99a5d353f2a5b948bbd9b"
+    },
+    {
+      "id": "compute/2605.17671",
+      "verdict": "clear",
+      "reason": "PEIRA k=256 took 626 s per epoch versus 822 s for VICReg on eight H200 GPUs, while ImageNet-1K linear accuracy was 66.45 versus 68.81.",
+      "revision": "927a8385c810a0a23a2f861a76cd2b39a34c3a762280e829952d3d20f9124ba6"
+    },
+    {
+      "id": "compute/2609.37250",
+      "verdict": "clear",
+      "reason": "On an RTX 4090, Table 6 lists V-JEPA Policy at 178.17 ms and 4.66 GiB versus pi0.5 at 159.42 ms and 8.87 GiB, so it wins memory and loses latency; LIBERO success is 97.3 versus 96.9.",
+      "revision": "b377fda2064cbac0c3ec49394376435439e3ca31680ae93df0b26346ece22730"
+    },
+    {
+      "id": "compute/2610.12818",
+      "verdict": "clear",
+      "reason": "LeWAM used 270.2 GFLOPs per action chunk versus 270.0 for Diffusion Policy, within 1 percent, and average robot success was 33.3 percent versus 38.9 percent.",
+      "revision": "5d35be9e9a13fcc958355be698c03ef13d5e9e02176f7247ede49e62fe032395"
+    },
+    {
+      "id": "compute/2611.06093",
+      "verdict": "clear",
+      "reason": "DomainNet training memory was 3.00 GB versus 14.07 GB for DUCT on one A100, while average accuracy was 61.8 versus 66.4.",
+      "revision": "1fa5bb520cda08e30813de88f2726704c65a95174461292aa62295e26a4fd483"
+    },
+    {
+      "id": "compute/2611.40377",
+      "verdict": "clear",
+      "reason": "Table 3 on one A100 in fp32 reports StepJEPA at 67.7 ms versus 195.2 ms for Explicit CoT, with accuracy 45.4 versus 48.5. The stored quote stays hard to read after cleanup as 2.4×2.4×–2.9×2.9×.",
+      "revision": "7e93ba71f83bb405b6801f34b1527c2c332c253742604f214194dcfb0670dd50"
+    },
+    {
+      "id": "compute/2501.04969",
+      "verdict": "hold",
+      "reason": "Table 10 lists 19.25/77/30 h versus 56/210/56 h, but the paper says those hours were estimated after AD-L-JEPA trained Waymo on one A100 and Occupancy-MAE on four, and ONCE Occupancy-MAE used four A100s while the table assumes eight.",
+      "revision": "c664fe8f593e2357680cb927a17721f7a5d34c1ab124dd73fa1ffe565a74d19a"
+    },
+    {
+      "id": "compute/2404.16432",
+      "verdict": "hold",
+      "reason": "The paper gives 7.5 hours on an RTX A5500 and says that is about 60% of Point2Vec, but it never prints Point2Vec hours or states precision, and Table 1 omits Point2Vec so quality against that comparator is unknown.",
+      "revision": "adebd428d00512b86b13a1d8c77e221ba872fac25f080e2474e72cb49473d158"
+    },
+    {
+      "id": "compute/2506.16216",
+      "verdict": "hold",
+      "reason": "The 50% saving is radio transmit power (33 dB) for the coupled JEPA controller versus unimodal power-agnostic control, not training or running compute.",
+      "revision": "efdff6c865aad604563123bce58da4a1cb466bfae14e96ada24a002d21e68186"
+    },
+    {
+      "id": "compute/2512.21881",
+      "verdict": "hold",
+      "reason": "Table 2 lists 2.3 GB for Hiera-JEPA and 8.0 GB for Swin-SimMIM, but the paper never says those memory figures used the same GPU or precision.",
+      "revision": "d37a51f2c8c4c4fbf067d134ec54c535a3f7bd0a8255a16080f13f7636c530aa"
+    },
+    {
+      "id": "compute/2603.14482",
+      "verdict": "hold",
+      "reason": "Table 7 prints 10.6 s versus 103.2 s, but the navigation section never names the hardware or precision, and V-JEPA uses 8 denoising steps against at least 128 for the SD-VAE setup.",
+      "revision": "7ae4831f779966eb8d4cc195be780a1a39cc007c5ccacc1895d5053bb7fac55f"
+    },
+    {
+      "id": "compute/2604.21046",
+      "verdict": "hold",
+      "reason": "JEPAMatch used 2^17 training iterations versus 2^20 for FlexMatch-style baselines, but the paper says this is iterations rather than wall-clock time and that each JEPAMatch iteration costs more.",
+      "revision": "a56c8c768746357b0432e45d3c4b2315b2bf57c1484c3e51ce6b60d6a2f47925"
+    },
+    {
+      "id": "compute/2606.31736",
+      "verdict": "hold",
+      "reason": "Table 5 gives RhythmJEPA 49.15 ms and PhysFormer 84.50 ms, but the latency hardware and precision are never named, and EfficientPhys is faster at 27.72 ms.",
+      "revision": "25bda25598fbfcdbfd3d9e35ffc7302e344725480ee8d9ca0bc8da288a2e8c20"
+    },
+    {
+      "id": "compute/2607.04139",
+      "verdict": "hold",
+      "reason": "Table V prints MGCRL 0.041G FLOPs and LaBraM 0.563G, and Table I has higher SEED accuracies, but the paper never says how those FLOPs were counted for both models.",
+      "revision": "1f44a28e77b29a95280fcd9b86da0fb8353212dc2c3f141f15b1d3ce4f29fb91"
+    },
+    {
+      "id": "compute/2608.10780",
+      "verdict": "hold",
+      "reason": "StageWAM versus Motus is scored by mean executed steps on successful rollouts (74.82 versus 79.57), which counts environment steps rather than training or running compute.",
+      "revision": "d70432403ff7356fe3b60c5508dab8f2cfc8e3bf6c1f8fac6b5e2146b4873355"
+    },
+    {
+      "id": "compute/2608.24855",
+      "verdict": "hold",
+      "reason": "Both sides run the same frozen LeWM; LeFlow is a flow planner and the other side is LeWM with CEM, so only the planner differs. TwoRoom eval time was 15.58 s versus 224.78 s.",
+      "revision": "608789ee60643a7f4d705acb241b630df1af4f1a8a8778512fa0cb0cce054206"
+    },
+    {
+      "id": "compute/2609.04851",
+      "verdict": "hold",
+      "reason": "The 4.74 J figure is cumulative uplink radio transmission energy for the coupled C-JEPA and W-JEPA controller, versus 9.21 J for DQN, not compute energy.",
+      "revision": "112bdb526038a6c34e945eb82a399b0ac95f20c45c953633b11a981659a2644c"
+    },
+    {
+      "id": "compute/2609.13845",
+      "verdict": "hold",
+      "reason": "LePlanner and CEM both use the same frozen LeWM; the 20 versus 45,000 predictor transitions compare two planners on one JEPA, not JEPA against a non-JEPA method.",
+      "revision": "8362f4bcee65a55e77f3d498e4ff461e5475921a8279a4483f03be02649a4401"
+    },
+    {
+      "id": "compute/2609.31024",
+      "verdict": "hold",
+      "reason": "The recorded cost is 0 versus 2048 synthesizer renders per target. Renders are search evaluations, and the paper separately timed wall-clock search on an RTX 3090.",
+      "revision": "247b11a0593f7057e23b989a9b2f76cb519d6029c0a837dcaddea9bcff183ffd"
+    },
+    {
+      "id": "compute/2609.33148",
+      "verdict": "hold",
+      "reason": "Open-loop latency is 483.29 ms versus 712.33 ms, but the paper never names the inference GPU or says FastWAM was timed on the same hardware and precision.",
+      "revision": "8dfaed6c6deead8d741bed86e634b98f0a1f049a5f55eb6d4c0db4f581bffc34"
+    },
+    {
+      "id": "compute/2610.20904",
+      "verdict": "hold",
+      "reason": "EgoJEPA used 392.7 wall-clock hours versus 743.2 for a retargeting pipeline that shares the same architecture, and the retargeting total includes CPU calibration that EgoJEPA does not run.",
+      "revision": "937651a34c2c872c1f5b5138e10ae4760b9d8cfd2b4fb7c8e16d08351c2d96e1"
+    },
+    {
+      "id": "compute/2610.26780",
+      "verdict": "hold",
+      "reason": "Table 7 shows 93.4 versus 21.1 FPS on the RTX A6000 and 115.1 versus 14.5 on the A100, but the paper states that Ours uses BF16 while the baselines use their released FP32 implementations.",
+      "revision": "d97882abf727b69840ab86e349d0a453f6333e6a790eb6deb6b1607f35be7067"
+    },
+    {
+      "id": "compute/2611.08156",
+      "verdict": "hold",
+      "reason": "Compiled latency is 25.16 ms versus 88.09 ms, but La-JEPA was timed in FP32 while Fast-WAM used BF16, so the two sides did not share precision.",
+      "revision": "ea0f7d46855a5255f85dbdd63b1dac9d6d0b143f065ef4914fb52b455e107847"
+    },
+    {
+      "id": "compute/2611.10806",
+      "verdict": "hold",
+      "reason": "WARP-JEPA and Online GD both plan on the same frozen H-JEPA models; the 9.6 to 18.8 times speed-up is a planner change on one JEPA, not JEPA versus a non-JEPA method.",
+      "revision": "7eca7b55382366003ec8ccaca2441132ac1c7ea73b9992074cdee08fc2ce1026"
+    },
+    {
+      "id": "compute/2611.14496",
+      "verdict": "hold",
+      "reason": "Table 1 lists 2.23 versus 106.18 GFLOPs, but the quoted sentence compares RS-JEPA with X-JEPA, and a single pair takes 33.1 ms against 13.7–21.1 ms for most baselines.",
+      "revision": "c9d383880bcf9636ffb5c78d4c1e3c870f1d45ce0b40fb9a527488b375d7ea9a"
+    },
+    {
+      "id": "compute/2611.22483",
+      "verdict": "hold",
+      "reason": "Candelta at 3.23 W and the dense ASIC at 4.15 W both run LeWM Cube planning; only the chip and planner schedule differ.",
+      "revision": "e2b97e9da1291f6617a136343dc727844a8b44936ee677df63e9081d683095a9"
+    },
+    {
+      "id": "compute/2611.27515",
+      "verdict": "hold",
+      "reason": "Mean latency is 349.30 ms versus 1294.68 ms on H20, but DriveSTA planning ran in FP32 while ChainFlow-VLA used BF16 InternVL.",
+      "revision": "5f12b9dcf586b550bc04224da3320f86748293918e2dc67d8931343456bf982f"
+    },
+    {
+      "id": "compute/2611.36561",
+      "verdict": "hold",
+      "reason": "Mirror-JEPA used 6.2 KB downlink versus 45.7 KB for the every-frame stream. Those figures are bytes sent on the radio link, not training or running compute.",
+      "revision": "06e9d2bbc3faf3b2f1ac0204d320b228f4b834dc22c7573416e999e3e7cb7519"
+    },
+    {
+      "id": "compute/2611.39342",
+      "verdict": "hold",
+      "reason": "RS-JEPA and Metro-WM both plan through the same V-JEPA 2-AC backbone; 1.43 versus 3.07 thousand model evaluations compares planners on one JEPA.",
+      "revision": "9e6cc468e2eab0aa8fa449857501f29f046c506da915f905b36630ef5f721af2"
+    },
+    {
+      "id": "compute/2611.39434",
+      "verdict": "hold",
+      "reason": "The 12.99 versus 17.59 figures are mean MPC replans on PushObj, which count environment planning rounds rather than time, memory, energy or operations.",
+      "revision": "27efef0f7099fa3fe1211e058e082b46a9e159c9e504654ed195493b358cd47d"
+    },
+    {
+      "id": "compute/2611.39990",
+      "verdict": "hold",
+      "reason": "Both sides use the released NWM with no training: the energy planner took 4.5 s per trajectory versus 188 s for the official rollout planner on the same model.",
+      "revision": "5287efede438eccf2cde3a4547cd928781f379e8c2fb7b4860b52d477cfc0753"
+    },
+    {
+      "id": "compute/2612.04640",
+      "verdict": "hold",
+      "reason": "MTR and WMReward both score candidates with V-JEPA 2; MTR took 211.6 minutes versus 258.3 because it skips some V-JEPA passes after a motion and texture screen.",
+      "revision": "bcbb35560b604caab03d508d74c7fc79a9cdf4bb8921ad0418be6ce96776d13c"
+    },
+    {
+      "id": "compute/2612.10944",
+      "verdict": "hold",
+      "reason": "Table 1 prints 25.7 ms versus 259.1 ms, but Table 12 lists JAM at FP32 and π0.5 at BF16, so the running latencies are not at the same precision.",
+      "revision": "319b5eaef388f456cf02a043dc2459b66000f292aa483d8891f58f79227a295e"
+    },
+    {
+      "id": "compute/2612.16079",
+      "verdict": "hold",
+      "reason": "ExFlow and DINO-WM+CEM both use the same frozen DINO-WM; online time of 0.045 to 0.375 s/case versus 7.377 to 14.189 s/case is a planner comparison on one world model.",
+      "revision": "07b3704359c8b3467c5f5a7034a613612d99b90295de8c2458083d875c814967"
+    },
+    {
+      "id": "compute/2612.20446",
+      "verdict": "hold",
+      "reason": "Table II counts only node transmit-module FLOPs, 46.9 versus 2304.2 for MU-DeepSC, while the paper places the 3D JEPA world model at the fusion center and reports 33.9 ms there, so this is not the JEPA running cost.",
+      "revision": "c59af9c378588c81db448adcae30fc123f12c45ffa0b2685a1cd226ddfd73dda"
+    },
+    {
+      "id": "compute/2612.22806",
+      "verdict": "hold",
+      "reason": "rOLM took about 2 minutes versus 49 to 95 minutes, but the agents ran on one H100 and the paper never says OLM used the same hardware; Astra 6.2 also had lower error, 9.0% versus 9.6%.",
+      "revision": "13acd0056a5f9458b886bb77cc5b67a91dae71c72be24302c615a0097c9144de"
+    },
+    {
+      "id": "compute/2612.24160",
+      "verdict": "hold",
+      "reason": "The ~6 h versus ~24 h figures exclude ~32 GPU-h of JEPA pretraining, and DreamerV3 ran at 64×64 while the JEPA agents used 144×160.",
+      "revision": "095ffa6d90116d8dd74369a34e0cf0e6f9f15715ae822548954b0d0d0fd26507"
+    },
+    {
+      "id": "compute/2612.26477",
+      "verdict": "hold",
+      "reason": "The 0.11 GPU-h figure is In-JEPA on a 2% subset, while OCVP-Seq at 6.59 GPU-h used full data; full-data In-JEPA is 5.54 GPU-h, and Table 1 never names the GPU used for those world-model timings.",
+      "revision": "a4650fdb34550aa89736b667dd68697444562380fc87a4ee13d2c068f0c0db09"
+    },
+    {
+      "id": "compute/2612.27688",
+      "verdict": "hold",
+      "reason": "The paper prints 0.332 ms and −31.00 dB for StruJEPA against MatFormer at 0.597 ms and −29.86 dB, but it never names the hardware or precision used for those latency measurements.",
+      "revision": "2282bebb2e1cfefe08594bccc28b6d01de045b36e0f24ef7ce75b8e43ce9ba90"
+    },
+    {
+      "id": "compute/2612.28519",
+      "verdict": "hold",
+      "reason": "On an RTX 4090, CoWM-Selection took 5.67 ms versus 16.26 ms for LeFlow and 398.01 ms for LeWM, but LeFlow and LeWM are themselves JEPA planners.",
+      "revision": "6def7b76f2a4a6492c269ccc7a6295deee64f5afc585955a571c12b443aeb5dc"
+    },
+    {
+      "id": "compute/2612.29746",
+      "verdict": "hold",
+      "reason": "Table 14 times JEPath at 10.59 s and NWM at 130.93 s on one H100, and Hard seen success is 73.9 versus 13.5, but NWM used 128 candidates instead of 150 because 150 did not fit in memory.",
+      "revision": "7e547163b6ece08727f66406130c899486e302aaffd29fb20828a9dbd4d340de"
+    },
+    {
+      "id": "compute/doi-10-3390-s26154894",
+      "verdict": "hold",
+      "reason": "Table 4 prints 41.5 ms versus 43.8 ms on both datasets, but the hardware is only an unnamed Amazon EC2 GPU instance and precision is never stated.",
+      "revision": "459e18fef1e2b5470066084d41bbafb562dd633b4133cff5bb506e285192c4c5"
+    },
+    {
+      "id": "compute/2611.20593",
+      "verdict": "hold",
+      "reason": "Table I reports latency 245.63, 218.70 and 238.54 ms with JEPA versus 206.27, 190.53 and 195.32 ms without it, but the paper never names the hardware or precision used for those timings.",
+      "revision": "a153caf940afd10d41c5389cb884241d8d79b74de0fc82611538c040fea1b66c"
+    },
+    {
+      "id": "compute/2611.16579",
+      "verdict": "hold",
+      "reason": "Table 8 lists 21.33 FPS versus 75.56 FPS, but the paper says it compares official eager baselines with ActWorld-JEPA’s accelerated deployment, and baseline PDMS is published rather than remeasured.",
+      "revision": "af7e79bbc8a07b9a049a6cd2bd36715a370e859d2d5fb3d6f2706310c66d3a15"
+    },
+    {
+      "id": "compute/2502.14819",
+      "verdict": "hold",
+      "reason": "Table 5 lists 16.0 s per Two-Rooms episode for PLDM replanning every step and 3.6 s for GCIQL, but Appendix F never names the hardware used for that timing.",
+      "revision": "a27faba090eea98a59fae5fcbc8819e0799c3dc31fbc5fac63a4500b51bbf77e"
+    },
+    {
+      "id": "compute/2509.23238",
+      "verdict": "hold",
+      "reason": "Table IV prints 31.1 versus 16.5 times 10^18 FLOPs and higher HEAR and ARCH scores for WavJEPA, but the paper never says how those training FLOPs were counted.",
+      "revision": "212bec0bdf0375f1871a24014a55cf0a1d6759fd10b21b69878e855a2c8c1b31"
+    },
+    {
+      "id": "compute/2608.09381",
+      "verdict": "hold",
+      "reason": "Table 12 shows 55.12 ms versus 54.05 ms and the Add-on label fits, but the RoboTwin latency table never states the GPU or the inference precision.",
+      "revision": "e1addb528a8729a05ac1b83f4e5483ebe35a07bfa2ea85bd75466dec5afc979d"
+    },
+    {
+      "id": "compute/2608.28216",
+      "verdict": "hold",
+      "reason": "Table 4 gives 233 ms versus 72 ms per query, but V-JEPA 2.1 runs under bf16 autocast while DINOv3 and the other encoders run in fp32, so the timed comparison is not the same counting.",
+      "revision": "ea17f3fa01065111e51695856e9846286240dd26cf407d17e442c46f98b65266"
+    },
+    {
+      "id": "compute/2609.00956",
+      "verdict": "hold",
+      "reason": "Full PredErase takes about 5.3–6.3 s/image versus about 3.0 s for native FLUX.2, but Full also adds source prefill, expanded support and a shadow-aware prompt; the paper’s w/o JEPA control has no printed timing.",
+      "revision": "165a48c5fa3a4edfba3ca60f53a0b671123472ef9a6efba4f1262bbf7043fb58"
+    },
+    {
+      "id": "compute/2612.14476",
+      "verdict": "hold",
+      "reason": "The paper reports 75.5 GFLOPs versus 72.6 GFLOPs, but it never says both models were counted the same way or run on the same hardware and precision.",
+      "revision": "2da1f762d745814277fe0e66a7bc66bccd746658802ee61fc39763be41150b8c"
+    },
+    {
+      "id": "compute/2612.19092",
+      "verdict": "hold",
+      "reason": "Table V reports 104.47 kJ versus 102.00 kJ, but that figure is end-to-end video-delivery energy, not the cost of training or running the JEPA model.",
+      "revision": "4bec8fc294e033b7a65a3949da9c2506f868571e06af464c5bd4d6ef97f23f96"
+    },
+    {
+      "id": "compute/2612.27869",
+      "verdict": "hold",
+      "reason": "Pose-JEPA took 36.5 s per pair and MASt3R 0.21 s on an RTX 6000 Ada, with AUC@30 87.9 versus 83.8, but the paper evaluated Pose-JEPA at 224x224 and each baseline at its native input resolution.",
+      "revision": "5dd2f4312a6cbe86e0c598eeb32c814cc0163b0ad590c0acc399c7363cff7106"
+    },
+    {
+      "id": "compute/doi-10-83249-6z4m-2240",
+      "verdict": "hold",
+      "reason": "Table III prints 3,455 s versus 2,412 s, but the paper says the runs shared the GPU and that wall-clock times are rough, with part of the gap from that noise.",
+      "revision": "33132acc6b8f209aa385cfef9cac800c29c87c8187d3a6ae0e615420ffd4a3b9"
+    },
+    {
+      "id": "compute/2408.07514",
+      "verdict": "hold",
+      "reason": "The paper prints 13 ImageNet-100 hours for CNN-JEPA and a 17% saving versus SimCLR, but it never prints SimCLR hours or says that SimCLR was timed on the same 4 A100 GPUs; CNN-JEPA linear top-1 is 73.26 versus 76.20.",
+      "revision": "e3fff0664dfd4e2b8a4aff0bc38559292587317b470f60f1dbfb123ee0e119ee"
+    },
+    {
+      "id": "compute/2604.23336",
+      "verdict": "hold",
+      "reason": "Table 2 lists 95 ms versus 980 ms response time, but the paper never names the inference hardware, so same-hardware running cost is not established; Rabtriever also trails the teacher on the reported recall scores.",
+      "revision": "748554c9fda2004468d36e95b2dd6cd841579fdf68fd5a51659094825333eb20"
+    },
+    {
+      "id": "compute/2611.29096",
+      "verdict": "hold",
+      "reason": "Table 4 lists sync times 216.9±0.9 versus 216.3±1.4 ms on SmolVLA and 279.2±1.5 versus 277.7±5.4 ms on pi0.5, but the paper never names the hardware used for those LIBERO timings.",
+      "revision": "8963339fa6a5a2f3720cc7b8c240a34bc1983f71f515d30e1ee5a0d90d7fc69a"
+    },
+    {
+      "id": "compute/2612.24257",
+      "verdict": "hold",
+      "reason": "The paper reports 54.44 ms versus 61.13 ms on an unnamed GPU, and RGB-L2 needs goal images at evaluation while FORESIGHT-JEPA does not.",
+      "revision": "52f4fca275e27eb17529d5738ad582968c9a74317c2f2ffc43d4e19a66a681b0"
+    },
+    {
+      "id": "compute/doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d",
+      "verdict": "hold",
+      "reason": "Table 3.14 shows VICReg at 11 h versus SwAV multi-crop at 13 h with linear accuracy 73.2 versus 75.3, but VICReg here is view-invariance without a predictor and the paper never states training precision.",
+      "revision": "ac42ff4e9a8e4820b56e20afa7e73d832d36b1f9f83421a69f83ab64544be613"
+    },
+    {
+      "id": "compute",
+      "verdict": "clear",
+      "reason": "Shown cost papers compare training or running cost on the same test. A cheaper JEPA that scored worse is listed as mixed.",
+      "revision": "2bcb48fa9f8f85eeaea4ce35cec218937c0aa651711fa5d8cfe5ae73c1d17db7"
+    },
+    {
+      "id": "supervised/2607.22351",
+      "verdict": "clear",
+      "reason": "Table I at 63K labels gives Hermitian IQ-JEPA MAE 8.71 versus matched supervised Hermitian 11.51, and lower error is better.",
+      "revision": "eeb3f3d3e1805ba596b4232b580280f459f204641fab5ab3f9c4973c7a494830"
+    },
+    {
+      "id": "supervised/2501.04969",
+      "verdict": "clear",
+      "reason": "KITTI SECOND R40 overall AP is 67.92 for AD-L-JEPA versus 66.36 for SECOND trained from scratch on the same KITTI labels.",
+      "revision": "7361ac947f39f704d46d7bbfeff8e3e00af587dec976bad5c278f22f3a97d09f"
+    },
+    {
+      "id": "supervised/2610.05409",
+      "verdict": "clear",
+      "reason": "FR-GR nMAE is 0.1285, 0.1245, 0.0580 and 0.0495 versus TFT 0.1327, 0.1201, 0.0588 and 0.0576, so JEPA wins 3 of 4 systems.",
+      "revision": "0276ad3682f97a264c5faefa7f0d224f9ab4b7a55dce89fecdcfab25191fac31"
+    },
+    {
+      "id": "supervised/2609.09630",
+      "verdict": "clear",
+      "reason": "JEPA Policy nine-task mean success is 83.0 versus 77.4 for the action-only MIP arm, and it leads on all nine tasks.",
+      "revision": "6be1c015b4605e4b983a81d6c0b6791220c2bd58d076b5bb6d43b70c2e9e46a4"
+    },
+    {
+      "id": "supervised/2405.17995",
+      "verdict": "clear",
+      "reason": "Table 1 fine-tunes ViT-B/16 on ImageNet-1K: DMT-JEPA scores 49.0 mIoU, 50.9 APbox and 45.6 APmask, above supervised pretraining at 47.4, 47.9 and 42.9, so JEPA wins all 3 tests.",
+      "revision": "92a8af02b9104466cdad0144a65860beeea4e071a126d04b2abbc22727a4b487"
+    },
+    {
+      "id": "supervised/2501.14622",
+      "verdict": "clear",
+      "reason": "Table 2: ACT-JEPA success is 41%, 36% and 92% versus ACT at 34%, 26% and 90% on Push-T, ManiSkill and Meta-World, trained from scratch on the same tokens, so JEPA wins all 3.",
+      "revision": "718daf08c5002883be0f9aead1a7e585b50f4f6d7f1aed5b1a2bd1b042fda375"
+    },
+    {
+      "id": "supervised/2602.14771",
+      "verdict": "clear",
+      "reason": "Table V, OccuSolver off: JEPA-pretrain with invariance and covariance (row 4) scores 60.8, 72.6 and 70.3 SUC on AVisT, LaSOT and OTB, above the ToMP-L baseline row 1 at 59.2, 70.7 and 69.2.",
+      "revision": "c4a6f0f86683ae7df3bea9f393625b1dc82c592079f7de664c58b43aaf0fe2d1"
+    },
+    {
+      "id": "supervised/2606.23256",
+      "verdict": "clear",
+      "reason": "On Assembly101 TSM features, LTContext frame accuracy is 42.9 with P-JEPA and 40.2 without it. The finding correctly marks this as an add-on of the P-JEPA encoder.",
+      "revision": "de79fa4ebfb3b5106d9aa306910095fcb82bc7a8d8603c9d1e317694e84083b3"
+    },
+    {
+      "id": "supervised/2607.16681",
+      "verdict": "clear",
+      "reason": "Table II and the H0 text give JEPA+XGB mean AUPRC 0.636 versus supervised TCN+XGB 0.474 on the same MIMIC-III validation set, a gap well above 1%.",
+      "revision": "917483efb69a45454ded568030d95c794f1ffb79293ddc5efe13bd62c4f757d4"
+    },
+    {
+      "id": "supervised/2608.12050",
+      "verdict": "clear",
+      "reason": "FS-JEPA Dice is higher than the matched scaffold on all five datasets, and average Dice is 0.8337 versus 0.8252, with the same architecture and no external pretraining.",
+      "revision": "5cfe1bf9c6d0edebf99baa25710e6fd32737af9331ca1ba12f55657b68f25fcc"
+    },
+    {
+      "id": "supervised/2608.12748",
+      "verdict": "clear",
+      "reason": "Table 3a, GoldG-f and O365-C: mACH+JEPA beats mACH on all eight RefCOCO/+/g splits, for example 85.3 vs 83.9 on RefCOCO val and 75.8 vs 75.0 on RefCOCOg test.",
+      "revision": "ac2a3584b02e566b9d84353325d4d5552a42da24e2aec512d4ce5b242d2eb5c7"
+    },
+    {
+      "id": "supervised/2610.08192",
+      "verdict": "clear",
+      "reason": "Table 1: MacJEPA H4 is above H2 without the JEPA losses in all 10 task-by-missing-rate cells, for example 54.0 vs 52.9 and 50.0 vs 46.7 at the two 100% endpoints.",
+      "revision": "0c25cf1deac1b522e2087c90102915b2a87b6203ce94d82a05bb280f66ed28dc"
+    },
+    {
+      "id": "supervised/2610.36121",
+      "verdict": "clear",
+      "reason": "With attention pooling on 20M-jet Model M, SuperJEPA alpha=1 background rejection is higher than supervised pretraining on all ten JetClass classes, using the same data and encoder size.",
+      "revision": "6cace3881ca4fdf14cce03d009329bd1dda506bbdfa31b1f94c72489f8386b8d"
+    },
+    {
+      "id": "supervised/2611.30891",
+      "verdict": "clear",
+      "reason": "Table 1: AeroJEPA grid RMSE 3.7347 and station RMSE 15.6055 are both below PFGNet at 4.5123 and 16.9445, with the same inputs, splits and supervised targets.",
+      "revision": "3c7579037d4cd35dc29dffe76dfc5c751a708603c7e2c410ab7b9cd4f9e6a566"
+    },
+    {
+      "id": "supervised/2612.39384",
+      "verdict": "clear",
+      "reason": "Matched JEPA refits completed 366 of 432 missions (84.72%) versus 362 of 432 (83.80%) for the same nets without the JEPA losses.",
+      "revision": "6c57602a4ffd9064fdc70e8d32ed97ee130fd5fa32924bd67b18445db3cffacd"
+    },
+    {
+      "id": "supervised/2612.41937",
+      "verdict": "clear",
+      "reason": "Table 7: the proposed PV-JEPA run has RMSE 2.475 kW and MAE 1.238 kW versus 2.547 and 1.287 for the same architecture trained end-to-end from scratch on SKIPP'D.",
+      "revision": "307c90fbbea1ef1d57c2a36a6f517b096d2f6961033d8e38772e224073bba153"
+    },
+    {
+      "id": "supervised/2607.29393",
+      "verdict": "clear",
+      "reason": "Table VI AquaJEPA-base reached 219 of 360 goals, fewer than the 257 reached by the matched recurrent supervised world model.",
+      "revision": "1c23a6f2168f9021abaaed70aff97ffdacbc98e486fc3bb66d2544a0123b4492"
+    },
+    {
+      "id": "supervised/2609.32512",
+      "verdict": "clear",
+      "reason": "The supervised forecaster R2 is 0.992 at 0.5 s and 0.985 at 1 s, above the seed-17 decoded forecasts 0.921 and 0.895 in all 12 cases.",
+      "revision": "5decdf81f30bfd1ed395873a711e84ee43b363ecd8d668f50d12ba8dd951ccd0"
+    },
+    {
+      "id": "supervised/2612.07818",
+      "verdict": "clear",
+      "reason": "Frozen Op-JEPA condition-specific correlation is 0.087, 0.065 and 0.072 versus supervised OperonGAT 0.138, 0.088 and 0.129.",
+      "revision": "c8e96b8369f99ac2ba71f760831656c71714d8d183a57c56d05f46b32f8e1220"
+    },
+    {
+      "id": "supervised/2612.16795",
+      "verdict": "clear",
+      "reason": "Aligned-Q4 JEPA net return is +3.0% versus Numeric(25) +22.6% on the primary panel and +37.2% versus +63.1% on transfer, so supervised wins both tests.",
+      "revision": "ef0716c900f84d689082bf4f181e1d5b0fb6f64d2f884c2739fbc812669dbb21"
+    },
+    {
+      "id": "supervised/2604.22618",
+      "verdict": "clear",
+      "reason": "Finetuned dynamics Triage AUROC is 0.742 versus 0.735 supervised, with overlapping intervals, and Monitoring is 0.786 versus 0.786.",
+      "revision": "33d7b4d04ccb37f02f628549010a4fb3c6d67202a918add2f058e6456a668115"
+    },
+    {
+      "id": "supervised/2610.23615",
+      "verdict": "clear",
+      "reason": "HIJP overall success is 86.8 versus GCBC 58.6, winning 10 of 16 task-tier rows, tying 4, and losing PushT easy and TwoRoom extreme.",
+      "revision": "44d89c5c0067494af6c1955f15112e1e722d013d46c8f027c288b4a0d5a8dbac"
+    },
+    {
+      "id": "supervised/2608.25674",
+      "verdict": "clear",
+      "reason": "SSL+FNT error is 2.64 versus SPRVO 2.85 on ID and 18.96 versus 21.26 on Heavy OOD, but 7.72 versus 7.28 on Slight OOD.",
+      "revision": "e9e70c08815cbcd610743ae833a8065c19a351df96026712cce7f594c578ed8b"
+    },
+    {
+      "id": "supervised/2605.11130",
+      "verdict": "clear",
+      "reason": "At 100% labels HEPA leads PatchTST on 7 of 14 h-AUROC rows, ties 6 inside the printed standard deviations, and trails on BATADAL.",
+      "revision": "eb057aa8a53d0b43c0d567705cf10a12ae035394e04ae46b4ccb1e75c6cdb4fb"
+    },
+    {
+      "id": "supervised/2502.03933",
+      "verdict": "clear",
+      "reason": "Table 2: fine-tuned HEP-JEPA reaches 0.929 top-tagging accuracy versus 0.938 for the fine-tuned supervised JetClass model; the gap is 0.96%, within 1%, so the one-test side is mixed.",
+      "revision": "70392852450434a45b64772efa1c434aa5ca11b98684ff004dfe263157194c70"
+    },
+    {
+      "id": "supervised/2504.12721",
+      "verdict": "clear",
+      "reason": "TimeCapsule with JEPA has lower MSE than TimeCapsule without JEPA on 29 of 40 dataset-horizon cells, with 3 ties and 8 losses.",
+      "revision": "e9f39cfa7fe8651a049827c89b9e3f6cdeed6641a2578be908537e95ae0e8118"
+    },
+    {
+      "id": "supervised/2607.13651",
+      "verdict": "clear",
+      "reason": "Table 5 has 28 split-metric cells: LeWM is better on 14, tied on IID usable-next balanced accuracy at 0.878, and worse on 13, so neither side reaches three quarters.",
+      "revision": "83b0fa1aa59e6ae065d2277e6003330ea9835b9298c5d13fe750e4dd6a0f8bc5"
+    },
+    {
+      "id": "supervised/2607.18412",
+      "verdict": "clear",
+      "reason": "All nine SG-JEPA versus SiGNN Macro-F1 gaps sit inside the printed standard deviations, and the paper reports an average gap of 0.085%.",
+      "revision": "ee0135e3da5a3dc1c53c9207e124a6210aaba28277604349ae0b81dabbe69219"
+    },
+    {
+      "id": "supervised/2609.25541",
+      "verdict": "clear",
+      "reason": "On 115 classification datasets the JEPA arm wins 32, loses 70 and ties 13 versus the value-only arm, with mean accuracy .809 against .815, so the result is mixed.",
+      "revision": "772c2f7459d465833aa3583dc4b422589d524e8f6486ace98effa0ccd3ce6b69"
+    },
+    {
+      "id": "supervised/2609.31680",
+      "verdict": "clear",
+      "reason": "On Table 1 MAE, JEPA pretraining is better on 14 of 25 backbone-dataset cells, tied on Autoformer ETTm2 at 2.35, and worse on the rest.",
+      "revision": "65db7de5903a4b09a34e8a010e060705141c45896b790e05cf0a42785254000c"
+    },
+    {
+      "id": "supervised/2611.16534",
+      "verdict": "clear",
+      "reason": "Table V HTER: complete CP-JEPA mean is 3.74 vs 3.97 for CE continuation, but CE is lower on O (3.65 vs 3.89) and I (4.75 vs 5.25), tied on C at 3.33, and higher only on M (4.17 vs 2.50).",
+      "revision": "c447dd1a7fc53b277dd5fa9f71e7e86ce6a639f45fa611c94d767baa32b252b8"
+    },
+    {
+      "id": "supervised/2612.16452",
+      "verdict": "clear",
+      "reason": "LSTM NMSE is 0.0206 versus Full 0.0847 at 20 ms, 0.2011 versus 0.1996 at 100 ms with overlapping spreads, and 1.8260 versus 0.5423 at 500 ms.",
+      "revision": "cb623582c411d1fbbc59cccf1678814b9621ac918fbbbc0ef978ec2408d5aae7"
+    },
+    {
+      "id": "supervised/doi-10-25593-open-fau-3540",
+      "verdict": "clear",
+      "reason": "Table 2 at 100% labels: pretrained Dice 0.895 versus from-scratch 0.878, a 0.017 gap inside the paper’s stated 0.02 noise band, so the one-test side is mixed.",
+      "revision": "207029ffbfe12e2deb0323237bea934c6969fa8335f66d62ba8bdd0b81b9d061"
+    },
+    {
+      "id": "supervised/title-59a396dc40eb",
+      "verdict": "clear",
+      "reason": "Adding tau-JEPA features won 12, tied 11 and lost 7 of 30 dataset-classifier AUC tests against the original models, which is mixed, and the comparison is the same classifiers with and without those features.",
+      "revision": "cbdc93f767c8dac4080a9ea33f8480b7d3bb976c7238586bb0ae0f70d5532238"
+    },
+    {
+      "id": "supervised/2612.03235",
+      "verdict": "hold",
+      "reason": "Table 4 supports JEPA ahead. The paper has no passage a reader could check it against, so it stays off.",
+      "revision": "55951520676b335b67105f1ac9f0efe6b08e4450528c73b677ea3182803ee438"
+    },
+    {
+      "id": "supervised/2605.11304",
+      "verdict": "hold",
+      "reason": "Prog-JEPA macro F1 is .512 versus .420 on MS-CXR-T and .586 versus .509 on Chest ImaGenome, but the paper says the supervised baseline is not capacity-matched. Prog-JEPA also trains a Llama-3.2-1B predictor.",
+      "revision": "92f1ad462b257e95d9fb30e6389df2e3aaaa6a50808d4b163977c8840df825cc"
+    },
+    {
+      "id": "supervised/2403.18843",
+      "verdict": "hold",
+      "reason": "Adding JEP-KD lowers CMLR character error rate from 19.92 to 14.26 on the same 61-hour set. The JEP-KD arm also uses audio features from a pretrained WeNet ASR teacher, so the two sides did not have the same training data.",
+      "revision": "6ff06403b830fdf8e8f6e6148d9d79aa601a31b869ed1c5793607aa3bb44a85b"
+    },
+    {
+      "id": "supervised/2502.18056",
+      "verdict": "hold",
+      "reason": "The paper presents Flowers-102 and Pets-37 as small-data tests with about 20 samples per class, so this is not a full-data supervised comparison. The quoted 97.7% is the starred 1200-epoch single run, while 300-epoch 3-seed SCOTT-12/16 is 97.1% versus supervised 79.1%.",
+      "revision": "6530e60b1f823969cfdfe5aa6ce822d8b786c0334d621af729699bee3018f6cd"
+    },
+    {
+      "id": "supervised/2606.20627",
+      "verdict": "hold",
+      "reason": "Appendix Table 1 shows LAGO above GCBC at all five Kingdom difficulties, but LAGO also trains on 50k interaction transitions while GCBC only imitates the demonstration actions, so the training data are not the same.",
+      "revision": "260b3781eda7ffc91858d5836a5c269c28829970933e4850acbf7dcfc39a604e"
+    },
+    {
+      "id": "supervised/2607.00514",
+      "verdict": "hold",
+      "reason": "At 100% labels the dense encoder reaches 0.92 versus 0.82 from scratch, but pretraining distills DINOv2, which was trained on extra image data the from-scratch Point4D never saw.",
+      "revision": "74b5de13f27aeff14caf90bb812f2fa26ab7ff8f0b9de1dc7162fb5689935d97"
+    },
+    {
+      "id": "supervised/2609.07915",
+      "verdict": "hold",
+      "reason": "JEDI-B0 is 68.0 mIoU versus 52.0 standalone, and B1 and B2 also lead, but the students are distilled from an ImageNet-pretrained 639M I-JEPA teacher that the standalone models never used.",
+      "revision": "d9dae49f71bbc31f09ae02f3cd38401931b251e31494cbc71c86a941ec145c08"
+    },
+    {
+      "id": "supervised/2609.13595",
+      "verdict": "hold",
+      "reason": "Fine-tuned accuracies 81.8, 94.5 and 93.7 beat the DCASE baseline at 67.5, 89.5 and 66.9 on the same TJ split. DCASE is a different roadside system, and the paper does not show similar size or compute.",
+      "revision": "f0d19c3d0e8b2b05baeebff19f57aac1cde8fdb5e1aac1fd0d7dc8d171b022ca"
+    },
+    {
+      "id": "supervised/2609.36438",
+      "verdict": "hold",
+      "reason": "Table 2a reports PDMS 93.96 with the realized-future target versus 93.01 with no auxiliary target, but the paper says this one-seed last-epoch gap does not isolate the future target, and a current-frame target scores worse at 92.70.",
+      "revision": "ea2250ee94a888abd9304d87d5d6f5e40ef43ff6a4c08a9ebace968b3e875f84"
+    },
+    {
+      "id": "supervised/2610.00003",
+      "verdict": "hold",
+      "reason": "STATERA-1K-Standard-Sigma N-CoME is 14.77 versus 42.24 for ResNet3D-1K, but STATERA adapts a pretrained V-JEPA backbone while ResNet3D-1K was trained end-to-end on the 1K sequences.",
+      "revision": "59ec25c5a2e5942a80a9daa2d79d33e2970d8b30ac1fd3bc8875834061266dc1"
+    },
+    {
+      "id": "supervised/2610.07006",
+      "verdict": "hold",
+      "reason": "CN_ALL RankIC is 11.22±0.24 versus MASTER 9.84±1.08, but US_ALL 12.96±0.48 sits inside FactorVAE 11.18±2.28, so the side would be Mixed. The paper also trains the baselines on 2014–2021 and Stock-JEPA representation and readout on 2016–2021.",
+      "revision": "9f6c2c69d05d3c60d0c4be3c4c653febbd649c486d7b1bf6c572ba0866462ecf"
+    },
+    {
+      "id": "supervised/2611.05570",
+      "verdict": "hold",
+      "reason": "ChangeJEPA IoU is 75.12, 76.05 and 96.56 versus 73.61, 74.89 and 95.48 for ChangeJEPA-Baseline. That baseline keeps the same I-JEPA initialisation, so the other side already uses the JEPA encoder.",
+      "revision": "56536a6536751aec52324204566a418565c583122343ad1a2819863da1a5955b"
+    },
+    {
+      "id": "supervised/2611.28485",
+      "verdict": "hold",
+      "reason": "Unified VICA AUROC is higher than V-PVP on all six settings, including 93.52 versus 88.34. Unified VICA also trains with AINPAINT localization supervision, which V-PVP does not use.",
+      "revision": "3ae6d12e71f78c313a3bd3149a5100f00f416081450d369a85bb4b014a578ed6"
+    },
+    {
+      "id": "supervised/2612.06903",
+      "verdict": "hold",
+      "reason": "PAIRS averages 69.6 shifted success versus 54.9 for Best-of-N BC and wins seven of eight tasks. Both methods share the frozen LE-WM backbone, so the other side uses the same JEPA encoder.",
+      "revision": "9482aded9329e4e1e143d4de0017fa42b0dfa823a042c6b0c1b7376f70566d1c"
+    },
+    {
+      "id": "supervised/doi-10-64898-2026-10-12-758273",
+      "verdict": "hold",
+      "reason": "Unseen-structure RMSE is 8.46 × 10^9 for OPF-4 and 1.83 × 10^31 for the supervised graph, so the recorded side is reversed. Both means exceed persistence RMSE 0.285, and the paper says the comparison does not establish a usable forecasting model.",
+      "revision": "8f6b3ac228cb97b7cc315f28005668fc7376e80f81ed86969cf5c1eaed2bd9e8"
+    },
+    {
+      "id": "supervised/2607.16350",
+      "verdict": "hold",
+      "reason": "HAR-JEPA accuracy is 0.9337 versus 0.9366 on SBHARPT and 0.8702 versus 0.8577 on FORTH-TRACE, so the mixed side is right. The JEPA encoder was pretrained on REALDISP, while the supervised models were trained only on the downstream sets.",
+      "revision": "acc095ba8e92e0cfc11049014410efb0609b7f7caa6ca051b64cc261c2d32a53"
+    },
+    {
+      "id": "supervised/2612.11450",
+      "verdict": "hold",
+      "reason": "Mean ROC-AUC is 0.686 versus 0.657 and GT-JEPA wins 7 of 10 programs, which is mixed because 7/10 is below three quarters. The baseline has no pretraining, and pooled SSL may include unlabeled target-program features.",
+      "revision": "e59233ce666ae0b464f62b298368b0c921385dd8e65a2abb1d09e73ab067ffe7"
+    },
+    {
+      "id": "supervised/2609.29376",
+      "verdict": "hold",
+      "reason": "SSL-Full macro-F1 is higher on CPSC2018 (78.58 vs 74.56) and Chapman (94.10 vs 92.70) and lower on PTB-XL (61.95 vs 64.75), but JEPA was pretrained on extra CODE-15% recordings that scratch training never saw.",
+      "revision": "9bbe4c2c3114fd35b1c8f58f09d7c09a03c23822bf09a4368d8be06574b0759f"
+    },
+    {
+      "id": "supervised/2611.34509",
+      "verdict": "hold",
+      "reason": "Graph Anchors leads GCBC on the maze and Push-T means, but GCBC acts from frozen DINOv2 features plus proprioception and was trained for one epoch, so the supervised side had extra pretraining and a shorter budget.",
+      "revision": "ad062a069a62b18b576a5dbcae36a30030effa9419f6fa8bd3d22bff190d9391"
+    },
+    {
+      "id": "supervised",
+      "verdict": "clear",
+      "reason": "Every shown supervised comparison is against supervised training on the same test.",
+      "revision": "aac79fcdb3271eea4769975f3cd97cf782625922b0648ad762a26ac8a570af77"
+    },
+    {
+      "id": "less-data/2603.13227",
+      "verdict": "clear",
+      "reason": "Shear-flow MSE is 0.57, 0.40 and 0.38 for JEPA versus 0.98, 0.75 and 0.67 for VideoMAE at 10%, 50% and 100% fine-tuning data.",
+      "revision": "5d7ce719126ce1eac74d917a64c0ecb0317c6cb9d5b35c026714390414c9c708"
+    },
+    {
+      "id": "less-data/2609.32928",
+      "verdict": "clear",
+      "reason": "C1 JEPA macro-F1 is 36.25, 45.44, 55.91 and 71.14 versus matched supervision 28.68, 39.38, 54.09 and 68.53 at 1.11, 4.44, 10 and 50 percent labels.",
+      "revision": "9dece6cb4dab6969406cebfe2febbc850fa594d96a5e3692199d0c9599dff227"
+    },
+    {
+      "id": "less-data/2601.20190",
+      "verdict": "clear",
+      "reason": "At 500-shot, WirelessJEPA scores 74.8, 76.3, 90.5 and 63.1 versus IQFM 65.9, 67.9, 83.4 and 64.7, so JEPA wins 3 of the 4 printed tasks.",
+      "revision": "a869be9b6ce351c5d17f6ba597ee3d22d6b2277af514fb8dcc2431bd57b02efb"
+    },
+    {
+      "id": "less-data/2311.15153",
+      "verdict": "clear",
+      "reason": "Table 6 SAR-JEPA beats MAE on all 18 few-shot fine-tuning and linear-probing cells across MSTAR, FUSAR-Ship and SAR-ACD.",
+      "revision": "69d99687b2d920ec6ff26295e97f5709ba7e2e915c3c39a959ba4d48147ddff2"
+    },
+    {
+      "id": "less-data/2410.08559",
+      "verdict": "clear",
+      "reason": "PTB-XL low-shot macro AUC is 0.836 and 0.893 for ECG-JEPAmb versus 0.817 and 0.865 for ST-MEM at 1% and 10% labels.",
+      "revision": "5127cfcc1c35e5982057bc1ed384106acf555442ac5e00d473bcb4676912c5e2"
+    },
+    {
+      "id": "less-data/2501.04969",
+      "verdict": "clear",
+      "reason": "KITTI SECOND R40 overall AP is 63.30 versus Occupancy-MAE 62.12 at 20% labels and 65.27 versus 64.49 at 50% labels.",
+      "revision": "5dda2e514da9025bba261afae6d9f9e1e1feab71033d9d9d525cc589876b1753"
+    },
+    {
+      "id": "less-data/2502.03933",
+      "verdict": "clear",
+      "reason": "Fine-tuned HEP-JEPA accuracy is 0.564, 0.624, 0.669 and 0.685 versus scratch 0.505, 0.586, 0.668 and 0.683 at 0.05%, 0.5%, 2% and 10% labels.",
+      "revision": "da95e8acbe9c27a525b8917b09940546518feb612c85549da62415f1634cbe79"
+    },
+    {
+      "id": "less-data/2507.18424",
+      "verdict": "clear",
+      "reason": "With 10% of CAMUS samples, V-JEPA 16-block local-loss DSC is 0.751 versus VideoMAE 0.590.",
+      "revision": "662e70124e4cbd7dde68028b896df75b99b42326d92a954e758693eb9f450c9c"
+    },
+    {
+      "id": "less-data/2604.16086",
+      "verdict": "clear",
+      "reason": "Weather mean F1 is 0.9082 versus 0.8778 at 1% labels and 0.9713 versus 0.9153 at 10%. The paper presents this as low supervision, and ST-S wins both fractions.",
+      "revision": "2825ce76a03c8cfb9f580ccd31a01b4df23a27e881fea45882d6538d815b9c80"
+    },
+    {
+      "id": "less-data/2604.22618",
+      "verdict": "clear",
+      "reason": "In the 10% MIMIC-IV-ECG regime the paper reports Dynamics 0.69 AUROC against Supervised 0.64, a gap larger than 1% and marked p<0.05.",
+      "revision": "252eed76ee039c1e346caa64a4e1d4670eeb7a7574e8823e1d1d67baaa413a3b"
+    },
+    {
+      "id": "less-data/2606.08164",
+      "verdict": "clear",
+      "reason": "Table A11 at P2: JEPA 32-shot AUROC is 0.8198 versus MAE 0.7127 on IDH, and 0.6591 versus 0.6361 on MCI. Both used the same 20,000-volume corpus and 3D ViT-Base.",
+      "revision": "eec7601389570d8acc0ceed57394a46c71b5df73633c834455650e853699559a"
+    },
+    {
+      "id": "less-data/2606.23256",
+      "verdict": "clear",
+      "reason": "On the 15%, 33% and 50% EgoProceL rows, FACT with P-JEPA features beats FACT with I3D on 17 of 18 metrics; the only loss is 15% Acc, 50.1 versus 50.8. The finding is correctly marked Add-on.",
+      "revision": "89215451dd55067f9eb3c74a9cbf47195b126db77195413242dac51f7adb171a"
+    },
+    {
+      "id": "less-data/2607.00514",
+      "verdict": "clear",
+      "reason": "Table 4 fine-tuning accuracy is 0.46 vs 0.29, 0.73 vs 0.63 and 0.88 vs 0.76 for dense Cross4D-JEPA initialization against from-scratch training at 10%, 25% and 50% labels, with non-overlapping spreads.",
+      "revision": "bd2aa50f390c301edb17770ec836c4e55959d8dcd4db771a2161df98c07db8f0"
+    },
+    {
+      "id": "less-data/2607.09798",
+      "verdict": "clear",
+      "reason": "At 5% labels, BA-Future-JEPA Top-3 accuracy is 47.3 versus MAE 31.9, SimCLR 29.3 and supervised scratch 17.8.",
+      "revision": "0603fcb8818cd7b366db1415f62742f603b86e94c6ba91cca3b09a96f1310fd8"
+    },
+    {
+      "id": "less-data/2607.22351",
+      "verdict": "clear",
+      "reason": "Table I Hermitian ViT sound-speed MAE is 30.47 vs 45.44, 19.72 vs 29.87 and 15.60 vs 23.46 m/s for IQ-JEPA against matched supervised training at 1,000, 5,000 and 10,000 labels; lower is better and the gaps exceed the seed spreads.",
+      "revision": "b91c3a6814f9467233a10b9f8e7f7567fce81d5943575b4c3a3f2df2d6749b30"
+    },
+    {
+      "id": "less-data/2607.28443",
+      "verdict": "clear",
+      "reason": "Accuracy error at 6/12/24 labeled episodes is .0175/.0121/.0103 for CS-JEPA versus .0626/.0413/.0287 for Future-Recon. Lower is better, and Future-Recon is the matched reconstruction control.",
+      "revision": "8fd110bd42f72b508cd5aaaf46d19645a0430033bd3e3dcff24068caa54c1d56"
+    },
+    {
+      "id": "less-data/2608.05928",
+      "verdict": "clear",
+      "reason": "Mean Top-5 few-shot macro-F1 is 0.835 for GB-JEPA and 0.797 for decoder-only, with the same backbone and pretraining data. The paper presents this as a few-shot annotation test.",
+      "revision": "38c26a5bacea38e815f05c82c26ca996769c26b5c55013adba065e0be88aaaed"
+    },
+    {
+      "id": "less-data/2608.15651",
+      "verdict": "clear",
+      "reason": "Table 2 linear probes give Gaussian-JEPA 60.24 and 84.52 against Gaussian-MAE 56.95 and 81.72 at 1% and 10% labels, with the same encoder, data and epochs.",
+      "revision": "b584f5304aa1ff86deee5b6d022e9dd64f0c74ebc2bd4c0c6775cc2c8ee3ca60"
+    },
+    {
+      "id": "less-data/2610.02864",
+      "verdict": "clear",
+      "reason": "On FALCON M2 few-shot unsupervised decoding with 10% calibration, NeuroLens held-out R2 is 0.44 versus 0.27 for PRISM. Higher is better, and this is one test.",
+      "revision": "08a7161a8920e38578312c68c37323698c250813eb445212b741634cb2037ed1"
+    },
+    {
+      "id": "less-data/2610.05731",
+      "verdict": "clear",
+      "reason": "Table 1 BigEarthNet linear mAP is 66.0 vs 62.4 at 1% labels and 72.1 vs 69.6 at 10% for T-JEPA against Prithvi, under the same HiViT-S/16 backbone, CACo corpus and matched throughput.",
+      "revision": "9fcdfb79b138a9eb7e8865f94647485f9d87d9ca1a1f19df11432f37e0ade239"
+    },
+    {
+      "id": "less-data/2611.23492",
+      "verdict": "clear",
+      "reason": "At N=200, four-survey JEPA ridge R2 is 0.93, 0.95 and 0.90 versus CLIP 0.86, 0.93 and 0.87; [alpha/Fe] 0.61 versus 0.60 sits inside the 0.001-0.011 uncertainty.",
+      "revision": "cc90834ef15c67905539e5a7bc1ed465056b7989775cdf67764626fb9bde8e3c"
+    },
+    {
+      "id": "less-data/2611.35067",
+      "verdict": "clear",
+      "reason": "Table 2 few-label fine-tuning versus same-corruption reconstruction: BRepJEPA leads on Fusion 360 at 1 and 5 percent and on MFInstSeg at 1, 5 and 10 percent, and Fusion 360 at 10 percent is 85.67 ± 0.12 versus 85.33 ± 0.36, a tie inside the error band. Five wins and one tie of six is ahead.",
+      "revision": "d55e707e11fe6a9eb899e63b5ed94b8a30e330bcbe152c95c5602351654d6c73"
+    },
+    {
+      "id": "less-data/2612.42200",
+      "verdict": "clear",
+      "reason": "After adapting on 20% of XJTU-UP, Palm-JEPA EER is 9.16 versus 17.58 on held-out identities and 5.74 versus 16.16 on enrolled identities. Lower is better, and the paper calls 20% a small amount of labelled target data.",
+      "revision": "ad475633dda5040f46840a8bc791496b6f694885989f2dba1b08581e06285454"
+    },
+    {
+      "id": "less-data/2612.42631",
+      "verdict": "clear",
+      "reason": "Fetal-presentation macro F1 is 91.03 versus VideoMAE 85.41 at 50% labels and 86.75 versus 73.78 at 20% labels.",
+      "revision": "51845b68ae13b636b647cb1fdb87a3ce15b86c4f6a5af9b8495a14780c4f3f36"
+    },
+    {
+      "id": "less-data/doi-10-25593-open-fau-3540",
+      "verdict": "clear",
+      "reason": "At 10% labels the pretrained model scores 0.626 Dice and the from-scratch model 0.703; from-scratch also leads at 50% and 75%.",
+      "revision": "f6c76582613aa233588f818d38b635788be9e61d97fc6e79147cb0cf05c4f005"
+    },
+    {
+      "id": "less-data/doi-10-31223-x5f539",
+      "verdict": "clear",
+      "reason": "At 1% labels I-JEPA-302k IoU is 0.451 versus MAE-304k 0.281, and the paper calls the contrast inconclusive because the interval includes 0.",
+      "revision": "347877398e8249f270a0fa0709301be9210e968516329d326c5507529f9acb57"
+    },
+    {
+      "id": "less-data/2607.11962",
+      "verdict": "clear",
+      "reason": "At 5% labels, frozen-probe Dice is .52 for both COJEPA and the contrastive-only CO model.",
+      "revision": "1ef385af2862f4900fedbe4da54788bb36777b347a199324386309b409fa5b53"
+    },
+    {
+      "id": "less-data/2404.16432",
+      "verdict": "clear",
+      "reason": "Point-JEPA few-shot means are 97.4, 99.2, 95.0 and 96.4, and every gap versus the next method sits inside the reported standard deviations.",
+      "revision": "d1c369a4ebbab155af16c3740f95dcf771a5e9d367065e052b40fbd8c34dcda2"
+    },
+    {
+      "id": "less-data/2412.05333",
+      "verdict": "clear",
+      "reason": "At 10% labels, AE-SjT-T Flatten accuracy is 88.94±0.13 against scratch 88.92±0.15, a tie inside the error band, while background rejection is 70.47±1.09 against 67.34±1.40, a win. One win and one tie of two tests is mixed.",
+      "revision": "495fd659c62ab8bcb35378978a43e6a5ae9929bd827751e6b4815f1fa3b7bb20"
+    },
+    {
+      "id": "less-data/2602.01456",
+      "verdict": "clear",
+      "reason": "Rectified LpJEPA 1-shot average encoder accuracy is 25.39 versus SimCLR 27.23, winning on cifar10, cifar100 and food and trailing on the other three sets.",
+      "revision": "d4135a7101231ea270a8d74ce8c9eb7b623fbd6a3388403345b687d984158fe9"
+    },
+    {
+      "id": "less-data/2605.00933",
+      "verdict": "clear",
+      "reason": "At the 25% labeled portion, CGM-JEPA AUROC is 0.697 and PCA is 0.693, inside a noisy band with CGM-JEPA std 0.174. The authors draw no rank-level conclusion, so the one test is mixed.",
+      "revision": "eeef23def422150b52b46909d498609c97c11b18a2f9a632e232e8a1eac29338"
+    },
+    {
+      "id": "less-data/2608.04381",
+      "verdict": "clear",
+      "reason": "Across 15 few-shot settings, NodeJEPA never beats the supervised GCN: four Coauthor-CS and Physics gaps sit inside the ± bands, and the other 11 trail. Eleven losses out of 15 is below three quarters, so the side is mixed.",
+      "revision": "2f083d1f9e203dd398b1d6b85e7656fc8ae31f0f6a26a31658a827039bf59f0a"
+    },
+    {
+      "id": "less-data/2609.16551",
+      "verdict": "clear",
+      "reason": "Linear-probe balanced accuracy at 5% and 10% is 42.5±13.8 versus 45.1±4.5 and 37.5±23.6 versus 41.3±1.8 on POCUS, and 35.2±9.1 versus 61.3±2.6 and 30.3±10.8 versus 62.6±1.8 on Mendeley-Uganda. Two ties and two losses out of four is mixed.",
+      "revision": "465e5634c5648e237fa52435d3aaa107c12e953b49952b0e309882b5f5f989c6"
+    },
+    {
+      "id": "less-data/title-908bfb69d2c7",
+      "verdict": "clear",
+      "reason": "On the twelve low-data attentive-probe rows, JHU-VPT(JEPA) is above VideoMAE on eight and below it on four, including 56.95 versus 58.60 at 10% on Cataract-101.",
+      "revision": "6d9770e8b348b0aa628be8a453852d9818326d67a352e280f26b3da6d354d26e"
+    },
+    {
+      "id": "less-data/2407.10733",
+      "verdict": "hold",
+      "reason": "Table 4 Mask-JEPA beats Mask2Former on PQ and mask AP at 10/5/2/1 percent labels, but mIoU is higher only at 10 percent (31.7 vs 31.1) and lower at 5, 2 and 1 percent. The baseline is Mask2Former without Mask-JEPA pretraining on unlabeled ImageNet-1k, so the two sides did not share pretraining data.",
+      "revision": "e3118b0e43c8a6553a34dae5a6e9a638f12bebfdd057a2d240571a252bbdb7aa"
+    },
+    {
+      "id": "less-data/2511.18424",
+      "verdict": "hold",
+      "reason": "CrossJEPA was pretrained on ShapeNet plus 160k Objaverse-XL samples, while Point-M2AE is the ShapeNet reconstruction baseline, so pretraining data are not the same. Table 4 gaps of 1.0, 0.7, 2.7 and 1.5 also sit inside the printed standard deviations.",
+      "revision": "e175183f9ad2209e5afd9f942ac37cda99d269dab936dcd14bb47dbd6e07644b"
+    },
+    {
+      "id": "less-data/2603.15553",
+      "verdict": "hold",
+      "reason": "Table 22 1 percent IN-1k: Bootleg beats MAE in all 6 size and fine-tuning cells, for example ViT-B full fine-tuning 70.5 versus 55.9. MAE was pretrained 800 or 1600 epochs while Bootleg used 600, so compute is not similar.",
+      "revision": "81b05169e471acc1a2d8c654f68aa5b27de779d5c7fd24194175ff238888dd0c"
+    },
+    {
+      "id": "less-data/2606.28446",
+      "verdict": "hold",
+      "reason": "Table 2 few-shot macro F1: the JEPA model is 42.56, 54.56, 60.04 and 63.58 versus hand-crafted 30.28, 47.73, 56.43 and 62.39, but n=100 overlaps the printed uncertainties. The JEPA encoder was pretrained on LEAVES, while hand-crafted features have no such pretraining.",
+      "revision": "76be8d3a227c07fe15ccf37f55c19a4b609e670d6e20404ad708a028ef4edaff"
+    },
+    {
+      "id": "less-data/2609.29376",
+      "verdict": "hold",
+      "reason": "Tables 5-7: SSL-Full macro-F1 is higher than scratch on most reduced-label rows, but PTB-XL 10 percent is 55.43 versus 55.36 and 20 percent is 57.15 versus 57.43, both inside the printed standard deviations. SSL-Full was pretrained on unlabeled CODE-15 percent, while scratch was not.",
+      "revision": "8f720b0afe4db860f872a1a8e0f18e9326dcb1faba9a0a1775e78742ba4ced99"
+    },
+    {
+      "id": "less-data/2611.27516",
+      "verdict": "hold",
+      "reason": "Table 16 does print PhiJEPA 54.7 and MoCo v3 48.9 on ImageNet 1%, but MoCo v3 is a 300-epoch public checkpoint against PhiJEPA at 400 epochs, and the paper says these comparisons use different training schedules and do not establish superiority under matched compute.",
+      "revision": "05ae41d0373ee8c5c16644b9fb3480b38131a8be0674e47c08fd1827f6a0b4c5"
+    },
+    {
+      "id": "less-data/2611.40608",
+      "verdict": "hold",
+      "reason": "Pooled WAPE is 0.3991 versus 0.4170, but the paper reports an application result and only notes that 3,000 labels are 5% of the pool. It does not present demand recovery as a low-data test.",
+      "revision": "abfc464758a333deb3b6e0138cacc4a29ca02f7e8220bc5a8bfb2080eb5e3109"
+    },
+    {
+      "id": "less-data/doi-10-2139-ssrn-7198799",
+      "verdict": "hold",
+      "reason": "Tables 3 and 4: JEPA(GAP) F1 is 74.23 versus YOLOv11 70.00 on linear cracks and 73.68 versus 50.00 on alligator cracks. JEPA was self-supervised pretrained and then partially frozen, while YOLOv11 was trained end-to-end with labels, so pretraining data and fine-tuning were not matched.",
+      "revision": "af3014d24d0ba6fd4753ce7102b96e762a5b23dc3c60190ece000fcea5d51509"
+    },
+    {
+      "id": "less-data/2605.11130",
+      "verdict": "hold",
+      "reason": "At 10% labels HEPA beats MAE on 7 of 14 benchmarks, ties 2 and trails on 5, which is mixed. The paper has no passage a reader could check it against, so it stays off.",
+      "revision": "66ae953e9d98444dee77e1776eeb19631549c4e9d7960144aa7b84b0e652dfa5"
+    },
+    {
+      "id": "less-data/title-341e0bdff153",
+      "verdict": "hold",
+      "reason": "Table 2 supports mixed. The paper has no passage a reader could check it against, so it stays off.",
+      "revision": "47be93117fb00909a1362f433749373762b8974f43f023f995c05bfba0dcbe31"
+    },
+    {
+      "id": "less-data/2604.00383",
+      "verdict": "hold",
+      "reason": "Table 1 is the main 3-class probe on the full labeled split (891 train patches), not a few-label or low-data row. Mine-JEPA 0.820±0.018 versus SimCLR 0.801±0.038 would be a tie if the topic fit.",
+      "revision": "3748a0bda455208d755bb2ecbf881f9be345c76adce0fdf924cc4f636724b5a3"
+    },
+    {
+      "id": "less-data/2605.15394",
+      "verdict": "hold",
+      "reason": "Table V: T3-Local exact match is 31.00 versus baseline 30.33 at 5 percent and 35.27 versus 35.53 at 10 percent, both inside seed noise. T3-Local is a Jacobi-field trajectory regularizer, not a JEPA latent-prediction part; the paper's decoder-visible JEPA is a different auxiliary.",
+      "revision": "d5632574705a01347af5c430775cf247b465666be764968e2b8d573976648146"
+    },
+    {
+      "id": "less-data/2610.38445",
+      "verdict": "hold",
+      "reason": "The paper presents zero-shot next-event prediction with the same 128 context sequences for DES-PFN and FIM-PP, not a low-data test of needing fewer labels or examples. The five-set scores would be mixed: DES-PFN wins retweet, ties amazon inside the error band, and trails on stackoverflow, taobao and HDFS.",
+      "revision": "e069a545defb4fe84c9745e3c8416256a49dd09552ddfe57e16b866472e20efc"
+    },
+    {
+      "id": "less-data/doi-10-70675-43cd66b6z6cf0z410cza1cez2336c84ab02d",
+      "verdict": "hold",
+      "reason": "Table 3.1 semi-supervised ResNet-50: VICReg top-1 is 54.8 and 69.5 versus Barlow Twins 55.0 and 69.7, and top-5 is 79.4 and 89.5 versus 79.2 and 89.3. VICReg is a view-invariance objective without a predictor of missing embeddings, so this is not a JEPA less-data comparison.",
+      "revision": "19a201928d42ca6e14f54eacedaf852fe3842b2099d1bd9a163c7b94aef7b260"
+    },
+    {
+      "id": "less-data",
+      "verdict": "clear",
+      "reason": "Shown low-data papers report a low-data comparison on the same test. A paper stays off if it reports different training data, model size or compute.",
+      "revision": "e3fa902db03d09618da5bf007f1412612b5135e91710d7ed419191dc952ce3eb"
     }
   ]
 }

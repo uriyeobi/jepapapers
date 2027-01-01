@@ -1,6 +1,78 @@
 {
- "collected": "2026-12-30",
+ "collected": "2026-12-31",
  "items": [
+  {
+   "id": "b1bac165e3",
+   "date": "2026-12-31",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=kgGhkD96oYU",
+   "title": "LLMs have a world model, its just wrong",
+   "note": "Video by forward deployed chud. 58 views. I read the documentation, and then I opened up a small open model and looked for the map myself. This one goes from what's actually inside a language model, to one equation, to an AI taxi with a completely made-up Manhattan in its head. Then we take apart the other kind of AI, LeCun's world models: does it have weights, what does it eat, where does it look things up, and how does it think. At the end there are two tests you can use on any chatbot. CHAPTERS 0:00 a map nobody gave it 1:16 did Kant know the bridge? 2:19 what a world model is 3:34 what's i",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "45e4df180e",
+   "date": "2026-12-31",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=YcgvEHAeJRE",
+   "title": "JEPA vs ChatGPT: The Billion-Dollar Bet Against LLMs",
+   "note": "Video by Hear Me Out . 2 views. A student in China says he has \"completely solved\" JEPA, the AI idea Yann LeCun has bet a billion dollars on. Is ChatGPT in trouble in 2027? This video explains JEPA and LLMs in plain English, with a driving lesson instead of jargon. It covers what LeCun got wrong, what JEPA can already do with a robot arm, what is still only a claim, and what may change for you in 2027. CHAPTERS 0:00 \"I've completely solved JEPA\" 0:53 Why LeCun bet against LLMs 1:44 JEPA explained with a driving lesson 3:34 Did the student really solve it? 4:32 Are LLMs running out of steam? 5:",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "e2df45dc86",
+   "date": "2026-12-30",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9pRKcJX7Xoo",
+   "title": "JEPA Left Meta's Lab. The Robot Numbers Got Smaller",
+   "note": "Video by Inference Wire. 35 views. This robot arm is spelling JEPA. It is a clip from INTACT-zero, a project posted on 23 December, which also publishes uncut recordings. Which would convince you: a hundred trials on Meta's own tasks, or one new task nobody tuned for? Tell me in the comments, and follow InferenceWire for what the AI headlines actually mean. AI-generated · Robot footage: RoboParty Lab, INTACT-zero, Apache-2.0, shown for commentary. · The 13 December post is described from secondary reports; it was not read at source. · Outside-lab results are small runs from unreviewed preprint",
+   "discussion": "",
+   "line": "Inference Wire compares published JEPA robot results and reports that outside labs scored lower than the builders.",
+   "approved": "da530c1646982fda",
+   "shown": "2026-12-31T22:28:41Z"
+  },
+  {
+   "id": "48ac24dd63",
+   "date": "2026-12-30",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=G5AbBZzlGJ8",
+   "title": "Why Yann LeCun Is Betting on JEPA Over LLMs",
+   "note": "Video by Arash Dehghan. 816 views. In this video we look at JEPA, a way of training neural networks by pulling together the representations of related inputs, and at why separately trained models can end up with the same internal picture of the world. We cover how alignment is measured, how positive pairs and whitening shape what a network learns, and the Platonic Representation Theorem. We then compare this with next-token prediction and test where the evidence holds. Paper Mentioned: ============== https://arxiv.org/abs/2610.39302 Socials: ====== X: https://x.com/yyz_arash GitHub: https://gi",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "3517526849",
+   "date": "2026-12-30",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=ObKHXPsAvwI",
+   "title": "JEPA vs LLM: Will JEPA Replace LLMs?",
+   "note": "Video by Beneath the Stack. 95 views. JEPA vs LLM: how Yann LeCun's JEPA differs from the large language models behind ChatGPT and Claude, and what each one can and can't do. One guesses the next word. The other guesses a summary of what's hidden. In under 5 minutes we follow that one difference to their strengths, their limits, which to use for what, and whether JEPA replaces LLMs. CHAPTERS 0:00 Two guesses — the one difference 0:43 LLM strengths — what guessing text buys 1:08 LLM limits — where fluent goes wrong 1:43 JEPA history — where the idea came from 2:08 Watching video — what JEPA lea",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "18b22c259c",
+   "date": "2026-12-30",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=deyIrh5Ur3g",
+   "title": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels (Mar 2026)",
+   "note": "Video by AI Paper Slop. 43 views. Title: LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels (Mar 2026) Link: http://arxiv.org/abs/2603.19312v3 Date: March 2026 Summary: Introduces LeWorldModel (LeWM), an end-to-end latent world model trained from raw pixels using next-embedding prediction and SIGReg, a regularizer that encourages Gaussian-distributed embeddings to prevent collapse. Across 2D and 3D control tasks, its compact model achieves competitive planning performance and plans up to 48× faster than a foundation-model-based baseline. Probing and surprise te",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
   {
    "id": "a25d13a7cb",
    "date": "2026-12-29",
@@ -93,7 +165,8 @@
    "note": "Video by Kind of Burgundy. 185,375 views",
    "discussion": "",
    "line": "",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "7e6ad01135",
@@ -104,7 +177,8 @@
    "note": "",
    "discussion": "",
    "line": "mesanu shows how V-JEPA 2 learned from a million hours of video, then from 62 hours of robot footage, to pick up a cup.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "25feb74c20",
@@ -115,7 +189,20 @@
    "note": "Video by Chronex. 2,270 views",
    "discussion": "",
    "line": "",
-   "approved": false
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "x-2137259341342454061",
+   "date": "2026-12-27",
+   "source": "X",
+   "url": "https://x.com/ylecun/status/2137259341342454061",
+   "title": "Post by Yann LeCun",
+   "note": "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years. &mdash; Yann LeCun (@ylecun) December 27, 2026",
+   "discussion": "",
+   "line": "Yann LeCun writes that 4500 technical papers on JEPA and world models appeared in the last 4.5 years.",
+   "approved": "dea3228238a7aee3",
+   "shown": "2026-12-31T22:28:41Z"
   },
   {
    "id": "14ab89a814",
@@ -162,7 +249,8 @@
    "note": "An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. This tutorial is for readers who know calculus and probability but have not studied these models. We separate four model objects from the methods that train them and cover four training routes, with worked examples and common pitfalls. We grade each link to diffusion models and self-supervised learn",
    "discussion": "",
    "line": "Md Mehedi Hasan and Mehmet Engin Tozal offer a tutorial on energy-based models, leading up to JEPA, for readers who know calculus and probability.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "8cb7566add",
@@ -199,6 +287,18 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "x-2136079963627385313",
+   "date": "2026-12-24",
+   "source": "X",
+   "url": "https://x.com/ylecun/status/2136079963627385313",
+   "title": "Post by Yann LeCun",
+   "note": "Correct. JEPA is a framework, a paradigm, a class of methods. It&#39;s an architecture for self-supervised learning. There are problems to solve, such as which anti-collapse strategy and regularizer to use. But those problems will never have perfect solutions that &quot;completely solve&quot;… &mdash; Yann LeCun (@ylecun) December 24, 2026",
+   "discussion": "",
+   "line": "Yann LeCun writes that JEPA is a framework whose open problems will never have solutions that completely solve them.",
+   "approved": "7a7031f06976e8d3",
+   "shown": "2026-12-31T22:28:41Z"
   },
   {
    "id": "b1a177d70f",
@@ -268,7 +368,8 @@
    "note": "Video by Peter Farell. 10 views. JEPA Anti-Collapse Research & World Models A 17-experiment, falsification-first empirical study (v1–v14, 3 seeds each) of action-conditioned visual JEPA world models under heavy background drift and flickering distractors across synthetic vector physics, pixel point-mass control, contact-rich rigid-body PushT, and a local live-webcam sensor stress test. Demonstrates (1) 6.1x background drift elimination in 16D adapters via global-pool removal",
    "discussion": "",
    "line": "Peter Farell runs 17 experiments on keeping JEPA world models from collapsing when backgrounds drift and flicker.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "7d4d7b5509",
@@ -326,7 +427,8 @@
    "note": "Video by Chronex and Next Era . 335,975 views",
    "discussion": "",
    "line": "",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "7eb2f078e9",
@@ -421,7 +523,8 @@
    "note": "Video by Softmaxedd. 23,099 views",
    "discussion": "",
    "line": "",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "acdd5df9d2",
@@ -480,7 +583,8 @@
    "note": "Video by Mark Jivko. 28,817 views",
    "discussion": "",
    "line": "",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "2b9fc9a6c4",
@@ -541,6 +645,18 @@
    "line": "Yao Zhang plays on the “solved JEPA” claim with “Literally. All 360°”, and says the 360°-JEPA code and weights are now public.",
    "approved": "4eeeeb0fde51f065",
    "shown": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "ea6dc53aca",
+   "date": "2026-12-18",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=9Y0Rkr2Ixcc",
+   "title": "JEPA vs a New Proof: LeCun's Chatbot Alternative Can Learn to Ignore What Matters",
+   "note": "Video by Guerin Green. 28 views. On 13 December a PhD student posted \"I've completely solved JEPA\" to 12 million views, and Yann LeCun replied with an eyes emoji. No paper or code has followed yet. Three days later, a new math paper proved that in a world it builds, every best-scoring solution of two JEPA training goals, LeJEPA's included, keeps a steady background and throws away the thing you wanted: 99% accuracy possible, 1% delivered. LeCun's own LeJEPA co-author says the math is correct and over-read, and notes the paper has no training experiments. So I ran its main example's training my",
+   "discussion": "",
+   "line": "Guerin Green reports that a toy rerun of a JEPA proof paper dropped the task in six of six training runs.",
+   "approved": "914cec64e8fed60e",
+   "shown": "2026-12-31T22:28:41Z"
   },
   {
    "id": "bdd7e3e141",
@@ -609,6 +725,18 @@
    "url": "https://www.youtube.com/watch?v=0aP0c86IjGU",
    "title": "SADL: Fixing Hidden JEPA Collapse [arXiv:2611.21596]",
    "note": "Video by Latent AI. 114 views. An audio deep dive on \"SADL: On the Demand-Supply Geometry of Representation Collapse\" (arXiv:2611.21596): why BatchNorm projectors blind endpoint regularizers to encoder collapse, how excitation and transmission measure supply capacity, and how SADL stabilizes LeWM, INTACT, and image SSL. Paper: https://arxiv.org/abs/2611.21596",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "4db0fec81e",
+   "date": "2026-12-17",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=RL0LMn_Zuko",
+   "title": "“Completely solved JEPA”? How JEPA actually learns, and where it breaks",
+   "note": "Video by Nia, Reluctantly. 48 views. On December 13, a first-year PhD student posted on X that he had \"completely solved JEPA\" and would open-source it. The post came with no paper, code or benchmarks. Skipping the slogan, this video explains JEPA itself: 1. The problem: a language model predicts the next word, a video generator predicts every pixel. But many details (like leaves in the wind) can't be predicted at all. 2. The idea in one sentence: JEPA skips the pixels, predicts only the gist (the representation), and checks the answer on the representation too. 3. One example: a ball, a littl",
    "discussion": "",
    "line": "",
    "approved": false,
@@ -743,7 +871,8 @@
    "note": "On December 13, 2026, Junhan Sun posted on X that he had \"completely solved JEPA\" and added \"I will...",
    "discussion": "",
    "line": "The Is JEPA Solved? tracker lists which JEPA code is public, and says nothing tied to the “solved” claim had been released.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "8fb0329eec",
@@ -764,6 +893,18 @@
    "url": "https://github.com/geohot0199/JEPA",
    "title": "geohot0199/JEPA",
    "note": "487 stars. Here is it what you need.",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "2ef3584ad6",
+   "date": "2026-12-15",
+   "source": "msn.com",
+   "url": "https://www.msn.com/en-xl/science/general/chinese-student-claims-to-have-completely-solved-key-physical-ai-problem/ar-AA2jBJUN",
+   "title": "Chinese student claims to have completely solved key physical AI problem",
+   "note": "Sun Junhan goes viral after claiming to have cracked how to develop JEPA - an alternative AI framework for training robots and self-driving cars A Chinese doctoral student's claim to have \"completely ...",
    "discussion": "",
    "line": "",
    "approved": false,
@@ -862,7 +1003,8 @@
    "note": "Video by AIM Network. 2,689 views. 🔗 Also read: https://analyticsindiamag.com/ai-news-updates/im-not-so-interested-in-llms-anymore-says-yann-lecun?utm_source=youtube&utm_medium=video_description&utm_campaign=also_read Sam Altman said the field was held back by scientists too certain about what scaling couldn't do. Yann LeCun says he never called LLMs a dead end, only an off-ramp on the path to human-level intelligence. His bet is JEPA world models at AMI Labs, which raised $1.03 billion in March 2026 from Jeff Bezos, Nvidia and others. Who's right? #AIMNetwork #YannLeCun #SamAltman #LLMs #Worl",
    "discussion": "",
    "line": "AIM Network reports that Yann LeCun denies calling LLMs a dead end, and says JEPA world models are his bet.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "73ca50731d",
@@ -945,7 +1087,8 @@
    "note": "2 points, 0 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50912488",
    "line": "Ricuicui claims Pioupiou JEPA 1.8 is a CPU-only set of specialist JEPA models that predicts request meaning rather than the next word.",
-   "approved": false
+   "approved": "de0944feba550f5f",
+   "shown": "2026-12-31T22:28:41Z"
   },
   {
    "id": "5fe18a4c62",
@@ -968,7 +1111,8 @@
    "note": "1 points, 0 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50823674",
    "line": "Ricuicui released pioupiou-moteur-jepa, a Rust CPU engine for JEPA text encoders, and says trained weights are not included.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "af90560527",
@@ -1075,7 +1219,8 @@
    "note": "4 points, 0 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50799778",
    "line": "Ricuicui documents Pioupiou JEPA v1.5 as a CPU model that predicts sentence meaning, and says the weights are not published.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   },
   {
    "id": "x-2123394363124523226",
@@ -1110,7 +1255,8 @@
    "note": "2 points, 0 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50919655",
    "line": "Junhan Sun and colleagues released INTACT-JEPA, a JEPA world model they report maps intent to robot actions without broad action search.",
-   "approved": false
+   "approved": false,
+   "skipped": true
   }
  ]
 }
