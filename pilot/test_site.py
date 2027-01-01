@@ -704,6 +704,9 @@ class SiteTests(unittest.TestCase):
             self.assertTrue(page.select_one("meta[property='og:image']")["content"].startswith(ADDRESS))
         self.assertIsNotNone(soup(self.out / "404.html").select_one("meta[name=robots]"))
         self.assertTrue((self.out / "assets" / "share.png").exists())
+        icon = (self.out / "assets" / "icon.svg").read_text(encoding="utf-8")
+        self.assertNotIn("👀", icon)
+        self.assertIn("<rect", icon)
 
     def test_latest_leaves_out_introductions(self):
         for title in ("JEPA explained in 10 minutes", "What is JEPA?", "JEPA: The Complete Guide", "Intro to JEPA"):

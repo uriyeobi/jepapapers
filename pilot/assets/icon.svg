@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">👀</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Original schematic: one image as patches. Open squares are context; filled squares are targets to predict. -->
+  <rect width="32" height="32" rx="6" fill="#ffffff"/>
+  <g fill="#e3e8ee">
+    <rect x="3" y="3" width="8" height="8"/>
+    <rect x="21" y="3" width="8" height="8"/>
+    <rect x="3" y="12" width="8" height="8"/>
+    <rect x="12" y="12" width="8" height="8"/>
+    <rect x="12" y="21" width="8" height="8"/>
+    <rect x="21" y="21" width="8" height="8"/>
+  </g>
+  <g fill="#214fae">
+    <rect x="12" y="3" width="8" height="8"/>
+    <rect x="21" y="12" width="8" height="8"/>
+    <rect x="3" y="21" width="8" height="8"/>
+  </g>
+</svg>

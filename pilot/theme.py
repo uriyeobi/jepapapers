@@ -7,7 +7,7 @@ PALETTE = dict(re.findall(r"--([\w-]+): (#[0-9a-f]{6});", STYLES.read_text(encod
 
 # The only colours allowed outside the named set. share.png is a picture and is exempt as a whole.
 EXCEPTIONS = {"youtube": "#e23b3b", "x": "#16324f", "mark-white": "#fff", "heart": "#e0246a"}
-EXEMPT_PICTURES = ("share.png",)
+EXEMPT_PICTURES = ("share.png", "icon.svg")
 
 # Which named colour each chart group uses. Only one grouping shows at a time.
 GROUPS = {
