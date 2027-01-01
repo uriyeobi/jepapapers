@@ -56,7 +56,7 @@ def approve(names):
         if news.problems(i):
             print("cannot show", name, news.problems(i))
             continue
-        i["approved"] = news.digest(i)
+        news.mark_shown(i)
         ready.append(name)
     news.save(box)
     return ready

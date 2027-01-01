@@ -457,13 +457,23 @@ def show():
         print(f'{state:8s} {i["id"]:24s} {i["date"]} {i["source"]:12s} {i["line"] or i["title"]}{notes}')
 
 
+# Items approved before approval times were recorded count as shown at this moment.
+LAUNCH = "2026-12-31T00:00:00Z"
+
+
+def mark_shown(i):
+    """Approve an item. The first time it was shown is kept, and stays outside digest()."""
+    i["approved"] = digest(i)
+    i.setdefault("shown", datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+
+
 def approve(ids):
     box = load()
     by_id = {i["id"]: i for i in box["items"]}
     for name in ids:
         require(name in by_id, f"no item {name}")
         require(not problems(by_id[name]), f"{name}: {'; '.join(problems(by_id[name]))}")
-        by_id[name]["approved"] = digest(by_id[name])
+        mark_shown(by_id[name])
     save(box)
     print(len(ids), "approved")
 

@@ -150,7 +150,9 @@ input::placeholder { color: var(--muted); opacity: 1; }
 #count { color: var(--muted); font: var(--t3) var(--mono); margin-left: var(--s2); }
 #active { gap: var(--s4); color: var(--muted); overflow-wrap: anywhere; }
 #empty { text-align: center; padding: var(--s6) 0; }
-#since { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin-bottom: var(--s4); padding: var(--s3) var(--s4); background: var(--soft); border-left: 3px solid var(--select); border-radius: var(--r); font-size: var(--t2); }
+.since { margin-bottom: var(--s4); padding: var(--s2) var(--s4); background: var(--soft); border-left: 3px solid var(--select); border-radius: var(--r); font-size: var(--t2); }
+.since a:not(.btn) { font-weight: 600; }
+#only-new { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--s5); }
 #list { list-style: none; padding: 0; }
 .paper { border-top: 1px solid var(--line); padding: var(--s5) 0; scroll-margin-top: calc(var(--discovery-h, 80px) + 12px); overflow-wrap: anywhere; }
 .paper > h3 { font-size: var(--t5); margin: var(--s2) 0; }

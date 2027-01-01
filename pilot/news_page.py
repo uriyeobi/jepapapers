@@ -50,7 +50,8 @@ def row(i):
     talk = f' · <a href="{h(i["discussion"])}">Discussion ↗</a>' if i["discussion"] and i["discussion"] != i["url"] else ""
     shot = picture(i)
     image = f'<a class="shot" href="{h(i["url"])}" tabindex="-1" aria-hidden="true"><img src="{h(shot)}" alt="" loading="lazy"></a>' if shot else ""
-    return f"""<li class="story"><div class="story-text"><p class="who"><span class="mark mark-{kind(i)}">{MARKS[kind(i)]}</span><b>{h(i["source"])}</b> · <time datetime="{i["date"]}">{when(i["date"])}</time>{talk}</p>
+    shown = f' data-shown="{h(i["shown"])}"' if i.get("shown") else ""
+    return f"""<li class="story"{shown}><div class="story-text"><p class="who"><span class="mark mark-{kind(i)}">{MARKS[kind(i)]}</span><b>{h(i["source"])}</b> · <time datetime="{i["date"]}">{when(i["date"])}</time>{talk}</p>
 <p><a class="line" href="{h(i["url"])}">{h(i["line"])}</a></p></div>{image}</li>"""
 
 
@@ -64,10 +65,10 @@ def strip(items, today=None):
 <ul class="stories">{"".join(row(i) for i in recent)}</ul><p><a class="deeper btn main" href="news.html">All latest →</a></p></div></section>"""
 
 
-def page(items):
+def page(items, visit=""):
     rows = "".join(row(i) for i in items)
     return shell("Latest", f"""<article id="news"><h1>Latest</h1>
 <p class="lede">What people are saying about JEPA, newest first. Being listed here doesn’t mean a claim is true. New papers are on the <a href="papers.html">Papers</a> page.</p>
-{f'<ul class="stories">{rows}</ul><p class="fine" id="masked">Anything older than 30 days gets masked.</p>' if items else '<p id="no-news">Nothing from the last 30 days yet.</p>'}</article>""", page="news",
+{f'<p id="only-new" class="since" hidden></p><ul class="stories">{rows}</ul>{visit}<p class="fine" id="masked">Anything older than 30 days gets masked.</p>' if items else '<p id="no-news">Nothing from the last 30 days yet.</p>' + visit}</article>""", page="news",
                  description="The latest posts, articles and videos about JEPA", head='<link rel="stylesheet" href="assets/front.css">',
                  theme="front")

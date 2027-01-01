@@ -5,6 +5,7 @@ from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest import mock
 from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
@@ -15,6 +16,7 @@ import daily_papers
 import front_page
 import labels
 import latest_issue
+import layout
 import news
 import news_page
 import theme
@@ -122,6 +124,17 @@ class SiteTests(unittest.TestCase):
         for p in self.papers:
             self.assertIn(f'class="tag use" style="--c:{self.data["colors"]["use"][p["g"]["use"]]}"', p["tags"])
         self.assertIn("button.style.setProperty('--c', colors[group][value])", (ROOT / "assets" / "app.js").read_text(encoding="utf-8"))
+
+    def test_every_page_knows_the_newest_time(self):
+        stamp = lambda s: s if len(s) > 10 else s + "T00:00:00Z"
+        seen = [json.loads(p.select_one("script[data-visit]")["data-visit"]) for p in (self.front, self.news, self.papers_page)]
+        self.assertTrue(all(s == seen[0] for s in seen))
+        self.assertEqual(seen[0]["papers"], Counter(stamp(p["added"]) for p in self.papers))
+        self.assertEqual(seen[0]["news"], Counter(s["data-shown"] for s in self.news.select(".story")))
+        self.assertEqual(seen[0]["newest"], max([*seen[0]["papers"], *seen[0]["news"]]))
+        self.assertNotIn("sinceLastVisit", (ROOT / "assets" / "app.js").read_text(encoding="utf-8"))
+        self.assertNotIn("captured", self.data)
+        self.assertNotIn("jepa_last_visit", (ROOT / "assets" / "app.js").read_text(encoding="utf-8"))
 
     def test_tags_are_boxed_and_in_order(self):
         rank = {name: i for i, name in enumerate(modality_label_order(self.papers))}
@@ -428,8 +441,9 @@ class SiteTests(unittest.TestCase):
             self.assertNotIn(q["why"], item.text)
             self.assertIn(f"{len(q['evidence'])} papers", item.text)
         since = self.papers_page.select_one("#papers > #since")
+        self.assertTrue(since.find_next_sibling().has_attr("data-visit"))
         self.assertTrue(since.has_attr("hidden"))
-        self.assertEqual(since.find_next_sibling()["id"], "list")
+        self.assertEqual(since.find_next_sibling().find_next_sibling()["id"], "list")
 
     def test_paper_cards_link_questions_but_not_citations(self):
         notes = {p["id"]: BeautifulSoup(p["note"], "html.parser") for p in self.papers}
@@ -627,6 +641,36 @@ class LabelTests(unittest.TestCase):
         for change in ({"statement": "Submitted to IEEE ICRA 2027"}, {"statement": "Under review at ICLR 2027"}, {"statement": ""},
                        {"statement": "Zenodo (2026)"}, {"label": "SSRN"}, {"kind": "Repository"}):
             self.assertFalse(labels.venue_ok({**good, **change}), change)
+
+
+class VisitTests(unittest.TestCase):
+    def setUp(self):
+        self.item = dict(news.item("https://a.com/1", date.today().isoformat(), "A JEPA story"), line="A says B.")
+        self.box = {"items": [self.item]}
+        for patch in (mock.patch.object(news, "load", lambda: self.box), mock.patch.object(news, "save", lambda box: None), mock.patch("builtins.print")):
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def test_approval_records_the_first_time_shown(self):
+        for approve in (news.approve, latest_issue.approve):
+            self.item.update(approved=False)
+            self.item.pop("shown", None)
+            before = news.digest(self.item)
+            approve([self.item["id"]])
+            self.assertRegex(self.item["shown"], r"^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
+            self.assertEqual(news.digest(self.item), before)
+            self.item.update(shown="2026-12-31T01:00:00Z", line="A says C.")
+            approve([self.item["id"]])
+            self.assertEqual(self.item["shown"], "2026-12-31T01:00:00Z")
+            self.assertEqual(self.item["approved"], news.digest(self.item))
+
+    def test_pages_carry_the_newest_times(self):
+        script = BeautifulSoup(layout.visit_script(["2027-01-02T00:00:00Z"], ["2026-12-24", "2027-01-03T05:00:00Z"]), "html.parser").script
+        got = json.loads(script["data-visit"])
+        self.assertEqual(got["newest"], "2027-01-03T05:00:00Z")
+        self.assertEqual(got["papers"], {"2026-12-24T00:00:00Z": 1, "2027-01-03T05:00:00Z": 1})
+        page = news_page.page([{**self.item, "shown": "2027-01-02T00:00:00Z"}])
+        self.assertIn('data-shown="2027-01-02T00:00:00Z"', page)
 
 
 if __name__ == "__main__":

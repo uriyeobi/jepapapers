@@ -20,13 +20,13 @@ from evidence import ROOT, approved, approved_cards, approved_guide, read
 from labels import catalogue
 from layout import lost_page, moved_page
 from methods_page import methods_page
-from news import latest, load_views
+from news import LAUNCH, latest, load_views
 from papers_page import NO_DATA, OTHER, PAGE, paper_page, papers_page, payload
 from plain_text import detex
 from questions import approved_questions
 
 OUTPUT = ROOT / "preview"
-ASSETS = ("app.js", "front.css", "front.js", "styles.css", "share.png", "icon.svg")
+ASSETS = ("app.js", "visit.js", "front.css", "front.js", "styles.css", "share.png", "icon.svg")
 
 
 def connect(papers, questions):
@@ -166,6 +166,8 @@ def build(output=OUTPUT):
     first_capture = {p["id"] for p in data["papers"]}
     questions = approved_questions()
     news, views = latest(), load_views()
+    news = [{"shown": LAUNCH, **i} for i in news]
+    data["visit"] = layout.visit_script([i["shown"] for i in news], [p["added"] for p in papers])
     deck = guesses.check()
     connect(papers, questions)
     papers_by_id = {p["id"]: p for p in papers}
@@ -180,10 +182,10 @@ def build(output=OUTPUT):
         for shot in filter(None, map(news_page.picture, news)):
             shutil.copyfile(ROOT / shot, stage / shot)
         for name, html in (
-            ("index", front_page.page(claim, questions, papers_by_id, news, deck, views)),
+            ("index", front_page.page(claim, questions, papers_by_id, news, deck, views, data["visit"])),
             ("playground", moved_page()),
             ("404", lost_page()),
-            ("news", news_page.page(news)),
+            ("news", news_page.page(news, data["visit"])),
             ("papers", papers_page(papers, data, questions)),
             ("methods", methods_page(papers, data)),
         ):

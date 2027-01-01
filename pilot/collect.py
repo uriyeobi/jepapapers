@@ -21,7 +21,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
-from datetime import date
+from datetime import date, datetime, timezone
 
 import catalogue
 from evidence import ROOT, require, squash
@@ -307,6 +307,7 @@ def add():
     rows, undated = [], 0
     before = {p["id"]: p.get("added", LAUNCH) for p in load(ADDED)["papers"]} if ADDED.exists() else {}
     captured = max(c["date"] for c in load(FOUND)["captures"].values())
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")       # later than anything a visitor has seen
     for pid, seen in screened.items():
         p = found[pid]
         if seen["decision"] != "include" or pid in SAME_WORK:
@@ -318,7 +319,7 @@ def add():
         day = day if len(day) == 10 else day[:4] + "-01-01"       # as the indexes themselves do when only a year is known
         rows.append({**{k: p[k] for k in ("id", "title", "authors", "abstract", "arxiv", "doi", "venue", "url", "pdf", "found_in")},
                      "date": day, "version": raw.get(pid, {}).get("version"), "where": where(p)})
-        joined = before.get(pid, captured)
+        joined = before.get(pid, now)
         if joined != LAUNCH:               # papers from launch carry no date of their own
             rows[-1]["added"] = joined
     save(ADDED, {"captured": captured, "papers": rows})

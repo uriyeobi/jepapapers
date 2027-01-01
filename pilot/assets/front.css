@@ -3,6 +3,8 @@
 .front main.wrap:has(> #front) { width: 100%; }
 #claim { min-height: calc(100svh - 73px); display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; padding: var(--s3) 0 var(--s4); }
 #claim .wide { text-align: center; }
+#claim .since { width: fit-content; max-width: 100%; margin: 0 auto var(--s3); padding: var(--s1) var(--s4); }
+.returning #claim-title { font-size: clamp(90px, min(15.4vw, 18svh), 232px); margin-top: var(--s2); }
 .posts { display: flex; flex-direction: column; align-items: center; gap: var(--s3); text-align: left; }
 .post { width: 550px; max-width: 100%; padding: var(--s4) var(--s5) var(--s3); border: 1px solid var(--line); border-radius: 14px; background: var(--paper); box-shadow: 0 1px 2px color-mix(in srgb, var(--ink) 12%, transparent); }
 .by { display: flex; align-items: center; gap: var(--s3); line-height: 1.3; }
@@ -105,6 +107,7 @@ html:not(.ready) :is(.debate, .picked + .picked) { border-top: 1px solid var(--l
 .story p { font-size: var(--t3); line-height: 1.45; }
 .story .who { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-bottom: var(--s1); color: var(--muted); font-size: var(--t1); }
 .story .who b { color: var(--ink); font-weight: 600; }
+.story .tag.new { margin-right: var(--s1); vertical-align: 1px; }
 .story .line { color: var(--ink); text-decoration: none; font-weight: 500; }
 .story .line:hover { color: var(--action); text-decoration: underline; }
 #masked { margin-top: var(--s5); padding-top: var(--s4); border-top: 1px solid var(--line); }
@@ -130,6 +133,11 @@ html:not(.ready) :is(.debate, .picked + .picked) { border-top: 1px solid var(--l
   .post { padding: var(--s3) var(--s4) var(--s1); } .post blockquote { font-size: 18px; margin: var(--s2) 0; }
   .post .acts { margin-top: var(--s2); padding-top: 0; }
   #claim-title { font-size: 25vw; line-height: .88; }
+  .returning #claim { padding-top: var(--s2); }
+  .returning #claim .since { font-size: var(--t1); padding: var(--s1) var(--s2); margin-bottom: var(--s2); }
+  .returning .posts { gap: var(--s2); }
+  .returning .post blockquote { font-size: 17px; line-height: 1.35; margin: var(--s1) 0; }
+  .returning #claim-title { font-size: 22vw; }
   .picked h3 { font-size: var(--t5); }
   .sides { grid-auto-flow: row; gap: var(--s4); margin-top: var(--s5); }
   .side-of p { margin-bottom: var(--s2); padding-top: var(--s2); }

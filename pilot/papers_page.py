@@ -4,7 +4,7 @@ from datetime import date, timedelta
 from html import escape as h
 
 import theme
-from layout import SITE, shell, when
+from layout import SINCE, SITE, shell, when
 
 # Chart and tag colours for the reader-facing groups. Multi-form papers count in each form.
 COLORS = {group: theme.colours(group) for group in ("use", "modality", "published")}
@@ -142,7 +142,7 @@ def payload(papers, guide, data):
                      "abstract": p["abstract"], "tags": tags(p, modality_rank, data.get("today")),
                      "added": p.get("added", ""), **({"recent": True} if p.get("recent") else {}),
                      "note": note, "links": links(p), "card": bool(p.get("question"))})
-    return {"captured": data["captured"][:10], "week": week_start(data), "colors": COLORS, "diamond": NO_DATA, "papers": rows}
+    return {"week": week_start(data), "colors": COLORS, "diamond": NO_DATA, "papers": rows}
 
 
 def week_start(data):
@@ -240,7 +240,7 @@ def papers_page(every, data, questions=()):
 <div class="section-head"><h2 id="catalogue">Papers <span id="count" aria-live="polite">{len(papers)}</span></h2>
 <div id="active" hidden><span></span><button type="button" class="btn" id="clear">Clear filters ×</button></div></div>
 <p id="empty" hidden role="status">No matching papers. Try a different term or clear the filters.</p>
-<div id="since" hidden></div>
+{SINCE + data.get("visit", "")}
 <ul id="list"></ul><button type="button" id="more" class="btn main enhanced" hidden>Show more papers</button>
 <noscript><ul class="plain">{plain}</ul></noscript></section>
 {home_questions(questions)}""", page="papers",

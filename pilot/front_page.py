@@ -13,7 +13,7 @@ from evidence import ROOT, read
 import guesses
 import news_page
 import theme
-from layout import ISSUES, shell, when
+from layout import ISSUES, SINCE, shell, when
 from plain_text import clean_quote
 
 CLAIM = ROOT / "claim.json"
@@ -179,7 +179,7 @@ def guess_game(deck, papers_by_id):
 </div></section>"""
 
 
-def body(claim, questions, papers_by_id, clean, issues, terms, news=(), deck=(), views=None):
+def body(claim, questions, papers_by_id, clean, issues, terms, news=(), deck=(), views=None, visit=""):
     by_id = {q["id"]: q for q in questions}
     shown = [(p, by_id[p["id"]]) for p in claim["problems"] if p["id"] in by_id]
     more = [q for q in questions if q["id"] not in {p["id"] for p in claim["problems"]}]
@@ -197,7 +197,7 @@ def body(claim, questions, papers_by_id, clean, issues, terms, news=(), deck=(),
 <details class="more" id="terms"><summary>Words used here</summary><dl class="facts">{glossary}</dl></details></div></section>""" if debates else ""
     return f"""<div id="front">
 <section id="claim" aria-labelledby="claim-title"><div class="wide">
-<div class="posts">{post("post", claim["post"], claim["post"]["lines"], views)}
+{SINCE + visit if visit else ""}<div class="posts">{post("post", claim["post"], claim["post"]["lines"], views)}
 {post("reply", claim["reply"], [claim["reply"]["text"]], views)}</div>
 <h1 id="claim-title">{h(claim['headline']).replace(' ', '<br class="narrow"> ')}</h1>
 </div></section>
@@ -212,12 +212,12 @@ def body(claim, questions, papers_by_id, clean, issues, terms, news=(), deck=(),
 {debates}"""
 
 
-def page(claim, questions, papers_by_id, news=(), deck=None, views=None):
+def page(claim, questions, papers_by_id, news=(), deck=None, views=None, visit=""):
     # Paper links from older homepages still arrive here, so they are sent on to the catalogue.
     redirect = """<script>
 if (new URLSearchParams(location.search).has("paper")) location.replace("papers.html" + location.search + location.hash);
 </script>"""
     deck = guesses.cards() if deck is None else deck
-    return shell(claim["headline"], body(claim, questions, papers_by_id, clean_quote, ISSUES, TERMS, news, deck, views), page="index",
+    return shell(claim["headline"], body(claim, questions, papers_by_id, clean_quote, ISSUES, TERMS, news, deck, views, visit), page="index",
                  description="Someone says he has completely solved JEPA. Solved what?", theme="front",
                  head=redirect + '<link rel="stylesheet" href="assets/front.css">', scripts='<script src="assets/front.js"></script>')

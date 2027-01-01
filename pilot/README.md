@@ -212,3 +212,9 @@ Added papers show under Others and Other until they are labelled. To label them,
 as `a-N.jsonl` and `b-N.jsonl` (`{"id": ..., "use": ...}`), then run `python3 -B pilot/collect.py settle-uses`.
 Data types go in `catalogue/added_modalities.json`. If a later by-hand search puts the same paper in `added.json`,
 that record is used and the date it was added is kept.
+
+## New since the last visit
+
+Approving a Latest item records `shown`, the UTC time it first went live. Papers use their `added` time.
+`assets/visit.js` compares those times with one record in the visitor's browser (`jepa_visit`); nothing is sent anywhere.
+A new visit starts after 30 minutes without activity. `papers.html?added=2026-12-23` lists papers added after launch from that day on.

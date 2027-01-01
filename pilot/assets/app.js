@@ -8,7 +8,7 @@
   const all = selector => [...document.querySelectorAll(selector)];
   const list = $('#list');
   if (!list || !window.JEPA) return;
-  const {papers, colors, captured, diamond, week} = window.JEPA;
+  const {papers, colors, diamond, week} = window.JEPA;
   const BATCH = 25;
   const byId = new Map(papers.map(p => [p.id, p]));
   const facets = all('.facet');
@@ -61,7 +61,15 @@
   let motion = null;
   let hovered = null;
   let counts = [];
-  const isNew = p => Boolean(p.recent && week && p.added.slice(0, 10) >= week);
+  const stamp = p => p.added.length === 10 ? `${p.added}T00:00:00Z` : p.added;
+  const unseen = p => Boolean(window.JEPA_VISIT?.isNew(p.added));
+  const thisWeek = p => Boolean(p.recent && week && p.added.slice(0, 10) >= week);
+  // The one outline marks this week's papers, or everything since the last visit when that reaches further back.
+  const away = papers.some(p => unseen(p) && !thisWeek(p));
+  const isNew = away ? unseen : thisWeek;
+  const outline = away ? window.JEPA_VISIT.from : week;
+  const STAMP = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}Z)?$/;
+  const realDay = s => STAMP.test(s) && !isNaN(Date.parse(s)) && new Date(s.slice(0, 10)).toISOString().startsWith(s.slice(0, 10));
   const anyNew = papers.some(isNew);
 
   const grouping = () => colors[params.get('group')] ? params.get('group') : 'use';
@@ -349,6 +357,14 @@
 <p class="teaser"></p><div id="note-${p.id}" class="note" hidden></div>
 <div class="links"><time datetime="${p.date}"></time>${p.links}<button type="button" class="close btn" hidden>Close ↑</button></div>`;
     li.querySelector('.open').textContent = p.title;
+    if (unseen(p)) {
+      const tags = li.querySelector('.tags');
+      const late = Date.parse(stamp(p)) - Date.parse(p.date) > 30 * 864e5;
+      const text = late ? `Added ${dayName(p.added.slice(0, 10)).replace(/ \d{4}$/, '')}` : 'New';
+      tags.querySelector('.tag.added')?.remove();
+      tags.prepend(Object.assign(document.createElement('span'), {id: `new-${p.id}`, className: late ? 'tag added' : 'tag new', textContent: text}));
+      li.querySelector('.open').setAttribute('aria-describedby', `new-${p.id}`);
+    }
     li.querySelector('.teaser').textContent = p.question || p.abstract;
     li.querySelector('.teaser').classList.toggle('raw', !p.card);
     li.querySelector('time').textContent = dayName(p.date);
@@ -434,10 +450,10 @@
       button.type = 'button';
       button.className = 'btn outlined';
       button.id = 'added-week';
-      button.setAttribute('aria-pressed', params.get('added') === week);
+      button.setAttribute('aria-pressed', params.get('added') === outline);
       const n = document.createElement('span');
       n.textContent = matches.filter(isNew).length;
-      button.append('Added in the last 7 days ', n);
+      button.append(away ? 'Added since your last visit ' : 'Added in the last 7 days ', n);
       $('#legend').append(button);
     }
     if (focused) $(`#legend [data-pick="${focused}"]`)?.focus({preventScroll: true});
@@ -482,8 +498,9 @@
     }
     const added = params.get('added');
     if (added) {
-      labels.push(`Added since ${dayName(added)}`);
-      tests.push(p => p.recent && p.added.slice(0, 10) >= added);
+      labels.push(`Added since ${dayName(added.slice(0, 10))}`);
+      // A day includes that day and counts papers that joined after launch. An exact time, used by "Since your last visit", means after it.
+      tests.push(added.length === 10 ? p => p.recent && p.added.slice(0, 10) >= added : p => stamp(p) > added);
     }
     const terms = query.split(' ');
     const base = pool.filter(p => terms.every(t => p.key.includes(t)) && tests.every(test => test(p)));
@@ -537,7 +554,7 @@
     for (const key of ['idea', 'family', 'role', 'source']) params.delete(key);
     if (params.get('group') && !(params.get('group') in colors)) params.delete('group');
     if (params.has('since') && !(ISO_DAY.test(params.get('since')) && Date.parse(params.get('since')))) params.delete('since');
-    if (params.has('added') && !(ISO_DAY.test(params.get('added')) && Date.parse(params.get('added')))) params.delete('added');
+    if (params.has('added') && !realDay(params.get('added'))) params.delete('added');
     search.value = params.get('q') || '';
     // Links shared under old modality names still work.
     const legacy = {language: ['text'], unspecified: ['theory / no data'], 'not stated': ['theory / no data'], 'not labeled yet': ['other'],
@@ -635,7 +652,7 @@
   });
   $('#legend').addEventListener('click', e => {
     if (e.target.closest('#added-week')) {
-      toggle('added', week);
+      toggle('added', outline);
       $('#added-week').focus({preventScroll: true});
       return;
     }
@@ -700,41 +717,6 @@
     update({keep: true});
     focusRow(p);
   });
-  // New since your last visit. The notice stays across reloads until it is used or dismissed.
-  // Storage can be blocked, in which case nothing is shown.
-  function sinceLastVisit() {
-    let previous = null;
-    const seen = () => {
-      try { localStorage.setItem('jepa_last_visit', captured); } catch { /* The page works the same without it. */ }
-    };
-    try { previous = localStorage.getItem('jepa_last_visit'); } catch { /* As above. */ }
-    const valid = ISO_DAY.test(previous || '') && Date.parse(previous);
-    const n = valid ? papers.filter(p => p.date > previous).length : 0;
-    if (!n) return seen();
-    const box = $('#since');
-    const text = document.createElement('span');
-    text.textContent = `${n} new ${n === 1 ? 'paper' : 'papers'} since your last visit (data to ${dayName(previous)})`;
-    const button = (label, act) => {
-      const item = document.createElement('button');
-      item.type = 'button';
-      item.className = 'btn';
-      item.textContent = label;
-      item.onclick = () => {
-        act();
-        seen();
-        box.hidden = true;
-        $('#papers').focus({preventScroll: true});
-      };
-      return item;
-    };
-    box.replaceChildren(text, button(n === 1 ? 'Show it' : 'Show them', () => {
-      reset();
-      params.delete('paper');
-      params.set('since', previous);
-      update();
-    }), button('Dismiss', () => {}));
-    box.hidden = false;
-  }
   // A source link leaves the page, so keep the place for Back.
   addEventListener('pagehide', remember);
   addEventListener('popstate', () => { restore(); move(); });
@@ -744,14 +726,14 @@
   document.fonts?.ready.then(() => { if (!motion) paint(); });
 
   document.documentElement.classList.add('ready');
-    sinceLastVisit();
-  buildMonths();
+    buildMonths();
   measure();
   const fresh = !location.search && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward';
   if (fresh) history.replaceState(null, '');
   restore();
+  if (location.hash === '#papers' && performance.getEntriesByType('navigation')[0]?.type === 'navigate') $('#papers').scrollIntoView();
   if (fresh) play();
   else settleDots();
   // A small hook for checking the chart against the list and table.
-  window.JEPA.state = () => ({matches: matches.map(p => p.id), eligible: eligible.length, counts: counts.map(c => c.n), dots: dots.map(d => ({id: d.p.id, x: d.tx, y: d.ty})), moving: Boolean(motion), captured});
+  window.JEPA.state = () => ({matches: matches.map(p => p.id), eligible: eligible.length, counts: counts.map(c => c.n), dots: dots.map(d => ({id: d.p.id, x: d.tx, y: d.ty})), moving: Boolean(motion)});
 })();

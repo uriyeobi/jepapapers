@@ -1,4 +1,6 @@
 """What every page shares: the header, the footer and a few words about the site."""
+import json
+from collections import Counter
 from datetime import date
 from html import escape as h
 
@@ -12,6 +14,17 @@ ISSUES = "https://github.com/uriyeobi/jepaandbeyond/issues/new"
 ADDRESS = "https://uriyeobi.github.io/jepaandbeyond/"
 CREDIT = "Read and labelled by AI"
 TAGLINE = "What JEPA papers found, and where they disagree."
+
+
+def visit_script(news, papers):
+    """When the items on the site went live, counted per moment. assets/visit.js compares them in the browser."""
+    stamp = lambda s: s if len(s) > 10 else s + "T00:00:00Z"
+    a, b = Counter(map(stamp, news)), Counter(map(stamp, papers))
+    data = {"newest": max([*a, *b], default="2000-01-01T00:00:00Z"), "news": a, "papers": b}
+    return f'<script src="assets/visit.js" data-visit="{h(json.dumps(data, separators=(",", ":")))}"></script>'
+
+
+SINCE = '<p id="since" class="since" hidden></p>'
 
 
 def when(iso):
