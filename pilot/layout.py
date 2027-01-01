@@ -11,7 +11,7 @@ NAV_PAGES = (
 )
 SITE = "JEPA and Beyond"
 ISSUES = "https://github.com/uriyeobi/jepaandbeyond/issues/new"
-ADDRESS = "https://uriyeobi.github.io/jepaandbeyond/"
+ADDRESS = "https://jepaandbeyond.com/"
 CREDIT = "Read and labelled by AI"
 TAGLINE = "What JEPA papers found, and where they disagree."
 
