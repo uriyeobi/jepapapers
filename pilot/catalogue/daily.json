@@ -1,5 +1,5 @@
 {
- "searched": "2027-01-01T03:28:37Z",
+ "searched": "2027-01-01T19:13:25Z",
  "papers": [
   {
    "id": "2612.47654",
@@ -355,6 +355,71 @@
    "journal": "",
    "doi": "",
    "found": "2027-01-01T03:28:37Z",
+   "state": "waiting"
+  },
+  {
+   "id": "2612.51122",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+   "authors": [
+    "Ciem Cornelissen",
+    "Sam Leroux",
+    "Pieter Simoens"
+   ],
+   "abstract": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+   "category": "cs.CV",
+   "comment": "25 pages, 8 figures",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T19:13:25Z",
+   "state": "waiting"
+  },
+  {
+   "id": "2612.50803",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "NYU-FrodoBots-27K: A Large-Scale Dataset and Benchmark for Critical Events in Sidewalk Navigation",
+   "authors": [
+    "Jiahao Ren",
+    "Yifei Ma",
+    "Aman Sunesh",
+    "Ashish Reddy Tummuri",
+    "Kamalam Sai Sivakumar",
+    "Xinhao Liu",
+    "Ruixuan Zhang",
+    "Chen Feng",
+    "Yongqing Liang"
+   ],
+   "abstract": "Reliable navigation for sidewalk robots requires understanding rare events that can interrupt operation in spaces shared with pedestrians. Large-scale fleets record abundant navigation experience, yet routine driving dominates their logs, leaving rare critical interactions difficult to study systematically. We present NYU-FrodoBots-27K, a structured multimodal corpus of over 27,000 hours of real-world robot navigation. Human-validated critical-event annotations connect visual observations with robot commands and physical states, and provide fine-grained labels of interaction context. Cross-date multi-traverse correspondences enable comparisons of critical interactions with other visits to the same physical locations. Our video-based benchmark evaluates whether existing models can anticipate critical events from pre-event observations, and complementary temporal diagnostics examine the timing of their warnings. For flips, the five-model comparison reveals limited anticipation and unreliable warning timing, with premature alarms and delayed responses. A lightweight probe trained on NYU-FrodoBots-27K using frozen V-JEPA 2 features achieves an AUROC of 0.73 on held-out robots one second before flip onset, and same-location comparisons suggest that this signal is not explained by place identity alone. These findings motivate assessing event anticipation and warning timing alongside routine navigation performance. Our project homepage is available at: https://ai4ce.github.io/NYU-FrodoBots-27K",
+   "category": "cs.RO",
+   "comment": "",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T19:13:25Z",
+   "state": "waiting"
+  },
+  {
+   "id": "2612.50326",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "OROS-3D: Adapting a Forest Foundation Model to Sparse Airborne LiDAR on Steep Terrain",
+   "authors": [
+    "Sansar Raj Meena",
+    "Ankit Singh",
+    "Athif Sayyaf",
+    "Saurabh Singh",
+    "Xiaochuan Tang"
+   ],
+   "abstract": "Laser scans from aircraft can show the ground beneath a forest, but only if the points that hit the ground are separated from those that hit the vegetation. This is hardest on steep slopes in sparse scans, where only a few points per square metre are recorded. Terrain models of such slopes are needed to study landslides and debris flows. We ask whether a deep-learning model that was pretrained on forest scans, ForPT, can be prepared for this task by further training on airborne scans without manual labels. We trained it on 3,203 km^2 of open data from Switzerland, Slovenia and France in two ways: with its original method, and with a new method, OROS-3D. In OROS-3D, the network sees a thinned scan and learns to give the same output as an unchanged copy that sees the dense scan. Each model then learned to separate ground from vegetation from the same small set of labelled scans. We tested the models on scans thinned to 4 points per square metre and measured the height error (RMSE) of the terrain models on slopes of 30 degrees or more. Both ways of further training clearly reduced the error, and the original method already gave most of the gain. At 21 randomly drawn sites in the French Alps and Corsica, the mean error fell from 85.5 cm for ForPT to 66.1 cm with the original method and 61.5 cm with OROS-3D. At 12 other sites from surveys of six countries, both methods also reduced the error, but OROS-3D was not shown to be better than the original method. We also tested 3D-JEPA (joint-embedding prediction), a training objective in which the network predicts the internal features of the unchanged copy. It gave no clear benefit over the simpler objective of ForPT. For sparse scans of steep forest, further training on airborne data thus matters more than the choice of the training method.",
+   "category": "cs.CV",
+   "comment": "32 pages, 8 figures, 11 tables",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T19:13:25Z",
    "state": "waiting"
   }
  ]
