@@ -65,19 +65,32 @@ def short_count(n):
     return str(n)
 
 
+REPLY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.2H9.2L4 19.5z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>'
+REPOST = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h9.5l-2-2M17 17H7.5l2 2M16.5 7v4.5M7.5 17v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+SAVE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10v15l-5-3.2-5 3.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>'
+
+
 def post(name, p, lines, counts=None):
-    """One post in our own frame, laid out like X's. Nothing is loaded from X, and the count comes from views.json."""
+    """One post in our own frame, laid out like X's. Nothing is loaded from X, and the counts come from views.json."""
     got = (counts or {}).get(p["id"], {})
     d = date.fromisoformat(p["date"])
     read = f' title="Counted {when(got["read"])}"' if got else ""
     views = f' · <span class="views"{read}><b>{short_count(got["views"])}</b> Views</span>' if got else ""
-    likes = f'<span class="likes">{HEART}<span class="sr">Likes: </span>{short_count(got["likes"])}</span>' if got.get("likes") else ""
     initials = "".join(word[0] for word in p["author"].split())
+    face = ROOT / "pictures" / f'avatar-{p["id"]}.jpg'
+    mark = (f'<img class="face" src="pictures/avatar-{h(p["id"])}.jpg" width="46" height="46" alt="">'
+            if face.exists() else f'<span class="face" aria-hidden="true">{h(initials)}</span>')
+    def count(icon, label, key):
+        if key not in got:
+            return ""
+        return f'<span class="act">{icon}<span class="sr">{label}: </span>{short_count(got[key])}</span>'
+    acts = "".join((count(REPLY, "Replies", "replies"), count(REPOST, "Reposts", "reposts"),
+                    count(HEART, "Likes", "likes"), count(SAVE, "Bookmarks", "bookmarks")))
     return f"""<article class="post" id="{name}" aria-label="Post by {h(p['author'])} on X">
-<div class="by"><span class="face" aria-hidden="true">{h(initials)}</span><p><b>{h(p['author'])}</b><span>@{h(p['url'].split('/')[3])}</span></p>{X_MARK}</div>
+<div class="by">{mark}<p><b>{h(p['author'])}</b><span>@{h(p['url'].split('/')[3])}</span></p>{X_MARK}</div>
 <blockquote cite="{h(p['url'])}"><p>{"<br>".join(map(h, lines))}</p></blockquote>
 <p class="sent"><time datetime="{p['date']}">{d:%b} {d.day}, {d.year}</time>{views}</p>
-<p class="acts">{likes}<a href="{h(p['url'])}">Read on X ↗</a></p></article>"""
+<p class="acts">{acts}<a href="{h(p['url'])}">Read on X ↗</a></p></article>"""
 
 
 def source_link(pid, item, papers_by_id):
@@ -147,7 +160,6 @@ def guess_game(deck, papers_by_id):
     links = "".join(f'<a href="index.html?card={h(c["id"])}">{h(c["id"])}</a>' for c in deck)
     return f"""<section id="guess" class="enhanced" tabindex="-1" aria-labelledby="guess-title"><div class="wide">
 <h2 id="guess-title">Guess, then see the paper</h2>
-<p class="fine">One real experiment. Guess the result.</p>
 <article id="guess-card" hidden>
 <p class="fine" id="guess-problem"></p>
 <p id="guess-setup"><span id="guess-setup-text"></span> <b id="guess-ask"></b></p>

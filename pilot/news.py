@@ -8,7 +8,7 @@
   python3 -B pilot/news.py approve ID...         owner only: approve items exactly as they read now
   python3 -B pilot/news.py skip ID...            never offer these items again
 
-Latest holds the last 30 days, 30 items at most, and one item per source except X and YouTube.
+Latest holds every approved item from the last 30 days, and one item per source except X and YouTube.
 Papers, Medium, videos that are not in English and general introductions to JEPA are left out.
 YouTube videos and X posts need at least 1,000 views. An approval is tied to the wording.
 Editing an approved item takes it off the page until it is approved again.
@@ -39,7 +39,7 @@ MEDIUM = "Medium"      # Medium posts fill the inbox with explainers, so Latest 
 OTHER = re.compile(r"[\u0400-\u04FF\u0600-\u06FF\u0900-\u097F\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF]")
 WORD = re.compile(r"\bJEPA\b|joint[- ]embedding predictive", re.I)
 LIMIT = 25             # words in a line
-WINDOW, CAP = 30, 30   # days, items
+WINDOW = 30            # days; the page shows every approved item in that window
 VIEWS_FLOOR = 1000     # YouTube videos and X posts below this stay out
 VIEWS_IN_NOTE = re.compile(r"([\d,]+)\s+views", re.I)
 MANY = ("X", "YouTube")        # sites where each post stands alone; every other source gets one item
@@ -116,7 +116,7 @@ def recent(items, today=None):
 
 
 def latest(box=None, today=None):
-    """What Latest shows: approved items from the window, newest first, the newest per source, up to the cap."""
+    """What Latest shows: every approved item from the last 30 days, newest first, the newest per source."""
     out, used = [], set()
     for i in sorted(recent(approved_news(box), today), key=lambda i: (i["date"], i["id"]), reverse=True):
         if i["source"] not in MANY:
@@ -124,7 +124,7 @@ def latest(box=None, today=None):
                 continue
             used.add(publisher(i))
         out.append(i)
-    return out[:CAP]
+    return out
 
 
 def views_of(note):
@@ -243,8 +243,12 @@ def google_news(since):
             day = parsedate_to_datetime(entry.findtext("pubDate")).date().isoformat()
             link = (entry.findtext("link") or "").strip()
             paper = ((entry.find("source").text if entry.find("source") is not None else "") or "Google News").strip()
-            if day < since or not link.startswith("https://"):
-                continue       # Google already searched for JEPA; the title often omits the word
+            if day < since or not link.startswith("https://") or OTHER.search(title):
+                continue
+            if not re.search(r"JEPA|LeCun|world model|joint[- ]embedding", title, re.I):
+                continue
+            if re.search(r"\b(price today|market cap|stock|ticker|analyst insights)\b", title, re.I):
+                continue
             found = item(link, day, title, summary)
             found["source"] = paper
             if found["id"] not in seen:
@@ -265,22 +269,56 @@ def podcasts(since):
         about = episode.get("description") or episode.get("shortDescription") or ""
         day = (episode.get("releaseDate") or "")[:10]
         link = episode.get("trackViewUrl") or ""
-        if day >= since and link.startswith("https://") and WORD.search(f"{title} {about}"):
+        if day >= since and link.startswith("https://") and not OTHER.search(title) and WORD.search(f"{title} {about}"):
             yield item(link, day, title, f'{episode.get("collectionName") or "Podcast"}. {about}')
+
+
+def walk(node):
+    queue = [node]
+    while queue:
+        item_ = queue.pop(0)
+        yield item_
+        if isinstance(item_, dict):
+            queue.extend(item_.values())
+        elif isinstance(item_, list):
+            queue.extend(item_)
 
 
 def videos(results):
     """Every video on a YouTube results page."""
     found = re.search(r"var ytInitialData = (\{.*?\});</script>", results, re.S)
     require(found, "YouTube changed its results page")
-    queue, out = [json.loads(found[1])], []
-    while queue:
-        node = queue.pop(0)
-        if isinstance(node, dict) and "videoRenderer" in node:
-            out.append(node["videoRenderer"])
-        elif isinstance(node, (dict, list)):
-            queue += node.values() if isinstance(node, dict) else node
-    return out
+    return [node["videoRenderer"] for node in walk(json.loads(found.group(1))) if isinstance(node, dict) and "videoRenderer" in node]
+
+
+def continuation(node):
+    for item_ in walk(node):
+        if isinstance(item_, dict) and isinstance(item_.get("continuationCommand"), dict) and item_["continuationCommand"].get("token"):
+            return item_["continuationCommand"]["token"]
+    return ""
+
+
+def youtube_search(words, since, pages=3):
+    """First results pages for one query, dated from the rolling start, not the calendar month."""
+    html = page_text("https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": f"{words} after:{since}"}))
+    found = re.search(r"var ytInitialData = (\{.*?\});</script>", html, re.S)
+    require(found, "YouTube changed its results page")
+    data = json.loads(found.group(1))
+    yield from (node["videoRenderer"] for node in walk(data) if isinstance(node, dict) and "videoRenderer" in node)
+    token = continuation(data)
+    key = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', html)
+    version = re.search(r'"INNERTUBE_CLIENT_VERSION":"([^"]+)"', html)
+    for _ in range(pages - 1):
+        if not token or not key:
+            return
+        body = json.dumps({"context": {"client": {"clientName": "WEB", "clientVersion": version.group(1) if version else "2.20261222.00.00"}},
+                           "continuation": token}).encode()
+        request = urllib.request.Request(f"https://www.youtube.com/youtubei/v1/search?key={key.group(1)}", data=body,
+                                         headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            data = json.loads(response.read())
+        yield from (node["videoRenderer"] for node in walk(data) if isinstance(node, dict) and "videoRenderer" in node)
+        token = continuation(data)
 
 
 def player(html):
@@ -324,7 +362,7 @@ def youtube(since):
     seen, broken = set(), 0
     for words in SEARCHES:
         try:
-            results = videos(page_text("https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": words, "sp": "CAISBAgEEAE%3D"})))
+            results = list(youtube_search(words, since))
         except (OSError, ValueError) as error:
             broken += 1
             print("YouTube search failed:", words, type(error).__name__)
@@ -409,11 +447,54 @@ def hugging_face(since):
             yield item(f'https://huggingface.co/{model["id"]}', model["createdAt"][:10], model["id"], f'Model, {model["likes"]} likes.')
 
 
-# Reddit's public search refuses scripts, and LinkedIn and X have none, so those links are added by hand.
+WATCH = ("ylecun", "randall_balestriero")
+
+
+def tweet_day(tweet):
+    raw = tweet.get("created_at") or tweet.get("createdAt") or ""
+    if isinstance(raw, (int, float)):
+        return datetime.fromtimestamp(raw, timezone.utc).date().isoformat()
+    text = str(raw)
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}.*", text):
+        return text[:10]
+    try:
+        return parsedate_to_datetime(text).date().isoformat()
+    except (TypeError, ValueError, IndexError):
+        return ""
+
+
+def watched_posts(since):
+    """Recent posts from the watched X accounts. A timeline that cannot be read is logged and skipped."""
+    for handle in WATCH:
+        try:
+            page = page_text(f"https://syndication.twitter.com/srv/timeline-profile/screen-name/{handle}")
+        except OSError as error:
+            print("no timeline for", handle, type(error).__name__)
+            continue
+        ids = []
+        for post in re.findall(rf"(?:x|twitter)\.com/{re.escape(handle)}/status/(\d+)", page, re.I):
+            if post not in ids:
+                ids.append(post)
+        if not ids:
+            print("no timeline for", handle)
+            continue
+        for post in ids:
+            try:
+                tweet = json.loads(page_text(f"https://api.fxtwitter.com/i/status/{post}"))["tweet"]
+                views = int(tweet["views"])
+                text = tweet.get("text") or ""
+                day = tweet_day(tweet)
+            except (OSError, ValueError, KeyError, TypeError):
+                continue
+            if day >= since and views >= VIEWS_FLOOR and WORD.search(text):
+                yield item(f"https://x.com/{handle}/status/{post}", day, f"Post by {handle}", f"{views} views. {text}")
+
+
+# Reddit's public search refuses scripts, and LinkedIn has none, so those links are added by hand.
 # Medium is left out: its tag feed fills the inbox faster than the drafts can be read.
 FEEDS = (("Hacker News", hacker_news), ("YouTube", youtube), ("dev.to", dev_to), ("News sites", news_sites),
          ("Google News", google_news), ("Podcasts", podcasts), ("Newsletters", turing_post),
-         ("GitHub", github), ("Hugging Face", hugging_face))
+         ("Watched X", watched_posts), ("GitHub", github), ("Hugging Face", hugging_face))
 
 
 # ---- Views and likes for the two posts on Home -----------------------------
@@ -431,10 +512,16 @@ def refresh_views():
         try:
             tweet = json.loads(page_text(f"https://api.fxtwitter.com/i/status/{post}"))["tweet"]
             views, likes = int(tweet["views"]), int(tweet["likes"])
+            replies, reposts = int(tweet.get("replies") or 0), int(tweet.get("retweets") or 0)
+            bookmarks = int(tweet.get("bookmarks") or 0)
+            avatar = ((tweet.get("author") or {}).get("avatar_url") or "")
         except (OSError, ValueError, KeyError, TypeError) as error:
             print("no counts for", post, type(error).__name__)
             continue
-        counts[post] = {"views": views, "likes": likes, "read": date.today().isoformat()}
+        counts[post] = {"views": views, "likes": likes, "replies": replies, "reposts": reposts,
+                        "bookmarks": bookmarks, "read": date.today().isoformat()}
+        if avatar.startswith("https://"):
+            save_avatar(post, avatar)
     counts = {post: counts[post] for post in posts if post in counts}
     VIEWS.write_text(json.dumps(counts, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(len(counts), "posts counted")
@@ -488,11 +575,25 @@ def save_picture(item):
     return False
 
 
+def save_avatar(post, url):
+    """Keep a local copy of the account picture, so the Home card does not load it from X."""
+    from PIL import Image
+    PICTURES.mkdir(exist_ok=True)
+    try:
+        image = Image.open(io.BytesIO(page_bytes(url)[0])).convert("RGB")
+        image.thumbnail((96, 96))
+        image.save(PICTURES / f"avatar-{post}.jpg", quality=86)
+        return True
+    except (OSError, ValueError) as error:
+        print("no avatar for", post, type(error).__name__)
+        return False
+
+
 def refresh_pictures():
     """Videos and projects only: an article's photo usually belongs to someone else."""
     PICTURES.mkdir(exist_ok=True)
     shown = [i for i in latest() if has_picture(i)]
-    names = {f'{i["id"]}.jpg' for i in shown}
+    names = {f'{i["id"]}.jpg' for i in shown} | {p.name for p in PICTURES.glob("avatar-*.jpg")}
     for old in PICTURES.iterdir():
         if old.name not in names:
             old.unlink()

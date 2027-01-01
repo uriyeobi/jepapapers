@@ -9,13 +9,13 @@
 .post { width: 550px; max-width: 100%; padding: var(--s4) var(--s5) var(--s3); border: 1px solid var(--line); border-radius: 14px; background: var(--paper); box-shadow: 0 1px 2px color-mix(in srgb, var(--ink) 12%, transparent); }
 .by { display: flex; align-items: center; gap: var(--s3); line-height: 1.3; }
 .by p { flex: 1; min-width: 0; } .by p span { display: block; color: var(--muted); font-size: var(--t2); }
-.face { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--line); font-weight: 600; }
+.face { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--line); font-weight: 600; object-fit: cover; }
 .x-mark { width: 24px; height: 24px; align-self: flex-start; }
 .post blockquote { margin: var(--s3) 0; padding: 0; border: 0; font-size: 21px; line-height: 1.42; }
 .sent { color: var(--muted); font-size: var(--t2); } .sent b { color: var(--ink); }
-.post .acts { display: flex; align-items: center; gap: var(--s5); margin-top: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--line); font-size: var(--t2); font-weight: 500; }
-.post .acts a { text-decoration: none; }
-.likes { display: inline-flex; align-items: center; gap: var(--s2); } .likes svg { width: 18px; height: 18px; }
+.post .acts { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); margin-top: var(--s3); padding-top: var(--s3); border-top: 1px solid var(--line); font-size: var(--t2); font-weight: 500; color: var(--muted); }
+.post .acts a { text-decoration: none; margin-left: auto; }
+.act { display: inline-flex; align-items: center; gap: var(--s1); } .act svg { width: 18px; height: 18px; }
 #reply { width: 430px; padding: var(--s3) var(--s5); } #reply .face { width: 40px; height: 40px; } #reply blockquote { margin: var(--s2) 0; font-size: var(--t5); line-height: 1.2; }
 #claim-title { margin-top: var(--s4); font-size: clamp(100px, min(15.4vw, 21svh), 232px); line-height: .92; letter-spacing: -.055em; }
 .narrow { display: none; }

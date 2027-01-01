@@ -429,6 +429,8 @@ class SiteTests(unittest.TestCase):
         data = json.loads(self.front.select_one("#guess-data").string)
         self.assertEqual([c["id"] for c in data], [c["id"] for c in deck])
         self.assertIn("enhanced", self.front.select_one("#guess")["class"])
+        self.assertEqual(self.front.select_one("#guess-title").text, "Guess, then see the paper")
+        self.assertNotIn("One real experiment", self.front.get_text())
         self.assertEqual(self.front.h1.get_text(" ").split(), self.claim["headline"].split())
         for card in deck:
             with self.subTest(card=card["id"]):
@@ -470,6 +472,12 @@ class SiteTests(unittest.TestCase):
             frame = opening.select_one(box)
             self.assertIsNotNone(frame.select_one(f'a[href="{c[key]["url"]}"]'))
             self.assertIn(f'{front_page.short_count(counts[c[key]["id"]]["views"])} Views', text(frame.select_one(".sent")))       # inside the frame
+            got = counts[c[key]["id"]]
+            for label, field in (("Replies", "replies"), ("Reposts", "reposts"), ("Likes", "likes"), ("Bookmarks", "bookmarks")):
+                self.assertIn(front_page.short_count(got[field]), text(frame.select_one(".acts")), label)
+            face = frame.select_one("img.face")
+            self.assertIsNotNone(face)
+            self.assertTrue((self.out / face["src"]).exists())
         for line in c["post"]["lines"]:
             self.assertIn(line, text(opening.blockquote))
         for page in self.out.glob("*.html"):
@@ -691,7 +699,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(shown(made("https://lab.github.io/x/", 5), made("https://github.com/Lab/x", 2), made("https://github.com/other/y", 3)),
                          ["https://github.com/Lab/x", "https://github.com/other/y"])
         many = [made(f"https://www.youtube.com/watch?v={n:011d}", n % 20) for n in range(40)]
-        self.assertEqual(len(shown(*many)), news.CAP)       # several videos may share a channel, up to the cap
+        self.assertEqual(len(shown(*many)), 40)       # several videos may share a channel; the month is the only limit
         self.assertIn(shown(*many)[0][-2:], ("00", "20"))       # the two from today lead
 
     def test_ticked_boxes_are_the_only_approvals(self):

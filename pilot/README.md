@@ -41,8 +41,8 @@ The one sentence on each problem lives in `questions.json`.
 - **Any change to `claim.json` except the headline needs a new `jepa-auditor` check.**
   The build stops until `review.revision` matches; the error prints the new value.
   Never update it without a real check.
-- The post and LeCun’s reply are our own frames, laid out like X’s, with views and likes from `views.json`.
-  X’s embed cannot show a view count.
+- The post and LeCun’s reply are our own frames, laid out like X’s, with the account picture and the reply, repost, like, bookmark and view counts from `views.json`.
+  X’s embed cannot show a view count. The pictures are saved locally, so the browser does not load them from X.
 - The problems use settled results. Front papers and the one sentence need a `jepa-auditor` check.
   A held front paper stays off. A held sentence is omitted; the problem still shows.
   A question view is `index.html#collapse`.
@@ -51,11 +51,11 @@ The one sentence on each problem lives in `questions.json`.
 
 ## Latest
 
-The page is called Latest; its address is still `news.html`. It shows approved items from the last 30 days, newest first,
-30 at most, and one per source except X and YouTube. The window moves by itself at each build.
+The page is called Latest; its address is still `news.html`. It shows every approved item from the last 30 days, newest first,
+and one per source except X and YouTube. The window moves by itself at each build.
 
-- `python3 -B pilot/news.py collect` searches Hacker News, YouTube, known YouTube channels, Google News, Bing News, podcasts,
-  newsletters, dev.to, GitHub and Hugging Face, adds new items to `news_inbox.json`, then refreshes the two post counts on Home.
+- `python3 -B pilot/news.py collect` searches Hacker News, YouTube across the last 30 days, known YouTube channels, Google News, Bing News, podcasts,
+  newsletters, posts from Yann LeCun and Randall Balestriero, dev.to, GitHub and Hugging Face, adds new items to `news_inbox.json`, then refreshes the two post counts on Home.
   arXiv papers, Medium, videos that are not in English and introductions to JEPA are left out.
   YouTube videos and X posts need at least 1,000 views.
 - `python3 -B pilot/news.py add URL DATE` adds a link from X, LinkedIn, Reddit or elsewhere; those can’t be searched for free.

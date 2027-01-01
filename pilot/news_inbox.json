@@ -2,6 +2,17 @@
  "collected": "2027-01-01",
  "items": [
   {
+   "id": "c4ce11c8ed",
+   "date": "2026-12-31",
+   "source": "Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HSGtNNHpkZ2tLRFRQbmhhQVNUMlZlaVAyTHUxTDlRUU1RSUlZNUdVM1ZpMGo2Y250cWl3VzlSSDlQeUdfWng4MXBnTnNzcEptdndQSzdzcw?oc=5",
+   "title": "The AI Cognitive Revolution: A Survival Guide from World Models to Human-Machine Collaboration - Baidu AI Cloud",
+   "note": "The AI Cognitive Revolution: A Survival Guide from World Models to Human-Machine Collaboration Baidu AI Cloud",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "b1bac165e3",
    "date": "2026-12-31",
    "source": "YouTube",
@@ -12,6 +23,17 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "68b39618cd",
+   "date": "2026-12-31",
+   "source": "Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWTlAxMUFCVUtVeVFrMm1NbEtqcEJ6ZFdoODdUd2J6X004ZmlFVDdkdllzbGZ2Uy1iVVdJOENIWlpNWC1KWVpYZUhVT3Vwc3lJM1VranV0OA?oc=5",
+   "title": "AI's Cognitive Leap: How JEPA Architecture Reshaping Employment and Tech Landscape - Baidu AI Cloud",
+   "note": "AI's Cognitive Leap: How JEPA Architecture Reshaping Employment and Tech Landscape Baidu AI Cloud",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "45e4df180e",
@@ -124,6 +146,28 @@
    "skipped": true
   },
   {
+   "id": "15416cfd1c",
+   "date": "2026-12-29",
+   "source": "GitHub",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wajQ1ODJwVzVqUFMyaGtOanpBRzNORXdQU3pqbHE5YWU2SlpPVlZsZXFBTENOVlBKcUkwNHQtY2RoeGlCbzh2MkFkMW12ZGlld1NRek9CY2RhYUJHSjM5VWhoRjZVbTdnSzFoOFRLamNoR3pQSFdaV1ZtcHI?oc=5",
+   "title": "Financial World Model: LeJEPA-WM Architecture & Benchmarks | AgentsPulse - GitHub",
+   "note": "Financial World Model: LeJEPA-WM Architecture & Benchmarks | AgentsPulse GitHub",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
+   "id": "ea2b2890a2",
+   "date": "2026-12-28",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=E2926JK2ANw",
+   "title": "I Tested LeCun’s New AI: 18% to 73% in One Run, Then Failure",
+   "note": "Video by Byte Logic. 1025 views. Yann LeCun's team stacked three layers inside H-JEPA and pushed simulated maze planning from 18% to 73%. On Push-T, the same trick crashed to 0.7%. Here is what the papers really prove—and whether chatbots are actually in trouble. We read arXiv:2610.06805 (H-JEPA), arXiv:2611.32357 (CriticJEPA), and arXiv:2612.07358 (ExAbs-JEPA) straight through the appendix tables: • Why AMI Labs raised $1.03B at a $3.5B pre-money valuation against text-only LLMs • Why single-timescale world models fail via drift, branching explosion, and leg clutter • How stacked layers spont",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "dbaefdd9e4",
    "date": "2026-12-28",
    "source": "YouTube",
@@ -209,12 +253,35 @@
    "skipped": true
   },
   {
+   "id": "25f68a506d",
+   "date": "2026-12-27",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=pTgo3dLKBfQ",
+   "title": "Turing Winner Yann LeCun: Why LLMs Can't Reach AGI & How Video AI Learns Physics",
+   "note": "Video by Outlier Tape. 1939 views. A four-year-old child absorbs roughly 50 times more data than every word used to train a frontier LLM—purely through vision. Turing Award winner Yann LeCun argues that is why chatbots can pass the bar exam yet still can't drive a car or load a dishwasher. In this deep dive from Lex Fridman Podcast #416, LeCun explains the four missing pillars of intelligence, why autoregressive models drift exponentially into error, how Meta's JEPA and V-JEPA discard unpredictable pixels to learn intuitive physics from 16-frame video tubes, why Model Predictive Control beats ",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "14ab89a814",
    "date": "2026-12-27",
    "source": "GitHub",
    "url": "https://github.com/NandhaKishorM/chjepa",
    "title": "NandhaKishorM/chjepa",
    "note": "62 stars. CH-JEPA: Causal-Hierarchical Audio-Visual World Model",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "9d94c5801d",
+   "date": "2026-12-26",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/%E0%B8%AD%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%99-chatgpt-%E0%B8%A3-%E0%B8%88-%E0%B8%81-jepa-%E0%B8%AD%E0%B8%B2%E0%B8%A7-%E0%B8%98%E0%B8%A5-%E0%B8%9A-3-4-%E0%B8%AB%E0%B8%A1-%E0%B8%99%E0%B8%A5-%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87-yann/id1460518678?i=1000809460162&uo=4",
+   "title": "อวสาน ChatGPT? รู้จัก JEPA อาวุธลับ 3.4 หมื่นล้านของ Yann LeCun ที่จะมาล้ม LLM | Geek Daily EP458",
+   "note": "Geek Forever’s Podcast. แค่โพสต์ประโยคเดียวของนักศึกษาจีน กับอิโมจิดวงตาสองข้างของ Yann LeCun ทำเอาโลก AI แทบแตก ทุกคนตั้งคำถามเดียวกันว่า นี่คือจุดจบของ ChatGPT แล้วหรือยัง คำถามนี้ไม่ได้เว่อร์ เพราะเจ้าพ่อ AI คนนี้ยอมลาออกจาก Meta พร้อมหอบเงินลงทุนกว่า 3.4 หมื่นล้านบาท มาเดิมพันกับ JEPA เพื่อพิสูจน์ว่าโมเดลภาษาที่คนทั้งโลกใช้อยู่คือทางตัน แต่เบื้องหลังกระแสนี้ อะไรคือของจริง อะไรคือข่าวลือ และ AI ที่คุณใช้ทุกวันกำลังจะตกยุคจริงไหม ไปหาคำตอบกัน ========================= สนับสนุนโดย Inspire English ========================= 📍ปรึกษาและแนะนำ Corporate Training ติดต่อสอบถามได้ที่เบอร์ 086-4459536",
    "discussion": "",
    "line": "",
    "approved": false,
@@ -319,6 +386,17 @@
    "skipped": true
   },
   {
+   "id": "2647117d28",
+   "date": "2026-12-24",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2R1pIYzJvREE2ZFZWYVF1dFdRUFdONHZPNzNJYUt6ZzV4WmJQZlg0b00zSXR2bGhwRnZyZzdUVjFlMEx3ZGd6cDhuSWNncXBRTHI4?oc=5",
+   "title": "Zhejiang University’s \"JEPA PhD\" Finally Submits \"Homework\": No Code Released, Only Demo Video, 5 Key Validation Evidences Not Fully Provided - 36Kr",
+   "note": "Zhejiang University’s \"JEPA PhD\" Finally Submits \"Homework\": No Code Released, Only Demo Video, 5 Key Validation Evidences Not Fully Provided 36Kr",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "12d75859a1",
    "date": "2026-12-24",
    "source": "YouTube",
@@ -329,6 +407,28 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "0adb629796",
+   "date": "2026-12-24",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/why-everyone-suddenly-cares-about-yann-lecuns-jepa/id1811089330?i=1000809243426&uo=4",
+   "title": "Why Everyone Suddenly Cares About Yann LeCun's JEPA (2023 to 2027)",
+   "note": "Turing Post. In the same week in December 2026, a Zhejiang University PhD student went viral on X claiming \"I've completely solved JEPA\", while a widely shared LinkedIn post asked whether JEPA is really just Singular Value Decomposition (SVD). We have been trackin... Hosted on beehiiv. Read the full Privacy Policy at https://www.beehiiv.com/privacy.",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
+   "id": "fcdeb01ba0",
+   "date": "2026-12-23",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=XIMbTaW6wk8",
+   "title": "Are LLMs Dead? A Student Says He \"Completely Solved\" JEPA",
+   "note": "Video by Know Tech Better. 1821 views. Is this the end of LLMs, the tech behind ChatGPT? On December 13, a first-year PhD student in China said he had completely solved JEPA, the idea AI pioneer Yann LeCun is betting a billion-dollar company on. What is JEPA, why does it matter for robots, and could it really push chatbots aside? This is an unproven claim. When we finished this video on December 24, 2026, we found no paper, no code and no test results for it. LeCun has not confirmed it, and nothing so far shows JEPA replacing LLMs. CHAPTERS 0:00 The claim 0:22 What is JEPA? 0:41 Chatbots vs JE",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "f703871bd4",
@@ -390,6 +490,17 @@
    "skipped": true
   },
   {
+   "id": "36d074a8e0",
+   "date": "2026-12-23",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/do-different-ais-share-one-hidden-map-platos-key-yann/id1811089330?i=1000809068327&uo=4",
+   "title": "Do Different AIs Share One Hidden Map? (Plato's Key & Yann LeCun's Platonic JEPA)",
+   "note": "Turing Post. When two neural networks are trained separately on different data, or even completely different modalities like physics simulations and text, do they really build rotated versions of the same internal map of reality, and how far can a single geometric ... Hosted on beehiiv. Read the full Privacy Policy at https://www.beehiiv.com/privacy.",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "366f6ccf5d",
    "date": "2026-12-23",
    "source": "arXiv",
@@ -436,6 +547,17 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "87819f3b13",
+   "date": "2026-12-22",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=bsFG-xdWUn8",
+   "title": "Verify Procedures Happened Correctly with AI | V-JEPA and Cosmos",
+   "note": "Video by Roboflow. 2093 views. In this video, Kai Christensen, Machine Learning Engineer at Roboflow, and Erik Kokalj, Developer Experience at Roboflow, show you how to verify the steps of a procedure from video with action recognition. If you need to know that a procedure was followed, and in the right order, detection on single frames might not be able to tell you. In this session, you'll see how an action recognition model names the actions in a video, and how a state machine on top of its predictions turns them into a pass or a fail when a step is skipped. The demo procedure is folding a p",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "7eb2f078e9",
@@ -496,6 +618,17 @@
    "line": "bycloud reports that a JEPA paper claims better cross-modal representations with fewer parameters and training samples.",
    "approved": "5e98c5296c95f1ed",
    "shown": "2026-12-31T00:00:00Z"
+  },
+  {
+   "id": "ea0df5ad39",
+   "date": "2026-12-21",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMX05lY0J2U2FTcVRwSENMVlNaZ2d1S1A5YXJTRzF0NDgzQ3hyVXlmOUZhdFZJcXJJVl9rTTZCQnhaeEV2dE1kSjZRZ21RTFBidEZz?oc=5",
+   "title": "2-Hour RTX 5090 GPU Training Achieves 96.7% Simulation Success Rate: Tianjin University Deploys Zhejiang University’s Unreleased JEPA Model on Real Hardware - 36Kr",
+   "note": "2-Hour RTX 5090 GPU Training Achieves 96.7% Simulation Success Rate: Tianjin University Deploys Zhejiang University’s Unreleased JEPA Model on Real Hardware 36Kr",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "442c09af3d",
@@ -630,6 +763,17 @@
    "shown": "2026-12-31T00:00:00Z"
   },
   {
+   "id": "38a7cdf07a",
+   "date": "2026-12-19",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10Tm5HRHE4ZjhWLXFpc3RmSFYzX2V1WVh3blFNMkpJUWw3ektzaUZoYy1ldExVN3JUZFd0bkV3TThoSFpNZGxvQmxMZXY3aHRyWHlvaWk5bDBUeVpVMGVRbHNZc1F5dFNELXF1WWdPM20tNm05NkE?oc=5",
+   "title": "Zhejiang University PhD Student's Claim of \"Completely Solving JEPA\" Sparks Controversy; Open-Source Promise Still Unfulfilled - BigGo Finance",
+   "note": "Zhejiang University PhD Student's Claim of \"Completely Solving JEPA\" Sparks Controversy; Open-Source Promise Still Unfulfilled BigGo Finance",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "1987c6e41a",
    "date": "2026-12-19",
    "source": "YouTube",
@@ -680,6 +824,28 @@
    "skipped": true
   },
   {
+   "id": "9cba857330",
+   "date": "2026-12-18",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/copilot-fusion-cuts-costs-58-as-lecuns-jepa-vision/id1892679825?i=1000808168711&uo=4",
+   "title": "Copilot Fusion cuts costs 58% as LeCun's JEPA vision sparks debate - AIskimIQ Daily Brief - 2026-12-18",
+   "note": "AIskimIQ — Daily AI News Brief. GitHub launched its Copilot Fusion router, claiming 58% lower costs and 41% less energy use. Meanwhile, a claim that China has cracked Yann LeCun's JEPA vision is sparking debate, as the Meta scientist's $1.03 billion bet against large language models draws fresh attention. — Podcast voice is synthetic and episodes are produced with AI workflows.",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
+   "id": "7cfb2a268c",
+   "date": "2026-12-18",
+   "source": "RuntimeWire",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXk1aTZPQWZEeS1qRDVaTlgwS2VybGRMVXdTMHJTM1ZDU0FPRkNXODRqZ3hfRWhKTlRRQ1QzU3R5YTVLTEdiOUpVMmFQdnVycGJ6X1pVd2wzY1hfSFdMbTlfc1BUSVNuNGZuNm5ac1RwdmRBTkl1Vk84Q3M4dXhaZ0dxTHRKWXF6bTJB?oc=5",
+   "title": "360-JEPA adapts DINOv3 to panoramas in 1.5 GPU-hours, no new architecture required - RuntimeWire",
+   "note": "360-JEPA adapts DINOv3 to panoramas in 1.5 GPU-hours, no new architecture required RuntimeWire",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "70db269385",
    "date": "2026-12-18",
    "source": "YouTube",
@@ -698,6 +864,40 @@
    "url": "https://www.youtube.com/watch?v=qBIpJ4-AqnE",
    "title": "JEPA - The Next Significant Iteration of AI Breakthrough",
    "note": "Video by Forward Pass. 1,490 views",
+   "discussion": "",
+   "line": "",
+   "approved": false,
+   "skipped": true
+  },
+  {
+   "id": "588b8ee64b",
+   "date": "2026-12-18",
+   "source": "alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjSjZwTDBBeVpHUVF0YV9IYm9nNUJvX2xOLWR5NFhNQWltLVhMSDZ4NDl1bUlBSVg1MUhVeHFnZVhzWnE2SmlBc2RJRDFheVVu?oc=5",
+   "title": "Res-JEPA: Residual Prediction for Latent World Modeling - alphaXiv",
+   "note": "Res-JEPA: Residual Prediction for Latent World Modeling alphaXiv",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
+   "id": "47f0537a2c",
+   "date": "2026-12-18",
+   "source": "VnExpress International",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdnhqRFhmTEpMcDhUaENmeHBzUVh2QW9QUlZOWUNuMXgzVlZsUGFLYjUtOU9LbXdMYmJwNFdhelBpRUhMUHduRDNkX1VxUlgyaVY5RW9YOTdmM3lCWDRPSnhab1o4YkJzTXhzbjFvcS16R09MSWJ5enlyRnloZWpWQ0syajVPbmRkN0dwN0V5VlVUQUJNdldoVjdRc3lHN3YwZUl5ZFcyS2h3Y1JlNDNHX3FnT1hvVlZSMFBOWV9ablNzT0dLdWtZM1dGdi1xTXBRYWRvMVp4dE41bW9KbUNjTFQycjZRVWJFYkhF?oc=5",
+   "title": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun - VnExpress International",
+   "note": "Chinese doctoral student claims to have 'completely solved' AI framework pioneered by Yann LeCun VnExpress International",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
+   "id": "473c49662f",
+   "date": "2026-12-18",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/copilot-fusion-sni%C5%BEuje-n%C3%A1klady-o-58-vize-jepa-yanna/id1892679520?i=1000808169476&uo=4",
+   "title": "Copilot Fusion snižuje náklady o 58 %, vize JEPA Yanna LeCuna vyvolává debatu - AIskimIQ Denní přehled - 2026-12-18",
+   "note": "AIskimIQ — Denní přehled AI zpráv. GitHub představil router Copilot Fusion, který podle něj snižuje náklady o 58 % a spotřebu energie o 41 %. Zároveň vyvolává debatu tvrzení, že Čína prolomila vizi JEPA Yanna LeCuna, jehož sázka v hodnotě 1,03 miliardy dolarů proti velkým jazykovým modelům opět přitahuje pozornost. — Hlas podcastu je syntetický a epizody vznikají pomocí AI workflow.",
    "discussion": "",
    "line": "",
    "approved": false,
@@ -740,6 +940,17 @@
    "skipped": true
   },
   {
+   "id": "58a0cfd757",
+   "date": "2026-12-17",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/yann-lecuns-jepa-just-hit-the-limit-of-offline-ai/id1811089330?i=1000808038850&uo=4",
+   "title": "Yann LeCun's JEPA Just Hit the Limit of Offline AI (Here's What Comes Next)",
+   "note": "Turing Post. Two brand-new JEPA papers published on November 18, 2026 by Yann LeCun and his collaborators at AMI Labs, NYU, and Brown University push world models into new territory – from learning cognitive street maps with no GPS, to reasoning about \"what if\" in ... Hosted on beehiiv. Read the full Privacy Policy at https://www.beehiiv.com/privacy.",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "4db0fec81e",
    "date": "2026-12-17",
    "source": "YouTube",
@@ -750,6 +961,17 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "1e3fabee0a",
+   "date": "2026-12-17",
+   "source": "explainx.ai",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmFBci1meWpUWlQ1V2EtMnRVd3UtOFRrUzk4b1VIcmFzNUs4NHBXZ2RhUEJTandpbml4NW1wWjB5dmVBUWFuNmhmYTFuQXZTZUppR2xYbnY4YTBBeUx2WWJLWk52RDdhWm9xZHNnanJubTBhU0FvMl9jMUlfQUJ0U2Z0Umw1XzVNdWN6UmQ4ZWpZdDVOSzZSdS00bGs5cFhU?oc=5",
+   "title": "Did a PhD Student Solve JEPA? Claim vs Verified (Dec 2026) - explainx.ai",
+   "note": "Did a PhD Student Solve JEPA? Claim vs Verified (Dec 2026) explainx.ai",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "17ed16d519",
@@ -774,6 +996,17 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "c07d33b698",
+   "date": "2026-12-16",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVBtWjRMa2lvRmp3a1JxZXZWakVIS2RNYTNKbzBuUDRReUtkU3JRbTVCSGEtTlUwa3JhUWVuVDA1bFJxRzdYcW8xcGIySGxGd3F2Unkya01aNC00UlhvYjk0c2FIMTE0ZXFqbmxqWjlWYllJVVhsRW80OEZQbGpuV0lmRDF4QQ?oc=5",
+   "title": "360-JEPA trains vision models on panoramas in 1.5 GPU-hours - MLQ.ai",
+   "note": "360-JEPA trains vision models on panoramas in 1.5 GPU-hours MLQ.ai",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "b147f2d8d8",
@@ -860,6 +1093,28 @@
    "skipped": true
   },
   {
+   "id": "bd0cd4c810",
+   "date": "2026-12-15",
+   "source": "YouTube",
+   "url": "https://www.youtube.com/watch?v=TuOzkLB8I3g",
+   "title": "A PhD student says he “completely solved JEPA”. LeCun replied 👀. What would that even mean?",
+   "note": "Video by Ritul Kumawat. 8542 views. On 13 December a first-year PhD student, Junhan Sun, posted three lines on X: \"I've completely solved JEPA. A new era—the multimodal era—is coming. I will open-source it.\" The post passed 8 million views, and Yann LeCun, who proposed JEPA, replied with 👀. There is no paper, code or demo yet. A day later a second team posted in the same format about 360° vision, with a 45-page paper. This video goes through what can be checked today, and what \"solved\" would have to mean. In this video: → what JEPA is: predict a summary of the hidden part, not the pixels (the ",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
+   "id": "aeb16e9d1f",
+   "date": "2026-12-15",
+   "source": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1mSnF5TTdtSTdHTk1fbVFrYWQ0ZEtTRENZZW5PYkdqYUtxVnpjbFo1RlJEd19DYzA3dkU5bnFLaHhPZw?oc=5",
+   "title": "Cyh1368 disputes ‘solved JEPA’ claim, praises SADL’s collapse results - Digg",
+   "note": "Cyh1368 disputes ‘solved JEPA’ claim, praises SADL’s collapse results Digg",
+   "discussion": "",
+   "line": "",
+   "approved": false
+  },
+  {
    "id": "ae807878ca",
    "date": "2026-12-15",
    "source": "YouTube",
@@ -918,6 +1173,17 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "2baa121445",
+   "date": "2026-12-15",
+   "source": "India Today",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVkV5eHlkQmpGcy1aQ1hhMG5xaThad0VrR28wQ0JIQ2dCam5zX3Jubjl0ZU5zNnJOSTEyWjZTSm45b3dLdGkwSnJtVGkxbVNCRENUQUJ3d0hNSFUtaWpFajdlaHhRSVFtbW5uQ1JNd0dGX2FvZFR6Mjl2c1hybWhqcjk5Rk9zYU80MXI0OGlISFN2QlpHU1dkRVVDcEdrdHJNZ0ZxZi1hX2dScEQwbVJ5WGRNS213dGk0STdr0gHAAUFVX3lxTE96X3czM2RReHdRUC1qRFpha2tyMzE2ak5TQ0VHWndlYklNYlRTb2hscy1tcVRULURIZVBNdUdyMF9BWnE2c0dFSmE1Q0g5c2ZvVVFrb2l1QUswTV9HOWdlcXpQUDlfREoxRDkyVWpGZGpGYUptSXRwQWRlQnhRTEkxM1dQdGxJMEc2Z0V1T1RJRmtzYXNHUjlISnladGVhUHUyckV0VFA0ZmJoWXY5Qm9CNEdlLVZPNDFJYXV5MlVaOA?oc=5",
+   "title": "Chinese PHD student claims he has solved Yann LeCun's JEPA AI framework, says he will open-source it - India Today",
+   "note": "Chinese PHD student claims he has solved Yann LeCun's JEPA AI framework, says he will open-source it India Today",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "246955d8c6",
@@ -1135,6 +1401,17 @@
    "line": "",
    "approved": false,
    "skipped": true
+  },
+  {
+   "id": "64fba7ae39",
+   "date": "2026-12-06",
+   "source": "podcasts.apple.com",
+   "url": "https://podcasts.apple.com/us/podcast/yann-lecuns-jepa-has-evolved-heres-what-it-can-do/id1811089330?i=1000806004178&uo=4",
+   "title": "Yann LeCun’s JEPA Has Evolved. Here’s What It Can Do.",
+   "note": "Turing Post. In this episode of Attention Span, we explore three recent JEPA papers and what they reveal about learning to predict, plan, and act:H-JEPA learns different levels of abstraction, connecting longer-range plans to the movements needed to carry them out.... Hosted on beehiiv. Read the full Privacy Policy at https://www.beehiiv.com/privacy.",
+   "discussion": "",
+   "line": "",
+   "approved": false
   },
   {
    "id": "de9eea34b6",
