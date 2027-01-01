@@ -1,5 +1,5 @@
 {
- "searched": "2026-12-31T22:09:50Z",
+ "searched": "2027-01-01T03:28:37Z",
  "papers": [
   {
    "id": "2612.47654",
@@ -277,6 +277,85 @@
    "found": "2026-12-31T22:09:50Z",
    "state": "added",
    "added": "2026-12-31T22:28:40Z"
+  },
+  {
+   "id": "2612.50227",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+   "authors": [
+    "Guangjin Pan",
+    "Zhiqiang Yuan",
+    "Minjie Tang",
+    "Lu Bai",
+    "Jeongwan Kang",
+    "Henk Wymeersch"
+   ],
+   "abstract": "Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable Markov decision process and decompose it into an estimation subproblem and a policy optimization subproblem. Since the UE mobility and the site-specific channel are unknown, we propose JEPA-Loc, which learns a world model based on the joint embedding predictive architecture (JEPA). The world model keeps a latent belief state of the UE, from which the position and the tracking error are predicted. The allocation policy is then trained by proximal policy optimization on trajectories imagined by the world model. Ray-tracing simulations show that JEPA-Loc achieves lower tracking errors than the baseline trackers across all considered PRS sizes and requires fewer PRS resources to achieve the same tracking accuracy.",
+   "category": "eess.SP",
+   "comment": "",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T03:28:37Z",
+   "state": "waiting"
+  },
+  {
+   "id": "2612.50135",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "From Sparse Physical Labels to Dense Latent Distance Geometry: Calibrating JEPA with Internal Relation Sources",
+   "authors": [
+    "Long Wang"
+   ],
+   "abstract": "Joint-embedding predictive architectures (JEPAs) avoid collapse via statistical regularization, yet non-collapsed latent spaces need not preserve physical distance geometry. We study post-hoc metric calibration for a frozen JEPA encoder with only 1%-5% labeled training frames. Direct pairwise supervision suffers a dimensional bottleneck: L anchors span at most an (L-1)-dimensional displacement subspace, leaving high-dimensional metric directions unconstrained. We propose internal relation source construction: train nonlinear relation teachers on labeled physical distances, generate dense pseudo-distances on unlabeled training pairs, and distill them jointly with ground-truth anchoring into a zero-initialized linear residual map (Mahalanobis metric). On LeWorldModel's PushT and TwoRoom (10 paired seeds, fixed hyperparameters), our method reaches Spearman correlations of 0.8098/0.8292/0.8408 on PushT (1%/2%/5%) and 0.3907/0.5975 on TwoRoom (1%/5%), outperforming external-source mean and consensus distillation across all 15 backbone-task-budget combinations (seeds 3072, 3073, 3074). Mechanistically, projecting teacher predictions onto a global Mahalanobis metric filters non-metric extrapolation residuals (lifting PushT test correlation from ~0.40 to 0.81-0.85), while capacity matching governs noisy teachers. Stacking quartile consensus filtering or multi-round feedback yields no consistent gain due to squared-loss gradient cancellation and fixed-point contraction. Under LeWM's SADL CEM planning protocol, calibrated Mahalanobis terminal costs raise TwoRoom success from 94.7%-95.3% to 99.3%-99.7% at 5% labels, whereas contact-rich PushT shows no significant gain, delineating transfer boundaries.",
+   "category": "cs.LG",
+   "comment": "34 pages, 6 figures, 10 tables. Code available at [https://github.com/alueas42-oss/jepa-relation-geometry](https://github.com/alueas42-oss/jepa-relation-geometry)",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T03:28:37Z",
+   "state": "waiting"
+  },
+  {
+   "id": "2612.49893",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+   "authors": [
+    "Shubh Garg",
+    "Divyansh Pandey",
+    "Kapil Wanaskar",
+    "Aman Chadha",
+    "Vinija Jain",
+    "Gaytri Jena",
+    "Amit Sheth"
+   ],
+   "abstract": "We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models. First, diagnostic evaluation reveals systematic confounding: a large pretrained video world model (V-JEPA 2) ranks lighting changes above moved objects after camera rotation (AUC 0.40), while seven prediction-based objectives trained with one architecture reach at most 0.55 AUC on revisits. Second, an identifiability proposition with explicit rank and nuisance-coverage assumptions, tested by a pre-registered simulation sweep, explains why prediction loss alone does not guarantee separation of world change from nuisance, while paired supervision can separate covered nuisance directions. Third, our benchmark comprises six test sets (9,311 pairs), spanning held-out simulated houses, real rescans and kitchens, with trivial and supervised reference scores and pre-registered decision rules. Fourth, interaction contrast introduces a second objective, needing no manual change annotations, through equal-weight scalarization, improving revisit AUC from 0.54 to 0.77 and raising discrimination under darkness to an AUC point estimate of 0.54 (0.06 to 0.28 for prediction-based baselines). Relative to DINOv3, the normal-light difference is not statistically significant. Objective-component ablations and multidimensional evaluations characterize the sources of robustness gains and the remaining performance trade-offs.",
+   "category": "cs.CV",
+   "comment": "7 pages, 2 figures, 8 tables. Accepted at the AAAI 2027 Workshop on Multi-Objective and Multi-Task Optimization for Robust AI (MultiRobust)",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T03:28:37Z",
+   "state": "waiting"
+  },
+  {
+   "id": "2612.49636",
+   "version": 1,
+   "submitted": "2026-12-31",
+   "updated": "2026-12-31",
+   "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
+   "authors": [
+    "Yiqian Liang"
+   ],
+   "abstract": "Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection. We propose FR-Score, a fixed-recipient score-intervention framework isolating the scalar interaction between menu-shared and candidate-relative prediction errors with candidate actions and the remaining score fixed. Its Decompose-Intervene-Diagnose design separates these errors, applies deletion, reassignment, background substitution, transport, and residual-direction interventions, and measures ranking, selected physical cost, and harmful winner changes. On MetaWorld Push, predicted-endpoint scoring outperforms executed-endpoint scoring. On Pick Place, same-state transport achieves positive interaction fidelity and lower selected costs than baseline and wrong-state controls. Deletion or reassignment worsens selection; background substitution reverses the interaction's effect. Same-state transport partly retains interaction value without reproducing its ranking. A prespecified Reach test confirms JEPA's residual-direction contribution beyond matched energy (\\ensuremath{\\geq}0.5 mm). Frozen score summaries help predict harmful winner changes, though improvement over a constant predictor is model dependent. A separate planning-time reranker improves open-loop Push cost by 1.733-2.263 mm, but closed-loop gains (\\mbox{0.606-0.636~mm}) remain below the 1 mm practical threshold. These offline diagnostics show that score fidelity, action ranking, and selected physical cost require separate evaluation, and endpoint-replacement effects are task dependent.",
+   "category": "cs.RO",
+   "comment": "34 pages",
+   "journal": "",
+   "doi": "",
+   "found": "2027-01-01T03:28:37Z",
+   "state": "waiting"
   }
  ]
 }
