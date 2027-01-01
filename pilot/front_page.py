@@ -1,7 +1,7 @@
 """The front page: a viral claim, "I've completely solved JEPA", answered with "Solved what?"
 
 The two posts live in claim.json, tied to an independent check.
-The papers behind each problem come from settled measured results. The one sentence on each problem lives in questions.json. Front papers and those sentences need an independent check.
+The papers behind each problem come from settled measured results. The one sentence on each problem lives in questions.json. Held front papers stay off. A held sentence is omitted; the problem still shows.
 """
 import hashlib
 import json

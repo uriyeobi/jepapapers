@@ -357,7 +357,11 @@ class SiteTests(unittest.TestCase):
         for q in self.cleared:
             view = views[q["id"]]
             with self.subTest(question=q["id"]):
-                self.assertEqual(view.select_one(".answer").get_text(), q["answer"])
+                answer = view.select_one(".answer")
+                if q.get("answer"):
+                    self.assertEqual(answer.get_text(), q["answer"])
+                else:
+                    self.assertIsNone(answer)
                 self.assertNotIn("Still open.", view.get_text())
                 self.assertIn(q["question"], view.get_text())
                 for field in ("why", "standing", "settle"):
@@ -486,6 +490,9 @@ class SiteTests(unittest.TestCase):
         order = [pid for pid in said if pid in cleared] + [q for q in cleared if q not in said]
         order.sort(key=lambda pid: -len(cleared[pid]["evidence"]))
         self.assertEqual([w["data-pick"] for w in self.front.select(".word")], order)
+        self.assertEqual({q["id"] for q in self.cleared}, {q["id"] for q in read(ROOT / "questions.json")})
+        self.assertEqual({q["id"] for q in self.cleared if not q.get("answer")},
+                         {"collapse", "reconstruction", "scale", "language"})
         self.assertEqual([w.text for w in self.front.select(".word")],
                          [said.get(pid, cleared[pid]).get("word", cleared[pid]["short"]) for pid in order])
         self.assertFalse(any(w.text.endswith("?") for w in self.front.select(".word")))
@@ -495,7 +502,11 @@ class SiteTests(unittest.TestCase):
             self.assertNotIn("#physics", p["note"])
         for pid in order:
             view, q = self.front.select_one(f"#problems article[id='{pid}']"), cleared[pid]
-            self.assertEqual(view.select_one(".answer").get_text(), q["answer"])
+            answer = view.select_one(".answer")
+            if q.get("answer"):
+                self.assertEqual(answer.get_text(), q["answer"])
+            else:
+                self.assertIsNone(answer)
             for side, got in zip(q["sides"], view.select(".lane")):
                 self.assertEqual(got.h4.text, side["label"])
                 self.assertEqual([d["data-show"] for d in got.select(".dot")],

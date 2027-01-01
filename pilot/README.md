@@ -21,7 +21,9 @@ Fonts with no referrer; system fonts work offline. Nothing is loaded from X. Sou
 There are no analytics and no model calls. `.github/workflows/daily.yml` updates Latest and publishes.
 Papers open in the catalogue (`papers.html?paper=ID`); old `paper/ID.html` and
 `index.html?paper=ID` URLs redirect there. `playground.html` opens the front page. The Landscape, Explorer, Questions and
-Guide pages were removed on 28 December 2026 without redirects.
+Guide pages were removed on 28 December 2026 without redirects. Their code is in
+`research/archive/2026-12-28-old-pages/`, and the Playground’s in
+`research/archive/2026-12-29-town-toy/`.
 
 Each page has its own file: `front_page.py`, `papers_page.py`, `news_page.py` and
 `methods_page.py`. `layout.py` holds the shared header and footer, `plain_text.py`
@@ -41,7 +43,8 @@ The one sentence on each problem lives in `questions.json`.
   Never update it without a real check.
 - The post and LeCun’s reply are our own frames, laid out like X’s, with views and likes from `views.json`.
   X’s embed cannot show a view count.
-- The problems use settled results. Front papers and summaries need a `jepa-auditor` check.
+- The problems use settled results. Front papers and the one sentence need a `jepa-auditor` check.
+  A held front paper stays off. A held sentence is omitted; the problem still shows.
   A question view is `index.html#collapse`.
 - Be fair to him: quote exactly, with date and link, and never call the claim false.
   Review the page if he deletes the post or releases a solution.
@@ -167,7 +170,7 @@ Without `fulltext/`, quotes from outside the abstracts are not rechecked.
 
 ## Review and handoff
 
-Use the manual `screen-jepa` skill with the scope rubric.
+Use the manual `screen-jepa` skill with the [scope rubric](../research/research-scope.md).
 Run `python3 -B pilot/evidence.py` for validation and revision identifiers.
 Have a separate read-only `jepa-auditor` context review the primary record
 and the draft. Record its actual verdict, reason, identifier, date and revision.
@@ -176,7 +179,7 @@ abstract excerpts, required fields and fingerprints before replacing the preview
 These checks catch mismatches, not semantic errors; they cannot prove independence,
 validate a reported result or substitute for human judgment.
 
-Run the reader tasks with five readers, without
+Run the [reader tasks](../research/objectives.md) with five readers, without
 demonstrating the UI. Aim for four of five to explain the I-JEPA target in two
 minutes, discover a relevant paper in one minute and return from its source
 with the filters intact, and distinguish backfills from new submissions.

@@ -66,11 +66,13 @@ class QuestionTests(unittest.TestCase):
         self.assertEqual({i["version"] for i in shown[0]["evidence"]}, {1})
         self.assertEqual(shown[0]["reviewed"], "2026-12-25")
 
-    def test_held_or_thin_questions_are_left_out(self):
+    def test_held_summary_keeps_the_problem_without_the_sentence(self):
         other = dict(self.question, id="other")
         shown, dropped = self.project(self.batch({"sample"}, [self.question, other]), [self.question, other])
-        self.assertEqual([q["id"] for q in shown], ["other"])
-        self.assertIn("held", dropped["sample"])
+        self.assertEqual([q["id"] for q in shown], ["sample", "other"])
+        self.assertEqual(dropped, {})
+        self.assertEqual(shown[0]["answer"], "")
+        self.assertNotIn("answer", shown[1])
         shown, dropped = self.project(self.batch({"sample/2601.00001", "sample/2601.00002"}))
         self.assertEqual(shown, [])
         self.assertIn("5 cleared papers", dropped["sample"])

@@ -6,8 +6,9 @@
   python3 -B pilot/questions.py citations        # rebuild catalogue/citations.json
   python3 -B pilot/questions.py revisions        # digests for question_reviews.json
 
-A question is shown only when its summary and enough of its evidence have been
-cleared by a separate reviewer. Any edit changes the digest and voids the review.
+A question is shown when enough of its evidence has been cleared by a separate
+reviewer. A held summary omits the one sentence on that problem. Held papers stay
+off. Any edit changes the digest and voids the review.
 """
 import hashlib
 import json
@@ -125,6 +126,15 @@ def summary_digest(q, cleared, papers):
                   sorted(item_digest(q, i, papers) for i in cleared)])
 
 
+def publish(q, cleared, papers, date, summary):
+    """Keep the problem if enough papers remain. Omit the one sentence when the summary is held."""
+    item = dict(q, evidence=[dict(i, version=papers[i["paper"]].get("version") or "") for i in cleared],
+                reviewed=date)
+    if not summary:
+        item["answer"] = ""
+    return item
+
+
 def project(questions, papers, batch, texts=text_of):
     """Cleared questions only: (published, reasons for each one left out)."""
     require(batch["reviewer"].strip() and batch["reviewer"] != PRODUCER, "independent review required")
@@ -148,17 +158,14 @@ def project(questions, papers, batch, texts=text_of):
         sides = {i["side"] for i in cleared}
         if len(cleared) < MIN_PAPERS or len(sides) < MIN_SIDES:
             dropped[q["id"]] = f"{len(cleared)} cleared papers on {len(sides)} sides"
-        elif not summary:
-            dropped[q["id"]] = "summary held by the reviewer"
         else:
-            shown.append(dict(q, evidence=[dict(i, version=papers[i["paper"]].get("version") or "") for i in cleared],
-                              reviewed=batch["date"]))
+            shown.append(publish(q, cleared, papers, batch["date"], summary))
     require(not reviews, f"unknown review subject: {sorted(reviews)[:3]}")
     return shown, dropped
 
 
 def project_settled(questions, papers, batch, texts=text_of):
-    """Front papers and summaries need an independent review. Other settled papers stay unless held."""
+    """Front papers need an independent review. A held summary hides the one sentence, not the problem."""
     require(batch["reviewer"].strip() and batch["reviewer"] != PRODUCER, "independent review required")
     reviews = {r["id"]: r for r in batch["records"]}
     require(len(reviews) == len(batch["records"]), "duplicate question review")
@@ -186,11 +193,8 @@ def project_settled(questions, papers, batch, texts=text_of):
         sides = {i["side"] for i in cleared}
         if len(cleared) < 5 or len(sides) < MIN_SIDES:
             dropped[q["id"]] = f"{len(cleared)} cleared papers on {len(sides)} sides"
-        elif not summary:
-            dropped[q["id"]] = "summary held by the reviewer"
         else:
-            shown.append(dict(q, evidence=[dict(i, version=papers[i["paper"]].get("version") or "") for i in cleared],
-                              reviewed=batch["date"]))
+            shown.append(publish(q, cleared, papers, batch["date"], summary))
     require(not reviews, f"unknown review subject: {sorted(reviews)[:3]}")
     return shown, dropped
 
