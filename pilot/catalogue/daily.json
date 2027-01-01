@@ -374,7 +374,8 @@
    "journal": "",
    "doi": "",
    "found": "2027-01-01T19:13:25Z",
-   "state": "waiting"
+   "state": "added",
+   "added": "2027-01-01T22:28:09Z"
   },
   {
    "id": "2612.50803",
