@@ -1,6 +1,7 @@
 /* Named colours. This is the only place colour values live; theme.py and app.js read them from here. */
 :root {
   --paper: #ffffff; --ink: #162537; --muted: #516174; --line: #d9e0e8; --edge: #7c8a9b;
+  --hf: #ffd21e; --hn: #ff6600; --github: #181717; --medium: #000000;
   --soft: #f2f5f9; --action: #214fae; --select: var(--ink); --on-select: var(--paper); --faint: #e3e8ee;
   --right: #17703f; --wrong: #b3261e;
   --use-robots: #327ee3; --use-medicine: #ab1722; --use-science: #149e64; --use-vision: #af5502;

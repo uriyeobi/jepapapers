@@ -681,11 +681,15 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(news.merge(box, [paper]), [])
         self.assertFalse(self.news.select('.story a[href*="arxiv.org"]') + self.front.select('#week a[href*="arxiv.org"]'))
         stories = self.news.select(".story")
-        self.assertTrue(all(s.select_one(".mark svg") for s in stories))       # a quiet month may leave the page empty
-        self.assertTrue(all((self.out / img["src"]).exists() for img in self.news.select(".story .shot img")))
+        self.assertTrue(all(s.select_one(".mark svg, img.face, img.icon") for s in stories))       # a quiet month may leave the page empty
+        self.assertTrue(all((self.out / img["src"]).exists() for img in self.news.select(".story .shot img, .story img.face, .story img.icon")))
+        names = [s.select_one(".who b").text for s in stories]
+        self.assertNotIn("huggingface.co", names)
+        if any("huggingface.co" in (a.get("href") or "") for a in self.news.select(".story a.line")):
+            self.assertIn("Hugging Face", names)
         # An article's photo usually belongs to someone else, so only videos and projects show one.
         for story in stories:
-            if story.select_one(".mark-article, .mark-news, .mark-post"):
+            if story.select_one(".mark-article, .mark-news, .mark-post, img.face"):
                 self.assertIsNone(story.select_one(".shot"))
 
     def test_latest_is_a_rolling_month_with_one_item_per_source(self):

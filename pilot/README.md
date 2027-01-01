@@ -63,8 +63,8 @@ and one per source except X and YouTube. The window moves by itself at each buil
 - The `jepa-news` agent opens a source and drafts one neutral line of at most 25 words. Without a line, the source’s own title is used.
 - **Only the owner approves.** On GitHub, `latest_issue.py` lists what is waiting in an issue, and ticking a box approves that item.
   Locally, use `python3 -B pilot/news.py approve ID...`. Editing an approved item takes it off the page until it is approved again.
-- `python3 -B pilot/news.py pictures` saves pictures for shown videos and projects and deletes unused ones. Articles, news and
-  posts keep an icon, because their photos usually belong to someone else.
+- `python3 -B pilot/news.py pictures` saves pictures for shown videos and projects, the account photo for each shown X post,
+  and the site icon for other sources. Articles and news keep that icon, because their photos usually belong to someone else.
 
 `views.json` holds views and likes for the two posts on Home and the day they were read, from FxTwitter (free, unofficial). It is
 separate from `claim.json`, so refreshing a count needs no new check.

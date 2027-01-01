@@ -29,6 +29,7 @@ from xml.etree import ElementTree
 
 from collect import get
 from evidence import ROOT, require
+import news_page
 from news_page import has_picture
 
 INBOX = ROOT / "news_inbox.json"
@@ -589,15 +590,76 @@ def save_avatar(post, url):
         return False
 
 
+def save_post_avatar(item):
+    """Save the X account photo for a Latest post. A missing photo leaves the X mark."""
+    post = item["url"].rstrip("/").split("/")[-1]
+    if (PICTURES / f"avatar-{post}.jpg").exists():
+        return True
+    try:
+        tweet = json.loads(page_text(f"https://api.fxtwitter.com/i/status/{post}"))["tweet"]
+        avatar = ((tweet.get("author") or {}).get("avatar_url") or "")
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        print("no avatar for", post, type(error).__name__)
+        return False
+    return bool(avatar.startswith("https://") and save_avatar(post, avatar))
+
+
+def save_favicon(item):
+    """Save the site's own icon, so Latest does not load it from that site."""
+    from PIL import Image
+    name = news_page.icon_file(item)
+    if not name:
+        return False
+    path = PICTURES / name
+    if path.exists():
+        return True
+    host = urllib.parse.urlsplit(item["url"]).netloc
+    urls = []
+    try:
+        page = page_text(item["url"])
+        for tag in re.findall(r"<link\b[^>]*>", page, re.I):
+            if re.search(r'rel=["\'][^"\']*icon', tag, re.I):
+                href = re.search(r'href=["\']([^"\']+)', tag, re.I)
+                if href:
+                    urls.append(urllib.parse.urljoin(item["url"], href.group(1)))
+    except (OSError, ValueError):
+        pass
+    urls += [f"https://{host}/favicon.ico", f"https://{host}/apple-touch-icon.png",
+             f"https://icons.duckduckgo.com/ip3/{host}.ico"]
+    for url in urls:
+        try:
+            image = Image.open(io.BytesIO(page_bytes(url)[0])).convert("RGBA")
+            if image.width > image.height * 1.4:
+                side = image.height
+                image = image.crop((0, 0, side, side))
+            image.thumbnail((64, 64))
+            sheet = Image.new("RGB", image.size, "white")
+            sheet.paste(image, mask=image.getchannel("A"))
+            sheet.save(path, quality=86)
+            return True
+        except (OSError, ValueError):
+            continue
+    print("no icon for", host)
+    return False
+
+
 def refresh_pictures():
     """Videos and projects only: an article's photo usually belongs to someone else."""
     PICTURES.mkdir(exist_ok=True)
     shown = [i for i in latest() if has_picture(i)]
-    names = {f'{i["id"]}.jpg' for i in shown} | {p.name for p in PICTURES.glob("avatar-*.jpg")}
+    posts = [i for i in latest() if i["source"] == "X" or "x.com/" in i["url"] or "twitter.com/" in i["url"]]
+    icons = [i for i in latest() if news_page.icon_file(i)]
+    names = {f'{i["id"]}.jpg' for i in shown} | {p.name for p in PICTURES.glob("avatar-*.jpg")} | {p.name for p in PICTURES.glob("icon-*.jpg")}
+    for item in posts:
+        names.add(f'avatar-{item["url"].rstrip("/").split("/")[-1]}.jpg')
+    for item in icons:
+        names.add(news_page.icon_file(item))
     for old in PICTURES.iterdir():
         if old.name not in names:
             old.unlink()
     print(sum((PICTURES / f'{i["id"]}.jpg').exists() or save_picture(i) for i in shown), "pictures")
+    print(sum(save_post_avatar(i) for i in posts), "account photos")
+    print(sum(save_favicon(i) for i in icons), "site icons")
 
 
 def merge(box, fresh):

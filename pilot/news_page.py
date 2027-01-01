@@ -19,21 +19,44 @@ MARKS = {
     "article": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" class="ground" stroke="currentColor" stroke-width="1.4"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h5" stroke="currentColor" stroke-width="1.3"/></svg>',
 }
 MARKS = {k: v.format(**theme.EXCEPTIONS) for k, v in MARKS.items()}
+COLOUR = {**theme.PALETTE, **theme.EXCEPTIONS}
+BRANDS = {
+    "GitHub": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="{github}" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>',
+    "Hacker News": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="{hn}"/><path d="M7.2 6.5h2.3L12 11l2.5-4.5h2.3L13.2 13v4.5h-2.4V13z" fill="{mark-white}"/></svg>',
+    "Medium": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="12" r="4.2" fill="{medium}"/><ellipse cx="14.2" cy="12" rx="2.3" ry="4.2" fill="{medium}"/><ellipse cx="18.6" cy="12" rx="1.1" ry="4.2" fill="{medium}"/></svg>',
+}
+BRANDS = {k: v.format(**COLOUR) for k, v in BRANDS.items()}
 NEWS = {"thestar.com.my"}
 
 
+def label(item):
+    """The name shown on Latest. The stored source stays as it was approved."""
+    import news
+    return news.source_of(item["url"])
+
+
 def kind(item):
-    if item["source"] == "YouTube":
+    name = label(item)
+    if name == "YouTube":
         return "video"
-    if item["source"] == "X":
+    if name == "X":
         return "post"
     if item["url"].lower().endswith(".pdf"):
         return "paper"
-    if item["source"].endswith("github.io") or item["source"] in ("GitHub", "GitLab", "Hugging Face"):
+    if name.endswith("github.io") or name in ("GitHub", "GitLab", "Hugging Face"):
         return "project"
-    if item["source"] in NEWS:
+    if name in NEWS:
         return "news"
     return "article"
+
+
+def icon_file(item):
+    if label(item) in BRANDS or label(item) in ("YouTube", "X"):
+        return ""
+    from urllib.parse import urlsplit
+    host = urlsplit(item["url"]).netloc.lower()
+    host = host[4:] if host.startswith("www.") else host
+    return f"icon-{host.replace('.', '-')}.jpg"
 
 
 def has_picture(item):
@@ -46,12 +69,42 @@ def picture(item):
     return f'pictures/{item["id"]}.jpg' if has_picture(item) and path.exists() else ""
 
 
+def face(item):
+    """An X row uses the account photo when it has been saved. Otherwise the kind mark stays."""
+    if label(item) != "X":
+        return ""
+    post = item["url"].rstrip("/").split("/")[-1]
+    path = ROOT / "pictures" / f"avatar-{post}.jpg"
+    return f'pictures/avatar-{post}.jpg' if path.exists() else ""
+
+
+def site_icon(item):
+    name = icon_file(item)
+    path = ROOT / "pictures" / name if name else None
+    return f"pictures/{name}" if path and path.exists() else ""
+
+
+def mark_of(item):
+    photo = face(item) or site_icon(item)
+    if photo:
+        kind_class = "face" if face(item) else "icon"
+        return f'<img class="{kind_class}" src="{h(photo)}" width="28" height="28" alt="">'
+    name = label(item)
+    if name in BRANDS:
+        return f'<span class="mark mark-brand">{BRANDS[name]}</span>'
+    if name == "YouTube":
+        return f'<span class="mark mark-video">{MARKS["video"]}</span>'
+    if name == "X":
+        return f'<span class="mark mark-post">{MARKS["post"]}</span>'
+    return f'<span class="mark mark-{kind(item)}">{MARKS[kind(item)]}</span>'
+
+
 def row(i):
     talk = f' · <a href="{h(i["discussion"])}">Discussion ↗</a>' if i["discussion"] and i["discussion"] != i["url"] else ""
     shot = picture(i)
     image = f'<a class="shot" href="{h(i["url"])}" tabindex="-1" aria-hidden="true"><img src="{h(shot)}" alt="" loading="lazy"></a>' if shot else ""
     shown = f' data-shown="{h(i["shown"])}"' if i.get("shown") else ""
-    return f"""<li class="story"{shown}><div class="story-text"><p class="who"><span class="mark mark-{kind(i)}">{MARKS[kind(i)]}</span><b>{h(i["source"])}</b> · <time datetime="{i["date"]}">{when(i["date"])}</time>{talk}</p>
+    return f"""<li class="story"{shown}><div class="story-text"><p class="who">{mark_of(i)}<b>{h(label(i))}</b> · <time datetime="{i["date"]}">{when(i["date"])}</time>{talk}</p>
 <p><a class="line" href="{h(i["url"])}">{h(i["line"])}</a></p></div>{image}</li>"""
 
 

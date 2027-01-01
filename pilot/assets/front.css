@@ -103,13 +103,16 @@ html:not(.ready) .debate + .debate { border-top: 1px solid var(--line); margin-t
 .story { display: grid; grid-template-columns: minmax(0, 1fr) 192px; gap: var(--s2) var(--s5); align-items: center; padding: var(--s4) 0; border-top: 1px solid var(--line); }
 .story:not(:has(.shot)) { grid-template-columns: minmax(0, 1fr); }
 .story p { font-size: var(--t3); line-height: 1.45; }
-.story .who { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-bottom: var(--s1); color: var(--muted); font-size: var(--t1); }
+.story .who { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-bottom: var(--s1); color: var(--ink); font-size: var(--t2); }
 .story .who b { color: var(--ink); font-weight: 600; }
 .story .tag.new { margin-right: var(--s1); vertical-align: 1px; }
-.story .line { color: var(--ink); text-decoration: none; font-weight: 500; }
+.story .line { color: var(--ink); text-decoration: none; font-weight: 400; }
 .story .line:hover { color: var(--action); text-decoration: underline; }
 #masked { margin-top: var(--s5); padding-top: var(--s4); border-top: 1px solid var(--line); }
-.mark, .mark svg { display: inline-grid; width: 20px; height: 20px; }
+.mark, .mark svg { display: inline-grid; width: 28px; height: 28px; }
+.story .face, .story .icon { display: block; width: 28px; height: 28px; object-fit: cover; }
+.story .face { border-radius: 50%; }
+.story .icon { border-radius: 6px; object-fit: contain; background: var(--paper); }
 .mark .ground { fill: var(--soft); }
 .shot { display: block; overflow: hidden; border-radius: var(--r); background: var(--soft); }
 .shot img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; }

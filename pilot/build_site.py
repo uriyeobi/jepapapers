@@ -187,7 +187,7 @@ def build(output=OUTPUT):
         (stage / "pictures").mkdir()
         for shot in filter(None, map(news_page.picture, news)):
             shutil.copyfile(ROOT / shot, stage / shot)
-        for avatar in (ROOT / "pictures").glob("avatar-*.jpg"):
+        for avatar in list((ROOT / "pictures").glob("avatar-*.jpg")) + list((ROOT / "pictures").glob("icon-*.jpg")):
             shutil.copyfile(avatar, stage / "pictures" / avatar.name)
         for name, html in (
             ("index", front_page.page(claim, questions, papers_by_id, news, deck, views, data["visit"])),
