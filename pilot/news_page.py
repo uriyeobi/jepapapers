@@ -7,7 +7,7 @@ from html import escape as h
 
 import theme
 from evidence import ROOT
-from layout import shell, when
+from layout import FOLLOW_SCRIPT, follow, shell, when
 
 # One mark per kind of source, so a video, a post and an article can be told apart at a glance.
 MARKS = {
@@ -67,8 +67,8 @@ def strip(items, today=None):
 
 def page(items, visit=""):
     rows = "".join(row(i) for i in items)
-    return shell("Latest", f"""<article id="news"><h1>Latest</h1>
+    return shell("Latest", f"""<article id="news"><div class="title-row"><h1>Latest</h1>{follow("feed.xml")}</div>
 <p class="lede">What people are saying about JEPA, newest first. Being listed here doesn’t mean a claim is true. New papers are on the <a href="papers.html">Papers</a> page.</p>
 {f'<p id="only-new" class="since" hidden></p><ul class="stories">{rows}</ul>{visit}<p class="fine" id="masked">Anything older than 30 days gets masked.</p>' if items else '<p id="no-news">Nothing from the last 30 days yet.</p>' + visit}</article>""", page="news",
                  description="The latest posts, articles and videos about JEPA", head='<link rel="stylesheet" href="assets/front.css">',
-                 theme="front")
+                 theme="front", scripts=FOLLOW_SCRIPT)

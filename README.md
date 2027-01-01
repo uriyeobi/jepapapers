@@ -4,6 +4,8 @@ What JEPA papers found, and where they disagree.
 
 **[Open the site](https://uriyeobi.github.io/jepaandbeyond/)**
 
+Follow it in a feed reader: [Latest](https://uriyeobi.github.io/jepaandbeyond/feed.xml) and [new papers](https://uriyeobi.github.io/jepaandbeyond/papers.xml).
+
 JEPA (Joint-Embedding Predictive Architecture) trains a model to predict the meaning of what is missing, not its pixels or words. This site does three things:
 
 - **Home** takes the claim "I've completely solved JEPA" and asks: solved what? Six open problems, with papers on each side and exact quotes. There is also a guessing game made from real experiments.

@@ -85,6 +85,8 @@ def methods_page(papers, data):
 <h2 id="latest">Latest</h2>
 <p>Latest holds at most 30 items from the last 30 days, newest first. They come from Hacker News, English-language YouTube, GitHub, Hugging Face, Turing Post, dev.to, news sites and links added by hand. Each source gets one item, except YouTube and X. Introductions to JEPA and Medium posts are left out, and new papers are on the Papers page. Nothing appears until the site’s owner approves it. The line is drafted by AI or is the source’s own title. AI wrote the lines about videos from their titles and descriptions, without watching them.</p>
 </details>
+<h2 id="feeds">Feeds</h2>
+<p>The <a href="feed.xml">Latest feed</a> lists the items on Latest with a link to each source, and the <a href="papers.xml">papers feed</a> lists the 50 papers added most recently since the daily search began, with their authors, the date each was first posted and links to read it.</p>
 <h2 id="visits">Your visits</h2>
 <p>To show what is new, your browser keeps the time of the newest item you have seen and of your last activity here; nothing is sent to us, and clearing this site’s data in your browser removes it.</p>
 <h2>Corrections</h2>

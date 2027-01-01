@@ -16,6 +16,21 @@ CREDIT = "Read and labelled by AI"
 TAGLINE = "What JEPA papers found, and where they disagree."
 
 
+FEEDS = {"feed.xml": "Latest", "papers.xml": "New papers"}
+FOLLOW_SCRIPT = '<script src="assets/follow.js"></script>'
+FEED_ICON = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">'
+             '<path d="M2.5 2.5a11 11 0 0 1 11 11M2.5 7.5a6 6 0 0 1 6 6"/><circle cx="3" cy="13" r="1.5" fill="currentColor" stroke="none"/></svg>')
+
+
+def follow(file):
+    """The Follow button beside a page title. assets/follow.js opens the panel; without it the link opens the feed."""
+    return f"""<div class="follow"><a class="btn" href="{file}">{FEED_ICON}Follow</a>
+<div id="follow-panel" role="group" aria-label="{FEEDS[file]} feed" hidden>
+<p>Paste this into a feed reader, or into Slack or Discord, to see new items as they appear.</p>
+<div class="copy"><code><span>{ADDRESS}<wbr>{file}</span></code><button type="button" class="btn">Copy</button></div>
+<p role="status" class="sr"></p><a href="{file}">Open the feed file</a></div></div>"""
+
+
 def visit_script(news, papers):
     """When the items on the site went live, counted per moment. assets/visit.js compares them in the browser."""
     stamp = lambda s: s if len(s) > 10 else s + "T00:00:00Z"
@@ -41,6 +56,7 @@ def shell(title, body, prefix="", page="", scripts="", description="", head="", 
     address = ADDRESS + ("" if page == "index" else f"{page or 'methods'}.html")
     found = (f'<link rel="canonical" href="{address}">\n<meta property="og:url" content="{address}">' if listed
              else '<meta name="robots" content="noindex">')
+    feeds = "".join(f'<link rel="alternate" type="application/atom+xml" title="{SITE}: {name}" href="{prefix}{file}">' for file, name in FEEDS.items())
     return f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -51,6 +67,7 @@ def shell(title, body, prefix="", page="", scripts="", description="", head="", 
 <meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
 <meta property="og:image" content="{ADDRESS}assets/share.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{prefix}assets/icon.svg">
+{feeds}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">

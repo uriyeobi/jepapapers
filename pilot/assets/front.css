@@ -98,7 +98,7 @@ html:not(.ready) :is(.debate, .picked + .picked) { border-top: 1px solid var(--l
 
 /* Latest */
 #news { width: min(800px, 100%); margin: 0 auto; padding: var(--s6) 0 var(--s7); }
-#news h1 { margin-bottom: var(--s3); }
+#news .title-row { margin-bottom: var(--s3); }
 #news .lede { color: var(--muted); font-size: var(--t3); }
 #news .stories { margin-top: var(--s5); }
 .stories { padding: 0; list-style: none; }

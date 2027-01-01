@@ -218,3 +218,9 @@ that record is used and the date it was added is kept.
 Approving a Latest item records `shown`, the UTC time it first went live. Papers use their `added` time.
 `assets/visit.js` compares those times with one record in the visitor's browser (`jepa_visit`); nothing is sent anywhere.
 A new visit starts after 30 minutes without activity. `papers.html?added=2026-12-23` lists papers added after launch from that day on.
+
+## Feeds
+
+`feeds.py` writes two Atom feeds during the build: `feed.xml` holds what Latest shows and `papers.xml` the 50 papers added most recently after launch.
+Entry IDs start with `tag:uriyeobi.github.io,2026:`. Never change that, or readers will show every entry as new again.
+`follow()` in `layout.py` and `assets/follow.js` make the Follow button.

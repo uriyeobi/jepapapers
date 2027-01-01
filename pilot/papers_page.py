@@ -4,7 +4,7 @@ from datetime import date, timedelta
 from html import escape as h
 
 import theme
-from layout import SINCE, SITE, shell, when
+from layout import FOLLOW_SCRIPT, SINCE, SITE, follow, shell, when
 
 # Chart and tag colours for the reader-facing groups. Multi-form papers count in each form.
 COLORS = {group: theme.colours(group) for group in ("use", "modality", "published")}
@@ -219,7 +219,7 @@ def papers_page(every, data, questions=()):
     return shell("JEPA papers", f"""<section id="boom" aria-labelledby="headline">
 <div class="tools enhanced"><div class="tabs" role="group" aria-label="Group papers by"><span>Group by</span><div class="switches">{tabs}</div></div>
 <button type="button" class="btn" id="replay">Replay ↻</button></div>
-<div class="stage"><div class="headline"><h1 id="headline"><span id="total">{len(papers)}</span> JEPA papers</h1>
+<div class="stage"><div class="headline"><div class="title-row"><h1 id="headline"><span id="total">{len(papers)}</span> JEPA papers</h1>{follow("papers.xml")}</div>
 <p id="story">{recent} of them, {recent / len(papers):.0%}, appeared in {year}.</p>{fresh}</div>
 <div id="plot" class="enhanced"><canvas id="dots" role="img" aria-label="Papers per month, one dot per paper. The table below has the same numbers."></canvas><div id="tip" hidden></div></div>
 <div id="months" class="enhanced" role="toolbar" aria-label="Filter by month. Use the arrow keys to move."></div>
@@ -242,4 +242,4 @@ def papers_page(every, data, questions=()):
 <ul id="list"></ul><button type="button" id="more" class="btn main enhanced" hidden>Show more papers</button>
 <noscript><ul class="plain">{plain}</ul></noscript></section>
 {home_questions(questions)}""", page="papers",
-                 scripts='<script src="assets/papers.js"></script><script src="assets/app.js"></script>')
+                 scripts='<script src="assets/papers.js"></script><script src="assets/app.js"></script>' + FOLLOW_SCRIPT)

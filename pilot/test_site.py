@@ -93,7 +93,7 @@ class SiteTests(unittest.TestCase):
         for name, text in (("styles.css", rest), ("front.css", (ROOT / "assets" / "front.css").read_text(encoding="utf-8"))):
             self.assertEqual(literal.findall(text), [], name)
             self.assertIsNone(re.search(r"(?:color|background|fill|stroke)\s*:\s*(?:white|black|red|blue|gr[ae]y)\b", text), name)
-        for name in ("app.js", "front.js"):
+        for name in ("app.js", "front.js", "follow.js"):
             text = (ROOT / "assets" / name).read_text(encoding="utf-8")
             self.assertEqual(re.findall(r"['\"]#[0-9a-fA-F]{3,8}['\"]", text), [], name)
         for name in ("layout.py", "papers_page.py", "front_page.py", "news_page.py", "methods_page.py"):
@@ -273,9 +273,31 @@ class SiteTests(unittest.TestCase):
             self.assertEqual(page.select_one(".brand")["href"], "index.html")
             self.assertTrue(page.select_one('footer a[href="methods.html"]'))
 
+    def test_feeds_match_the_pages(self):
+        from test_feeds import FeedTests, NS, entries, ids, text
+        latest, papers = (self.out / "feed.xml").read_bytes(), (self.out / "papers.xml").read_bytes()
+        check = FeedTests()
+        for data in (latest, papers):
+            root = check.valid(data)
+            self.assertTrue(all(l.get("href").startswith(ADDRESS) for l in root.findall("a:link", NS)))
+        self.assertEqual(Counter((text(e, "title"), e.find("a:link", NS).get("href")) for e in entries(latest)),
+                         Counter((a.text, a["href"]) for a in self.news.select(".story .line")))
+        recent = sorted((p for p in self.papers if p.get("recent")), key=lambda p: (p["added"], p["date"], p["id"]), reverse=True)[:50]
+        self.assertEqual(ids(papers), [p["id"] for p in recent])
+        for e, p in zip(entries(papers), recent):
+            self.assertEqual(e.find("a:link", NS).get("href"), f'{ADDRESS}papers.html?paper={p["id"]}')
+            self.assertEqual(text(e, "title"), p["title"])
+        for name in ("index", "papers", "news", "methods", "404"):
+            found = [l["href"].rsplit("/", 1)[-1] for l in soup(self.out / f"{name}.html").select('head link[rel=alternate][type="application/atom+xml"]')]
+            self.assertEqual(found, ["feed.xml", "papers.xml"], name)
+        for page, file in ((self.news, "feed.xml"), (self.papers_page, "papers.xml")):
+            self.assertEqual(page.select_one(".title-row .follow > a.btn")["href"], file)
+            self.assertTrue(page.select_one("#follow-panel").has_attr("hidden"))
+
     def test_old_pages_are_gone(self):
+        self.assertEqual({p.name for p in self.out.glob("*.xml")}, {"feed.xml", "papers.xml"})
         self.assertEqual({p.name for p in self.out.glob("*.html")}, {"index.html", "playground.html", "papers.html", "news.html", "methods.html", "404.html"})
-        for path in [*self.out.glob("*.html"), *(p for p in (self.out / "assets").iterdir() if p.suffix != ".png")]:
+        for path in [*self.out.glob("*.html"), *self.out.glob("*.xml"), *(p for p in (self.out / "assets").iterdir() if p.suffix != ".png")]:
             text = path.read_text(encoding="utf-8")
             for old in ("explore.html", "guide.html", "questions.html", "landscape.html", "assets/figures"):
                 self.assertNotIn(old, text, path.name)

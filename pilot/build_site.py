@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 
 import collect
 import daily_papers
+import feeds
 import front_page
 import guesses
 import layout
@@ -26,7 +27,7 @@ from plain_text import detex
 from questions import approved_questions
 
 OUTPUT = ROOT / "preview"
-ASSETS = ("app.js", "visit.js", "front.css", "front.js", "styles.css", "share.png", "icon.svg")
+ASSETS = ("app.js", "follow.js", "visit.js", "front.css", "front.js", "styles.css", "share.png", "icon.svg")
 
 
 def connect(papers, questions):
@@ -155,7 +156,7 @@ def build(output=OUTPUT):
     data = catalogue(reviewed, held)
     box = daily_papers.load()
     daily = daily_papers.having("added", box)
-    extra = daily_rows(data["papers"] + read(ROOT / "catalogue" / "added.json")["papers"], daily)
+    extra = daily_rows(read(ROOT / "catalogue" / "arxiv.json")["records"] + read(ROOT / "catalogue" / "added.json")["papers"], daily)
     papers = joined(apply_fulltext_data(combine(data, reviewed) + added_papers(extra)), data["captured"][:10], daily)
     data["daily"] = box["searched"][:10]
     data["today"] = datetime.now(timezone.utc).date().isoformat()
@@ -190,6 +191,8 @@ def build(output=OUTPUT):
             ("methods", methods_page(papers, data)),
         ):
             (stage / f"{name}.html").write_text(html, encoding="utf-8")
+        (stage / "feed.xml").write_bytes(feeds.latest_feed(news))
+        (stage / "papers.xml").write_bytes(feeds.papers_feed(papers))
         records = json.dumps(payload(papers, guide, data), ensure_ascii=False, separators=(",", ":"))
         (stage / "assets" / "papers.js").write_text(f"window.JEPA={records};\n", encoding="utf-8")
         for p in papers:
