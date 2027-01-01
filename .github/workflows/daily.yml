@@ -1,7 +1,7 @@
 name: Update and publish
 
 # Free sources only: no model is called and no paid key is used.
-# New items for Latest wait in a GitHub issue until the owner ticks them.
+# New items for Latest and new papers wait in GitHub issues until the owner ticks them.
 on:
   schedule:
     - cron: "0 12 * * *"
@@ -46,11 +46,19 @@ jobs:
       - run: pip install "beautifulsoup4==4.*" "pillow==11.*"
 
       - name: Approve what the owner ticked
-        run: python3 -B pilot/latest_issue.py read
+        run: |
+          python3 -B pilot/latest_issue.py read
+          python3 -B pilot/latest_issue.py read papers
 
       - name: Look for new items
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 -B pilot/news.py collect
+
+      - name: Look for new papers
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python3 -B pilot/daily_papers.py collect
 
       - name: Save pictures for videos and projects
         run: python3 -B pilot/news.py pictures
@@ -65,7 +73,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pilot/news_inbox.json pilot/views.json pilot/pictures
+          git add pilot/catalogue/daily.json pilot/news_inbox.json pilot/views.json pilot/pictures
           if ! git diff --staged --quiet; then
             git commit -m "latest: daily update"
             git pull --rebase origin main
@@ -74,7 +82,9 @@ jobs:
 
       - name: List what is waiting
         if: github.event_name != 'push'
-        run: python3 -B pilot/latest_issue.py write
+        run: |
+          python3 -B pilot/latest_issue.py write
+          python3 -B pilot/latest_issue.py write papers
 
       - uses: actions/configure-pages@v5
 

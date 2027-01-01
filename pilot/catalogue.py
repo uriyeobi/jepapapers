@@ -20,14 +20,14 @@ NS = {"a": "http://www.w3.org/2005/Atom", "x": "http://arxiv.org/schemas/atom",
       "o": "http://a9.com/-/spec/opensearch/1.1/"}
 
 
-def fetch(start, size=100):
+def fetch(start, size=100, order="ascending", waits=(20, 45, 90, 180, None), timeout=90):
     url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(dict(
         search_query=QUERY, start=start, max_results=size,
-        sortBy="submittedDate", sortOrder="ascending"))
+        sortBy="submittedDate", sortOrder=order))
     request = urllib.request.Request(url, headers={"User-Agent": "jepaandbeyond/1.0"})
-    for wait in (20, 45, 90, 180, None):
+    for wait in waits:
         try:
-            with urllib.request.urlopen(request, timeout=90) as response:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
                 return ET.fromstring(response.read())
         except (urllib.error.URLError, TimeoutError, ET.ParseError) as error:
             print("retry:", error, flush=True)

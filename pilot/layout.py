@@ -10,6 +10,7 @@ NAV_PAGES = (
 SITE = "JEPA and Beyond"
 ISSUES = "https://github.com/uriyeobi/jepaandbeyond/issues/new"
 ADDRESS = "https://uriyeobi.github.io/jepaandbeyond/"
+CREDIT = "Read and labelled by AI"
 TAGLINE = "What JEPA papers found, and where they disagree."
 
 
@@ -48,7 +49,7 @@ def shell(title, body, prefix="", page="", scripts="", description="", head="", 
 <path d="M2 11 21 3v22L2 33zM10 11 29 3v22l-19 8zM18 11 37 3v22l-19 8z" stroke="currentColor" stroke-width="1.8"/></svg><span>{SITE}<small>{TAGLINE}</small></span></a>
 <nav aria-label="Primary">{nav}</nav></div></header>
 <main id="main" class="wrap">{body}</main>
-<footer class="wrap">{SITE} <span>Read and labelled by AI · <a href="{prefix}methods.html">How this was made</a></span></footer>
+<footer class="wrap">{SITE} <span>{CREDIT} · <a href="{prefix}methods.html">How this was made</a></span></footer>
 {scripts}
 </body></html>"""
 

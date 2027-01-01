@@ -1,6 +1,6 @@
 """The Papers page: a dot per paper, grouped by use, with search and filters."""
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 from html import escape as h
 
 import theme
@@ -10,6 +10,10 @@ from layout import SITE, shell, when
 COLORS = {group: theme.colours(group) for group in ("use", "modality", "published")}
 GROUPS = [("use", "Use"), ("modality", "Data type"), ("published", "Published")]
 NO_DATA, OTHER, PAGE = "Theory / no data", "Other", "Paper page"
+
+
+def days_before(today, n):
+    return (date.fromisoformat(today) - timedelta(days=n)).isoformat()
 
 
 def author(name):
@@ -45,10 +49,13 @@ def primary_modality(modalities, rank):
     return min(modalities, key=lambda m: (rank.get(m, 99), m))
 
 
-def tags(p, modality_rank=None):
+def tags(p, modality_rank=None, today=None):
     """Boxed tags: venue, source, one Use, then settled Data types, then Action if it only conditions."""
     venue = p.get("venue")
-    out = f'<span class="tag venue">{h(venue["label"])}</span>' if venue else ""
+    out = ""
+    if p.get("recent") and today and p["added"][:10] > days_before(today, 30):
+        out = f'<span class="tag added">Added {when(p["added"][:10]).rsplit(" ", 1)[0]}</span>'
+    out += f'<span class="tag venue">{h(venue["label"])}</span>' if venue else ""
     out += (f'<a class="tag arxiv" href="https://arxiv.org/abs/{p["arxiv"]}">arXiv {p["arxiv"]}</a>' if p["arxiv"]
             else f'<a class="tag arxiv" href="{h(p["source"])}">{h(p["place"])}</a>' if p["place"] != PAGE or not venue else "")
     out += f'<span class="tag use" style="--c:{COLORS["use"][p["use"]]}">{h(p["use"])}</span>'
@@ -132,9 +139,22 @@ def payload(papers, guide, data):
                      "venue": p["venue"]["label"] if p["venue"] else "",
                      "authors": ", ".join(author(a) for a in p["authors"]), "extra": aliases[p["id"]].strip(),
                      "question": p.get("question", ""), "bullets": p.get("bullets") or [],
-                     "abstract": p["abstract"], "tags": tags(p, modality_rank),
+                     "abstract": p["abstract"], "tags": tags(p, modality_rank, data.get("today")),
+                     "added": p.get("added", ""), **({"recent": True} if p.get("recent") else {}),
                      "note": note, "links": links(p), "card": bool(p.get("question"))})
-    return {"captured": data["captured"][:10], "colors": COLORS, "diamond": NO_DATA, "papers": rows}
+    return {"captured": data["captured"][:10], "week": week_start(data), "colors": COLORS, "diamond": NO_DATA, "papers": rows}
+
+
+def week_start(data):
+    """The first of the last seven days, counting today."""
+    return days_before(data["today"], 6) if data.get("today") else ""
+
+
+def found_line(data):
+    if data.get("daily"):
+        return (f'Found on arXiv, Semantic Scholar and OpenAlex. arXiv is searched daily, last on {when(data["daily"])}; '
+                f'the other two were last searched on {when(data["searched"])}')
+    return f'Found on arXiv, Semantic Scholar and OpenAlex; searched {when(data["searched"])}'
 
 
 def facet(key, label, values):
@@ -189,6 +209,10 @@ def papers_page(every, data, questions=()):
     modalities = [m for m in modality_label_order(every) if m in COLORS["modality"] and m != "Action"]
     tabs = "".join(f'<button type="button" class="btn" data-group="{k}" aria-pressed="false">{label}</button>' for k, label in GROUPS)
     months = Counter(p["submitted"][:7] for p in papers)
+    week = week_start(data)
+    fresh = sum(bool(p.get("recent")) and p["added"][:10] >= week for p in papers) if week else 0
+    fresh = (f'<p id="this-week"><a href="papers.html?added={week}">{fresh} {"paper" if fresh == 1 else "papers"} added this week</a></p>'
+             if fresh else "")
     rows = "".join(f'<tr><th scope="row">{m}</th><td>{n}</td></tr>' for m, n in sorted(months.items(), reverse=True))
     plain = "".join(
         f'<li id="p-{p["id"]}"><a href="?paper={p["id"]}">{h(p["title"])}</a>'
@@ -198,13 +222,13 @@ def papers_page(every, data, questions=()):
 <div class="tools enhanced"><div class="tabs" role="group" aria-label="Group papers by"><span>Group by</span><div class="switches">{tabs}</div></div>
 <button type="button" class="btn" id="replay">Replay ↻</button></div>
 <div class="stage"><div class="headline"><h1 id="headline"><span id="total">{len(papers)}</span> JEPA papers</h1>
-<p id="story">{recent} of them, {recent / len(papers):.0%}, appeared in {year}.</p></div>
+<p id="story">{recent} of them, {recent / len(papers):.0%}, appeared in {year}.</p>{fresh}</div>
 <div id="plot" class="enhanced"><canvas id="dots" role="img" aria-label="Papers per month, one dot per paper. The table below has the same numbers."></canvas><div id="tip" hidden></div></div>
 <div id="months" class="enhanced" role="toolbar" aria-label="Filter by month. Use the arrow keys to move."></div>
 <div id="years" class="enhanced" aria-hidden="true"></div></div>
 <div id="legend" class="enhanced" role="group" aria-label="Filter by group"></div>
 <div class="minis" hidden>{minis(papers)}</div>
-<p class="fine caption">Each dot is one paper, placed by the month it first appeared. Found on arXiv, Semantic Scholar and OpenAlex; searched {when(data["searched"])}, so {date.fromisoformat(latest).strftime("%B")} is incomplete. <a href="methods.html">How papers are counted</a></p>
+<p class="fine caption">Each dot is one paper, placed by the month it first appeared. {found_line(data)}, so {date.fromisoformat(latest).strftime("%B")} is incomplete. <a href="methods.html">How papers are counted</a></p>
 <details id="numbers"><summary>Show the numbers as a table</summary><div class="table" tabindex="0" role="region" aria-label="Papers per month"><table>
 <thead><tr><th scope="col">Month</th><th scope="col">Papers</th></tr></thead><tbody>{rows}</tbody></table></div></details></section>
 <section id="papers" tabindex="-1" aria-labelledby="catalogue">

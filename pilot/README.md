@@ -196,3 +196,19 @@ after a week. These are proposed tests, not reader results.
   and several inside `<div class="switches">` form a switch.
 - **Tags:** `class="tag"` plus `venue`, `use` (with `style="--c:…"`), `modality`, `new` or `added`.
   A tag that is a link (`<a class="tag arxiv">`) is drawn as a link.
+
+## New papers each day
+
+`daily_papers.py` searches arXiv for papers none of the catalogue files know and saves them in `catalogue/daily.json`.
+On GitHub they wait in the issue "Papers: tick what to add". Nothing appears until the owner adds it, and a skipped paper never returns.
+`arxiv.json` and `added.json` are never changed by this.
+
+- `python3 -B pilot/daily_papers.py collect` runs the search by hand.
+- `python3 -B pilot/daily_papers.py list` shows what is waiting.
+- `python3 -B pilot/daily_papers.py add ID...` or `skip ID...` decides by hand. Then rebuild.
+
+Added papers show under Others and Other until they are labelled. To label them, run
+`python3 -B pilot/collect.py uses 96`, have two readers answer each pack in `catalogue/work/collect/uses/`
+as `a-N.jsonl` and `b-N.jsonl` (`{"id": ..., "use": ...}`), then run `python3 -B pilot/collect.py settle-uses`.
+Data types go in `catalogue/added_modalities.json`. If a later by-hand search puts the same paper in `added.json`,
+that record is used and the date it was added is kept.

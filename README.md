@@ -35,7 +35,7 @@ python3 -B -m unittest discover -s pilot
 
 [`daily.yml`](.github/workflows/daily.yml) runs once a day and on every push to `main`. It looks for new items in free sources, runs the tests and publishes the site. It calls no AI model. New items wait in a GitHub issue until the owner ticks them.
 
-Papers are not added automatically. The catalogue stays at its last search date until it is searched and labelled again.
+The same job searches arXiv for new papers. They wait in a second issue until the owner adds or skips each one. Semantic Scholar and OpenAlex are still searched by hand.
 
 ## Where things are
 

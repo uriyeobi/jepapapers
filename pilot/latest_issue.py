@@ -1,7 +1,9 @@
-"""The owner's approval list for Latest, kept as one GitHub issue. Run by .github/workflows/daily.yml.
+"""The owner's approval lists for Latest and for new papers, each kept as one GitHub issue. Run by .github/workflows/daily.yml.
 
   python3 -B pilot/latest_issue.py read     approve the items whose boxes are ticked
   python3 -B pilot/latest_issue.py write    list the items still waiting
+  python3 -B pilot/latest_issue.py read papers     add or skip the papers whose boxes are ticked
+  python3 -B pilot/latest_issue.py write papers    list the papers still waiting
 
 Anyone can open an issue on a public repository, so only the issue made by the workflow itself counts.
 Only people with write access can tick a box in it.
@@ -12,11 +14,14 @@ import re
 import sys
 import urllib.request
 
+import daily_papers
 import news
 
 TITLE = "Latest: tick what to show"
 BOT = "github-actions[bot]"
-BOX = re.compile(r"^- \[([ xX])\] <!-- ([\w-]+) -->", re.M)
+PAPERS = "Papers: tick what to add"
+BOX = re.compile(r"^- \[([ xX])\] <!-- ([\w.:-]+) -->", re.M)
+LIMIT = 60000       # GitHub refuses an issue over 65,536 characters
 
 
 def ticked(body):
@@ -65,18 +70,68 @@ def call(method, path, data=None):
         return json.loads(response.read())
 
 
-def current():
+def current(title=TITLE):
     issues = call("GET", "issues?state=open&per_page=100&creator=" + BOT.replace("[", "%5B").replace("]", "%5D"))
-    return next((i for i in issues if i["title"] == TITLE and i["user"]["login"] == BOT), None)
+    return next((i for i in issues if i["title"] == title and i["user"]["login"] == BOT), None)
 
 
-def main(command):
+def plain(text):
+    """safe(), and bare web addresses stay text too."""
+    return safe(text).replace("://", ":\u200b//").replace("www.", "www\u200b.")
+
+
+def papers_body(waiting, both=()):
+    text = ("Tick Add to put a paper on the Papers page, or Skip to drop it for good. "
+            "The site updates a few minutes later and shows the record listed here. Unticked papers keep waiting.\n")
+    waiting = sorted(waiting, key=lambda p: (p["submitted"], p["id"]), reverse=True)
+    for n, p in enumerate(waiting):
+        pid = p["id"]
+        note = "\n\n_Both boxes were ticked, so nothing changed._" if pid in both else ""
+        entry = (f'\n**{p["submitted"]} · {plain(p["title"][:300])}** <https://arxiv.org/abs/{pid}v{p["version"]}>\n\n'
+                 f'> {plain(daily_papers.mention(p))}{note}\n\n'
+                 f'- [ ] <!-- add:{pid} --> Add\n- [ ] <!-- skip:{pid} --> Skip\n')
+        if len(text) + len(entry) > LIMIT:
+            return text + f"\n{len(waiting) - n} more will appear here once some of these are settled.\n"
+        text += entry
+    return text if waiting else text + "\nNothing is waiting.\n"
+
+
+def choices(body):
+    """Add, skip, or neither when both boxes of one paper are ticked."""
+    marks = ticked(body)
+    add = {m[4:] for m in marks if m.startswith("add:")}
+    skip = {m[5:] for m in marks if m.startswith("skip:")}
+    return sorted(add - skip), sorted(skip - add), add & skip
+
+
+def publish(issue, title, text):
+    call("PATCH", f'issues/{issue["number"]}', {"body": text}) if issue else call("POST", "issues", {"title": title, "body": text})
+
+
+def papers_main(command):
+    issue = current(PAPERS)
+    add, skip, both = choices(issue["body"] if issue else "")
+    if command == "read":
+        print(len(daily_papers.decide(add, "added")), "papers added,", len(daily_papers.decide(skip, "skipped")), "skipped")
+    elif command == "write":
+        waiting = daily_papers.having("waiting")
+        if {p["id"] for p in waiting} & {*add, *skip}:
+            print("New ticks arrived during this run; the next run reads them.")
+            return
+        publish(issue, PAPERS, papers_body(waiting, both))
+    else:
+        raise SystemExit(__doc__)
+
+
+def main(command, which="latest"):
+    if which == "papers":
+        return papers_main(command)
     issue = current()
     if command == "read":
         print(len(approve(ticked(issue["body"]))) if issue else 0, "approved")
     elif command == "write":
         text = body(news.candidates(news.load()), news.latest())
-        call("PATCH", f'issues/{issue["number"]}', {"body": text}) if issue else call("POST", "issues", {"title": TITLE, "body": text})
+        publish(issue, TITLE, text)
     else:
         raise SystemExit(__doc__)
 

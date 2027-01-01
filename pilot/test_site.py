@@ -9,7 +9,9 @@ from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
 
+import build_site
 import collect
+import daily_papers
 import front_page
 import labels
 import latest_issue
@@ -22,6 +24,11 @@ from layout import ADDRESS, NAV_PAGES
 from papers_page import COLORS, chart_group_order, modality_label_order, papers_page
 from plain_text import clean_quote, detex
 from questions import approved_questions
+
+
+def daily_ids():
+    taken = read(ROOT / "catalogue" / "arxiv.json")["records"] + read(ROOT / "catalogue" / "added.json")["papers"]
+    return {r["id"] for r in build_site.daily_rows(taken, daily_papers.having("added"))}
 
 
 def soup(path):
@@ -121,6 +128,9 @@ class SiteTests(unittest.TestCase):
         details = labels.load("modalities.json")
         for p in self.papers:
             tags = BeautifulSoup(p["tags"], "html.parser").select(".tag")
+            if tags[0]["class"][1] == "added":
+                self.assertTrue(p.get("recent"), p["id"])
+                tags = tags[1:]
             kinds = [t["class"][1] for t in tags]
             before = kinds[:kinds.index("use")]
             self.assertIn(before, (["venue"], ["arxiv"], ["venue", "arxiv"]), p["id"])       # always says where it is
@@ -145,6 +155,7 @@ class SiteTests(unittest.TestCase):
     def test_modality_labels_map_to_public_forms(self):
         v2 = labels.load("modalities.json")
         added = {p["id"] for p in read(ROOT / "catalogue" / "added.json")["papers"]}
+        added |= daily_ids()
         self.assertEqual(set(v2) | added, {p["id"] for p in self.papers})
         self.assertFalse(set(v2) & added)
         for pid, detail in v2.items():
@@ -471,6 +482,9 @@ class SiteTests(unittest.TestCase):
                 self.assertEqual(row["modalities"], ["Other"])
                 waiting += 1
         self.assertGreater(waiting, 0)
+        full, settled = read(ROOT / "catalogue" / "fulltext_data.json"), read(ROOT / "catalogue" / "added_modalities.json")
+        ok = lambda row: row.get("status") in ("agreed", "settled") and row.get("data")
+        waiting += sum(not ok(full.get(i, {})) and not ok(settled.get(i, {})) for i in daily_ids())
         self.assertIn(f"The other {waiting} have not been labelled yet, so they are counted under Other", self.methods.get_text())
         self.assertNotIn("Not labeled yet", (self.out / "papers.html").read_text(encoding="utf-8"))
         self.assertEqual(len(added), 272)

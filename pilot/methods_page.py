@@ -8,6 +8,21 @@ from layout import ISSUES, shell, when
 
 def methods_page(papers, data):
     unlabeled = sum(bool(p.get("unlabeled")) for p in papers)
+    chosen = [p for p in papers if p.get("chosen")]
+    bare = sum(bool(p.get("unlabeled") and p.get("no_use")) for p in chosen)
+    count = f'{len(chosen):,} {"paper" if len(chosen) == 1 else "papers"}'
+    found = (f'found on arXiv, Semantic Scholar and OpenAlex. arXiv is searched daily, last on {when(data["daily"])}. '
+             f'Semantic Scholar and OpenAlex were last searched on {when(data["searched"])}' if data.get("daily")
+             else f'found on arXiv, Semantic Scholar and OpenAlex up to {when(data["searched"])}')
+    who = "read and checked by AI, not by people."
+    daily = ""
+    if chosen:
+        labels_now = ("They have no labels yet, so they are counted under Others for use and Other for data type." if bare == len(chosen)
+                      else f"{bare:,} of them have no labels yet and are counted under Others for use and Other for data type.")
+        daily = (f'<p id="daily-papers">{count} came from the daily arXiv search. The site’s owner chose them from the title and abstract, '
+                 f'not two AI readers. {labels_now}</p>')
+        who = (f"read and checked by AI, not by people, except for {count} from the daily arXiv search. "
+               f"The site’s owner chose those from the title and abstract. {labels_now}")
     read_text = len(papers) - unlabeled
     uses = [v["votes"] for v in read(ROOT / "catalogue" / "uses.json").values() if len(v["votes"]) >= 2]
     same = sum(v[0] == v[1] for v in uses) / len(uses)
@@ -33,8 +48,8 @@ def methods_page(papers, data):
     }, quote_via=quote)
     return shell("How this was made", f"""<article id="methods"><h1>How this was made</h1>
 <ul class="method-summary">
-<li><b>What is counted:</b> {len(papers):,} papers about JEPA, found on arXiv, Semantic Scholar and OpenAlex up to {when(data["searched"])}. This is the screened catalogue, not every paper that mentions JEPA.</li>
-<li><b>Who read it:</b> read and checked by AI, not by people.</li>
+<li><b>What is counted:</b> {len(papers):,} papers about JEPA, {found}. This is the screened catalogue, not every paper that mentions JEPA.</li>
+<li><b>Who read it:</b> {who}</li>
 <li><b>How reliable it is:</b> dual-reader agreement is reported below; a third reader settles disagreements. All readers are AI and may share mistakes.</li>
 <li><b>What is missing:</b> papers that never say JEPA in the title or abstract, and papers these three indexes don’t have.</li>
 <li><b>Report an error:</b> <a href="{h(issue)}">open a GitHub issue ↗</a> with the paper ID, the disputed label and the source passage.</li>
@@ -43,12 +58,12 @@ def methods_page(papers, data):
 <h2>What is counted</h2>
 <p>First we searched arXiv for papers that mention JEPA in the title or abstract, on {when(data["captured"][:10])}, and found {data["total"]}. Of these, {n["include"]} are included, {n.get("exclude", 0)} were excluded because JEPA is incidental, and {n.get("hold", 0)} are on hold because the abstract does not settle it.</p>
 <p>On {when(data["searched"])} we searched arXiv, Semantic Scholar and OpenAlex and screened {len(screened)} more. Two AI readers judged each one separately and agreed on {agreed}. The other {len(screened) - agreed} are on hold. The same work under two titles or DOIs is counted once where we noticed it.</p>
-<p>Self-posted archive papers, such as those on Zenodo, ResearchGate, Figshare, OSF, PhilPapers and PhilSci-Archive, are left out. arXiv and ordinary preprint servers such as bioRxiv, SSRN and Research Square stay in. arXiv papers aren’t peer reviewed either.</p>
+{daily}<p>Self-posted archive papers, such as those on Zenodo, ResearchGate, Figshare, OSF, PhilPapers and PhilSci-Archive, are left out. arXiv and ordinary preprint servers such as bioRxiv, SSRN and Research Square stay in. arXiv papers aren’t peer reviewed either.</p>
 <p>Yann LeCun has mentioned more than 4,500 papers. That figure counts broader mentions. This site counts papers whose title or abstract makes JEPA the subject, after screening. The two numbers answer different questions. We are not expanding the catalogue toward 4,500.</p>
 <p class="fine">Search used: <code>{h(data["query"])}</code></p>
 <p>Each paper appears once, in the month it first appeared. If an index gives only a year, the paper is placed in January. The latest month is incomplete. More papers mentioning JEPA means more activity, not better results.</p>
 <h2>How papers are labelled</h2>
-<p>AI readers screened papers from the title and abstract, and named the main use of each. Two of them agreed on the use of {same:.0%} of papers at first; a third settled the rest where it could. Use is one exclusive group: the main thing the work is for. Data type is multi-label: what the JEPA reads or predicts. A robot that learns from camera video is Robots and planning by use, and Video by data type. Data type was labelled separately from the full text, so far for {read_text} papers. The other {unlabeled} have not been labelled yet, so they are counted under Other. Role, main idea and model family stay in the research records but are not shown as reader filters. Public use labels are Robots and planning, Medicine and biology, Science and engineering, Vision and video, Theory and training, Language, Audio, and Others.</p>
+<p>{"Apart from the papers the owner chose, " if chosen else ""}AI readers screened papers from the title and abstract, and named the main use of each. Two of them agreed on the use of {same:.0%} of papers at first; a third settled the rest where it could. Use is one exclusive group: the main thing the work is for. Data type is multi-label: what the JEPA reads or predicts. A robot that learns from camera video is Robots and planning by use, and Video by data type. Data type was labelled separately from the full text, so far for {read_text} papers. The other {unlabeled} have not been labelled yet, so they are counted under Other. Role, main idea and model family stay in the research records but are not shown as reader filters. Public use labels are Robots and planning, Medicine and biology, Science and engineering, Vision and video, Theory and training, Language, Audio, and Others.</p>
 <dl class="facts"><div><dt>Data type</dt><dd>The kind of data the JEPA encodes or predicts: image, video, text, audio, time series, 3D, structured, or other. Structured covers tables, graphs, molecules, and structured numerical states such as proprioception. A paper can have several forms; the plot legend and filters count it in each. Forms used only to condition the model, usually actions, are tagged separately and do not add a modality. Finer stored subtypes (table, graph or molecule, state vector) stay in the research records for later filters. Papers whose full text was unavailable keep an abstract-based label. “Theory / no data” means the paper names no kind of data.</dd></div></dl>
 <h2>How reliable the labels are</h2>
 <p>A second AI reader labelled {hard["papers"]} uncertain papers and {sample["papers"]} randomly chosen others without seeing the first labels. The table shows how often the two agreed before anything was corrected.</p>

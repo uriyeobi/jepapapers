@@ -114,6 +114,10 @@ html:not(.ready) .headline { position: static; }
 #years .now { right: 0; border: 0; color: var(--muted); font-weight: 400; }
 #legend { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s2); margin-top: var(--s4); }
 #legend button { justify-content: flex-start; font-size: 14px; padding-inline: 10px; gap: 6px; }
+#legend button.outlined { grid-column: 1 / -1; justify-self: start; }
+#legend button.outlined span { margin-left: var(--s2); }
+#legend button.outlined::before { background: var(--edge); box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--ink); margin: 4px; }
+#this-week { margin-top: var(--s2); font-weight: 500; pointer-events: auto; }
 #legend button.diamond::before { border-radius: 0; transform: rotate(45deg) scale(.85); }
 #legend button span { margin-left: auto; font: var(--t1) var(--mono); color: var(--muted); }
 #legend button[aria-pressed=true] span { color: var(--on-select); }

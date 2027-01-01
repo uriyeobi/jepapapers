@@ -8,7 +8,7 @@
   const all = selector => [...document.querySelectorAll(selector)];
   const list = $('#list');
   if (!list || !window.JEPA) return;
-  const {papers, colors, captured, diamond} = window.JEPA;
+  const {papers, colors, captured, diamond, week} = window.JEPA;
   const BATCH = 25;
   const byId = new Map(papers.map(p => [p.id, p]));
   const facets = all('.facet');
@@ -61,6 +61,8 @@
   let motion = null;
   let hovered = null;
   let counts = [];
+  const isNew = p => Boolean(p.recent && week && p.added.slice(0, 10) >= week);
+  const anyNew = papers.some(isNew);
 
   const grouping = () => colors[params.get('group')] ? params.get('group') : 'use';
 
@@ -173,6 +175,16 @@
         context.lineTo(d.x - r, d.y);
       } else context.arc(d.x, d.y, radius, 0, 7);
       context.fill();
+    }
+    // Papers added this week get an outline; colour already means the group.
+    context.strokeStyle = named('ink');
+    context.lineWidth = 1.5;
+    for (const d of dots) {
+      if (d.a <= 0 || d.tc === GREY || !isNew(d.p)) continue;
+      context.globalAlpha = d.a;
+      context.beginPath();
+      context.arc(d.x, d.y, radius + 1.5, 0, 7);
+      context.stroke();
     }
     context.globalAlpha = labels;
     context.fillStyle = named('muted');
@@ -417,6 +429,17 @@
       if (mini) n.before(mini.cloneNode(true));
       return button;
     }));
+    if (anyNew) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'btn outlined';
+      button.id = 'added-week';
+      button.setAttribute('aria-pressed', params.get('added') === week);
+      const n = document.createElement('span');
+      n.textContent = matches.filter(isNew).length;
+      button.append('Added in the last 7 days ', n);
+      $('#legend').append(button);
+    }
     if (focused) $(`#legend [data-pick="${focused}"]`)?.focus({preventScroll: true});
   }
 
@@ -456,6 +479,11 @@
     if (since) {
       labels.push(`New since ${dayName(since)}`);
       tests.push(p => p.date > since);
+    }
+    const added = params.get('added');
+    if (added) {
+      labels.push(`Added since ${dayName(added)}`);
+      tests.push(p => p.recent && p.added.slice(0, 10) >= added);
     }
     const terms = query.split(' ');
     const base = pool.filter(p => terms.every(t => p.key.includes(t)) && tests.every(test => test(p)));
@@ -509,6 +537,7 @@
     for (const key of ['idea', 'family', 'role', 'source']) params.delete(key);
     if (params.get('group') && !(params.get('group') in colors)) params.delete('group');
     if (params.has('since') && !(ISO_DAY.test(params.get('since')) && Date.parse(params.get('since')))) params.delete('since');
+    if (params.has('added') && !(ISO_DAY.test(params.get('added')) && Date.parse(params.get('added')))) params.delete('added');
     search.value = params.get('q') || '';
     // Links shared under old modality names still work.
     const legacy = {language: ['text'], unspecified: ['theory / no data'], 'not stated': ['theory / no data'], 'not labeled yet': ['other'],
@@ -559,7 +588,7 @@
       params.delete(menu.id);
       for (const input of menu.querySelectorAll('input')) input.checked = false;
     }
-    for (const key of ['month', 'pick', 'q', 'since']) params.delete(key);
+    for (const key of ['month', 'pick', 'q', 'since', 'added']) params.delete(key);
     search.value = '';
   }
 
@@ -605,6 +634,11 @@
     update();
   });
   $('#legend').addEventListener('click', e => {
+    if (e.target.closest('#added-week')) {
+      toggle('added', week);
+      $('#added-week').focus({preventScroll: true});
+      return;
+    }
     const button = e.target.closest('[data-pick]');
     if (button) toggle('pick', button.dataset.pick);
   });

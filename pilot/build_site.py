@@ -6,10 +6,15 @@ import hashlib
 import json
 import shutil
 from pathlib import Path
+from datetime import datetime, timezone
 from tempfile import TemporaryDirectory
 
+
+import collect
+import daily_papers
 import front_page
 import guesses
+import layout
 import news_page
 from evidence import ROOT, approved, approved_cards, approved_guide, read
 from labels import catalogue
@@ -91,11 +96,33 @@ def apply_fulltext_data(papers):
     return papers
 
 
-def added_papers():
+def daily_rows(taken, daily):
+    """Papers the owner added from the daily search. A record from the by-hand process wins."""
+    seen = set().union(*(daily_papers.keys(r["id"], r["title"], r.get("doi")) for r in taken)) if daily else set()
+    return [{"id": r["id"], "arxiv": r["id"], "title": r["title"], "abstract": r["abstract"], "authors": r["authors"],
+             "date": r["submitted"], "version": r["version"], "where": "No venue found", "venue": "", "doi": r["doi"],
+             "url": "", "pdf": "", "added": r["added"], "chosen": True}
+            for r in daily if not daily_papers.keys(r["id"], r["title"], r["doi"]) & seen]
+
+
+def joined(papers, first, daily):
+    """When each paper joined the site. Papers from the two launch searches keep those dates."""
+    stamps = {}
+    for r in daily:
+        for k in daily_papers.keys(r["id"], r["title"], r["doi"]):
+            stamps[k] = r["added"]
+    for p in papers:
+        p["added"] = next((stamps[k] for k in sorted(daily_papers.keys(p["id"], p.get("raw_title", p["title"]), p.get("doi"))) if k in stamps),
+                          p.get("joined") or first)
+        p["recent"] = p["added"][:10] > collect.LAUNCH or len(p["added"]) > 10
+    return papers
+
+
+def added_papers(extra=()):
     """Accepted papers from outside the first arXiv capture."""
     labels = added_modalities()
     rows = []
-    for r in read(ROOT / "catalogue" / "added.json")["papers"]:
+    for r in [*read(ROOT / "catalogue" / "added.json")["papers"], *extra]:
         name = " ".join(detex(r["venue"]).split())
         published = r["where"] in ("Conference", "Workshop", "Journal")
         place = "arXiv" if r["arxiv"] else "Zenodo" if "zenodo" in r["doi"] else "ResearchGate" if r["doi"].startswith("10.13140") else SHORT.get(name, "")
@@ -107,6 +134,7 @@ def added_papers():
         rows.append({"id": r["id"], "arxiv": r["arxiv"], "title": detex(title_only(r)), "abstract": detex(r["abstract"]) or "No abstract in the indexes.",
                      "authors": r["authors"], "submitted": r["date"], "version": r["version"], "where": r["where"],
                      "venue": {"label": name, "kind": r["where"]} if published else None,
+                     "joined": r.get("added", collect.LAUNCH), "chosen": r.get("chosen", False), "raw_title": r["title"], "doi": r["doi"],
                      "place": place or (PAGE if published or not name else name), "source": link, "pdf": pdf, "modalities": labeled or [OTHER], **({} if labeled else {"unlabeled": True})})
     return rows
 
@@ -115,6 +143,7 @@ def label_uses(papers):
     uses = read(ROOT / "catalogue" / "uses.json")
     for p in papers:
         use = uses.get(p["id"], {}).get("use") or "Others"
+        p["no_use"] = not uses.get(p["id"], {}).get("use")
         p["use"] = "Others" if use in ("Other uses", "Readers disagreed") else use
 
 
@@ -124,7 +153,13 @@ def build(output=OUTPUT):
     guide = approved_guide()
     held = {p["id"] for p in read(ROOT / "screening.json")} - {p["id"] for p in reviewed}
     data = catalogue(reviewed, held)
-    papers = apply_fulltext_data(combine(data, reviewed) + added_papers())
+    box = daily_papers.load()
+    daily = daily_papers.having("added", box)
+    extra = daily_rows(data["papers"] + read(ROOT / "catalogue" / "added.json")["papers"], daily)
+    papers = joined(apply_fulltext_data(combine(data, reviewed) + added_papers(extra)), data["captured"][:10], daily)
+    data["daily"] = box["searched"][:10]
+    data["today"] = datetime.now(timezone.utc).date().isoformat()
+    layout.CREDIT = "Mostly read and labelled by AI" if extra else "Read and labelled by AI"
     papers.sort(key=lambda p: (p["submitted"], p["id"]), reverse=True)
     label_uses(papers)
     data["searched"] = read(ROOT / "catalogue" / "added.json")["captured"]

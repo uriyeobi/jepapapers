@@ -28,7 +28,8 @@ from evidence import ROOT, require, squash
 
 HERE = ROOT / "catalogue"
 WORK = HERE / "work" / "collect"
-FOUND, SCREENED, ADDED, USED = (HERE / f"{n}.json" for n in ("found", "screened", "added", "uses"))
+FOUND, SCREENED, ADDED, USED, DAILY = (HERE / f"{n}.json" for n in ("found", "screened", "added", "uses", "daily"))
+LAUNCH = "2026-12-29"      # the by-hand search behind the papers that were on the site at launch
 TERM = re.compile(r"jepa|joint[- ‐‑–]?\s?embedding[- ]predicti(?:ve|on)", re.I)
 ARXIV_ID = re.compile(r"(?<!\d)(\d{4}\.\d{4,5})(?!\d)")
 FIRST_YEAR = "2022"      # JEPA was proposed in June 2022; older hits are other meanings
@@ -304,6 +305,8 @@ def add():
     found, screened = {p["id"]: p for p in load(FOUND)["papers"]}, load(SCREENED)["papers"]
     raw = {r["arxiv"]: r["record"] for r in load(WORK / "arxiv.json")["rows"]}
     rows, undated = [], 0
+    before = {p["id"]: p.get("added", LAUNCH) for p in load(ADDED)["papers"]} if ADDED.exists() else {}
+    captured = max(c["date"] for c in load(FOUND)["captures"].values())
     for pid, seen in screened.items():
         p = found[pid]
         if seen["decision"] != "include" or pid in SAME_WORK:
@@ -315,7 +318,10 @@ def add():
         day = day if len(day) == 10 else day[:4] + "-01-01"       # as the indexes themselves do when only a year is known
         rows.append({**{k: p[k] for k in ("id", "title", "authors", "abstract", "arxiv", "doi", "venue", "url", "pdf", "found_in")},
                      "date": day, "version": raw.get(pid, {}).get("version"), "where": where(p)})
-    save(ADDED, {"captured": max(c["date"] for c in load(FOUND)["captures"].values()), "papers": rows})
+        joined = before.get(pid, captured)
+        if joined != LAUNCH:               # papers from launch carry no date of their own
+            rows[-1]["added"] = joined
+    save(ADDED, {"captured": captured, "papers": rows})
     print(len(rows), "added;", dict(Counter(r["where"] for r in rows)), undated, "left out because no index gives a date")
 
 
@@ -325,10 +331,12 @@ def uses(size):
     labels = load(HERE / "labels.json")
     done = load(USED) if USED.exists() else {}
     papers = {i: r for i, r in papers.items() if labels[i]["decision"] == "include"}
+    if DAILY.exists():                     # papers the owner added from the daily search
+        papers.update({p["id"]: p for p in load(DAILY)["papers"] if p["state"] == "added"})
     papers.update({p["id"]: p for p in load(ADDED)["papers"]})
     todo = [p for i, p in papers.items() if not done.get(i, {}).get("use")]
     folder = WORK / "uses"
-    folder.mkdir(exist_ok=True)
+    folder.mkdir(parents=True, exist_ok=True)
     first = 1 + max([int(re.search(r"(\d+)", f.stem)[1]) for f in folder.glob("pack-*.jsonl")], default=0)
     for n, i in enumerate(range(0, len(todo), size), first):
         (folder / f"pack-{n}.jsonl").write_text("".join(
