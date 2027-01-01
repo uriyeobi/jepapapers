@@ -24,7 +24,7 @@ def fetch(start, size=100):
     url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(dict(
         search_query=QUERY, start=start, max_results=size,
         sortBy="submittedDate", sortOrder="ascending"))
-    request = urllib.request.Request(url, headers={"User-Agent": "jepapapers-pilot/0.1"})
+    request = urllib.request.Request(url, headers={"User-Agent": "jepaandbeyond/1.0"})
     for wait in (20, 45, 90, 180, None):
         try:
             with urllib.request.urlopen(request, timeout=90) as response:

@@ -28,7 +28,7 @@ DURATION = re.compile(r"^\d+:\d{2}(?::\d{2})?$")
 
 
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "jepapapers-pilot/fetch_talks"})
+    req = urllib.request.Request(url, headers={"User-Agent": "jepaandbeyond/1.0"})
     with urllib.request.urlopen(req, timeout=60) as resp:
         return resp.read().decode("utf-8")
 

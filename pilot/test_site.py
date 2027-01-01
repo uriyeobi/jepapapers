@@ -265,7 +265,7 @@ class SiteTests(unittest.TestCase):
                     for field in ("finding", "setting", "section"):
                         self.assertIn(i[field], row.get_text())
                 missing = urlsplit(view.select_one('a[href*="issues/new"]')["href"])
-                self.assertEqual(missing.path, "/uriyeobi/jepapapers/issues/new")
+                self.assertEqual(missing.path, "/uriyeobi/jepaandbeyond/issues/new")
                 query = parse_qs(missing.query)
                 self.assertIn(q["short"], query["title"][0])
                 self.assertIn(q["question"], query["body"][0])
@@ -403,7 +403,7 @@ class SiteTests(unittest.TestCase):
     def test_methods_and_noscript(self):
         self.assertIn("How this was made", self.methods.select_one("h1").get_text())
         self.assertIsNotNone(self.methods.select_one(".method-summary"))
-        self.assertIn("/uriyeobi/jepapapers/issues/new", self.methods.select_one('a[href*="issues/new"]')["href"])
+        self.assertIn("/uriyeobi/jepaandbeyond/issues/new", self.methods.select_one('a[href*="issues/new"]')["href"])
         noscript = self.papers_page.select_one("noscript").get_text()
         for p in self.papers:
             if len(p["abstract"]) > 300:       # some abstracts start by repeating the title

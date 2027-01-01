@@ -62,7 +62,7 @@ def save(path, value):
 
 
 def get(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "jepapapers-pilot/0.2"})
+    request = urllib.request.Request(url, headers={"User-Agent": "jepaandbeyond/1.0"})
     for wait in (5, 20, 60, None):
         try:
             with urllib.request.urlopen(request, timeout=90) as response:

@@ -8,8 +8,8 @@ NAV_PAGES = (
     ("news", "Latest"),
 )
 SITE = "JEPA and Beyond"
-ISSUES = "https://github.com/uriyeobi/jepapapers/issues/new"
-ADDRESS = "https://uriyeobi.github.io/jepapapers/"
+ISSUES = "https://github.com/uriyeobi/jepaandbeyond/issues/new"
+ADDRESS = "https://uriyeobi.github.io/jepaandbeyond/"
 TAGLINE = "What JEPA papers found, and where they disagree."
 
 

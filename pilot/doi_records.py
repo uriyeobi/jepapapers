@@ -16,7 +16,7 @@ def main():
         doi = row["doi"].split()[0]
         url = "https://api.crossref.org/works/" + urllib.parse.quote(doi)
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": "jepapapers-pilot/0.1"})
+            request = urllib.request.Request(url, headers={"User-Agent": "jepaandbeyond/1.0"})
             with urllib.request.urlopen(request, timeout=40) as response:
                 work = json.load(response)["message"]
         except urllib.error.HTTPError as error:

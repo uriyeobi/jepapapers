@@ -46,7 +46,7 @@ def strip_html(html):
 
 
 def download(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "jepapapers-pilot/0.1"})
+    request = urllib.request.Request(url, headers={"User-Agent": "jepaandbeyond/1.0"})
     with urllib.request.urlopen(request, timeout=60) as response:
         return response.read()
 
@@ -173,7 +173,7 @@ def main():
         if target.exists():
             continue
         request = urllib.request.Request(f"https://arxiv.org/pdf/{name}",
-                                         headers={"User-Agent": "jepapapers-pilot/0.1"})
+                                         headers={"User-Agent": "jepaandbeyond/1.0"})
         with urllib.request.urlopen(request, timeout=60) as response:
             pages = pypdf.PdfReader(io.BytesIO(response.read())).pages
         text = "\n".join(f"[[page {i}]]\n{page.extract_text()}" for i, page in enumerate(pages, 1))

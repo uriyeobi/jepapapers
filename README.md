@@ -2,7 +2,7 @@
 
 What JEPA papers found, and where they disagree.
 
-**[Open the site](https://uriyeobi.github.io/jepapapers/)**
+**[Open the site](https://uriyeobi.github.io/jepaandbeyond/)**
 
 JEPA (Joint-Embedding Predictive Architecture) trains a model to predict the meaning of what is missing, not its pixels or words. This site does three things:
 
@@ -10,11 +10,11 @@ JEPA (Joint-Embedding Predictive Architecture) trains a model to predict the mea
 - **Papers** is a searchable catalogue of papers about JEPA.
 - **Latest** holds up to 30 posts, videos, projects and articles from the last 30 days.
 
-**AI read these papers, not people.** Check the quotes before you rely on anything here. [How this was made](https://uriyeobi.github.io/jepapapers/methods.html) says how it was done and where the readers disagreed.
+**AI read these papers, not people.** Check the quotes before you rely on anything here. [How this was made](https://uriyeobi.github.io/jepaandbeyond/methods.html) says how it was done and where the readers disagreed.
 
 **Scope:** papers about JEPA itself. General self-supervised learning and world models are out.
 
-Found a mistake? [Open an issue](https://github.com/uriyeobi/jepapapers/issues/new) with the paper ID and the passage.
+Found a mistake? [Open an issue](https://github.com/uriyeobi/jepaandbeyond/issues/new) with the paper ID and the passage.
 
 ## Run it locally
 

@@ -159,7 +159,7 @@ def hacker_news(since):
 
 def page_bytes(url):
     """A public page, feed or picture. YouTube and some publishers answer only a browser."""
-    agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)" if any(host in url for host in ("youtube.com", "ytimg.com", "medium.com", "itnext.io", "miro.medium.com")) else "jepapapers-pilot/0.2"
+    agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)" if any(host in url for host in ("youtube.com", "ytimg.com", "medium.com", "itnext.io", "miro.medium.com")) else "jepaandbeyond/1.0"
     request = urllib.request.Request(url, headers={"User-Agent": agent, "Accept-Language": "en-US,en"})
     with urllib.request.urlopen(request, timeout=30) as response:
         return response.read(), response.headers.get_content_type(), response.geturl()
@@ -299,7 +299,7 @@ def turing_post(since):
 def github(since):
     """New projects named after JEPA that people have starred."""
     request = urllib.request.Request("https://api.github.com/search/repositories?" + urllib.parse.urlencode(
-        {"q": f"jepa in:name,description created:>={since}", "sort": "stars", "per_page": 30}), headers={"User-Agent": "jepapapers-pilot/0.2"})
+        {"q": f"jepa in:name,description created:>={since}", "sort": "stars", "per_page": 30}), headers={"User-Agent": "jepaandbeyond/1.0"})
     if os.environ.get("GITHUB_TOKEN"):       # the daily job's own token allows more searches
         request.add_header("Authorization", f'Bearer {os.environ["GITHUB_TOKEN"]}')
     with urllib.request.urlopen(request, timeout=30) as response:
