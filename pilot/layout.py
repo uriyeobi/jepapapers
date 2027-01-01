@@ -62,7 +62,7 @@ def shell(title, body, prefix="", page="", scripts="", description="", head="", 
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 {found}
-<title>{h(title)} · {SITE}</title>
+<title>{h(SITE)}</title>
 <meta name="description" content="{h(desc)}">
 <meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
 <meta property="og:image" content="{ADDRESS}assets/share.png"><meta name="twitter:card" content="summary_large_image">
@@ -75,8 +75,7 @@ def shell(title, body, prefix="", page="", scripts="", description="", head="", 
 </head><body{f' class="{theme}"' if theme else ""}>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap mast">
-<a class="brand" href="{home}"><svg width="37" height="36" viewBox="0 0 38 36" fill="none" aria-hidden="true">
-<path d="M2 11 21 3v22L2 33zM10 11 29 3v22l-19 8zM18 11 37 3v22l-19 8z" stroke="currentColor" stroke-width="1.8"/></svg><span>{SITE}<small>{TAGLINE}</small></span></a>
+<a class="brand" href="{home}"><img src="{prefix}assets/icon.svg" width="36" height="36" alt=""><span>{SITE}<small>{TAGLINE}</small></span></a>
 <nav aria-label="Primary">{nav}</nav></div></header>
 <main id="main" class="wrap">{body}</main>
 <footer class="wrap">{SITE} <span>{CREDIT} · <a href="{prefix}methods.html">How this was made</a></span></footer>

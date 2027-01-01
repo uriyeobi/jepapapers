@@ -13,7 +13,7 @@ from evidence import ROOT, read
 import guesses
 import news_page
 import theme
-from layout import ISSUES, SINCE, shell, when
+from layout import ISSUES, SITE, SINCE, shell, when
 from plain_text import clean_quote
 
 CLAIM = ROOT / "claim.json"
@@ -207,6 +207,6 @@ def page(claim, questions, papers_by_id, news=(), deck=None, views=None, visit="
 if (new URLSearchParams(location.search).has("paper")) location.replace("papers.html" + location.search + location.hash);
 </script>"""
     deck = guesses.cards() if deck is None else deck
-    return shell(claim["headline"], body(claim, questions, papers_by_id, clean_quote, ISSUES, TERMS, news, deck, views, visit), page="index",
+    return shell(SITE, body(claim, questions, papers_by_id, clean_quote, ISSUES, TERMS, news, deck, views, visit), page="index",
                  description="Someone says he has completely solved JEPA. Solved what?", theme="front",
                  head=redirect + '<link rel="stylesheet" href="assets/front.css">', scripts='<script src="assets/front.js"></script>')

@@ -22,7 +22,7 @@ import news_page
 import theme
 from build_site import build
 from evidence import ROOT, CARD_VERSIONS, approved, approved_cards, read
-from layout import ADDRESS, NAV_PAGES
+from layout import ADDRESS, NAV_PAGES, SITE
 from papers_page import COLORS, chart_group_order, modality_label_order, papers_page
 from plain_text import clean_quote, detex, only_drops_repeats
 from questions import approved_questions
@@ -294,7 +294,10 @@ class SiteTests(unittest.TestCase):
         for page, current in ((self.front, "index.html"), (self.papers_page, "papers.html"), (self.news, "news.html"), (self.methods, None)):
             self.assertEqual([a["href"] for a in page.select("header nav a")], nav)
             self.assertEqual([a["href"] for a in page.select("nav [aria-current]")], [current] if current else [])
+            self.assertEqual(page.title.string, SITE)
             self.assertEqual(page.select_one(".brand")["href"], "index.html")
+            self.assertTrue(page.select_one(".brand img")["src"].startswith("assets/icon.svg"))
+            self.assertTrue(page.select_one("link[rel=icon]")["href"].startswith("assets/icon.svg"))
             self.assertTrue(page.select_one('footer a[href="methods.html"]'))
 
     def test_feeds_match_the_pages(self):
@@ -457,6 +460,8 @@ class SiteTests(unittest.TestCase):
     def test_front_page_quotes_the_post_and_stays_short(self):
         c, text = self.claim, lambda el: " ".join(el.get_text(" ").split())
         opening = self.front.select_one("#claim")
+        self.assertEqual(self.front.title.string, SITE)
+        self.assertNotIn(c["headline"], self.front.title.string)
         self.assertEqual(opening.h1.get_text(" ").split(), c["headline"].split())
         self.assertEqual([p["id"] for p in opening.select(".post")], ["post", "reply"])
         self.assertEqual(opening.select_one("#reply blockquote").text, c["reply"]["text"])
@@ -707,6 +712,10 @@ class SiteTests(unittest.TestCase):
         icon = (self.out / "assets" / "icon.svg").read_text(encoding="utf-8")
         self.assertNotIn("👀", icon)
         self.assertIn("<rect", icon)
+        lost = soup(self.out / "404.html")
+        self.assertEqual(lost.title.string, SITE)
+        self.assertIn("assets/icon.svg", lost.select_one(".brand img")["src"])
+        self.assertIn("assets/icon.svg", lost.select_one("link[rel=icon]")["href"])
 
     def test_latest_leaves_out_introductions(self):
         for title in ("JEPA explained in 10 minutes", "What is JEPA?", "JEPA: The Complete Guide", "Intro to JEPA"):
@@ -730,6 +739,19 @@ class SiteTests(unittest.TestCase):
         self.assertFalse(news.english_video("What JEPA is worth", french))       # YouTube translates titles
         self.assertFalse(news.english_video("JEPA explained", dubbed))
         self.assertFalse(news.english_video("JEPA explained", spoken))
+
+    def test_latest_needs_a_thousand_views_on_youtube_and_x(self):
+        self.assertEqual(news.views_of("Video by A. 1,044 views. Hello"), 1044)
+        self.assertEqual(news.views_of("35 views"), 35)
+        self.assertEqual(news.views_of("no count"), 0)
+        quiet = dict(news.item("https://www.youtube.com/watch?v=abcdefghijk", date.today().isoformat(), "A JEPA talk", "12 views"), line="A says B.")
+        loud = dict(news.item("https://www.youtube.com/watch?v=lmnopqrstuv", date.today().isoformat(), "A JEPA talk", "1,000 views"), line="A says B.")
+        post = dict(news.item("https://x.com/a/status/99", date.today().isoformat(), "A post", "999 views"), line="A says B.")
+        self.assertFalse(news.enough_views(quiet))
+        self.assertTrue(news.enough_views(loud))
+        self.assertFalse(news.enough_views(post))
+        waiting = news.candidates({"items": [quiet, loud, post]})
+        self.assertEqual([i["id"] for i in waiting], [loud["id"]])
 
     def test_feeds_keep_only_recent_items_about_jepa(self):
         entry = "<item><title>{}</title><link>https://a.com/{}</link><description>x</description><pubDate>{} 10:00:00 GMT</pubDate></item>"

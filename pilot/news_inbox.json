@@ -34,8 +34,9 @@
    "note": "Video by Inference Wire. 35 views. This robot arm is spelling JEPA. It is a clip from INTACT-zero, a project posted on 23 December, which also publishes uncut recordings. Which would convince you: a hundred trials on Meta's own tasks, or one new task nobody tuned for? Tell me in the comments, and follow InferenceWire for what the AI headlines actually mean. AI-generated · Robot footage: RoboParty Lab, INTACT-zero, Apache-2.0, shown for commentary. · The 13 December post is described from secondary reports; it was not read at source. · Outside-lab results are small runs from unreviewed preprint",
    "discussion": "",
    "line": "Inference Wire compares published JEPA robot results and reports that outside labs scored lower than the builders.",
-   "approved": "da530c1646982fda",
-   "shown": "2026-12-31T22:28:41Z"
+   "approved": false,
+   "shown": "2026-12-31T22:28:41Z",
+   "skipped": true
   },
   {
    "id": "48ac24dd63",
@@ -118,8 +119,9 @@
    "note": "Video by Nicholas Johnson. 2 views. I’m building Aria, a humanoid robot with 20 degrees of freedom and a target budget of £100. I’m giving myself a head start with second-hand servos. In this talk I walk through the R7.1 CAD design and the control strategy I’m testing in the R6 simulation. JEPA predicts how the robot’s state will change over the next 100 milliseconds. PPO learns which actions help it stay upright and move. Both train the same encoder. The next experiment is to separate what the robot is doing from what kind of body it has. Could it learn to adapt to a heavier payload or a worn",
    "discussion": "",
    "line": "Nicholas Johnson is building a £100 humanoid robot in which JEPA predicts how the body will move and PPO learns to keep it upright.",
-   "approved": "995b7d517b1bb58d",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "dbaefdd9e4",
@@ -153,8 +155,9 @@
    "note": "Video by Naveen Bhutani. 8 views. Robot B moves a paper cup by predicting the result of each move. Where does its predictor come from? If you have ever fitted a model from a step test, you already know most of the answer. Part 3 of the series \"JEPA for Control Engineers\" follows how Robot B, a JEPA world model (V-JEPA 2-AC), learns its model, and compares each step with the system identification you do on a plant: • the recordings: video of a moving arm plus the arm's sensor record, with no goal, no reward and no label; • two training stages: the encoder learns first from ordinary video and th",
    "discussion": "",
    "line": "Naveen Bhutani explains how V-JEPA 2-AC learns from robot recordings, in terms control engineers already use for step tests.",
-   "approved": "337828ec8f4d080f",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "9616b4be7d",
@@ -198,11 +201,12 @@
    "source": "X",
    "url": "https://x.com/ylecun/status/2137259341342454061",
    "title": "Post by Yann LeCun",
-   "note": "If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years. &mdash; Yann LeCun (@ylecun) December 27, 2026",
+   "note": "1910 views. If the whole JEPA/world model approach had no technical value there would not be 4500 technical papers published on the topic in the last 4.5 years. &mdash; Yann LeCun (@ylecun) December 27, 2026",
    "discussion": "",
    "line": "Yann LeCun writes that 4500 technical papers on JEPA and world models appeared in the last 4.5 years.",
-   "approved": "dea3228238a7aee3",
-   "shown": "2026-12-31T22:28:41Z"
+   "approved": false,
+   "shown": "2026-12-31T22:28:41Z",
+   "skipped": true
   },
   {
    "id": "14ab89a814",
@@ -237,8 +241,9 @@
    "note": "Video by The Brain Prism. 156 views. Thirteen days ago, one sentence about JEPA was seen millions of times: \"I've completely solved JEPA.\" We looked at it on December 15 and said: unverified. Then, on December 23, a new page appeared, with two robot arms and four letters. So we opened the public files and checked again. In this film: • What JEPA is, in 20 seconds • The new robot demo, INTACT-Zero, and the numbers its team reports • What is in the public repository, and what is missing • Why a video can show that a robot works, but not why it works • What other JEPA teams published in the meant",
    "discussion": "",
    "line": "The Brain Prism checks the files behind INTACT-Zero, a robot demo posted after the “solved JEPA” claim, and still calls the claim unverified.",
-   "approved": "c10949db1b141e70",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "cc964a67b6",
@@ -294,7 +299,7 @@
    "source": "X",
    "url": "https://x.com/ylecun/status/2136079963627385313",
    "title": "Post by Yann LeCun",
-   "note": "Correct. JEPA is a framework, a paradigm, a class of methods. It&#39;s an architecture for self-supervised learning. There are problems to solve, such as which anti-collapse strategy and regularizer to use. But those problems will never have perfect solutions that &quot;completely solve&quot;… &mdash; Yann LeCun (@ylecun) December 24, 2026",
+   "note": "210735 views. Correct. JEPA is a framework, a paradigm, a class of methods. It&#39;s an architecture for self-supervised learning. There are problems to solve, such as which anti-collapse strategy and regularizer to use. But those problems will never have perfect solutions that &quot;completely solve&quot;… &mdash; Yann LeCun (@ylecun) December 24, 2026",
    "discussion": "",
    "line": "Yann LeCun writes that JEPA is a framework whose open problems will never have solutions that completely solve them.",
    "approved": "7a7031f06976e8d3",
@@ -309,8 +314,9 @@
    "note": "Video by 悠逸秀. 19 views. We reproduced Fast-JEPA on a single RTX 5060 Ti 16GB and set it next to our earlier LeWAM and INTACT runs: PushT tests, decision latency, candidate-search ablations and small dynamic-environment experiments. Fast-JEPA trained one full epoch on reused PushT data: 90,451 steps in 9 h 9 min. On the same 100 episodes and start states, LeWAM official weights succeeded 83 times, INTACT official weights 85 (our self-trained INTACT 3), and our self-trained Fast-JEPA with candidate search 69. Median decision latency: LeWAM 57.7 ms, INTACT 46.0 ms, Fast-JEPA with search 26.3 ms, ",
    "discussion": "",
    "line": "VuuShow trained Fast-JEPA on one RTX 5060 Ti in about nine hours. It solved 69 of 100 Push-T episodes, against 85 for INTACT’s official weights.",
-   "approved": "c2c76a5d60698bc9",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "12d75859a1",
@@ -403,8 +409,9 @@
    "note": "Video by can gologlu. 131 views. Concepts still not clear? Watch the extended version for further break-down of some of the concepts: https://youtu.be/s_Wq0HvsjeI LeJEPA-style models train their embeddings to look Gaussian, which suggests a free density score: the log-volume of the encoder's Jacobian (JEPA-SCORE). We show this score can rank inputs backwards even when rank, covariance and linear probes all look healthy. View invariance flattens the encoder exactly where training data are dense, so typical inputs end up with the lowest volume. This video walks through the idea, the 1D slope-cap",
    "discussion": "",
    "line": "Can Göloğlu shows that a JEPA can pass every usual health check and still rate outliers as more typical than its training data.",
-   "approved": "ddc5d9ee3cde36d1",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "104a13f1cb",
@@ -631,8 +638,9 @@
    "note": "Video by Athos Damiani. 33 views. Sixty thousand handwritten digits, and a model that never sees a label. Then, with just ten labelled examples per digit, a linear read-out of its embeddings reaches 90.5% test accuracy; the raw pixels, with the same labels, reach 71.0%. A step-by-step, reproducible analysis in R: LeJEPA (Balestriero & LeCun, 2025) trained with torch for R on a laptop GPU, inside a targets pipeline, watched live on targetsboard, with a Quarto report at each stage. We train the same model with and without SIGReg, watch the second one collapse while its loss looks perfect, and te",
    "discussion": "",
    "line": "Athos Damiani trains LeJEPA in R on a laptop. With ten labels per digit it reads MNIST at 90.5%, against 71.0% from raw pixels.",
-   "approved": "629d9f599c35b3ff",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "x-2133824603223105571",
@@ -640,7 +648,7 @@
    "source": "X",
    "url": "https://twitter.com/Sofilyzia_1/status/2133824603223105571",
    "title": "We've solved JEPA from every possible angle. Literally. All 360°",
-   "note": "4 points, 2 comments.",
+   "note": "1262667 views. 4 points, 2 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50948548",
    "line": "Yao Zhang plays on the “solved JEPA” claim with “Literally. All 360°”, and says the 360°-JEPA code and weights are now public.",
    "approved": "4eeeeb0fde51f065",
@@ -655,8 +663,9 @@
    "note": "Video by Guerin Green. 28 views. On 13 December a PhD student posted \"I've completely solved JEPA\" to 12 million views, and Yann LeCun replied with an eyes emoji. No paper or code has followed yet. Three days later, a new math paper proved that in a world it builds, every best-scoring solution of two JEPA training goals, LeJEPA's included, keeps a steady background and throws away the thing you wanted: 99% accuracy possible, 1% delivered. LeCun's own LeJEPA co-author says the math is correct and over-read, and notes the paper has no training experiments. So I ran its main example's training my",
    "discussion": "",
    "line": "Guerin Green reports that a toy rerun of a JEPA proof paper dropped the task in six of six training runs.",
-   "approved": "914cec64e8fed60e",
-   "shown": "2026-12-31T22:28:41Z"
+   "approved": false,
+   "shown": "2026-12-31T22:28:41Z",
+   "skipped": true
   },
   {
    "id": "bdd7e3e141",
@@ -1012,7 +1021,7 @@
    "source": "YouTube",
    "url": "https://www.youtube.com/watch?v=kSrX9w-1wCg",
    "title": "One Model Unlocked Another's Hidden Memories. Then JEPA Took It Into Science.",
-   "note": "",
+   "note": "61609 views.",
    "discussion": "",
    "line": "Turing Post TV explains how a small text-only JEPA lines up with image models, and what that could do for physics and sleep data.",
    "approved": "a9770dd92b5f2895",
@@ -1036,7 +1045,7 @@
    "source": "X",
    "url": "https://twitter.com/DavidSunok47/status/2132123317746499813",
    "title": "Junhan Sun: \"I've solved JEPA.\"",
-   "note": "3 points, 0 comments.",
+   "note": "12938486 views. 3 points, 0 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50911819",
    "line": "Junhan Sun claims to have completely solved JEPA and says he will open-source it.",
    "approved": "58aa9ee79d6f190a",
@@ -1051,8 +1060,9 @@
    "note": "Video by RealGround Lab EN. 220 views. ▶ Technical Deep-Dive (V3): https://youtu.be/A0qfLj5qyWM Without generating a single future pixel, Meta's flagship world model V-JEPA 2 / V-JEPA 2-AC plans robot actions inside an abstract latent space. We ran the official 1B ViT-g encoder and action-conditioned predictor on a home RTX 3090 (24GB) across four controlled experiments to separate genuine physical understanding from visual pattern matching. Key Measured Findings (Home RTX 3090 / 10.51 GB Peak VRAM, MIT License): - Test 0 (Baseline): Real DROID trajectory top-2.3% (8/343) & reverse top-1.2% (4",
    "discussion": "",
    "line": "RealGround Lab ran V-JEPA 2 on a home GPU. Its planner reached targets, but chose a path through a wall in 4 of 8 scenes.",
-   "approved": "6cb896af5504dda8",
-   "shown": "2026-12-31T00:00:00Z"
+   "approved": false,
+   "shown": "2026-12-31T00:00:00Z",
+   "skipped": true
   },
   {
    "id": "f0935f911e",
@@ -1228,7 +1238,7 @@
    "source": "X",
    "url": "https://twitter.com/DavidSunok47/status/2123394363124523226",
    "title": "Single- and multi-task JEPA training no longer has to degrade or collapse",
-   "note": "4 points, 0 comments.",
+   "note": "903572 views. 4 points, 0 comments.",
    "discussion": "https://news.ycombinator.com/item?id=50889991",
    "line": "Junhan Sun claims SADL stops single- and multi-task JEPA training from collapsing and says the loss is open-source.",
    "approved": "67004348538e3fa2",

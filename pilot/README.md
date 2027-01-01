@@ -54,10 +54,12 @@ The one sentence on each problem lives in `questions.json`.
 The page is called Latest; its address is still `news.html`. It shows approved items from the last 30 days, newest first,
 30 at most, and one per source except X and YouTube. The window moves by itself at each build.
 
-- `python3 -B pilot/news.py collect` searches Hacker News, YouTube, dev.to, news sites, Turing Post, GitHub and Hugging Face,
-  adds new items to `news_inbox.json`, then refreshes the two post counts on Home. arXiv papers, Medium, videos that are not
-  in English and introductions to JEPA are left out.
+- `python3 -B pilot/news.py collect` searches Hacker News, YouTube, known YouTube channels, Google News, Bing News, podcasts,
+  newsletters, dev.to, GitHub and Hugging Face, adds new items to `news_inbox.json`, then refreshes the two post counts on Home.
+  arXiv papers, Medium, videos that are not in English and introductions to JEPA are left out.
+  YouTube videos and X posts need at least 1,000 views.
 - `python3 -B pilot/news.py add URL DATE` adds a link from X, LinkedIn, Reddit or elsewhere; those can’t be searched for free.
+  A YouTube or X link under 1,000 views is refused.
 - The `jepa-news` agent opens a source and drafts one neutral line of at most 25 words. Without a line, the source’s own title is used.
 - **Only the owner approves.** On GitHub, `latest_issue.py` lists what is waiting in an issue, and ticking a box approves that item.
   Locally, use `python3 -B pilot/news.py approve ID...`. Editing an approved item takes it off the page until it is approved again.

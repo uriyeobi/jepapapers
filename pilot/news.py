@@ -10,7 +10,8 @@
 
 Latest holds the last 30 days, 30 items at most, and one item per source except X and YouTube.
 Papers, Medium, videos that are not in English and general introductions to JEPA are left out.
-An approval is tied to the wording. Editing an approved item takes it off the page until it is approved again.
+YouTube videos and X posts need at least 1,000 views. An approval is tied to the wording.
+Editing an approved item takes it off the page until it is approved again.
 """
 import hashlib
 import html
@@ -39,6 +40,8 @@ OTHER = re.compile(r"[\u0400-\u04FF\u0600-\u06FF\u0900-\u097F\u3040-\u30FF\u3400
 WORD = re.compile(r"\bJEPA\b|joint[- ]embedding predictive", re.I)
 LIMIT = 25             # words in a line
 WINDOW, CAP = 30, 30   # days, items
+VIEWS_FLOOR = 1000     # YouTube videos and X posts below this stay out
+VIEWS_IN_NOTE = re.compile(r"([\d,]+)\s+views", re.I)
 MANY = ("X", "YouTube")        # sites where each post stands alone; every other source gets one item
 HOSTS = ("github.com", "gitlab.com", "huggingface.co")         # here each account is its own source
 INTRO = re.compile(r"\bexplain(?:ed|er|ing)\b|\bwhat(?:'s|’s| is| are)\b.{0,30}\bJEPA\b|\bintro(?:duction)?\b|\bbeginners?\b|\b(?:complete|ultimate|full) guide\b"
@@ -124,10 +127,39 @@ def latest(box=None, today=None):
     return out[:CAP]
 
 
+def views_of(note):
+    found = VIEWS_IN_NOTE.search(note or "")
+    return int(found[1].replace(",", "")) if found else 0
+
+
+def enough_views(i):
+    """YouTube and X stay out until the note records at least 1,000 views."""
+    return i["source"] not in MANY or views_of(i.get("note")) >= VIEWS_FLOOR
+
+
+def youtube_views(watch):
+    try:
+        return int((watch.get("videoDetails") or {}).get("viewCount") or 0)
+    except (TypeError, ValueError):
+        return 0
+
+
+def x_views(url):
+    post = re.search(r"(?:x|twitter)\.com/[^/]+/status/(\d+)", url)
+    if not post:
+        return 0
+    try:
+        tweet = json.loads(page_text(f"https://api.fxtwitter.com/i/status/{post[1]}"))["tweet"]
+        return int(tweet["views"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return 0
+
+
 def candidates(box, today=None):
     """Recent items still waiting for the owner."""
     return [i for i in recent(box["items"], today)
-            if i["source"] not in (PAPERS, MEDIUM) and i["approved"] != digest(i) and not i.get("skipped") and not INTRO.search(i["title"])]
+            if i["source"] not in (PAPERS, MEDIUM) and i["approved"] != digest(i) and not i.get("skipped")
+            and not INTRO.search(i["title"]) and enough_views(i)]
 
 
 def flags(i, shown):
@@ -190,9 +222,51 @@ def dev_to(since):
 
 
 def news_sites(since):
-    for link, day, title, summary in feed(page_text("https://www.bing.com/news/search?q=JEPA&format=rss"), since):
-        target = urllib.parse.parse_qs(urllib.parse.urlsplit(link).query).get("url", [link])[0]       # skip the search redirect
-        yield item(target, day, title, summary)
+    for query in ("JEPA", "V-JEPA", "LeJEPA"):
+        for link, day, title, summary in feed(page_text("https://www.bing.com/news/search?" + urllib.parse.urlencode({"q": query, "format": "rss"})), since):
+            target = urllib.parse.parse_qs(urllib.parse.urlsplit(link).query).get("url", [link])[0]       # skip the search redirect
+            yield item(target, day, title, summary)
+
+
+def google_news(since):
+    """Newspapers and blogs from Google News. The article link stays on Google, which then opens the paper."""
+    seen = set()
+    for query in ("JEPA", "V-JEPA", "LeJEPA", "LeWorldModel"):
+        try:
+            entries = ElementTree.fromstring(page_text("https://news.google.com/rss/search?" + urllib.parse.urlencode(
+                {"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"}))).iter("item")
+        except (OSError, ElementTree.ParseError) as error:
+            print("Google News failed:", query, type(error).__name__)
+            continue
+        for entry in entries:
+            title, summary = plain(entry.findtext("title")), plain(entry.findtext("description"))
+            day = parsedate_to_datetime(entry.findtext("pubDate")).date().isoformat()
+            link = (entry.findtext("link") or "").strip()
+            paper = ((entry.find("source").text if entry.find("source") is not None else "") or "Google News").strip()
+            if day < since or not link.startswith("https://"):
+                continue       # Google already searched for JEPA; the title often omits the word
+            found = item(link, day, title, summary)
+            found["source"] = paper
+            if found["id"] not in seen:
+                seen.add(found["id"])
+                yield found
+
+
+def podcasts(since):
+    """Podcast episodes from Apple's public search. No key."""
+    try:
+        page = get("https://itunes.apple.com/search?" + urllib.parse.urlencode(
+            {"term": "JEPA", "media": "podcast", "entity": "podcastEpisode", "limit": 50}))
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        print("Podcasts failed:", type(error).__name__)
+        return
+    for episode in page.get("results") or []:
+        title = episode.get("trackName") or ""
+        about = episode.get("description") or episode.get("shortDescription") or ""
+        day = (episode.get("releaseDate") or "")[:10]
+        link = episode.get("trackViewUrl") or ""
+        if day >= since and link.startswith("https://") and WORD.search(f"{title} {about}"):
+            yield item(link, day, title, f'{episode.get("collectionName") or "Podcast"}. {about}')
 
 
 def videos(results):
@@ -267,16 +341,17 @@ def youtube(since):
                 continue
             about = (watch.get("videoDetails") or {}).get("shortDescription") or ""
             day = ((watch.get("microformat") or {}).get("playerMicroformatRenderer") or {}).get("publishDate", "")[:10]
-            if day >= since and WORD.search(f"{title} {about}") and english_video(title, watch):
+            views = youtube_views(watch)
+            if day >= since and views >= VIEWS_FLOOR and WORD.search(f"{title} {about}") and english_video(title, watch):
                 channel = "".join(run["text"] for run in video.get("ownerText", {}).get("runs", []))
-                yield item(url, day, title, f'Video by {channel}. {video.get("viewCountText", {}).get("simpleText", "")}. {about}')
-    if broken == len(SEARCHES) or not seen:       # YouTube may refuse a server; the channel feeds still answer
-        yield from channel_videos(since)
+                yield item(url, day, title, f"Video by {channel}. {views} views. {about}")
+    yield from channel_videos(since, seen)       # known channels, even when search still answers
 
 
-def channel_videos(since):
+def channel_videos(since, seen=None):
     """Recent videos from channels we already know, from their public feeds."""
     atom, media = "{http://www.w3.org/2005/Atom}", "{http://search.yahoo.com/mrss/}"
+    seen = seen if seen is not None else set()
     for name, channel in CHANNELS.items():
         try:
             entries = ElementTree.fromstring(page_text(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel}")).iter(atom + "entry")
@@ -286,13 +361,32 @@ def channel_videos(since):
         for entry in entries:
             title, about = entry.findtext(atom + "title") or "", next(entry.iter(media + "description")).text or ""
             day = (entry.findtext(atom + "published") or "")[:10]
-            if day >= since and WORD.search(f"{title} {about}") and english_video(title, {"videoDetails": {"shortDescription": about}}):
-                yield item(entry.find(atom + "link").get("href"), day, title, f"Video by {name}. {about}")
+            url = entry.find(atom + "link").get("href")
+            video_id = (re.search(r"(?:v=|youtu\.be/)([\w-]{11})", url) or [None, ""])[1]
+            if video_id in seen or day < since or not WORD.search(f"{title} {about}"):
+                continue
+            try:
+                watch = player(page_text(url))
+            except (OSError, ValueError):
+                continue
+            views = youtube_views(watch)
+            if views >= VIEWS_FLOOR and english_video(title, watch):
+                seen.add(video_id)
+                yield item(url, day, title, f"Video by {name}. {views} views. {about}")
+
+
+NEWSLETTERS = ("https://www.turingpost.com/feed", "https://turingpost.substack.com/feed",
+               "https://importai.substack.com/feed", "https://jack-clark.net/feed/")
 
 
 def turing_post(since):
-    for address in ("https://www.turingpost.com/feed", "https://turingpost.substack.com/feed"):
-        for link, day, title, summary in feed(page_text(address), since):
+    for address in NEWSLETTERS:
+        try:
+            entries = list(feed(page_text(address), since))
+        except (OSError, ElementTree.ParseError, TypeError, ValueError) as error:
+            print("newsletter failed:", address, type(error).__name__)
+            continue
+        for link, day, title, summary in entries:
             yield item(link, day, title, summary)
 
 
@@ -318,7 +412,8 @@ def hugging_face(since):
 # Reddit's public search refuses scripts, and LinkedIn and X have none, so those links are added by hand.
 # Medium is left out: its tag feed fills the inbox faster than the drafts can be read.
 FEEDS = (("Hacker News", hacker_news), ("YouTube", youtube), ("dev.to", dev_to), ("News sites", news_sites),
-         ("Turing Post", turing_post), ("GitHub", github), ("Hugging Face", hugging_face))
+         ("Google News", google_news), ("Podcasts", podcasts), ("Newsletters", turing_post),
+         ("GitHub", github), ("Hugging Face", hugging_face))
 
 
 # ---- Views and likes for the two posts on Home -----------------------------
@@ -435,12 +530,22 @@ def add(url, day=""):
         if not english_video(title, watch):
             print("not an English video:", url)
             return
+        views = youtube_views(watch)
+        if views < VIEWS_FLOOR:
+            print("under 1,000 views:", url)
+            return
+        note = f"{views} views. {(watch.get('videoDetails') or {}).get('shortDescription') or ''}"
     if source_of(url) == "X":
         try:        # X's public embed service, which needs no key
             post = get("https://publish.twitter.com/oembed?" + urllib.parse.urlencode({"url": url, "omit_script": "1", "dnt": "true"}))
             title, note = f'Post by {post["author_name"]}', re.sub(r"<[^>]+>", " ", post["html"])
         except OSError as error:
             print("X did not return the post:", error)
+        views = x_views(url)
+        if views < VIEWS_FLOOR:
+            print("under 1,000 views:", url)
+            return
+        note = f"{views} views. {note}"
     box = load()
     new = merge(box, [item(url, day, title, note)])
     save(box)
