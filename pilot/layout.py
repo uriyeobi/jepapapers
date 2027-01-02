@@ -64,8 +64,9 @@ def shell(title, body, prefix="", page="", scripts="", description="", head="", 
 {found}
 <title>{h(SITE)}</title>
 <meta name="description" content="{h(desc)}">
-<meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
-<meta property="og:image" content="{ADDRESS}assets/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}">
+<meta property="og:image" content="{ADDRESS}assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{h(title)}"><meta name="twitter:description" content="{h(desc)}"><meta name="twitter:image" content="{ADDRESS}assets/share.png">
 <link rel="icon" href="{prefix}assets/icon.svg">
 {feeds}
 <link rel="preconnect" href="https://fonts.googleapis.com">

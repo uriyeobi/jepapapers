@@ -9,6 +9,7 @@ from unittest import mock
 from urllib.parse import parse_qs, urlsplit
 
 from bs4 import BeautifulSoup
+from PIL import Image
 
 import build_site
 import collect
@@ -718,9 +719,16 @@ class SiteTests(unittest.TestCase):
         for page in (self.front, self.papers_page, self.news, self.methods):
             self.assertIsNone(page.select_one("meta[name=robots]"))
             self.assertNotIn("Private preview", page.get_text())
+            self.assertEqual(page.select_one("meta[property='og:type']")["content"], "website")
             self.assertTrue(page.select_one("meta[property='og:image']")["content"].startswith(ADDRESS))
+            self.assertEqual(page.select_one("meta[property='og:image:width']")["content"], "1200")
+            self.assertEqual(page.select_one("meta[property='og:image:height']")["content"], "630")
+            self.assertTrue(page.select_one("meta[name='twitter:image']")["content"].startswith(ADDRESS))
         self.assertIsNotNone(soup(self.out / "404.html").select_one("meta[name=robots]"))
-        self.assertTrue((self.out / "assets" / "share.png").exists())
+        share = self.out / "assets" / "share.png"
+        self.assertTrue(share.exists())
+        with Image.open(share) as picture:
+            self.assertEqual(picture.size, (1200, 630))
         icon = (self.out / "assets" / "icon.svg").read_text(encoding="utf-8")
         self.assertNotIn("👀", icon)
         self.assertIn("<rect", icon)
